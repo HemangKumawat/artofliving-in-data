@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "Sudarshan Kriya Yoga (SKY) and Sahaj Samadhi Meditation: Verified Open Clinical Evidence Dataset (v1.0)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-08",
+    "description": "An open, deduplicated, abstract- and title-verified bibliographic dataset of 157 peer-reviewed clinical studies (1998-2026) and 25 ClinicalTrials.gov trial registrations on Sudarshan Kriya Yoga (SKY) and Sahaj Samadhi Meditation, plus a transparent log of 4 excluded acronym/phrase false positives. Companion Zotero library: https://www.zotero.org/groups/6792468/sky_breath_research.",
+    "creators": [
+      {
+        "name": "Kumawat, Hemang",
+        "affiliation": "Art of Living Germany (Volunteer Open-Science Initiative)"
+      },
+      {
+        "name": "Rokkam, Pranitha",
+        "affiliation": "Art of Living Germany (Scientific Curation)"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Sudarshan Kriya Yoga",
+      "SKY Breath Meditation",
+      "Sahaj Samadhi Meditation",
+      "PubMed",
+      "ClinicalTrials.gov",
+      "Open Bibliography",
+      "Breathwork"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://www.zotero.org/groups/6792468/sky_breath_research",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

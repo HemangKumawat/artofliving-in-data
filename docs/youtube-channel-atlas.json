@@ -1,0 +1,1938 @@
+{
+  "summary": {
+    "generated_utc": "2026-12-04T23:20:41Z",
+    "verified_channels": 38,
+    "combined_subscribers": 22644104,
+    "combined_videos": 13871,
+    "combined_views": 1051779148,
+    "top25_channels_with_featured_channels_section": 8,
+    "top25_channels_with_canonical_url_in_bio": 4,
+    "top_videos_audited": 50,
+    "top_videos_with_canonical_url": 38,
+    "top_videos_with_human_captions": 4,
+    "top_videos_with_multilingual_human_captions": 3,
+    "human_caption_languages_found": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "hr",
+      "tr"
+    ]
+  },
+  "channels": [
+    {
+      "id": "UC4qz5w2M-Xmju7WC9ynqRtw",
+      "title": "Gurudev Sri Sri Ravi Shankar",
+      "handle": "@gurudev",
+      "country": "US",
+      "subs": 14500000,
+      "videos": 1949,
+      "views": 382596797,
+      "desc": "This is the official YouTube channel of Gurudev Sri Sri Ravi Shankar.  Gurudev is a humanitarian and spiritual leader, a",
+      "published_at": "2008-04-10",
+      "uploads_playlist": "UU4qz5w2M-Xmju7WC9ynqRtw",
+      "full_desc_len": 551,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 10,
+      "featured_channel_ids": [
+        "UCbB-ZFJDnWCndDepuoa9_HQ",
+        "UC5oTOEtcCcjgS5nCAWd6itA",
+        "UCn6UW4xEVwjzd2y0Vz58uHA",
+        "UCx8y3UsvJewATuQxR3wWLTg",
+        "UCkFYNG97-5U4B1qWToANv_A",
+        "UC5lXebQb7u5NoCavP-8iN7A",
+        "UCsf-cnnIiznI9aTi137qoEA",
+        "UCsCVmC7iGgXnPRck54D8RdQ",
+        "UCvtVGPJsz1AST42hcgPMMqA",
+        "UC_HDxzp6ScExhWkuakvGGYw"
+      ],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCitVUFV5LUYHata-IBuakdA",
+      "title": "ಗುರುದೇವ ಶ್ರೀ ಶ್ರೀ ರವಿ ಶಂಕರ",
+      "handle": "@gurudevinkannada",
+      "country": "IN",
+      "subs": 2230000,
+      "videos": 696,
+      "views": 90226487,
+      "desc": "ವಾಹಿನಿಯ ವಿವರಗಳು: ಇದು ಗುರುದೇವ ಶ್ರೀ ಶ್ರೀ ರವಿ ಶಂಕರರ ಅಧಿಕೃತ ಯೂಟ್ಯೂಬ್ ವಾಹಿನಿ. ಗುರುದೇವ ಶ್ರೀ ಶ್ರೀ ರವಿ ಶಂಕರರು ಮಾನವತಾವಾದಿ ಹಾಗೂ ಆಧ",
+      "published_at": "2019-05-08",
+      "uploads_playlist": "UUitVUFV5LUYHata-IBuakdA",
+      "full_desc_len": 700,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Kannada",
+      "featured_channels_count": 6,
+      "featured_channel_ids": [
+        "UC4qz5w2M-Xmju7WC9ynqRtw",
+        "UCvtVGPJsz1AST42hcgPMMqA",
+        "UCn6UW4xEVwjzd2y0Vz58uHA",
+        "UC__wNS4IZdxPw9-uYu7-5BQ",
+        "UCx8y3UsvJewATuQxR3wWLTg",
+        "UC5oTOEtcCcjgS5nCAWd6itA"
+      ],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCvtVGPJsz1AST42hcgPMMqA",
+      "title": "The Art of Living",
+      "handle": "@artofliving-official",
+      "country": "IN",
+      "subs": 1680000,
+      "videos": 1633,
+      "views": 381910150,
+      "desc": "About The Art of Living: Operating in 180 countries, The Art of Living is a non-profit, educational and humanitarian org",
+      "published_at": "2011-11-22",
+      "uploads_playlist": "UUvtVGPJsz1AST42hcgPMMqA",
+      "full_desc_len": 908,
+      "has_canonical_in_bio": true,
+      "canonical_urls_in_bio": [
+        "https://www.artofliving.org"
+      ],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCbB-ZFJDnWCndDepuoa9_HQ",
+      "title": "Meditations By Gurudev",
+      "handle": "@meditationsbygurudev",
+      "country": "IN",
+      "subs": 885000,
+      "videos": 363,
+      "views": 63407531,
+      "desc": "This is the Art Of Living's official YouTube channel for all meditations by Gurudev Sri Sri Ravi Shankar.   Gurudev has ",
+      "published_at": "2021-12-15",
+      "uploads_playlist": "UUbB-ZFJDnWCndDepuoa9_HQ",
+      "full_desc_len": 455,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-11-27",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCx8y3UsvJewATuQxR3wWLTg",
+      "title": "Gurudev Sri Sri Ravi Shankar en Español",
+      "handle": "@gurudev.espanol",
+      "country": "AR",
+      "subs": 769000,
+      "videos": 956,
+      "views": 28890860,
+      "desc": "Enseñanzas de paz, meditación y bienestar 🕊 🌍 Cuenta oficial en español de Gurudev ✨ Visión: un mundo libre de estrés y ",
+      "published_at": "2019-01-21",
+      "uploads_playlist": "UUx8y3UsvJewATuQxR3wWLTg",
+      "full_desc_len": 712,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Spanish",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-03",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCbAh4ChSy1wEUuN4kCXuCrQ",
+      "title": "ഗുരുദേവ് ശ്രീ ശ്രീ രവിശങ്കർ",
+      "handle": "@gurudevmalayalam",
+      "country": "IN",
+      "subs": 674000,
+      "videos": 276,
+      "views": 10742983,
+      "desc": "ചാനൽ വിവരണം -   ഇത് ഗുരുദേവ് ശ്രീ ശ്രീ രവി ശങ്കറിൻ്റെ ഔദ്യോഗിക യൂട്യൂബ് ചാനൽ  ഗുരുദേവ് ശ്രീ ശ്രീ രവിശങ്കർ ഒരു മാനുഷികത്വ",
+      "published_at": "2020-01-13",
+      "uploads_playlist": "UUbAh4ChSy1wEUuN4kCXuCrQ",
+      "full_desc_len": 449,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Malayalam",
+      "featured_channels_count": 6,
+      "featured_channel_ids": [
+        "UCvtVGPJsz1AST42hcgPMMqA",
+        "UCn6UW4xEVwjzd2y0Vz58uHA",
+        "UCitVUFV5LUYHata-IBuakdA",
+        "UC__wNS4IZdxPw9-uYu7-5BQ",
+        "UC5oTOEtcCcjgS5nCAWd6itA",
+        "UCx8y3UsvJewATuQxR3wWLTg"
+      ],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UC_HDxzp6ScExhWkuakvGGYw",
+      "title": "Sri Sri School Of Yoga",
+      "handle": "@srisrischoolofyoga.",
+      "country": "IN",
+      "subs": 608000,
+      "videos": 283,
+      "views": 12731578,
+      "desc": "About Sri Sri School of Yoga: Sri Sri School of Yoga aims at providing a comprehensive and multidimensional yoga educati",
+      "published_at": "2009-11-18",
+      "uploads_playlist": "UU_HDxzp6ScExhWkuakvGGYw",
+      "full_desc_len": 940,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCrAeqIuWsNfMwJ8I3uxenZw",
+      "title": "Gurudev Sri Sri Ravi Shankar in Marathi",
+      "handle": "@gurudevmarathi",
+      "country": "IN",
+      "subs": 510000,
+      "videos": 363,
+      "views": 6114702,
+      "desc": "आता आनंदाचे रहस्य मराठी मध्ये ",
+      "published_at": "2023-12-17",
+      "uploads_playlist": "UUrAeqIuWsNfMwJ8I3uxenZw",
+      "full_desc_len": 30,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Marathi",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCsGpxss62kB8NE-hlNmcBSA",
+      "title": "El Arte de Vivir",
+      "handle": "@elartedeviviroficial",
+      "country": "AR",
+      "subs": 208000,
+      "videos": 831,
+      "views": 10621992,
+      "desc": "Canal Oficial de la Fundación El Arte de Vivir en Youtube.  Encuentra videos de sabiduría y meditaciones guiadas por Sri",
+      "published_at": "2011-12-14",
+      "uploads_playlist": "UUsGpxss62kB8NE-hlNmcBSA",
+      "full_desc_len": 642,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Spanish",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-03",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UC60K5WIeDKvsJk2hL0QLYwA",
+      "title": "Art Of Living | Shorts & Stories",
+      "handle": "@artoflivingproductions",
+      "country": "",
+      "subs": 168000,
+      "videos": 454,
+      "views": 24039922,
+      "desc": "Ready to get inspired? Tune into peace and drop stress through guided meditations, inspirational talks, and more! We sha",
+      "published_at": "2010-06-26",
+      "uploads_playlist": "UU60K5WIeDKvsJk2hL0QLYwA",
+      "full_desc_len": 871,
+      "has_canonical_in_bio": true,
+      "canonical_urls_in_bio": [
+        "https://www.artofliving.org"
+      ],
+      "language": "English / Global",
+      "featured_channels_count": 2,
+      "featured_channel_ids": [
+        "UCvtVGPJsz1AST42hcgPMMqA",
+        "UC4qz5w2M-Xmju7WC9ynqRtw"
+      ],
+      "latest_upload_date": "2026-11-05",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UC__wNS4IZdxPw9-uYu7-5BQ",
+      "title": "குருதேவ் ஸ்ரீ ஸ்ரீ ரவி சங்கர்",
+      "handle": "@gurudevtamil",
+      "country": "IN",
+      "subs": 110000,
+      "videos": 290,
+      "views": 8939021,
+      "desc": "குருதேவ் ஸ்ரீ ஸ்ரீ ரவிசங்கரின் அதிகாரப்பூர்வ யூடியூப் சேனல் இது.  குருதேவ் ஸ்ரீ ஸ்ரீ ரவிசங்கர் ஒரு மனிதாபிமான ஆன்மீகத் த",
+      "published_at": "2011-05-31",
+      "uploads_playlist": "UU__wNS4IZdxPw9-uYu7-5BQ",
+      "full_desc_len": 643,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Tamil",
+      "featured_channels_count": 4,
+      "featured_channel_ids": [
+        "UC4qz5w2M-Xmju7WC9ynqRtw",
+        "UCvtVGPJsz1AST42hcgPMMqA",
+        "UCitVUFV5LUYHata-IBuakdA",
+        "UCn6UW4xEVwjzd2y0Vz58uHA"
+      ],
+      "latest_upload_date": "2026-12-02",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UC5oTOEtcCcjgS5nCAWd6itA",
+      "title": "Шри Шри Рави Шанкар",
+      "handle": "@srisri-ru",
+      "country": "RU",
+      "subs": 95200,
+      "videos": 668,
+      "views": 8543549,
+      "desc": "Шри Шри Рави Шанкар − всемирно признанный, гуманитарный и общественный лидер, посол доброй воли, автор запатентованно",
+      "published_at": "2019-04-24",
+      "uploads_playlist": "UU5oTOEtcCcjgS5nCAWd6itA",
+      "full_desc_len": 973,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Russian",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-02-06",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCd5YO7yBBpkjKtfVAkBpnVA",
+      "title": "Art of Living International Center",
+      "handle": "@artoflivingic",
+      "country": "IN",
+      "subs": 56300,
+      "videos": 525,
+      "views": 4963327,
+      "desc": "Welcome to the official channel of The Art of Living International Center, Bengaluru. Know more about our spiritual retr",
+      "published_at": "2012-10-18",
+      "uploads_playlist": "UUd5YO7yBBpkjKtfVAkBpnVA",
+      "full_desc_len": 151,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 2,
+      "featured_channel_ids": [
+        "UC4qz5w2M-Xmju7WC9ynqRtw",
+        "UCvtVGPJsz1AST42hcgPMMqA"
+      ],
+      "latest_upload_date": "2026-12-03",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCpRTmvQDyKwpmSgHG4e2Gmw",
+      "title": "Arte de Viver",
+      "handle": "@artedeviverbr",
+      "country": "BR",
+      "subs": 52600,
+      "videos": 962,
+      "views": 4079348,
+      "desc": "Acesse o canal oficial da Arte de Viver Brasil no YouTube e encontre uma variedade de vídeos, incluindo:  —  Sabedoria p",
+      "published_at": "2009-05-02",
+      "uploads_playlist": "UUpRTmvQDyKwpmSgHG4e2Gmw",
+      "full_desc_len": 774,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Portuguese",
+      "featured_channels_count": 1,
+      "featured_channel_ids": [
+        "UC4qz5w2M-Xmju7WC9ynqRtw"
+      ],
+      "latest_upload_date": "2026-05-11",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCV7giorYO1btgaGHdmR2ldA",
+      "title": "గురుదేవ్ శ్రీ శ్రీ రవిశంకర్",
+      "handle": "@gurudevteluguchannel",
+      "country": "IN",
+      "subs": 23100,
+      "videos": 181,
+      "views": 2986420,
+      "desc": "వివరణ గురుదేవ్ శ్రీ శ్రీ రవి శంకర్ గారు  ఒక మానవతా వాది మరియు ఆధ్యాత్మిక నాయకుడు, శాంతి మరియు మానవ విలువల రాయబారి. తన జీ",
+      "published_at": "2019-12-11",
+      "uploads_playlist": "UUV7giorYO1btgaGHdmR2ldA",
+      "full_desc_len": 495,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Telugu",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UC5DqM7nL9UuDWMw88_Fw6pA",
+      "title": "The Art of Living Children & Teens",
+      "handle": "@theartoflivingchildrenteens",
+      "country": "IN",
+      "subs": 21200,
+      "videos": 541,
+      "views": 3731933,
+      "desc": "Welcome to Art of Living Children & Teens! (Ages 5-18)  Founded by Gurudev Sri Sri Ravi Shankar, The Art of Living is pr",
+      "published_at": "2019-02-14",
+      "uploads_playlist": "UU5DqM7nL9UuDWMw88_Fw6pA",
+      "full_desc_len": 797,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCsCVmC7iGgXnPRck54D8RdQ",
+      "title": "Gurudev Sri Sri Ravi Shankar Français",
+      "handle": "@gurudevfrancais",
+      "country": "FR",
+      "subs": 9320,
+      "videos": 722,
+      "views": 737470,
+      "desc": "Humanitaire de renommée mondiale, chef spirituel et ambassadeur de la paix et des valeurs humaines. Par sa vie et son tr",
+      "published_at": "2019-12-13",
+      "uploads_playlist": "UUsCVmC7iGgXnPRck54D8RdQ",
+      "full_desc_len": 990,
+      "has_canonical_in_bio": true,
+      "canonical_urls_in_bio": [
+        "https://www.artofliving.org"
+      ],
+      "language": "French",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCsf-cnnIiznI9aTi137qoEA",
+      "title": "Gurudev Sri Sri Ravi Shankar - Deutsch",
+      "handle": "@gurudev.deutsch",
+      "country": "DE",
+      "subs": 5960,
+      "videos": 195,
+      "views": 202759,
+      "desc": "Dies ist der offizielle deutsche Youtube Kanal von Gurudev Sri Sri Ravi Shankar.  Gurudev Sri Sri Ravi Shankar ist ein w",
+      "published_at": "2018-06-05",
+      "uploads_playlist": "UUsf-cnnIiznI9aTi137qoEA",
+      "full_desc_len": 943,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "German",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-10-07",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCnl01a0sWiVtYGLAwjEzzLw",
+      "title": "Art of Living Retreat Center",
+      "handle": "@artoflivingretreatcenterboone",
+      "country": "US",
+      "subs": 4660,
+      "videos": 223,
+      "views": 691041,
+      "desc": "Recharge and Rejuvenate in the Peaceful Blue Ridge Mountains  - Yoga & Meditation Retreats - America’s #1 Ayurvedic Spa ",
+      "published_at": "2012-08-09",
+      "uploads_playlist": "UUnl01a0sWiVtYGLAwjEzzLw",
+      "full_desc_len": 782,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-03",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCLF9BnX56BVtYYg-tdU0ctg",
+      "title": "SRI SRI RAVISHANKAR - Topic",
+      "handle": "",
+      "country": "",
+      "subs": 4070,
+      "videos": 0,
+      "views": 3144076,
+      "desc": "",
+      "published_at": "2021-08-24",
+      "uploads_playlist": "UULF9BnX56BVtYYg-tdU0ctg",
+      "full_desc_len": 0,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UC28yc_kfxwmMnUfyG3FYqLg",
+      "title": "International Art of Living Centre - Canada",
+      "handle": "@aolretreatcentre",
+      "country": "CA",
+      "subs": 4060,
+      "videos": 61,
+      "views": 186580,
+      "desc": "",
+      "published_at": "2009-04-16",
+      "uploads_playlist": "UU28yc_kfxwmMnUfyG3FYqLg",
+      "full_desc_len": 0,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-09-28",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCcGZ6jmvyauWto8Q8P6I6yw",
+      "title": "The Art of Living HP",
+      "handle": "@theartoflivinghp",
+      "country": "",
+      "subs": 3870,
+      "videos": 82,
+      "views": 111199,
+      "desc": "Instagram: @himachal.artofliving, Twitter-X/Facebook: @ArtofLivingHP ",
+      "published_at": "2021-01-23",
+      "uploads_playlist": "UUcGZ6jmvyauWto8Q8P6I6yw",
+      "full_desc_len": 69,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-09-09",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCkFYNG97-5U4B1qWToANv_A",
+      "title": "Gurudev Sri Sri Ravi Shankar em Português",
+      "handle": "@gurudevportugues",
+      "country": "BR",
+      "subs": 3710,
+      "videos": 77,
+      "views": 13685,
+      "desc": "Bem-vindo ao canal oficial de Gurudev Sri Sri Ravi Shankar no YouTube em português.  As traduções são feitas por meios d",
+      "published_at": "2024-05-24",
+      "uploads_playlist": "UUkFYNG97-5U4B1qWToANv_A",
+      "full_desc_len": 976,
+      "has_canonical_in_bio": true,
+      "canonical_urls_in_bio": [
+        "http://www.artofliving.org",
+        "https://www.artofliving.org"
+      ],
+      "language": "Portuguese",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UC5lXebQb7u5NoCavP-8iN7A",
+      "title": "Gurudev Sri Sri Ravi Shankar in Italiano",
+      "handle": "@gurudevitaliano",
+      "country": "IT",
+      "subs": 3700,
+      "videos": 341,
+      "views": 133914,
+      "desc": "Canale Ufficiale in Italiano di Gurudev Sri Sri Ravi Shankar  《Vedo un mondo libero dallo stress, un mondo libero dalla ",
+      "published_at": "2020-04-26",
+      "uploads_playlist": "UU5lXebQb7u5NoCavP-8iN7A",
+      "full_desc_len": 667,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Italian",
+      "featured_channels_count": 1,
+      "featured_channel_ids": [
+        "UCIbT6-qJVwmSxlH4oWLb2tg"
+      ],
+      "latest_upload_date": "2026-10-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCEdthfyS8CUM4OPdcnTVtTg",
+      "title": "The Art Of Living Mongolia",
+      "handle": "@artofliving.mongolia",
+      "country": "US",
+      "subs": 2850,
+      "videos": 428,
+      "views": 313984,
+      "desc": "Гүрүдэв Шри Шри Рави Шанкар багшийн мэдлэгийг Монгол хэлээр орчуулан, дуу оруулж хүргэж байна #Gurudev #SriSri #Mongolia",
+      "published_at": "2019-03-10",
+      "uploads_playlist": "UUEdthfyS8CUM4OPdcnTVtTg",
+      "full_desc_len": 120,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Mongolian",
+      "featured_channels_count": 0,
+      "featured_channel_ids": [],
+      "latest_upload_date": "2026-12-04",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCDTYowkOm5nErMYyKsvD_6Q",
+      "title": "Art of Living USA",
+      "handle": "@artoflivingusa",
+      "country": "US",
+      "subs": 2200,
+      "videos": 58,
+      "views": 294996,
+      "desc": "In a world where mindfulness products are everywhere, there seems to be an equal frustration that people can’t stick wit",
+      "published_at": "2015-10-22",
+      "uploads_playlist": "UUDTYowkOm5nErMYyKsvD_6Q",
+      "full_desc_len": 868,
+      "has_canonical_in_bio": true,
+      "canonical_urls_in_bio": [
+        "https://artofliving.org"
+      ],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCcltGczJNUlHLgz2ZelBGoA",
+      "title": "Art of Living Sadhaks | Ulhasnagar",
+      "handle": "@artoflivingsadhaksulhasnag2784",
+      "country": "",
+      "subs": 2110,
+      "videos": 1,
+      "views": 382744,
+      "desc": "Welcome! Tune into channel for glimpse of different art of living course, participants experience, events  happening in ",
+      "published_at": "2022-09-06",
+      "uploads_playlist": "UUcltGczJNUlHLgz2ZelBGoA",
+      "full_desc_len": 855,
+      "has_canonical_in_bio": true,
+      "canonical_urls_in_bio": [
+        "https://www.artofliving.org"
+      ],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCMLbgCJxDbC_EVVfuRKZvUw",
+      "title": "The Art of Living Social Projects",
+      "handle": "@artoflivingsp",
+      "country": "IN",
+      "subs": 1660,
+      "videos": 210,
+      "views": 505364,
+      "desc": "The official handle for the Social Projects of The Art of Living organisation. Empowering individuals for equal opportun",
+      "published_at": "2022-07-29",
+      "uploads_playlist": "UUMLbgCJxDbC_EVVfuRKZvUw",
+      "full_desc_len": 153,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCxZaaQV6SFXBOh8iO2tovMA",
+      "title": "El Arte de Vivir Perú",
+      "handle": "@elartedevivirperu",
+      "country": "",
+      "subs": 974,
+      "videos": 58,
+      "views": 154782,
+      "desc": "El Arte de Vivir es una ONG educativa y humanitaria sin fines de lucro creada hace 38 años, y presente en mas de 170 paí",
+      "published_at": "2012-02-24",
+      "uploads_playlist": "UUxZaaQV6SFXBOh8iO2tovMA",
+      "full_desc_len": 823,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Spanish",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCN8kcA_tH7mHhZuUlMk35Ww",
+      "title": "Art of Living UK",
+      "handle": "@artoflivinguk",
+      "country": "GB",
+      "subs": 929,
+      "videos": 141,
+      "views": 67573,
+      "desc": "Explore guided meditations, wisdom talks and practical tools to live a happier, more peaceful life, with Gurudev Sri Sri",
+      "published_at": "2017-12-29",
+      "uploads_playlist": "UUN8kcA_tH7mHhZuUlMk35Ww",
+      "full_desc_len": 950,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCoHXlaHvp15_i6xBjrgoIlw",
+      "title": "Conocimiento de El arte de vivir",
+      "handle": "@bawaydineshenespanol",
+      "country": "",
+      "subs": 789,
+      "videos": 89,
+      "views": 83225,
+      "desc": "",
+      "published_at": "2011-07-31",
+      "uploads_playlist": "UUoHXlaHvp15_i6xBjrgoIlw",
+      "full_desc_len": 0,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "Spanish",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCWu6VRnUaavcE-4JPNyfP2g",
+      "title": "Art of Living Canada / L'Art de Vivre",
+      "handle": "@artoflivingcanada",
+      "country": "CA",
+      "subs": 764,
+      "videos": 97,
+      "views": 73163,
+      "desc": "Ready to get inspired? Tune into peace and drop stress through guided meditations, inspirational talks, and more! Our vi",
+      "published_at": "2016-02-19",
+      "uploads_playlist": "UUWu6VRnUaavcE-4JPNyfP2g",
+      "full_desc_len": 949,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "French",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCn1lr-RZu5DFsM0udAjW-eg",
+      "title": "Art of Living Boston",
+      "handle": "@artoflivingboston3417",
+      "country": "",
+      "subs": 658,
+      "videos": 13,
+      "views": 41007,
+      "desc": "",
+      "published_at": "2017-08-16",
+      "uploads_playlist": "UUn1lr-RZu5DFsM0udAjW-eg",
+      "full_desc_len": 0,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCTlOGQ6HDrDSLFR-CxCpTQA",
+      "title": "Art of Living Canada Music",
+      "handle": "@canadasatsangs",
+      "country": "",
+      "subs": 566,
+      "videos": 15,
+      "views": 47101,
+      "desc": "Art of living is a global movement to create a violence free stress free society through ancient practices such as satsa",
+      "published_at": "2024-03-03",
+      "uploads_playlist": "UUTlOGQ6HDrDSLFR-CxCpTQA",
+      "full_desc_len": 280,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCzTMNban188zNS_vAsC8tRQ",
+      "title": "Art Of Living Australia",
+      "handle": "@artoflivingau",
+      "country": "",
+      "subs": 525,
+      "videos": 18,
+      "views": 48605,
+      "desc": "Master Your Mind & Live Your Best Life with evidence-backed breathing techniques, authentic yoga & effortless meditation",
+      "published_at": "2019-09-08",
+      "uploads_playlist": "UUzTMNban188zNS_vAsC8tRQ",
+      "full_desc_len": 120,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCCAVmJecpxYLWCF-lXpEaBA",
+      "title": "Healing Breaths",
+      "handle": "@artoflivinghealingbreaths",
+      "country": "",
+      "subs": 188,
+      "videos": 31,
+      "views": 12438,
+      "desc": "Healing Breaths helps healthcare professionals and leaders rejuvenate, build personal resilience, and reconnect to the j",
+      "published_at": "2020-06-13",
+      "uploads_playlist": "UUCAVmJecpxYLWCF-lXpEaBA",
+      "full_desc_len": 844,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCcW5uvOiIMZvfHJhMWFmsng",
+      "title": "Art Of Living NZ",
+      "handle": "@artoflivingnz2092",
+      "country": "NZ",
+      "subs": 106,
+      "videos": 20,
+      "views": 5566,
+      "desc": "",
+      "published_at": "2017-10-28",
+      "uploads_playlist": "UUcW5uvOiIMZvfHJhMWFmsng",
+      "full_desc_len": 0,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    },
+    {
+      "id": "UCUc5D8oei4FWs0aURvBWKKA",
+      "title": "The Art of Living, Myanmar",
+      "handle": "@theartoflivingmyanmar",
+      "country": "",
+      "subs": 35,
+      "videos": 20,
+      "views": 1276,
+      "desc": "This is the YouTube channel of The Art of Living, Myanmar.  We are inspired by the vision of our founder, Gurudev Sri Sr",
+      "published_at": "2022-06-25",
+      "uploads_playlist": "UUUc5D8oei4FWs0aURvBWKKA",
+      "full_desc_len": 585,
+      "has_canonical_in_bio": false,
+      "canonical_urls_in_bio": [],
+      "language": "English / Global",
+      "featured_channels_count": null,
+      "featured_channel_ids": [],
+      "latest_upload_date": "",
+      "authority": "PUBLIC_READ"
+    }
+  ],
+  "top_videos_caption_census": [
+    {
+      "video_id": "CuRse2hbCzc",
+      "url": "https://youtu.be/CuRse2hbCzc",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Ekadantaya Vakratundaya Gauri Tanaya - Shankar Mahadevan Live Performance",
+      "published_at": "2012-03-23",
+      "duration": "PT7M1S",
+      "views": 32852777,
+      "likes": 149333,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "kn"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "5wJtR_XoM7k",
+      "url": "https://youtu.be/5wJtR_XoM7k",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Guru Meri Pooja | Best Guru Bhajan in Hindi | With Lyrics | Art of Living Bhajans",
+      "published_at": "2011-12-17",
+      "duration": "PT11M4S",
+      "views": 21454340,
+      "likes": 79009,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "MWK9-Ztl5j8",
+      "url": "https://youtu.be/MWK9-Ztl5j8",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Devi Kavacham (Armor of Goddess) Mantra With Translations | Bhanu Didi | Devi Kavach with Lyrics",
+      "published_at": "2019-11-20",
+      "duration": "PT14M31S",
+      "views": 19493964,
+      "likes": 73525,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "0tX0M6EveGY",
+      "url": "https://youtu.be/0tX0M6EveGY",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Sudarshan Kriya Pranayama Count (English) | Ujjai Breathing | Bhastrika | Om Chanting",
+      "published_at": "2021-01-23",
+      "duration": "PT33M10S",
+      "views": 12660920,
+      "likes": 79568,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "Mf1zZ5JDmdw",
+      "url": "https://youtu.be/Mf1zZ5JDmdw",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Hari Sundar Nand Mukunda | Antarnaad | Guinness Book Record India | Art of Living Bhajans",
+      "published_at": "2011-12-18",
+      "duration": "PT10M18S",
+      "views": 10535014,
+      "likes": 76933,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "zLJu3wQA1Ko",
+      "url": "https://youtu.be/zLJu3wQA1Ko",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Yoga Nidra - Guided Meditation for Sleep & Relaxation by Gurudev | Non-Sleep Deep Rest (NSDR)",
+      "published_at": "2016-09-02",
+      "duration": "PT20M29S",
+      "views": 10297028,
+      "likes": 58727,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [],
+      "caption_error": ""
+    },
+    {
+      "video_id": "2j6AZW_63sE",
+      "url": "https://youtu.be/2j6AZW_63sE",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Bajrang Baan | Hanuman Bajrang Baan | Sachin Limaye | Art of Living Bhajans",
+      "published_at": "2020-04-08",
+      "duration": "PT8M43S",
+      "views": 10185748,
+      "likes": 87402,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "uj5RKL_pN_4",
+      "url": "https://youtu.be/uj5RKL_pN_4",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "सुदर्शन क्रिया कैसे करें ? | घर पर अभ्यास के लिए",
+      "published_at": "2021-01-29",
+      "duration": "PT33M9S",
+      "views": 9463547,
+      "likes": 75238,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "uXTuvg1tMP8",
+      "url": "https://youtu.be/uXTuvg1tMP8",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Devi Kavacham | Bhanumathi Narasimhan | Art Of Living Devi Mantras",
+      "published_at": "2016-09-10",
+      "duration": "PT15M27S",
+      "views": 8490082,
+      "likes": 30168,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "HHkHxTeaK_I",
+      "url": "https://youtu.be/HHkHxTeaK_I",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Breathless Song | Shankar Mahadevan LIVE | Koi Jo Mila Toh Mujhe Aisa Full Song | The Art of Living",
+      "published_at": "2011-12-20",
+      "duration": "PT3M56S",
+      "views": 8314489,
+      "likes": 75603,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "vHHSW7vAbBU",
+      "url": "https://youtu.be/vHHSW7vAbBU",
+      "channel_handle": "@artofliving-official",
+      "channel_title": "The Art of Living",
+      "channel_language": "English / Global",
+      "title": "Bho Shambho Shiv Shambho | Best Shiv Bhajan | Rahul Vellal | Mahashivratri 2022",
+      "published_at": "2018-06-19",
+      "duration": "PT6M47S",
+      "views": 6580244,
+      "likes": 62143,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "kn"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "DulNz2CkoHI",
+      "url": "https://youtu.be/DulNz2CkoHI",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Short Meditation For Beginners | 10 Minute Guided Meditation For Relaxation By Gurudev",
+      "published_at": "2020-11-06",
+      "duration": "PT10M29S",
+      "views": 6165005,
+      "likes": 65360,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "eej5VnOypC0",
+      "url": "https://youtu.be/eej5VnOypC0",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "15-Minutes Morning Meditation | Short Meditation To Start Your Day | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2020-11-11",
+      "duration": "PT15M21S",
+      "views": 4698065,
+      "likes": 42204,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "RcXemRLVW1Q",
+      "url": "https://youtu.be/RcXemRLVW1Q",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Advanced Yoga Nidra Meditation For Restful Sleep & Relaxation | Non-Sleep Deep Rest (NSDR)",
+      "published_at": "2020-04-21",
+      "duration": "PT33M10S",
+      "views": 4693755,
+      "likes": 0,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "gwQ7uPPWKx4",
+      "url": "https://youtu.be/gwQ7uPPWKx4",
+      "channel_handle": "@meditationsbygurudev",
+      "channel_title": "Meditations By Gurudev",
+      "channel_language": "English / Global",
+      "title": "Quick Meditation To Relax & De-stress | Gurudev",
+      "published_at": "2023-12-26",
+      "duration": "PT6M26S",
+      "views": 3950008,
+      "likes": 45974,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "dVmRXxIhq7o",
+      "url": "https://youtu.be/dVmRXxIhq7o",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "A winner’s mindset!",
+      "published_at": "2026-02-24",
+      "duration": "PT21S",
+      "views": 3792226,
+      "likes": 40492,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "TQVbZIfe7Dg",
+      "url": "https://youtu.be/TQVbZIfe7Dg",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Inner Silence Guided Meditation | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2014-02-10",
+      "duration": "PT20M33S",
+      "views": 3772120,
+      "likes": 26066,
+      "caption_flag": "true",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [
+        "de",
+        "en"
+      ],
+      "auto_caption_langs": [],
+      "caption_error": ""
+    },
+    {
+      "video_id": "TWbiDzi-rQc",
+      "url": "https://youtu.be/TWbiDzi-rQc",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "10 Minute Guided Meditation for Beginners | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2020-05-22",
+      "duration": "PT8M21S",
+      "views": 3723159,
+      "likes": 0,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "c5lSJ7o-hw4",
+      "url": "https://youtu.be/c5lSJ7o-hw4",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Durga Devi Stotram by Smt. Bhanumati Narasimhan | Art of Living TV",
+      "published_at": "2016-07-08",
+      "duration": "PT4M34S",
+      "views": 3308168,
+      "likes": 24655,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [],
+      "caption_error": ""
+    },
+    {
+      "video_id": "c45CDcrsc9c",
+      "url": "https://youtu.be/c45CDcrsc9c",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Daily Guided Meditation For Positivity | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2021-01-03",
+      "duration": "PT21M30S",
+      "views": 2815799,
+      "likes": 27179,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "_XQCr5h81vI",
+      "url": "https://youtu.be/_XQCr5h81vI",
+      "channel_handle": "@meditationsbygurudev",
+      "channel_title": "Meditations By Gurudev",
+      "channel_language": "English / Global",
+      "title": "शांत मन के लिए निर्देशित ध्यान  | गुरुदेव  (Guided Meditation in Hindi)",
+      "published_at": "2022-12-06",
+      "duration": "PT19M27S",
+      "views": 2698801,
+      "likes": 26068,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "Kzr0R5YYtys",
+      "url": "https://youtu.be/Kzr0R5YYtys",
+      "channel_handle": "@meditationsbygurudev",
+      "channel_title": "Meditations By Gurudev",
+      "channel_language": "English / Global",
+      "title": "Powerful Meditation on the 7 Chakras: Balance and Heal Your Energy Centers | Gurudev",
+      "published_at": "2023-03-21",
+      "duration": "PT25M28S",
+      "views": 2693214,
+      "likes": 32408,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [],
+      "caption_error": ""
+    },
+    {
+      "video_id": "ECHxnCJYrpM",
+      "url": "https://youtu.be/ECHxnCJYrpM",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Powerful Meditation For The Mind | Guided Meditation By Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2021-07-18",
+      "duration": "PT24M9S",
+      "views": 2664870,
+      "likes": 32974,
+      "caption_flag": "true",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [
+        "en"
+      ],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "RNV1uL2LzlM",
+      "url": "https://youtu.be/RNV1uL2LzlM",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "World Meditates With Gurudev | World Meditation Day 21st Dec 2025",
+      "published_at": "2025-12-21",
+      "duration": "PT1H6M28S",
+      "views": 2590719,
+      "likes": 34877,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "Ylp8Nrligrk",
+      "url": "https://youtu.be/Ylp8Nrligrk",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Powerful Om Namah Shivaya Chanting Meditation By Gurudev Sri Sri Ravi Shankar | Lord Shiva Mantra",
+      "published_at": "2021-03-23",
+      "duration": "PT22M6S",
+      "views": 2496563,
+      "likes": 25108,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [],
+      "caption_error": ""
+    },
+    {
+      "video_id": "F4S_4jX0ERA",
+      "url": "https://youtu.be/F4S_4jX0ERA",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "Sudarshan Kriya | This Powerful Breathing Technique Will Change Your Life! | Art Of Living",
+      "published_at": "2011-07-29",
+      "duration": "PT5M14S",
+      "views": 2370993,
+      "likes": 19971,
+      "caption_flag": "true",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [
+        "ar",
+        "en",
+        "es",
+        "tr"
+      ],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "SCl8EwNFQiE",
+      "url": "https://youtu.be/SCl8EwNFQiE",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "What Happens When You Die & After Death? | Ask Gurudev Anything",
+      "published_at": "2021-09-09",
+      "duration": "PT34M57S",
+      "views": 2309967,
+      "likes": 42617,
+      "caption_flag": "true",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [
+        "en",
+        "hr"
+      ],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "xX8swFUPhLY",
+      "url": "https://youtu.be/xX8swFUPhLY",
+      "channel_handle": "@meditationsbygurudev",
+      "channel_title": "Meditations By Gurudev",
+      "channel_language": "English / Global",
+      "title": "तनाव कम करने के लिए निर्देशित ध्यान | गुरुदेव (Guided Meditation in Hindi)",
+      "published_at": "2022-12-20",
+      "duration": "PT13M10S",
+      "views": 2296395,
+      "likes": 23774,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "yywh6why72M",
+      "url": "https://youtu.be/yywh6why72M",
+      "channel_handle": "@gurudev",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar",
+      "channel_language": "English / Global",
+      "title": "How to pick a life partner? | Gurudev | #shorts",
+      "published_at": "2023-06-03",
+      "duration": "PT50S",
+      "views": 2160813,
+      "likes": 75898,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "8Tb2bqt398k",
+      "url": "https://youtu.be/8Tb2bqt398k",
+      "channel_handle": "@meditationsbygurudev",
+      "channel_title": "Meditations By Gurudev",
+      "channel_language": "English / Global",
+      "title": "Guided Meditation for Deep Relaxation | Gurudev",
+      "published_at": "2022-07-08",
+      "duration": "PT26M44S",
+      "views": 1703463,
+      "likes": 15667,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org",
+        "https://www.srisri.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "bXu-vL9PKy8",
+      "url": "https://youtu.be/bXu-vL9PKy8",
+      "channel_handle": "@gurudev.espanol",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar en Español",
+      "channel_language": "Spanish",
+      "title": "La Historia de Gurudev Sri Sri Ravi Shankar | El Amor Mueve al Mundo 2019",
+      "published_at": "2019-05-30",
+      "duration": "PT9M59S",
+      "views": 693562,
+      "likes": 2051,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "es"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "fC9l6sgWvGE",
+      "url": "https://youtu.be/fC9l6sgWvGE",
+      "channel_handle": "@gurudev.espanol",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar en Español",
+      "channel_language": "Spanish",
+      "title": "La clave para no perder la motivación | Gurudev",
+      "published_at": "2025-07-31",
+      "duration": "PT4M55S",
+      "views": 663772,
+      "likes": 370,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "1s5JeLkM48Q",
+      "url": "https://youtu.be/1s5JeLkM48Q",
+      "channel_handle": "@artedeviverbr",
+      "channel_title": "Arte de Viver",
+      "channel_language": "Portuguese",
+      "title": "Meditação Guiada :: Transformando as Emoções",
+      "published_at": "2013-07-11",
+      "duration": "PT19M16S",
+      "views": 260865,
+      "likes": 2648,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "http://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "pt"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "g6_I43iF4k0",
+      "url": "https://youtu.be/g6_I43iF4k0",
+      "channel_handle": "@artedeviverbr",
+      "channel_title": "Arte de Viver",
+      "channel_language": "Portuguese",
+      "title": "Saudação ao Sol / Surya Namaskar - Sri Sri Yoga",
+      "published_at": "2013-08-08",
+      "duration": "PT3M26S",
+      "views": 222815,
+      "likes": 5091,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "http://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "pt"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "9eSGEq9gZkk",
+      "url": "https://youtu.be/9eSGEq9gZkk",
+      "channel_handle": "@gurudev.espanol",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar en Español",
+      "channel_language": "Spanish",
+      "title": "Sana tu Chakra Corazón y Despierta el Amor 💚 Meditación Anahata por Gurudev en Español",
+      "published_at": "2026-04-16",
+      "duration": "PT25M31S",
+      "views": 220182,
+      "likes": 487,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "es"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "lOrgwskhyt0",
+      "url": "https://youtu.be/lOrgwskhyt0",
+      "channel_handle": "@artedeviverbr",
+      "channel_title": "Arte de Viver",
+      "channel_language": "Portuguese",
+      "title": "Meditação Guiada :: Do Som ao Silêncio",
+      "published_at": "2013-10-30",
+      "duration": "PT20M33S",
+      "views": 182859,
+      "likes": 1401,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "http://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "pt"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "uH4aDw3kq3o",
+      "url": "https://youtu.be/uH4aDw3kq3o",
+      "channel_handle": "@gurudev.espanol",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar en Español",
+      "channel_language": "Spanish",
+      "title": "¿Tus Visiones Espirituales Son Reales o Ilusión? La Verdad Sobre Yogamaya | #gurudev",
+      "published_at": "2025-12-09",
+      "duration": "PT5M5S",
+      "views": 154217,
+      "likes": 231,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "hi"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "axLMz32oVY8",
+      "url": "https://youtu.be/axLMz32oVY8",
+      "channel_handle": "@artedeviverbr",
+      "channel_title": "Arte de Viver",
+      "channel_language": "Portuguese",
+      "title": "Uma solução para o estresse: a respiração!",
+      "published_at": "2012-06-11",
+      "duration": "PT5M10S",
+      "views": 147552,
+      "likes": 2562,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "http://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "pt"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "VuY0YucP7Hc",
+      "url": "https://youtu.be/VuY0YucP7Hc",
+      "channel_handle": "@gurudev.espanol",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar en Español",
+      "channel_language": "Spanish",
+      "title": "Cómo las #mujeres pueden superar la baja #autoestima | #Gurudev",
+      "published_at": "2026-03-10",
+      "duration": "PT2M28S",
+      "views": 147096,
+      "likes": 378,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "es"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "1mYwMyoh9sI",
+      "url": "https://youtu.be/1mYwMyoh9sI",
+      "channel_handle": "@artedeviverbr",
+      "channel_title": "Arte de Viver",
+      "channel_language": "Portuguese",
+      "title": "Respiração das Narinas Alternadas / Nadi Shodana - Sri Sri Yoga",
+      "published_at": "2013-08-09",
+      "duration": "PT2M10S",
+      "views": 95472,
+      "likes": 2273,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "http://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "pt"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "yRiESmmLV1M",
+      "url": "https://youtu.be/yRiESmmLV1M",
+      "channel_handle": "@artoflivingusa",
+      "channel_title": "Art of Living USA",
+      "channel_language": "English / Global",
+      "title": "What really drives happiness and success?",
+      "published_at": "2019-12-10",
+      "duration": "PT38S",
+      "views": 37440,
+      "likes": 16,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "0xUnX5t5OaE",
+      "url": "https://youtu.be/0xUnX5t5OaE",
+      "channel_handle": "@artoflivingusa",
+      "channel_title": "Art of Living USA",
+      "channel_language": "English / Global",
+      "title": "Feel So Happy | The Art of Living SKY Breath Meditation Experience",
+      "published_at": "2019-06-25",
+      "duration": "PT16S",
+      "views": 29506,
+      "likes": 4,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "DLaRc2Oc_5Y",
+      "url": "https://youtu.be/DLaRc2Oc_5Y",
+      "channel_handle": "@gurudev.deutsch",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar - Deutsch",
+      "channel_language": "German",
+      "title": "Art of Living Masterclasss - Weisheit & Meditation mit Gurudev in Berlin",
+      "published_at": "2023-11-29",
+      "duration": "PT15S",
+      "views": 20744,
+      "likes": 19,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "rK1wkmsGxUk",
+      "url": "https://youtu.be/rK1wkmsGxUk",
+      "channel_handle": "@gurudev.deutsch",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar - Deutsch",
+      "channel_language": "German",
+      "title": "Meet & Meditate with Sri Sri Ravi Shankar",
+      "published_at": "2022-04-27",
+      "duration": "PT2H4M11S",
+      "views": 17439,
+      "likes": 1183,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "yDo0U78QNVg",
+      "url": "https://youtu.be/yDo0U78QNVg",
+      "channel_handle": "@gurudev.deutsch",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar - Deutsch",
+      "channel_language": "German",
+      "title": "Meet & Meditate with Sri Sri Ravi Shankar",
+      "published_at": "2022-04-26",
+      "duration": "PT1H43M54S",
+      "views": 15042,
+      "likes": 941,
+      "caption_flag": "false",
+      "has_canonical_url": false,
+      "canonical_urls": [],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "ZNnG8xkSHEw",
+      "url": "https://youtu.be/ZNnG8xkSHEw",
+      "channel_handle": "@gurudevfrancais",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar Français",
+      "channel_language": "French",
+      "title": "NE PARDONNEZ PAS | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2024-04-09",
+      "duration": "PT49S",
+      "views": 9189,
+      "likes": 162,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "ItojxULFrGE",
+      "url": "https://youtu.be/ItojxULFrGE",
+      "channel_handle": "@gurudev.deutsch",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar - Deutsch",
+      "channel_language": "German",
+      "title": "Art of Living Masterclass - Berlin 2024 - Einladung von Andreas",
+      "published_at": "2023-12-09",
+      "duration": "PT1M10S",
+      "views": 8537,
+      "likes": 33,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "de"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "UjbFaoL6Yo8",
+      "url": "https://youtu.be/UjbFaoL6Yo8",
+      "channel_handle": "@gurudevfrancais",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar Français",
+      "channel_language": "French",
+      "title": "Quand les autres se moquent de toi | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2024-04-07",
+      "duration": "PT47S",
+      "views": 5755,
+      "likes": 131,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "KNEpxqKAr3Q",
+      "url": "https://youtu.be/KNEpxqKAr3Q",
+      "channel_handle": "@gurudevfrancais",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar Français",
+      "channel_language": "French",
+      "title": "L'origine de l'Univers... ou de nos pensées | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2024-05-31",
+      "duration": "PT57S",
+      "views": 5386,
+      "likes": 168,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    },
+    {
+      "video_id": "eDoZIrxkIz8",
+      "url": "https://youtu.be/eDoZIrxkIz8",
+      "channel_handle": "@gurudevfrancais",
+      "channel_title": "Gurudev Sri Sri Ravi Shankar Français",
+      "channel_language": "French",
+      "title": "Cet ancien secret pourrait changer votre vie | Gurudev Sri Sri Ravi Shankar",
+      "published_at": "2023-11-10",
+      "duration": "PT59S",
+      "views": 5326,
+      "likes": 225,
+      "caption_flag": "false",
+      "has_canonical_url": true,
+      "canonical_urls": [
+        "https://www.artofliving.org"
+      ],
+      "human_caption_langs": [],
+      "auto_caption_langs": [
+        "en"
+      ],
+      "caption_error": ""
+    }
+  ]
+}

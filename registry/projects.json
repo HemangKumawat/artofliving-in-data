@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0",
+  "updated_utc": "2026-12-04T16:00:00Z",
+  "description": "Federated public index of verified Art of Living open-source volunteer projects worldwide. Projects retain full maintainer ownership whether hosted inside the canonical organization or linked from personal accounts.",
+  "projects": [
+    {
+      "id": "theartofliving-core",
+      "name": "Art of Living Core / CiviCRM & Portals",
+      "repo": "https://github.com/theartofliving",
+      "owner": "@theartofliving",
+      "region": "India / Global",
+      "category": "Core Infrastructure",
+      "license": "Mixed",
+      "description": "Official Bengaluru HQ GitHub organization hosting civicrm-participantapi, ttp_portal, and performance testing tools."
+    },
+    {
+      "id": "ssiar-research",
+      "name": "SSIAR Research Interactive Tools",
+      "repo": "https://github.com/SSIAR",
+      "owner": "@SSIAR",
+      "region": "India / Global",
+      "category": "Research & Science",
+      "license": "Public",
+      "description": "Sri Sri Institute for Advanced Research public repositories supporting research.artofliving.org."
+    },
+    {
+      "id": "seva-assist",
+      "name": "SevaAssist (Hackathon Knowledge Assistant)",
+      "repo": "https://github.com/Laxmikant-Sec/SevaAssist",
+      "owner": "@Laxmikant-Sec",
+      "region": "North America (Canada)",
+      "category": "AI & Knowledge",
+      "license": "Public",
+      "description": "Security-conscious knowledge assistant prototype built for the Art of Living Hackathon 2026."
+    },
+    {
+      "id": "aol-multilingual-ai",
+      "name": "AOL Multilingual AI & Video Platform",
+      "repo": "https://github.com/Code-with-nandu/AOL-Multilingual-AI",
+      "owner": "@Code-with-nandu",
+      "region": "India (Kolkata)",
+      "category": "AI & Knowledge",
+      "license": "Public",
+      "description": "Multilingual translation and video distribution experiments for local Art of Living centers."
+    },
+    {
+      "id": "satsang-mcp",
+      "name": "Satsang MCP Server",
+      "repo": "https://github.com/rakesh725/satsang_mcp",
+      "owner": "@rakesh725",
+      "region": "Global",
+      "category": "AI & Knowledge",
+      "license": "MIT",
+      "description": "Model Context Protocol (MCP) server in Python for locating satsang centers, temples, and ashrams."
+    },
+    {
+      "id": "aol-center-ai-agent",
+      "name": "Follow-Up Center & Teacher Finder Agent",
+      "repo": "https://github.com/artofliving-projects",
+      "owner": "@harshit1177",
+      "region": "India",
+      "category": "AI & Knowledge",
+      "license": "Public",
+      "description": "AI agent helping practitioners locate nearby follow-up centers and certified teachers by postal code."
+    },
+    {
+      "id": "gd-scraper",
+      "name": "Gurudev YouTube Phrase & Clip Finder",
+      "repo": "https://github.com/manas-gupta-3131/gd-scraper",
+      "owner": "@manas-gupta-3131",
+      "region": "India",
+      "category": "AI & Knowledge",
+      "license": "Public",
+      "description": "Indexes official Gurudev YouTube channels to locate specific topics and timestamped clips."
+    },
+    {
+      "id": "skycampus-de",
+      "name": "SKY Campus Germany Web Platform",
+      "repo": "https://github.com/surajpkn/skycampus-de",
+      "owner": "@surajpkn",
+      "region": "Europe (Germany)",
+      "category": "SKY Campus & Ops",
+      "license": "Public",
+      "description": "Official SKY Campus Germany web presence for university student programs."
+    },
+    {
+      "id": "skycampusconnect",
+      "name": "SKY Campus Connect",
+      "repo": "https://github.com/pramukhbhushan/skycampusconnect",
+      "owner": "@pramukhbhushan",
+      "region": "North America (USA)",
+      "category": "SKY Campus & Ops",
+      "license": "Public",
+      "description": "Production TypeScript platform for SKY Campus course operations and chapter finance reimbursements."
+    },
+    {
+      "id": "aol-checkin-satsang",
+      "name": "AoL Check-In & Satsang Signup",
+      "repo": "https://github.com/vmeditate",
+      "owner": "@vmeditate",
+      "region": "North America (USA)",
+      "category": "SKY Campus & Ops",
+      "license": "Public",
+      "description": "Mobile-friendly volunteer guest check-in (aolcheckin) and weekly satsang signup apps."
+    },
+    {
+      "id": "aolchicago-ops360",
+      "name": "Ops360 & Bhagavad Gita Tools",
+      "repo": "https://github.com/aolchicago",
+      "owner": "@sureshmvp",
+      "region": "North America (Chicago)",
+      "category": "SKY Campus & Ops",
+      "license": "MIT / GPL-3.0",
+      "description": "Chapter operations suite (Ops360, MIT) and open-source Bhagavad Gita resources."
+    },
+    {
+      "id": "volunteering-tracker",
+      "name": "Art of Living Volunteering Tracker",
+      "repo": "https://github.com/labhesh-bhandari/art-of-living-volunteering-tracker",
+      "owner": "@labhesh-bhandari",
+      "region": "India (Pune)",
+      "category": "SKY Campus & Ops",
+      "license": "Public",
+      "description": "Seva and volunteer participation tracker for regional chapters."
+    },
+    {
+      "id": "aol-devops-ott",
+      "name": "AoL OTT DevOps & Observability",
+      "repo": "https://github.com/Sharry615/artofliving-devops",
+      "owner": "@Sharry615",
+      "region": "Global",
+      "category": "Core Infrastructure",
+      "license": "Public",
+      "description": "Cloud Run, GCP, and Grafana observability infrastructure templates for AoL media platforms."
+    },
+    {
+      "id": "aol-internship-astro",
+      "name": "AoL International Internship Site (Astro)",
+      "repo": "https://github.com/securexg/aol-internship",
+      "owner": "@securexg",
+      "region": "India (New Delhi)",
+      "category": "Chapter Websites",
+      "license": "Public",
+      "description": "Fast, modern Astro landing page for the Art of Living International Internship Programme."
+    },
+    {
+      "id": "aolf-latam-seo",
+      "name": "El Arte de Vivir LatAm SEO Explainer",
+      "repo": "https://github.com/bshravaniit/aolf-latam-seo-explainer",
+      "owner": "@bshravaniit",
+      "region": "Latin America / India",
+      "category": "Chapter Websites",
+      "license": "Public",
+      "description": "SEO analysis and clarity framework for El Arte de Vivir Argentina (artofliving.org/ar-es)."
+    },
+    {
+      "id": "us-25-cities-consolidation",
+      "name": "US 25-City 1-1 Consultation Pages (Consolidation Candidate)",
+      "repo": "https://github.com/kailash1992",
+      "owner": "@kailash1992",
+      "region": "North America (25 US Cities)",
+      "category": "Chapter Websites",
+      "license": "Public",
+      "description": "25 city chapter orgs (Madison, Seattle, San Jose, Austin, etc.) — prime candidate to collapse into the shared multi-city cities.json template."
+    },
+    {
+      "id": "sky-campus-togo",
+      "name": "SKY Campus Togo",
+      "repo": "https://github.com/SKYCampusTogo/sky-campus-togo",
+      "owner": "@SKYCampusTogo",
+      "region": "Africa (Togo)",
+      "category": "Chapter Websites",
+      "license": "Public",
+      "description": "SKY Campus Africa regional chapter site."
+    },
+    {
+      "id": "sky-oakland",
+      "name": "SKY Campus Oakland Retreat Site",
+      "repo": "https://github.com/sky-oakland/sky-oakland.github.io",
+      "owner": "@sky-oakland",
+      "region": "North America (California)",
+      "category": "Chapter Websites",
+      "license": "Public",
+      "description": "Local chapter retreat landing page."
+    },
+    {
+      "id": "wisdom-words-uae",
+      "name": "Sanskrit Wisdom Word Cards",
+      "repo": "https://github.com/shubhra369/wisdom-words",
+      "owner": "@shubhra369",
+      "region": "Middle East (UAE)",
+      "category": "Design & Community",
+      "license": "Public",
+      "description": "Reusable Sanskrit wisdom visual card generator for regional social media teams."
+    },
+    {
+      "id": "pranapath",
+      "name": "Pranapath Daily Practice Tracker",
+      "repo": "https://github.com/Vipplav-art/Pranapath",
+      "owner": "@Vipplav-art",
+      "region": "India (Chandigarh)",
+      "category": "Design & Community",
+      "license": "Public",
+      "description": "Habit-tracking platform supporting daily sadhana for Art of Living students and teachers."
+    },
+    {
+      "id": "ssu-vedika",
+      "name": "VEDIKA & SarvaWallet (Sri Sri University)",
+      "repo": "https://github.com/SIBAM890",
+      "owner": "@SIBAM890",
+      "region": "India (SSU Cuttack)",
+      "category": "Student Guild (SSU)",
+      "license": "Public",
+      "description": "Campus AI assistant (VEDIKA) and student virtual wallet built at Sri Sri University."
+    },
+    {
+      "id": "ssu-stuunity",
+      "name": "StuUnity — SSU Student Engineering Org",
+      "repo": "https://github.com/stuunity",
+      "owner": "@stuunity",
+      "region": "India (SSU Cuttack)",
+      "category": "Student Guild (SSU)",
+      "license": "Public",
+      "description": "Sri Sri University B.Tech student open-source collective and campus web projects."
+    },
+    {
+      "id": "ssrvm-student-companion",
+      "name": "SSRVM Student Stress Companion",
+      "repo": "https://github.com/shreyam0504-bot/SSRVM",
+      "owner": "@shreyam0504-bot",
+      "region": "India (SSRVM Schools)",
+      "category": "Student Guild (SSU)",
+      "license": "Public",
+      "description": "Student-built AI prototype for stress awareness in Sri Sri Ravishankar Vidya Mandir schools."
+    },
+    {
+      "id": "sankalpa-endowment",
+      "name": "Endowment Platforms (Sankalpa & US)",
+      "repo": "https://github.com/sougatadeb1977",
+      "owner": "@sougatadeb1977 / @briancarver-1",
+      "region": "Global / USA",
+      "category": "Core Infrastructure",
+      "license": "Public",
+      "description": "Community-built endowment platform prototypes."
+    },
+    {
+      "id": "artofliving-oss-legacy",
+      "name": "Art of Living OSS (Legacy Collective)",
+      "repo": "https://github.com/Artoflivingoss",
+      "owner": "@dkashikar",
+      "region": "India / Global",
+      "category": "Core Infrastructure",
+      "license": "Open Source",
+      "description": "Earlier volunteer OSS hub (aolcovid, lnke.in, TimberX) — alignment outreach active in Wave 1A."
+    },
+    {
+      "id": "aol-ic-ocr",
+      "name": "Bengaluru Ashram OCR Tool (myOCRaol)",
+      "repo": "https://github.com/ArtofLivingInternationalCenter",
+      "owner": "@ArtofLivingInternationalCenter",
+      "region": "India (Bengaluru)",
+      "category": "AI & Knowledge",
+      "license": "Public",
+      "description": "Document OCR utility created under Art of Living International Center."
+    }
+  ]
+}

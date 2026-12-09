@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this open dataset, please cite it as below."
+title: "Art of Living & IAHV Global Projects and External Registry Coverage Dataset (v1.0)"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "CC-BY-4.0"
+type: dataset
+authors:
+  - family-names: "Kumawat"
+    given-names: "Hemang"
+    affiliation: "Art of Living Germany (Volunteer Open-Data Initiative)"
+keywords:
+  - "Art of Living Foundation"
+  - "International Association for Human Values"
+  - "IAHV"
+  - "Wikidata"
+  - "Restor"
+  - "FAO FERM"
+  - "IATI"
+  - "Open NGO Data"

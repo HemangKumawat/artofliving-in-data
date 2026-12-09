@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Art of Living — Local Chapter</title>
+  <link rel="stylesheet" href="./tokens.css" />
+  <style>
+    body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 20px 64px; }
+    .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .brand { font-weight: 700; color: var(--accent); letter-spacing: -0.01em; }
+    select {
+      padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--ink); font-size: 0.92rem;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1d4638 0%, #2b6350 100%);
+      color: #fff; border-radius: 20px; padding: 40px 32px; margin-bottom: 24px;
+    }
+    .badge { display: inline-block; font-size: 0.78rem; padding: 4px 11px; border-radius: 999px; background: rgba(255,255,255,0.16); margin-bottom: 12px; }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.2; }
+    .hero p { margin: 0 0 22px; color: rgba(255,255,255,0.92); max-width: 64ch; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 10px; text-decoration: none;
+      font-weight: 600; font-size: 0.94rem;
+    }
+    .btn.primary { background: #fff; color: var(--accent); }
+    .btn.ghost { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; }
+    .card h2 { margin: 0 0 10px; font-size: 1.1rem; color: var(--accent); }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); }
+    .card li { margin-bottom: 6px; }
+    .card p { margin: 0; color: var(--muted); }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">The Art of Living · Multi-City Chapter Template</div>
+      <label>
+        Switch City:
+        <select id="city-select" aria-label="Choose city chapter"></select>
+      </label>
+    </div>
+
+    <main id="app">
+      <section class="hero">
+        <span class="badge" id="meta-badge"></span>
+        <h1 id="headline"></h1>
+        <p id="tagline"></p>
+        <div class="actions">
+          <a id="cta-consult" class="btn primary" target="_blank" rel="noopener">Book Free Intro / 1-on-1 →</a>
+          <a id="cta-courses" class="btn ghost" target="_blank" rel="noopener">Explore Local Courses</a>
+        </div>
+      </section>
+
+      <div class="grid">
+        <article class="card">
+          <h2>What You'll Experience</h2>
+          <ul id="highlights"></ul>
+        </article>
+        <article class="card">
+          <h2>Weekly Community Follow-Up</h2>
+          <p id="followup"></p>
+          <p style="margin-top:12px;">
+            Backed by <a href="https://research.artofliving.org/" target="_blank" rel="noopener">110+ peer-reviewed PubMed studies</a> ·
+            <a href="../../site/start-here/index.html">Official Apps &amp; Safety Guide</a>
+          </p>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      One shared template driven by <code>cities.json</code> + <code>tokens.css</code>. Add any new city worldwide with one Pull Request — zero duplicate GitHub orgs needed.
+    </footer>
+  </div>
+
+  <script>
+    let cities = [];
+
+    function renderCity(slug) {
+      const c = cities.find(x => x.slug === slug) || cities[0];
+      if (!c) return;
+      document.title = c.headline;
+      document.getElementById("meta-badge").textContent = `${c.city}, ${c.country} · ${c.language}`;
+      document.getElementById("headline").textContent = c.headline;
+      document.getElementById("tagline").textContent = c.tagline;
+      document.getElementById("cta-consult").href = c.consultation_url;
+      document.getElementById("cta-courses").href = c.courses_url;
+      document.getElementById("followup").textContent = c.followup_schedule;
+      document.getElementById("highlights").innerHTML = c.highlights.map(h => `<li>${h}</li>`).join("");
+      document.getElementById("city-select").value = c.slug;
+      const url = new URL(location.href);
+      url.searchParams.set("city", c.slug);
+      history.replaceState({}, "", url);
+    }
+
+    fetch("./cities.json")
+      .then(r => r.json())
+      .then(d => {
+        cities = d.cities || [];
+        const sel = document.getElementById("city-select");
+        sel.innerHTML = cities.map(c => `<option value="${c.slug}">${c.city} (${c.country})</option>`).join("");
+        sel.addEventListener("change", () => renderCity(sel.value));
+        const param = new URLSearchParams(location.search).get("city");
+        renderCity(param || "berlin");
+      });
+  </script>
+</body>
+</html>

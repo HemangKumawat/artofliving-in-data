@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this open bibliography or dataset, please cite it as below."
+title: "Sudarshan Kriya Yoga (SKY) and Sahaj Samadhi Meditation: Verified Open Clinical Evidence Dataset (v1.0)"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "CC-BY-4.0"
+type: dataset
+authors:
+  - family-names: "Kumawat"
+    given-names: "Hemang"
+    affiliation: "Art of Living Germany (Volunteer Open-Science Initiative)"
+  - family-names: "Rokkam"
+    given-names: "Pranitha"
+    affiliation: "Art of Living Germany (Scientific Curation)"
+keywords:
+  - "Sudarshan Kriya Yoga"
+  - "SKY Breath Meditation"
+  - "Sahaj Samadhi Meditation"
+  - "ClinicalTrials.gov"
+  - "PubMed"
+  - "Open Science"
+  - "Breathwork"
+url: "https://www.zotero.org/groups/6792468/sky_breath_research"

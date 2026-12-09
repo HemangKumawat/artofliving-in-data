@@ -1,0 +1,1109 @@
+{
+  "summary": {
+    "generated_utc": "2026-12-05T16:38:53Z",
+    "project_count": 18,
+    "domain_count": 6,
+    "registry_count": 7,
+    "total_sources": 54,
+    "applicable_registry_slots": 84,
+    "listed_slots": 15,
+    "partial_slots": 21,
+    "missing_slots": 48,
+    "overall_coverage_pct": 30,
+    "registry_breakdown": {
+      "wikidata": {
+        "listed": 1,
+        "partial": 4,
+        "missing": 13,
+        "na": 0
+      },
+      "ror_openalex": {
+        "listed": 4,
+        "partial": 4,
+        "missing": 0,
+        "na": 10
+      },
+      "zenodo": {
+        "listed": 0,
+        "partial": 2,
+        "missing": 15,
+        "na": 1
+      },
+      "restor_1t": {
+        "listed": 0,
+        "partial": 0,
+        "missing": 3,
+        "na": 15
+      },
+      "iati_unsdg": {
+        "listed": 1,
+        "partial": 4,
+        "missing": 11,
+        "na": 2
+      },
+      "candid_cn": {
+        "listed": 5,
+        "partial": 3,
+        "missing": 6,
+        "na": 4
+      },
+      "pubmed_trials": {
+        "listed": 4,
+        "partial": 4,
+        "missing": 0,
+        "na": 10
+      }
+    }
+  },
+  "domains": [
+    {
+      "key": "water-ecology",
+      "label": "Water, Rivers & Ecology",
+      "color": "#47cc5e"
+    },
+    {
+      "key": "education-youth",
+      "label": "Education & Youth",
+      "color": "#38bdf8"
+    },
+    {
+      "key": "prison-trauma",
+      "label": "Prisons, Veterans & Trauma",
+      "color": "#ff4d79"
+    },
+    {
+      "key": "disaster-peace",
+      "label": "Disaster Relief & Peace",
+      "color": "#ffb703"
+    },
+    {
+      "key": "science-health",
+      "label": "Science, Health & Research",
+      "color": "#5b6ee1"
+    },
+    {
+      "key": "culture-ethics",
+      "label": "Global Culture & Rural Dev",
+      "color": "#83d9bd"
+    }
+  ],
+  "registries": [
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org"
+    },
+    {
+      "key": "ror_openalex",
+      "label": "ROR / OpenAlex",
+      "url": "https://ror.org"
+    },
+    {
+      "key": "zenodo",
+      "label": "Zenodo DOIs",
+      "url": "https://zenodo.org"
+    },
+    {
+      "key": "restor_1t",
+      "label": "Restor / 1t.org",
+      "url": "https://restor.eco"
+    },
+    {
+      "key": "iati_unsdg",
+      "label": "IATI / UN SDG",
+      "url": "https://d-portal.org"
+    },
+    {
+      "key": "candid_cn",
+      "label": "Candid / CN / Benevity",
+      "url": "https://www.charitynavigator.org"
+    },
+    {
+      "key": "pubmed_trials",
+      "label": "PubMed / Trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov"
+    }
+  ],
+  "projects": [
+    {
+      "id": "river-rejuvenation-jaltara",
+      "name": "River Rejuvenation & JalTara Watershed Program",
+      "domain": "water-ecology",
+      "entities": [
+        "The Art of Living Social Projects (VVKI)",
+        "IAHV",
+        "Sri Sri Institute of River Rejuvenation"
+      ],
+      "region": "India (Maharashtra, Karnataka, Tamil Nadu, UP, Gujarat & multi-state basins)",
+      "lat": 18.52,
+      "lon": 75.85,
+      "since": 2013,
+      "summary": "Community-driven managed aquifer recharge, boulder check dams, JalTara recharge pits, and GIS-guided watershed restoration across drought-prone Indian river basins.",
+      "dated_metrics": [
+        {
+          "date": "2019",
+          "claim": "40 rivers & tributaries revived across 4 Indian states; ~4.99M people in 5,000+ villages",
+          "source": "Limca Book of Records 2019 / IAHV India"
+        },
+        {
+          "date": "2025-11",
+          "claim": "70 dying rivers under active rejuvenation; thousands of JalTara & Boond groundwater structures",
+          "source": "Sri Sri University SDG 6.5.5 Report (Nov 2025)"
+        },
+        {
+          "date": "2026-09",
+          "claim": "75+ rivers rejuvenated; South Pennar reviewed on-site by ACIWRM (Govt. of Karnataka)",
+          "source": "@artofliving-official & @artofliving_sp (Sep 2026)"
+        }
+      ],
+      "drift_note": "Country sites show older figures (e.g. iahv.lu still cites 27 rivers) while 2025-2026 SDG & video sources cite 70-75+.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Water Conservation Portal",
+          "url": "https://www.waterconservation.artofliving.org/"
+        },
+        {
+          "type": "third_party",
+          "label": "International Geospatial Excellence Award & Limca Record (via IAHV)",
+          "url": "https://www.iahv.org/in-en/art-of-living-receives-international-geospatial-excellence-award"
+        },
+        {
+          "type": "academic",
+          "label": "Sri Sri University SDG 6.5.5 Water Security Report (2025)",
+          "url": "https://srisriuniversity.edu.in/wp-content/uploads/2025/11/SDG-6.5.5.pdf"
+        },
+        {
+          "type": "third_party",
+          "label": "Esri India GIS Achievement NPO Award & ACIWRM Review (@artofliving_sp)",
+          "url": "https://x.com/artofliving_sp"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "missing",
+        "iati_unsdg": "partial",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Create neutral Wikidata item for JalTara / River Rejuvenation; upload verified Kumudvathi & South Pennar polygons to Restor.eco and UN Water Action Agenda; archive annual GIS/water-table dataset on Zenodo.",
+      "coverage_pct": 10,
+      "missing_count": 4,
+      "source_count": 4
+    },
+    {
+      "id": "mission-green-earth",
+      "name": "Mission Green Earth (Global Reforestation)",
+      "domain": "water-ecology",
+      "entities": [
+        "The Art of Living Foundation",
+        "IAHV"
+      ],
+      "region": "Global (36+ countries & 26 Indian states)",
+      "lat": 12.83,
+      "lon": 77.51,
+      "since": 2008,
+      "summary": "Large-scale volunteer tree-plantation and native-ecosystem restoration campaign launched in association with the UN Millennium Campaign (UNMC) and UNEP.",
+      "dated_metrics": [
+        {
+          "date": "2008",
+          "claim": "9.6 million trees planted across 36 countries and 26 Indian states in UNMC/UNEP launch campaign",
+          "source": "Mission Green Earth / Wikipedia"
+        },
+        {
+          "date": "2024+",
+          "claim": "81M+ to 100M+ cumulative saplings planted globally across chapters",
+          "source": "missiongreenearth.artofliving.org"
+        }
+      ],
+      "drift_note": "No open polygon/survival-rate dataset is registered on Restor.eco or 1t.org despite massive scale.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Mission Green Earth Portal",
+          "url": "https://missiongreenearth.artofliving.org/aboutUs"
+        },
+        {
+          "type": "third_party",
+          "label": "Wikipedia — Art of Living Foundation (Mission Green Earth section)",
+          "url": "https://en.wikipedia.org/wiki/Art_of_Living_Foundation"
+        },
+        {
+          "type": "official",
+          "label": "Campaign Launch Announcement",
+          "url": "https://www.artofliving.org/art-living-launches-mission-green-earth-campaign"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "missing",
+        "iati_unsdg": "partial",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Register flagship reforestation sites on 1t.org (WEF) and Restor.eco (ETH Zurich) with satellite-verifiable boundaries; create Wikidata item linking UNMC/UNEP partnership.",
+      "coverage_pct": 10,
+      "missing_count": 4,
+      "source_count": 3
+    },
+    {
+      "id": "sri-sri-natural-farming",
+      "name": "Sri Sri Natural Farming (Chemical-Free Agriculture)",
+      "domain": "water-ecology",
+      "entities": [
+        "The Art of Living Social Projects",
+        "VVMVP"
+      ],
+      "region": "India (Gujarat, Maharashtra, Andhra Pradesh, Karnataka & national rural belts)",
+      "lat": 22.56,
+      "lon": 72.93,
+      "since": 2008,
+      "summary": "Low-cost, zero-chemical regenerative farming training helping smallholders reduce input debt, rebuild soil organic carbon, and transition to sustainable yields.",
+      "dated_metrics": [
+        {
+          "date": "2024",
+          "claim": "2.2M+ (22 lakh+) farmers trained in natural farming techniques across India",
+          "source": "@artofliving_sp official report"
+        },
+        {
+          "date": "2025",
+          "claim": "100-village Natural Farming Awareness Campaign launched in Anand, Gujarat with Kotak Mahindra Bank CSR",
+          "source": "NewsVoir Press Release (Kotak Mahindra Bank CSR)"
+        }
+      ],
+      "drift_note": "Strong corporate CSR proof (Kotak Mahindra) exists in press wires, but zero presence in Wikidata or open agriculture datasets.",
+      "sources": [
+        {
+          "type": "third_party",
+          "label": "NewsVoir — Art of Living & Kotak Mahindra Bank 100-Village Natural Farming (Anand)",
+          "url": "https://www.newsvoir.com/release/the-art-of-living-and-kotak-mahindra-lead-natural-farming-movement-across-anand-gujarat-34830.html"
+        },
+        {
+          "type": "official",
+          "label": "Art of Living Social Projects (@artofliving_sp)",
+          "url": "https://x.com/artofliving_sp/status/1819250627790135796"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "missing",
+        "iati_unsdg": "missing",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Publish CSR impact summaries (soil-carbon & farmer-income outcomes) on Zenodo with DOIs and register under UN SDG 2 / SDG 15 actions.",
+      "coverage_pct": 0,
+      "missing_count": 5,
+      "source_count": 2
+    },
+    {
+      "id": "light-a-home-solar",
+      "name": "Light a Home (Off-Grid Rural Solar Electrification)",
+      "domain": "water-ecology",
+      "entities": [
+        "IAHV",
+        "The Art of Living Foundation"
+      ],
+      "region": "Rural & off-grid tribal India",
+      "lat": 23.61,
+      "lon": 85.28,
+      "since": 2012,
+      "summary": "Micro-grid and home solar electrification bringing clean lighting and evening study/livelihood hours to off-grid rural villages, paired with local youth technician training.",
+      "dated_metrics": [
+        {
+          "date": "2024",
+          "claim": "Thousands of off-grid rural households electrified across Indian states under IAHV SDG 7 initiatives",
+          "source": "IAHV SDG / Luxembourg Portal"
+        }
+      ],
+      "drift_note": "Scattered across regional IAHV country pages with no consolidated village-count table.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "IAHV SDG Program Overview (Light a Home)",
+          "url": "http://www.iahv.lu/en/iahv-sdg-en"
+        },
+        {
+          "type": "official",
+          "label": "IAHV Global Portal",
+          "url": "https://www.iahv.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "partial",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Consolidate village count & kW installed into one dated SDG 7 filing on sdgs.un.org and IATI.",
+      "coverage_pct": 12,
+      "missing_count": 3,
+      "source_count": 2
+    },
+    {
+      "id": "gift-a-smile-free-schools",
+      "name": "Gift a Smile (Free Tribal & Rural Schools)",
+      "domain": "education-youth",
+      "entities": [
+        "Ved Vignan Maha Vidya Peeth (VVMVP)",
+        "SSRVM Trust",
+        "The Art of Living"
+      ],
+      "region": "India (20+ states, remote tribal & rural belts including Jharkhand, Assam, Odisha, Maharashtra)",
+      "lat": 23.34,
+      "lon": 85.31,
+      "since": 1999,
+      "summary": "Tuition-free holistic primary and secondary schools providing classrooms, nutritious midday meals, uniforms, textbooks, transport, and medical care to underserved rural and tribal children.",
+      "dated_metrics": [
+        {
+          "date": "2023",
+          "claim": "425+ to 1,300+ free schools across 20+ Indian states (different country pages cite legacy vs expanded school counts)",
+          "source": "artofliving.org/au-en/gift-smile-0 & VVKI reports"
+        },
+        {
+          "date": "2026-09",
+          "claim": ">90% student attendance even in remote monsoon-cut tribal villages (e.g. Dhiridih, Jharkhand)",
+          "source": "VVKI / @artofliving_sp (Sep 2026)"
+        }
+      ],
+      "drift_note": "Regional fundraising pages (e.g. au-en says 425 schools) lag behind newer VVKI totals (1,300+ schools) — prime consolidation target.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Gift a Smile Overview (Art of Living)",
+          "url": "https://www.artofliving.org/au-en/gift-smile-0"
+        },
+        {
+          "type": "official",
+          "label": "VVKI Field Stories (@artofliving_sp)",
+          "url": "https://x.com/artofliving_sp"
+        },
+        {
+          "type": "official",
+          "label": "SSRVM Educational Trust",
+          "url": "https://www.ssrvm.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "partial",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Reconcile exact current school & student count with VVKI; create Wikidata entity + OpenStreetMap school pins + IATI SDG 4 record.",
+      "coverage_pct": 12,
+      "missing_count": 3,
+      "source_count": 3
+    },
+    {
+      "id": "sri-sri-university-ssrvm",
+      "name": "Sri Sri University & SSRVM Educational Network",
+      "domain": "education-youth",
+      "entities": [
+        "Sri Sri University",
+        "SSRVM Trust"
+      ],
+      "region": "Cuttack, Odisha & pan-India K-12 campus network",
+      "lat": 20.46,
+      "lon": 85.81,
+      "since": 2009,
+      "summary": "Accredited multidisciplinary university in Odisha (agriculture, osteopathy, architecture, management, contemplative studies) anchored alongside the pan-India SSRVM school network.",
+      "dated_metrics": [
+        {
+          "date": "2026-12",
+          "claim": "1,399 scholarly works indexed in OpenAlex under verified ROR 03qpz0718",
+          "source": "OpenAlex Live API (2026-12-05)"
+        },
+        {
+          "date": "2025-11",
+          "claim": "Published formal UN SDG 6.5.5 water security impact documentation",
+          "source": "srisriuniversity.edu.in"
+        }
+      ],
+      "drift_note": "Strongest external academic registry footprint in the entire ecosystem (ROR + OpenAlex + Wikidata Q7586288 all active).",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Sri Sri University",
+          "url": "https://www.srisriuniversity.edu.in/"
+        },
+        {
+          "type": "registry",
+          "label": "ROR Registry (03qpz0718)",
+          "url": "https://ror.org/03qpz0718"
+        },
+        {
+          "type": "registry",
+          "label": "OpenAlex Institution Profile (1,399 works)",
+          "url": "https://openalex.org/I3129903175"
+        },
+        {
+          "type": "registry",
+          "label": "Wikidata Entity Q7586288",
+          "url": "https://www.wikidata.org/wiki/Q7586288"
+        }
+      ],
+      "registries": {
+        "wikidata": "listed",
+        "ror_openalex": "listed",
+        "zenodo": "partial",
+        "restor_1t": "na",
+        "iati_unsdg": "partial",
+        "candid_cn": "na",
+        "pubmed_trials": "listed"
+      },
+      "priority_action": "Link SSU's OpenAlex/ROR node cleanly to SSIAR & AoL Foundation on Wikidata; deposit annual SDG reports in an official Zenodo Community.",
+      "coverage_pct": 80,
+      "missing_count": 0,
+      "source_count": 4
+    },
+    {
+      "id": "sky-schools-k12",
+      "name": "SKY Schools (K–12 Social-Emotional Resilience)",
+      "domain": "education-youth",
+      "entities": [
+        "IAHV USA",
+        "IAHV Global"
+      ],
+      "region": "United States & international public/charter schools",
+      "lat": 38.9,
+      "lon": -77.04,
+      "since": 2003,
+      "summary": "Evidence-informed breathwork, emotional regulation, and stress-resilience curriculum for K-12 students, teachers, and school administrators (especially Title I / underserved schools).",
+      "dated_metrics": [
+        {
+          "date": "2025",
+          "claim": "Active flagship program under IAHV USA 501(c)(3) (Benevity verified cause 840-522178069)",
+          "source": "us.iahv.org & Benevity Causes"
+        }
+      ],
+      "drift_note": "Listed on IAHV USA portfolio, but lacks dedicated Wikidata/CASE/What Works Clearinghouse structured links.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "IAHV USA — SKY Schools",
+          "url": "https://us.iahv.org/iahv-programs"
+        },
+        {
+          "type": "registry",
+          "label": "Benevity Verified Cause (IAHV USA)",
+          "url": "https://causes.benevity.org/causes/840-522178069"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "partial",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "listed",
+        "pubmed_trials": "partial"
+      },
+      "priority_action": "Link peer-reviewed youth/adolescent SKY PubMed studies directly on SKY Schools & Candid Platinum profile.",
+      "coverage_pct": 33,
+      "missing_count": 3,
+      "source_count": 2
+    },
+    {
+      "id": "sky-campus-happiness",
+      "name": "SKY Campus Happiness (University Wellbeing)",
+      "domain": "education-youth",
+      "entities": [
+        "IAHV",
+        "Art of Living Campus Chapters"
+      ],
+      "region": "100+ universities across USA, Europe (incl. Germany/Hamburg/Berlin), Canada & India",
+      "lat": 41.31,
+      "lon": -72.92,
+      "since": 2010,
+      "summary": "Peer-led university mental health, breathwork, and leadership program with published randomized controlled trials at Yale, Harvard, Univ. of Arizona, and active clinical trials (e.g. Univ. of Alabama).",
+      "dated_metrics": [
+        {
+          "date": "2026-12",
+          "claim": "11 verified PubMed youth/campus studies (5 RCTs) + active clinical trial NCT07415460 (Univ. of Alabama)",
+          "source": "PubMed & ClinicalTrials.gov Live Pull (2026-12-05)"
+        }
+      ],
+      "drift_note": "Strong peer-reviewed backing, yet fragmented across 50+ separate student-club pages with no unified research portal.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "IAHV — SKY Campus Happiness",
+          "url": "https://us.iahv.org/iahv-programs"
+        },
+        {
+          "type": "academic",
+          "label": "ClinicalTrials.gov NCT07415460 (University of Alabama)",
+          "url": "https://clinicaltrials.gov/study/NCT07415460"
+        },
+        {
+          "type": "academic",
+          "label": "SKY Living Evidence Explorer (Youth & Campus Cluster)",
+          "url": "../../site/research/index.html"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "partial",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "listed",
+        "pubmed_trials": "listed"
+      },
+      "priority_action": "Connect university deans & campus chapters directly to our Living Evidence Explorer + add SKY Campus Wikidata item.",
+      "coverage_pct": 42,
+      "missing_count": 3,
+      "source_count": 3
+    },
+    {
+      "id": "yltp-rural-youth-leadership",
+      "name": "Youth Leadership Training Program (YLTP)",
+      "domain": "education-youth",
+      "entities": [
+        "The Art of Living",
+        "VVMVP"
+      ],
+      "region": "Rural India & developing regions worldwide",
+      "lat": 21.15,
+      "lon": 79.09,
+      "since": 1999,
+      "summary": "Intensive 7-8 day grassroots leadership program equipping rural young adults (ages 18-35) to initiate village sanitation, de-addiction, water-harvesting, and education projects.",
+      "dated_metrics": [
+        {
+          "date": "2025",
+          "claim": "Flagship grassroots engine feeding river rejuvenation, hygiene, and rural empowerment projects across thousands of villages",
+          "source": "artofliving.org/in-en/karma-yoga/programs"
+        }
+      ],
+      "drift_note": "Core human infrastructure behind most Indian rural projects, yet almost invisible in English Wikipedia/Wikidata or international development directories.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Art of Living India — YLTP Karma Yoga",
+          "url": "https://www.artofliving.org/in-en/karma-yoga/programs"
+        },
+        {
+          "type": "official",
+          "label": "Empowerment Model Overview",
+          "url": "https://www.artofliving.org/in-ta/our-empowerment-model"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Document YLTP graduate project outcomes with third-party municipal/panchayat verification and file under UN SDG 8 & 16.",
+      "coverage_pct": 0,
+      "missing_count": 4,
+      "source_count": 2
+    },
+    {
+      "id": "prison-program-smart",
+      "name": "Art of Living Prison Program (Prison SMART)",
+      "domain": "prison-trauma",
+      "entities": [
+        "IAHV",
+        "The Art of Living Foundation"
+      ],
+      "region": "60+ countries (USA, India, Europe, South Africa, Latin America, Australia)",
+      "lat": 34.05,
+      "lon": -118.24,
+      "since": 1992,
+      "summary": "Breath-based trauma healing, anger reduction, and rehabilitation curriculum for incarcerated individuals, juvenile offenders, and correctional officers. Member of the American Correctional Association.",
+      "dated_metrics": [
+        {
+          "date": "2025",
+          "claim": "800,000+ inmates and correctional staff served across 60+ countries; Member of American Correctional Association",
+          "source": "prisonprogram.org & us.iahv.org"
+        }
+      ],
+      "drift_note": "Major criminal-justice track record spanning 30+ years, yet missing from Wikidata and criminal-justice open clearinghouses.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Art of Living Prison Program (ACA Member)",
+          "url": "https://www.prisonprogram.org/about-us"
+        },
+        {
+          "type": "official",
+          "label": "IAHV USA — Prison Program",
+          "url": "https://us.iahv.org/portfolio/prison-program"
+        },
+        {
+          "type": "official",
+          "label": "IAHV India — Freedom From Within",
+          "url": "https://www.iahv.org/in-en/prison-smart-program"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "partial",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "listed",
+        "pubmed_trials": "partial"
+      },
+      "priority_action": "Create Wikidata item citing ACA membership + published correctional evaluations; deposit recidivism/rehab studies on Zenodo.",
+      "coverage_pct": 33,
+      "missing_count": 3,
+      "source_count": 3
+    },
+    {
+      "id": "project-welcome-home-troops",
+      "name": "Project Welcome Home Troops (Veterans PTSD)",
+      "domain": "prison-trauma",
+      "entities": [
+        "IAHV USA (501(c)(3))"
+      ],
+      "region": "United States (VA Hospitals, military installations, Vet Centers)",
+      "lat": 37.44,
+      "lon": -122.14,
+      "since": 2006,
+      "summary": "Evidence-backed SKY Breath Meditation workshops for military veterans, active-duty personnel, and families recovering from combat PTSD and operational trauma.",
+      "dated_metrics": [
+        {
+          "date": "2022",
+          "claim": "Randomised clinical non-inferiority trial at VA Palo Alto comparing breathing-based meditation vs Cognitive Processing Therapy for veteran PTSD (PMID 36008059)",
+          "source": "PubMed / VA Palo Alto WRIISC (Bayley et al., 2022)"
+        },
+        {
+          "date": "2022",
+          "claim": "Secondary RCT analysis showing emotion dysregulation & HRV improvements in US veterans (PMID 35428258)",
+          "source": "PubMed / VA Palo Alto & Murdoch Univ. (Mathersul et al., 2022)"
+        }
+      ],
+      "drift_note": "Gold-standard clinical evidence (VA Palo Alto RCTs) — yet still missing a dedicated Wikidata item linking the program to its PubMed RCTs.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Project Welcome Home Troops",
+          "url": "https://projectwelcomehometroops.org/about-us"
+        },
+        {
+          "type": "academic",
+          "label": "VA Palo Alto Non-Inferiority RCT (PMID 36008059)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36008059/"
+        },
+        {
+          "type": "academic",
+          "label": "Veteran HRV & Emotion Dysregulation RCT (PMID 35428258)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35428258/"
+        },
+        {
+          "type": "registry",
+          "label": "Benevity Verified Cause (IAHV USA)",
+          "url": "https://causes.benevity.org/causes/840-522178069"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "listed",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "listed",
+        "pubmed_trials": "listed"
+      },
+      "priority_action": "Create Wikidata item linking PWHT directly to VA Palo Alto RCT DOIs and IAHV (`Q2498013`); showcase prominently in the Living Evidence Explorer.",
+      "coverage_pct": 50,
+      "missing_count": 3,
+      "source_count": 4
+    },
+    {
+      "id": "law-enforcement-resilience",
+      "name": "Law Enforcement & First-Responder Resilience",
+      "domain": "prison-trauma",
+      "entities": [
+        "IAHV USA",
+        "IAHV Europe"
+      ],
+      "region": "United States & Europe",
+      "lat": 40.71,
+      "lon": -74.01,
+      "since": 2014,
+      "summary": "Trauma-resilience, nervous-system decompression, and decision-making breathwork training for police officers, firefighters, paramedics, and frontline healthcare workers.",
+      "dated_metrics": [
+        {
+          "date": "2020-2025",
+          "claim": "Active IAHV portfolio program alongside frontline hospital/clinician SKY trials (e.g. Western Univ. BREATH protocol PMID 32665041)",
+          "source": "us.iahv.org & PubMed"
+        }
+      ],
+      "drift_note": "No unified outcomes dossier connecting US police workshops with hospital frontline RCTs.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "IAHV USA — Law Enforcement Resilience",
+          "url": "https://us.iahv.org/iahv-programs"
+        },
+        {
+          "type": "academic",
+          "label": "Frontline Hospital Staff BREATH Trial Protocol (PMID 32665041)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32665041/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "partial",
+        "pubmed_trials": "partial"
+      },
+      "priority_action": "Pair program overview with verified clinician/first-responder clinical trials in one clean 1-page public dossier.",
+      "coverage_pct": 20,
+      "missing_count": 3,
+      "source_count": 2
+    },
+    {
+      "id": "war-disaster-trauma-relief",
+      "name": "Global War & Disaster Relief + Trauma Care (Ukraine, Iraq, Nepal, Turkey)",
+      "domain": "disaster-peace",
+      "entities": [
+        "IAHV",
+        "The Art of Living Foundation"
+      ],
+      "region": "Ukraine, Poland, Iraq (Yazidi), Syria, Lebanon, Turkey, Nepal, Tsunami & COVID zones",
+      "lat": 50.45,
+      "lon": 30.52,
+      "since": 2001,
+      "summary": "Rapid volunteer-mobilized humanitarian relief combining food, shelter, and medical logistics with breath-based acute trauma-relief workshops for refugees, survivors, and aid workers.",
+      "dated_metrics": [
+        {
+          "date": "2022-2025",
+          "claim": "Active ground relief & trauma support across Ukraine & Poland border hubs, plus long-running Middle East (Iraq/Yazidi) trauma programs",
+          "source": "artofliving.org/de-en/press & iahv.org / iahv-me.org"
+        }
+      ],
+      "drift_note": "Completely absent from IATI open-aid registry (`d-portal.org`) — publishing structured IATI XML unlocks European & UN humanitarian co-funding.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Art of Living Germany Press — Ukraine Relief Efforts",
+          "url": "https://www.artofliving.org/de-en/press/art-of-living-relief-efforts-for-Ukraine"
+        },
+        {
+          "type": "official",
+          "label": "IAHV Global Humanitarian Relief",
+          "url": "https://www.iahv.org/"
+        },
+        {
+          "type": "official",
+          "label": "IAHV Middle East Trauma Relief",
+          "url": "https://www.iahv-me.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "partial",
+        "ror_openalex": "partial",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "listed",
+        "pubmed_trials": "partial"
+      },
+      "priority_action": "Work with Aniket + grants@artofliving.de + IAHV to publish a clean IATI XML activity dataset & annual humanitarian relief summary on Zenodo.",
+      "coverage_pct": 42,
+      "missing_count": 2,
+      "source_count": 3
+    },
+    {
+      "id": "peace-mediation-dialogue",
+      "name": "Track-II Peace Mediation & Conflict Dialogue (Colombia, South Asia, Middle East)",
+      "domain": "disaster-peace",
+      "entities": [
+        "Gurudev Sri Sri Ravi Shankar",
+        "IAHV",
+        "The Art of Living"
+      ],
+      "region": "Colombia (FARC peace talks), India (Kashmir / North-East / Ayodhya), Sri Lanka, Iraq",
+      "lat": 4.71,
+      "lon": -74.07,
+      "since": 2004,
+      "summary": "Citizen diplomacy, dialogue facilitation, and non-violence advocacy supporting formal and informal reconciliation processes across armed and sectarian conflicts.",
+      "dated_metrics": [
+        {
+          "date": "2015-2016",
+          "claim": "Meetings in Havana with FARC leadership urging adoption of Gandhian non-violence during Colombia's peace process",
+          "source": "Wikipedia / International Press / srisri.org"
+        }
+      ],
+      "drift_note": "Well-covered in historical news, but scattered across disconnected articles with no structured timeline or neutral Wikidata references.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Sri Sri Ravi Shankar Official Portal",
+          "url": "https://www.srisri.org/"
+        },
+        {
+          "type": "third_party",
+          "label": "Wikipedia — Art of Living Foundation",
+          "url": "https://en.wikipedia.org/wiki/Art_of_Living_Foundation"
+        },
+        {
+          "type": "registry",
+          "label": "Wikidata Entity Q468374",
+          "url": "https://www.wikidata.org/wiki/Q468374"
+        }
+      ],
+      "registries": {
+        "wikidata": "partial",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "na",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Assemble strictly third-party-cited timeline (Reuters/BBC/UN/Colombian press) for neutral Wikidata/Wikipedia verification.",
+      "coverage_pct": 17,
+      "missing_count": 2,
+      "source_count": 3
+    },
+    {
+      "id": "ssiar-sky-science-commons",
+      "name": "SSIAR & Open SKY Scientific Research Commons",
+      "domain": "science-health",
+      "entities": [
+        "Sri Sri Institute for Advanced Research (SSIAR)",
+        "AoL Bio/Science Commons (Germany/Global)"
+      ],
+      "region": "Bengaluru, India & 20+ collaborating universities (VA Palo Alto, Sussex, UKE Hamburg, Western Univ., IIT, BITS, SVYASA)",
+      "lat": 53.55,
+      "lon": 9.99,
+      "since": 2014,
+      "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, now expanding into a transparent open-science commons led by Pranitha Rokkam (UKE Hamburg).",
+      "dated_metrics": [
+        {
+          "date": "2026-12",
+          "claim": "109 verified PubMed studies (31 RCTs, 96 DOIs), 25 verified SKY ClinicalTrials.gov protocols (4 recruiting, 11 completed, 8 terminated/withdrawn), 85 OpenAlex works under SSIAR ROR 05jh7v391",
+          "source": "Live NCBI PubMed, ClinicalTrials.gov & OpenAlex APIs (2026-12-05)"
+        }
+      ],
+      "drift_note": "Wikidata Sudarshan Kriya split bug (`Q140421074` vs `Q19947196`) disconnects English Wikipedia from Google Knowledge Graph & Scholia.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "SSIAR Research Portal",
+          "url": "https://research.artofliving.org/"
+        },
+        {
+          "type": "registry",
+          "label": "ROR Registry — SSIAR (05jh7v391)",
+          "url": "https://ror.org/05jh7v391"
+        },
+        {
+          "type": "registry",
+          "label": "OpenAlex — SSIAR (85 works)",
+          "url": "https://openalex.org/I4405262849"
+        },
+        {
+          "type": "academic",
+          "label": "SKY Living Evidence Explorer (134 live nodes)",
+          "url": "../../site/research/index.html"
+        }
+      ],
+      "registries": {
+        "wikidata": "partial",
+        "ror_openalex": "listed",
+        "zenodo": "partial",
+        "restor_1t": "na",
+        "iati_unsdg": "na",
+        "candid_cn": "na",
+        "pubmed_trials": "listed"
+      },
+      "priority_action": "Merge Wikidata Q140421074 -> Q19947196; launch Public Closed Zotero Group + quarterly Zenodo DOI & Hugging Face Parquet release.",
+      "coverage_pct": 75,
+      "missing_count": 0,
+      "source_count": 4
+    },
+    {
+      "id": "ssrdp-women-skill-dev",
+      "name": "Sri Sri Rural Development (SSRDP) & Women's Empowerment",
+      "domain": "culture-ethics",
+      "entities": [
+        "Sri Sri Rural Development Program Trust",
+        "The Art of Living Social Projects"
+      ],
+      "region": "India (rural vocational centers & women's self-help micro-enterprises)",
+      "lat": 15.32,
+      "lon": 75.71,
+      "since": 2001,
+      "summary": "Vocational skill training (tailoring, solar repair, carpentry, organic processing, entrepreneurship) and women's self-help collectives raising rural household livelihoods.",
+      "dated_metrics": [
+        {
+          "date": "2025",
+          "claim": "Active pan-India skill development and women's livelihood CSR partnerships via Art of Living Social Projects",
+          "source": "@artofliving_sp & NewsVoir CSR releases"
+        }
+      ],
+      "drift_note": "Strong grassroots CSR footprint in India with zero presence on Wikidata, IATI, or global women-empowerment directories.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Art of Living Social Projects (@artofliving_sp)",
+          "url": "https://x.com/artofliving_sp"
+        },
+        {
+          "type": "official",
+          "label": "Art of Living Foundation Portal",
+          "url": "https://www.artofliving.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Publish CSR-audited trainee & placement figures cleanly under UN SDG 5 / SDG 8 + Zenodo.",
+      "coverage_pct": 0,
+      "missing_count": 4,
+      "source_count": 2
+    },
+    {
+      "id": "world-culture-festival",
+      "name": "World Culture Festival (Global Unity Gatherings)",
+      "domain": "culture-ethics",
+      "entities": [
+        "The Art of Living Foundation",
+        "IAHV",
+        "World Forum for Art and Culture"
+      ],
+      "region": "Bengaluru (2006) · Berlin Olympic Stadium (2011) · New Delhi (2016) · Washington D.C. National Mall (2023)",
+      "lat": 38.89,
+      "lon": -77.02,
+      "since": 2006,
+      "summary": "Landmark international peace and cultural unity festivals bringing together artists, world leaders, musicians, and citizens across 180+ countries to celebrate diversity.",
+      "dated_metrics": [
+        {
+          "date": "2016",
+          "claim": "3rd WCF New Delhi — estimated ~3.5M attendees & 37,000 artists",
+          "source": "Wikipedia (World Cultural Festival)"
+        },
+        {
+          "date": "2023-10",
+          "claim": "4th WCF Washington D.C. National Mall — 1M+ attendees across 3 days with former heads of state & parliamentarians",
+          "source": "The Eagle / District Fray / ETV Bharat / AoL Recap"
+        }
+      ],
+      "drift_note": "Has an English Wikipedia article (`World Cultural Festival`) yet ZERO dedicated Wikidata entity for the festival itself!",
+      "sources": [
+        {
+          "type": "official",
+          "label": "2023 World Culture Festival Recap",
+          "url": "https://www.artofliving.org/us-en/2023-world-culture-festival-recap"
+        },
+        {
+          "type": "third_party",
+          "label": "Wikipedia — World Cultural Festival",
+          "url": "https://en.wikipedia.org/wiki/World_Cultural_Festival"
+        },
+        {
+          "type": "third_party",
+          "label": "The Eagle — National Mall 2023 Coverage",
+          "url": "https://www.theeagleonline.com/article/2023/10/world-culture-festival-comes-to-national-mall-for-three-day-celebration-of-diversity-and-unity"
+        },
+        {
+          "type": "third_party",
+          "label": "ETV Bharat — Global Leaders at WCF 2023",
+          "url": "https://www.etvbharat.com/english/national/international/top-news/world-culture-festival-sri-sri-ravi-shankar-discusses-mental-health-calls-for-peace-as-thousands-attend-event-in-us/na20230930214347315315325"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "na",
+        "restor_1t": "na",
+        "iati_unsdg": "na",
+        "candid_cn": "na",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Create neutral Wikidata item for World Culture Festival backed by independent 2011/2016/2023 press + upload CC-BY photos to Wikimedia Commons.",
+      "coverage_pct": 0,
+      "missing_count": 1,
+      "source_count": 4
+    },
+    {
+      "id": "wfeb-un-ecosoc",
+      "name": "World Forum for Ethics in Business (WFEB) & UN ECOSOC Advocacy",
+      "domain": "culture-ethics",
+      "entities": [
+        "WFEB",
+        "IAHV (UN ECOSOC Special Consultative Status)",
+        "The Art of Living Europe"
+      ],
+      "region": "Brussels (European Parliament), Geneva (UN), New York & Global",
+      "lat": 50.84,
+      "lon": 4.37,
+      "since": 2003,
+      "summary": "Public-interest dialogue forum convened regularly at the European Parliament and UN side-events connecting business executives, policymakers, and civil society around ethics, governance, and sustainable leadership.",
+      "dated_metrics": [
+        {
+          "date": "2025",
+          "claim": "IAHV holds UN ECOSOC Special Consultative Status + verified ROR 02pfg4167 + UN SDG side-events on biodiversity & water",
+          "source": "sdgs.un.org & ROR API (2026-12-05)"
+        }
+      ],
+      "drift_note": "Direct home-turf synergy for Aniket Narawad (Brussels/Berlin policy & media) and EU Transparency Register alignment.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "World Forum for Ethics in Business",
+          "url": "https://wfeb.org/"
+        },
+        {
+          "type": "third_party",
+          "label": "UN SDGs — IAHV & Art of Living Biodiversity & Water Side Event",
+          "url": "https://sdgs.un.org/events/biodiversity-and-water-source-our-present-and-our-future-stories-and-insights-world-network"
+        },
+        {
+          "type": "registry",
+          "label": "ROR Registry — IAHV (02pfg4167)",
+          "url": "https://ror.org/02pfg4167"
+        },
+        {
+          "type": "registry",
+          "label": "Charity Navigator — Art of Living Foundation US (EIN 770240101)",
+          "url": "https://www.charitynavigator.org/ein/770240101"
+        }
+      ],
+      "registries": {
+        "wikidata": "partial",
+        "ror_openalex": "listed",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "listed",
+        "candid_cn": "partial",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Fix Charity Navigator 0% Form 990 web-link gap on artofliving.org; verify EU Transparency Register & Candid Platinum profiles.",
+      "coverage_pct": 60,
+      "missing_count": 1,
+      "source_count": 4
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Art of Living & IAHV Global Projects and External Registry Coverage Dataset (v1.0)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-08",
+    "description": "Multi-source structured dataset documenting 18 flagship humanitarian, ecological restoration, education, and trauma-relief initiatives of The Art of Living Foundation and IAHV, alongside a cross-platform audit of external open-data registry coverage (Wikidata, Wikipedia, Restor, FAO FERM, UN SDG Partnerships, IATI, Candid).",
+    "creators": [
+      {
+        "name": "Kumawat, Hemang",
+        "affiliation": "Art of Living Germany (Volunteer Open-Data Initiative)"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Art of Living Foundation",
+      "IAHV",
+      "Humanitarian NGOs",
+      "Ecosystem Restoration",
+      "Wikidata",
+      "IATI",
+      "Restor",
+      "FAO FERM"
+    ]
+  }
+}

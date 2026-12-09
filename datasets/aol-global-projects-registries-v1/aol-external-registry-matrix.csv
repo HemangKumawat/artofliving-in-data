@@ -1,0 +1,19 @@
+id,name,entities,domain,candid_cn,iati_unsdg,pubmed_trials,restor_1t,ror_openalex,wikidata,zenodo
+river-rejuvenation-jaltara,River Rejuvenation & JalTara Watershed Program,The Art of Living Social Projects (VVKI); IAHV; Sri Sri Institute of River Rejuvenation,water-ecology,missing,partial,na,missing,na,missing,missing
+mission-green-earth,Mission Green Earth (Global Reforestation),The Art of Living Foundation; IAHV,water-ecology,missing,partial,na,missing,na,missing,missing
+sri-sri-natural-farming,Sri Sri Natural Farming (Chemical-Free Agriculture),The Art of Living Social Projects; VVMVP,water-ecology,missing,missing,na,missing,na,missing,missing
+light-a-home-solar,Light a Home (Off-Grid Rural Solar Electrification),IAHV; The Art of Living Foundation,water-ecology,missing,partial,na,na,na,missing,missing
+gift-a-smile-free-schools,Gift a Smile (Free Tribal & Rural Schools),Ved Vignan Maha Vidya Peeth (VVMVP); SSRVM Trust; The Art of Living,education-youth,partial,missing,na,na,na,missing,missing
+sri-sri-university-ssrvm,Sri Sri University & SSRVM Educational Network,Sri Sri University; SSRVM Trust,education-youth,na,partial,listed,na,listed,listed,partial
+sky-schools-k12,SKY Schools (K–12 Social-Emotional Resilience),IAHV USA; IAHV Global,education-youth,listed,missing,partial,na,partial,missing,missing
+sky-campus-happiness,SKY Campus Happiness (University Wellbeing),IAHV; Art of Living Campus Chapters,education-youth,listed,missing,listed,na,partial,missing,missing
+yltp-rural-youth-leadership,Youth Leadership Training Program (YLTP),The Art of Living; VVMVP,education-youth,missing,missing,na,na,na,missing,missing
+prison-program-smart,Art of Living Prison Program (Prison SMART),IAHV; The Art of Living Foundation,prison-trauma,listed,missing,partial,na,partial,missing,missing
+project-welcome-home-troops,Project Welcome Home Troops (Veterans PTSD),IAHV USA (501(c)(3)),prison-trauma,listed,missing,listed,na,listed,missing,missing
+law-enforcement-resilience,Law Enforcement & First-Responder Resilience,IAHV USA; IAHV Europe,prison-trauma,partial,missing,partial,na,na,missing,missing
+war-disaster-trauma-relief,"Global War & Disaster Relief + Trauma Care (Ukraine, Iraq, Nepal, Turkey)",IAHV; The Art of Living Foundation,disaster-peace,listed,missing,partial,na,partial,partial,missing
+peace-mediation-dialogue,"Track-II Peace Mediation & Conflict Dialogue (Colombia, South Asia, Middle East)",Gurudev Sri Sri Ravi Shankar; IAHV; The Art of Living,disaster-peace,na,missing,na,na,na,partial,missing
+ssiar-sky-science-commons,SSIAR & Open SKY Scientific Research Commons,Sri Sri Institute for Advanced Research (SSIAR); AoL Bio/Science Commons (Germany/Global),science-health,na,na,listed,na,listed,partial,partial
+ssrdp-women-skill-dev,Sri Sri Rural Development (SSRDP) & Women's Empowerment,Sri Sri Rural Development Program Trust; The Art of Living Social Projects,culture-ethics,missing,missing,na,na,na,missing,missing
+world-culture-festival,World Culture Festival (Global Unity Gatherings),The Art of Living Foundation; IAHV; World Forum for Art and Culture,culture-ethics,na,na,na,na,na,missing,na
+wfeb-un-ecosoc,World Forum for Ethics in Business (WFEB) & UN ECOSOC Advocacy,WFEB; IAHV (UN ECOSOC Special Consultative Status); The Art of Living Europe,culture-ethics,partial,listed,na,na,listed,partial,missing

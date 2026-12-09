@@ -1,0 +1,15 @@
+:root {
+  --bg: #f8f6f1;
+  --surface: #ffffff;
+  --surface-soft: #f1eee7;
+  --ink: #1e2a24;
+  --muted: #526159;
+  --accent: #1f513f;
+  --accent-soft: #e3efe9;
+  --warm: #b5651d;
+  --warm-soft: #fbf1e6;
+  --border: #dfd9cd;
+  --radius: 14px;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+}
+* { box-sizing: border-box; }

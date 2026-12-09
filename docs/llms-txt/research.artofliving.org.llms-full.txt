@@ -1,0 +1,54 @@
+# Sri Sri Institute for Advanced Research (SSIAR) — Full Research Digest
+
+> Machine-readable single-file summary of 110 peer-reviewed PubMed-indexed papers (97 with DOIs) on Sudarshan Kriya (SKY Breath Meditation) and Art of Living programs. Generated 2026-12-04T01:19:09Z.
+
+Note on disambiguation: Entries are pulled live from NCBI PubMed; curated PICO/GRADE verification and acronym disambiguation (excluding unrelated Simplified Kundalini Yoga entries) are actively maintained with SSIAR.
+
+## Topic Counts
+
+- `clinical-trial-rct`: 31 studies
+- `stress-burnout`: 30 studies
+- `neuro-cognition`: 24 studies
+- `general-sky`: 20 studies
+- `ptsd-trauma`: 13 studies
+- `cardiovascular-hrv`: 12 studies
+- `youth-campus`: 12 studies
+- `anxiety`: 9 studies
+- `depression`: 9 studies
+- `immunity-genomics`: 8 studies
+- `prisons-addiction`: 8 studies
+- `review-meta`: 6 studies
+- `sleep`: 3 studies
+
+## Top 30 Recent & Peer-Reviewed Studies
+
+- [2026 — Impact of Sudarshan Kriya Yoga on Hostel Adolescents' Perceived Stress and Aggression: A Pilot Study](https://pubmed.ncbi.nlm.nih.gov/43071571/): Advances in mind-body medicine [stress-burnout, youth-campus, clinical-trial-rct]
+- [2026 — Effects of a 12-week yogic breathing intervention on metabolic syndrome severity and cardiovascular risk factors: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/42874820/): Complementary therapies in medicine (DOI: 10.1016/j.ctim.2026.103447) [cardiovascular-hrv, clinical-trial-rct]
+- [2026 — Post-traumatic stress disorder (PTSD) in war: a comprehensive review of subtypes, risk and protective factors, and therapeutic approaches](https://pubmed.ncbi.nlm.nih.gov/42617370/): Journal of psychiatric research (DOI: 10.1016/j.jpsychires.2026.08.010) [ptsd-trauma, stress-burnout, review-meta]
+- [2026 — Social emotional learning and autonomic regulation enhance social connectedness in female adolescents with extensive exposure to adverse childhood experiences](https://pubmed.ncbi.nlm.nih.gov/42573190/): Journal of research on adolescence : the official journal of the Society for Research on Adolescence (DOI: 10.1111/jora.70228) [cardiovascular-hrv, youth-campus]
+- [2026 — Complementary and integrative health interventions for PTSD in Veterans and family members: A rapid systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/42534037/): Journal of military, veteran and family health (DOI: 10.3138/jmvfh-2025-0068) [ptsd-trauma, review-meta]
+- [2026 — Effect of sudarshan-kriya yoga on determinants of cardiometabolic health: A systematic review](https://pubmed.ncbi.nlm.nih.gov/42000083/): Complementary therapies in medicine (DOI: 10.1016/j.ctim.2026.103380) [review-meta]
+- [2026 — Improvement from Irritable Bowel Syndrome and Anxiety Through Integrative Yoga, Meditation and Naturopathy: A Case Report](https://pubmed.ncbi.nlm.nih.gov/41805561/): Advances in mind-body medicine [anxiety]
+- [2026 — Cognition improvement in U.S. veterans undergoing treatment for posttraumatic stress disorder: Secondary analyses from a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/41439447/): Journal of traumatic stress (DOI: 10.1002/jts.70033) [ptsd-trauma, stress-burnout, neuro-cognition]
+- [2025 — The Effect of Yoga and Gastro-Hepatic Pack on Type 2 Diabetes Mellitus: A Four-Arm Randomized Controlled Study](https://pubmed.ncbi.nlm.nih.gov/41625815/): Cureus (DOI: 10.7759/cureus.100378) [clinical-trial-rct]
+- [2025 — A Comprehensive Yogic Breathing Program: Evidence for Use in Medicine](https://pubmed.ncbi.nlm.nih.gov/40988827/): Cureus (DOI: 10.7759/cureus.90823) [general-sky]
+- [2025 — Unlocking deep relaxation: the power of rhythmic breathing on brain rhythms](https://pubmed.ncbi.nlm.nih.gov/40849592/): Npj mental health research (DOI: 10.1038/s44184-025-00156-4) [neuro-cognition]
+- [2025 — The Effect of Simplified Kundalini Yoga (SKY) Practices on Stress and Serum Cortisol Levels Among Medical Students](https://pubmed.ncbi.nlm.nih.gov/40655771/): Journal of pharmacy & bioallied sciences (DOI: 10.4103/jpbs.jpbs_571_25) [stress-burnout, youth-campus]
+- [2025 — Using hair biomarkers to examine social-emotional resilience in adolescence: A feasibility study](https://pubmed.ncbi.nlm.nih.gov/40125529/): Comprehensive psychoneuroendocrinology (DOI: 10.1016/j.cpnec.2025.100287) [stress-burnout, youth-campus, clinical-trial-rct]
+- [2025 — Effect of yogic breathing practice on all-round well-being of teenagers](https://pubmed.ncbi.nlm.nih.gov/39829376/): Clinical child psychology and psychiatry (DOI: 10.1177/13591045251315210) [stress-burnout, youth-campus]
+- [2025 — Sudarshan Kriya Yoga Promotes Telomere Elongation: A Pilot Study](https://pubmed.ncbi.nlm.nih.gov/39715566/): Alternative therapies in health and medicine [immunity-genomics, clinical-trial-rct]
+- [2024 — Effects of Sudarshan Kriya Yoga (SKY) on the stress and self-esteem of medical doctors in a tertiary care hospital: a prospective analytical study](https://pubmed.ncbi.nlm.nih.gov/39118691/): Annals of medicine and surgery (2012) (DOI: 10.1097/MS9.0000000000002289) [stress-burnout]
+- [2024 — Testing the involvement of low-level visual representations during spoken word processing with non-Western students and meditators practicing Sudarshan Kriya Yoga](https://pubmed.ncbi.nlm.nih.gov/38729334/): Brain research (DOI: 10.1016/j.brainres.2024.148993) [youth-campus, neuro-cognition]
+- [2024 — Breathing life into social emotional learning programs: A Bio-Psycho-Social approach to risk reduction and positive youth development](https://pubmed.ncbi.nlm.nih.gov/38605512/): Journal of adolescence (DOI: 10.1002/jad.12317) [youth-campus]
+- [2024 — Examining the impact of a restorative breath-based intervention "Sudarshan Kriya Yoga" at work: a field experiment](https://pubmed.ncbi.nlm.nih.gov/38505368/): Frontiers in psychology (DOI: 10.3389/fpsyg.2024.1327119) [general-sky]
+- [2024 — Emotion regulation and heart rate variability may identify the optimal posttraumatic stress disorder treatment: analyses from a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/38389985/): Frontiers in psychiatry (DOI: 10.3389/fpsyt.2024.1331569) [ptsd-trauma, stress-burnout, cardiovascular-hrv]
+- [2024 — A feasibility (pilot) mixed methods study of an innovative non-pharmacological breath-based yoga and social-emotional intervention program in an at-risk youth sample in London, Canada](https://pubmed.ncbi.nlm.nih.gov/38321567/): Pilot and feasibility studies (DOI: 10.1186/s40814-024-01452-0) [youth-campus, clinical-trial-rct]
+- [2024 — Influence of yogic breathing in increasing social connectedness among Indian adults](https://pubmed.ncbi.nlm.nih.gov/38309223/): Acta psychologica (DOI: 10.1016/j.actpsy.2024.104164) [general-sky]
+- [2024 — Sudarshan Kriya Yoga Breathing and a Meditation Program for Burnout Among Physicians: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/38294813/): JAMA network open (DOI: 10.1001/jamanetworkopen.2023.53978) [stress-burnout, clinical-trial-rct]
+- [2024 — Integrative Treatment for Substance Use Disorders: Improving Outcomes Through Evidence-based Practice of Yoga-derived Breathwork and Meditation](https://pubmed.ncbi.nlm.nih.gov/38258889/): Journal of addiction medicine (DOI: 10.1097/ADM.0000000000001263) [prisons-addiction]
+- [2024 — Long Sudarshan Kriya Yoga enhances cardiovascular and respiratory synchronization: An observational study](https://pubmed.ncbi.nlm.nih.gov/38244476/): Journal of Ayurveda and integrative medicine (DOI: 10.1016/j.jaim.2023.100867) [cardiovascular-hrv]
+- [2023 — US Veterans Show Improvements in Subjective but Not Objective Sleep following Treatment for Posttraumatic Stress Disorder: Secondary Analyses from a Randomised Controlled Trial](https://pubmed.ncbi.nlm.nih.gov/40224604/): Depression and anxiety (DOI: 10.1155/2023/7001667) [anxiety, depression, ptsd-trauma]
+- [2023 — High ventilation breathwork practices: An overview of their effects, mechanisms, and considerations for clinical applications](https://pubmed.ncbi.nlm.nih.gov/37923236/): Neuroscience and biobehavioral reviews (DOI: 10.1016/j.neubiorev.2023.105453) [neuro-cognition]
+- [2023 — Effects of Sudarshan KriyaYoga and Advanced Meditation Program on Genetic Expression of Pro-inflammatory and Antioxidants Genes](https://pubmed.ncbi.nlm.nih.gov/37546047/): Cureus (DOI: 10.7759/cureus.41377) [immunity-genomics]
+- [2023 — Positive Psychological Changes at High Altitude Shown by the Low Landers after the Yoga Intervention-Sudarshan Kriya Yoga (SKY)](https://pubmed.ncbi.nlm.nih.gov/37313336/): Annals of neurosciences (DOI: 10.1177/09727531221117637) [neuro-cognition]
+- [2023 — Sudarshan Kriya Meditation Reduces Substance Abuse Cravings and Improves Physical and Emotional Well-Being of Individuals With Opioid Use Disorder: A Pilot Study](https://pubmed.ncbi.nlm.nih.gov/36989479/): Journal of psychosocial nursing and mental health services (DOI: 10.3928/02793695-20230321-01) [stress-burnout, prisons-addiction, clinical-trial-rct]

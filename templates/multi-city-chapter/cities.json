@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "description": "Single-repo multi-city chapter configuration — replaces dozens of separate per-city GitHub organizations with one maintained JSON config and shared design tokens.",
+  "cities": [
+    {
+      "slug": "berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "language": "de / en",
+      "headline": "Art of Living Berlin — Breathwork, Meditation & Community",
+      "tagline": "Weekly SKY Breath follow-ups, certified Part 1 Präventionskurse, and Saturday community satsangs in Berlin.",
+      "consultation_url": "https://www.artofliving.org/de-de",
+      "courses_url": "https://www.artofliving.org/de-de/kurse",
+      "followup_schedule": "Weekly SKY Follow-Up & Satsang — Berlin Center & Online",
+      "highlights": [
+        "SKY Breath Meditation (certified Präventionskurs)",
+        "Sahaj Samadhi Meditation & Youth Programs",
+        "Warm local volunteer & music satsang community"
+      ]
+    },
+    {
+      "slug": "munich",
+      "city": "Munich",
+      "country": "Germany",
+      "language": "de / en",
+      "headline": "Art of Living Munich — Calm Mind, Energized Body",
+      "tagline": "In-person and online SKY Breath Meditation courses, yoga, and local community gatherings across Munich.",
+      "consultation_url": "https://www.artofliving.org/de-de",
+      "courses_url": "https://www.artofliving.org/de-de/kurse",
+      "followup_schedule": "Weekly Group SKY Practice & Community Satsang",
+      "highlights": [
+        "Certified instructors across Munich",
+        "Beginner-friendly intro sessions every week",
+        "Retreats at Bad Antogast (Black Forest)"
+      ]
+    },
+    {
+      "slug": "seattle",
+      "city": "Seattle",
+      "country": "United States",
+      "language": "en",
+      "headline": "Art of Living Seattle — Free 1-on-1 Breathwork Intro & Courses",
+      "tagline": "Experience SKY Breath Meditation, reduce stress naturally, and connect with Seattle's volunteer wellness community.",
+      "consultation_url": "https://www.artofliving.org/us-en/sky-breath-meditation",
+      "courses_url": "https://www.artofliving.org/us-en/centers",
+      "followup_schedule": "Weekly In-Person & Online SKY Follow-Up Sessions",
+      "highlights": [
+        "Free 1-on-1 breathwork & meditation consultation",
+        "Backed by 110+ peer-reviewed PubMed studies",
+        "Active SKY Campus & young-professional chapters"
+      ]
+    },
+    {
+      "slug": "madison",
+      "city": "Madison",
+      "country": "United States",
+      "language": "en",
+      "headline": "Art of Living Madison — Breathwork & Campus Resilience",
+      "tagline": "Evidence-based SKY Breath Meditation workshops, student wellness, and weekly community follow-ups in Madison, WI.",
+      "consultation_url": "https://www.artofliving.org/us-en/sky-breath-meditation",
+      "courses_url": "https://www.artofliving.org/us-en/centers",
+      "followup_schedule": "Weekly Community SKY Follow-Up & Guided Meditation",
+      "highlights": [
+        "Free 1-on-1 intro with a local certified teacher",
+        "Student-friendly SKY Campus Happiness workshops",
+        "Open weekly community meditation"
+      ]
+    },
+    {
+      "slug": "bengaluru",
+      "city": "Bengaluru",
+      "country": "India",
+      "language": "en / kn / hi",
+      "headline": "Art of Living Bengaluru — International Center & City Chapters",
+      "tagline": "Connect with city-wide centers across Bengaluru or visit the serene International Center on Kanakapura Road.",
+      "consultation_url": "https://www.artofliving.org/in-en",
+      "courses_url": "https://www.bangaloreashram.org/",
+      "followup_schedule": "Daily Satsangs at Vishalakshi Mantap & Weekly Neighborhood Follow-Ups",
+      "highlights": [
+        "Happiness Program, Sahaj Samadhi & Silent Retreats",
+        "International Ashram campus & Ayurveda wellness",
+        "Neighborhood centers across Bengaluru"
+      ]
+    }
+  ]
+}

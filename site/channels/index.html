@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global YouTube Channel Directory — The Art of Living</title>
+  <meta name="description" content="Verified multilingual directory of official Art of Living & Gurudev Sri Sri Ravi Shankar YouTube channels, live subscriber/video metrics, and caption/link coverage." />
+  <style>
+    :root {
+      --bg: #f8f6f1;
+      --surface: #ffffff;
+      --surface-soft: #f1eee7;
+      --ink: #1e2a24;
+      --muted: #526159;
+      --accent: #1f513f;
+      --accent-soft: #e3efe9;
+      --warm: #b5651d;
+      --warm-soft: #fbf1e6;
+      --danger: #9f2d20;
+      --danger-soft: #fdecea;
+      --border: #dfd9cd;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 72px; }
+    .topnav {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+      margin-bottom: 18px; font-size: 14px;
+    }
+    .topnav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .topnav a:hover { text-decoration: underline; }
+    header.hero {
+      background: linear-gradient(135deg, #1d4638 0%, #2b6350 100%);
+      color: #f8faf8;
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 32px rgba(29, 70, 56, 0.14);
+    }
+    .eyebrow {
+      display: inline-block; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+      background: rgba(255,255,255,0.16); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; }
+    header.hero p { margin: 0; max-width: 740px; opacity: 0.92; font-size: 16px; }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px; margin-bottom: 24px;
+    }
+    .stat {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+    .stat .val { font-size: 24px; font-weight: 700; color: var(--accent); line-height: 1.15; }
+    .stat .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 4px; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+    .tab-btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      padding: 9px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px;
+    }
+    .search {
+      flex: 1 1 260px; padding: 10px 14px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--surface); font-size: 14px; color: var(--ink);
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .pill {
+      border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+      padding: 6px 12px; border-radius: 999px; font-size: 13px; cursor: pointer;
+    }
+    .pill.active { background: var(--warm-soft); border-color: var(--warm); color: var(--warm); font-weight: 600; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 18px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card h3 { margin: 0; font-size: 16px; line-height: 1.3; }
+    .handle { font-size: 13px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .badge {
+      display: inline-block; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); white-space: nowrap;
+    }
+    .badge.warn { background: var(--warm-soft); color: var(--warm); }
+    .badge.miss { background: var(--danger-soft); color: var(--danger); }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--muted); }
+    .meta-row strong { color: var(--ink); }
+    .card-actions { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--surface-soft); }
+    .btn {
+      display: inline-block; padding: 7px 13px; border-radius: 8px; font-size: 13px; font-weight: 600;
+      text-decoration: none; background: var(--accent); color: #fff;
+    }
+    .btn:hover { opacity: 0.92; }
+    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--surface-soft); text-align: left; }
+    th { background: var(--surface-soft); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    td a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    td a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav">
+      <div>
+        <a href="../start-here/index.html">← Start Here Guide</a>
+        &nbsp;·&nbsp;
+        <a href="../projects/index.html">Global Projects Atlas</a>
+        &nbsp;·&nbsp;
+        <a href="../research/index.html">Living Evidence Explorer</a>
+        &nbsp;·&nbsp;
+        <a href="../../registry/index.html">OSS Registry</a>
+      </div>
+      <div id="updatedTag" style="color:var(--muted);">Loading live YouTube atlas…</div>
+    </nav>
+
+    <header class="hero">
+      <div class="eyebrow">Verified YouTube Channel Directory</div>
+      <h1>Official Art of Living &amp; Gurudev Channels Worldwide</h1>
+      <p>Find verified official channels by language, check live reach, and see exactly where top videos are missing official links or human-edited subtitles. Generated directly from YouTube Data API v3 public endpoints.</p>
+    </header>
+
+    <section class="stats" id="statsBar"></section>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="tabChannels" type="button">Verified Channels</button>
+      <button class="tab-btn" id="tabVideos" type="button">Top Videos &amp; Caption Gaps</button>
+    </div>
+
+    <div id="channelsPane">
+      <div class="controls">
+        <input class="search" id="searchInput" type="search" placeholder="Search channel name, @handle, language, or country…" aria-label="Search channels" />
+        <span id="countLabel" style="font-size:13px;color:var(--muted);"></span>
+      </div>
+      <div class="pills" id="langPills"></div>
+      <div class="grid" id="channelGrid"></div>
+    </div>
+
+    <div id="videosPane" class="hidden">
+      <div class="controls">
+        <input class="search" id="vidSearchInput" type="search" placeholder="Filter top videos by title, @channel, or caption language…" aria-label="Filter top videos" />
+        <label style="font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;">
+          <input type="checkbox" id="onlyMissingUrl" /> Missing official URL only
+        </label>
+        <label style="font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;">
+          <input type="checkbox" id="onlyMissingHumanCap" /> Missing human captions only
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Channel</th>
+              <th>Video</th>
+              <th>Views</th>
+              <th>Official URL</th>
+              <th>Human Captions</th>
+              <th>Auto Captions</th>
+            </tr>
+          </thead>
+          <tbody id="videosBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer>
+      Open public index built from YouTube Data API v3 read-only metadata. No cookies, no tracking, zero scraping.
+    </footer>
+  </div>
+
+  <script>
+    const fmt = n => new Intl.NumberFormat('en-US', { notation: n >= 1e6 ? 'compact' : 'standard', maximumFractionDigits: 2 }).format(n);
+    const fmtFull = n => new Intl.NumberFormat('en-US').format(n);
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+    let DATA = null;
+    let activeLang = 'All';
+
+    function renderStats(sm) {
+      const cards = [
+        [sm.verified_channels, 'Verified Official Channels'],
+        [fmt(sm.combined_subscribers), 'Combined Subscribers'],
+        [fmtFull(sm.combined_videos), 'Public Videos'],
+        [fmt(sm.combined_views), 'Lifetime Views'],
+        [`${sm.top_videos_with_canonical_url}/${sm.top_videos_audited}`, 'Top Videos w/ Official URL'],
+        [`${sm.top_videos_with_human_captions}/${sm.top_videos_audited}`, 'Top Videos w/ Human Captions'],
+      ];
+      document.getElementById('statsBar').innerHTML = cards.map(([v, l]) =>
+        `<div class="stat"><div class="val">${esc(v)}</div><div class="lbl">${esc(l)}</div></div>`
+      ).join('');
+      document.getElementById('updatedTag').textContent = `Live API snapshot: ${sm.generated_utc.slice(0,10)}`;
+    }
+
+    function renderPills(channels) {
+      const counts = { All: channels.length };
+      channels.forEach(c => { counts[c.language] = (counts[c.language] || 0) + 1; });
+      const langs = ['All', ...Object.keys(counts).filter(k => k !== 'All').sort((a,b) => counts[b] - counts[a])];
+      const box = document.getElementById('langPills');
+      box.innerHTML = langs.map(l =>
+        `<button type="button" class="pill ${l === activeLang ? 'active' : ''}" data-lang="${esc(l)}">${esc(l)} (${counts[l]})</button>`
+      ).join('');
+      box.querySelectorAll('.pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeLang = btn.dataset.lang;
+          renderPills(channels);
+          renderChannels();
+        });
+      });
+    }
+
+    function renderChannels() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const rows = DATA.channels.filter(c => {
+        if (activeLang !== 'All' && c.language !== activeLang) return false;
+        if (!q) return true;
+        return `${c.title} ${c.handle} ${c.language} ${c.country}`.toLowerCase().includes(q);
+      });
+      document.getElementById('countLabel').textContent = `Showing ${rows.length} of ${DATA.channels.length} channels`;
+      document.getElementById('channelGrid').innerHTML = rows.map(c => {
+        const href = c.handle && c.handle.startsWith('@')
+          ? `https://www.youtube.com/${c.handle}`
+          : `https://www.youtube.com/channel/${c.id}`;
+        const featBadge = c.featured_channels_count === null
+          ? ''
+          : (c.featured_channels_count > 0
+              ? `<span class="badge">${c.featured_channels_count} Featured</span>`
+              : `<span class="badge warn">0 Featured</span>`);
+        const bioBadge = c.has_canonical_in_bio
+          ? `<span class="badge">Bio URL ✓</span>`
+          : `<span class="badge miss">No Bio URL</span>`;
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h3>${esc(c.title)}</h3>
+                <div class="handle">${esc(c.handle || c.id)}</div>
+              </div>
+              <span class="badge">${esc(c.language)}</span>
+            </div>
+            <div class="meta-row">
+              <span><strong>${fmt(c.subs)}</strong> subs</span>
+              <span><strong>${fmtFull(c.videos)}</strong> videos</span>
+              <span><strong>${fmt(c.views)}</strong> views</span>
+            </div>
+            <div class="meta-row">${featBadge} ${bioBadge} ${c.latest_upload_date ? `<span>Last upload: ${esc(c.latest_upload_date)}</span>` : ''}</div>
+            <div class="card-actions">
+              <span style="font-size:12px;color:var(--muted);">${esc(c.country || 'Global')}</span>
+              <a class="btn" href="${esc(href)}" target="_blank" rel="noopener">Open Channel ↗</a>
+            </div>
+          </article>`;
+      }).join('');
+    }
+
+    function renderVideos() {
+      const q = document.getElementById('vidSearchInput').value.trim().toLowerCase();
+      const missUrl = document.getElementById('onlyMissingUrl').checked;
+      const missCap = document.getElementById('onlyMissingHumanCap').checked;
+      const rows = DATA.top_videos_caption_census.filter(v => {
+        if (missUrl && v.has_canonical_url) return false;
+        if (missCap && v.human_caption_langs.length > 0) return false;
+        if (!q) return true;
+        return `${v.title} ${v.channel_handle} ${v.channel_language} ${v.human_caption_langs.join(' ')} ${v.auto_caption_langs.join(' ')}`.toLowerCase().includes(q);
+      });
+      document.getElementById('videosBody').innerHTML = rows.map((v, i) => `
+        <tr>
+          <td>${i + 1}</td>
+          <td><code>${esc(v.channel_handle)}</code></td>
+          <td><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></td>
+          <td>${fmt(v.views)}</td>
+          <td>${v.has_canonical_url ? '<span class="badge">Yes</span>' : '<span class="badge miss">Missing</span>'}</td>
+          <td>${v.human_caption_langs.length ? `<code>${esc(v.human_caption_langs.join(', '))}</code>` : '<span class="badge warn">None</span>'}</td>
+          <td><code>${esc(v.auto_caption_langs.join(', ') || '—')}</code></td>
+        </tr>`).join('');
+    }
+
+    document.getElementById('tabChannels').addEventListener('click', () => {
+      document.getElementById('tabChannels').classList.add('active');
+      document.getElementById('tabVideos').classList.remove('active');
+      document.getElementById('channelsPane').classList.remove('hidden');
+      document.getElementById('videosPane').classList.add('hidden');
+    });
+    document.getElementById('tabVideos').addEventListener('click', () => {
+      document.getElementById('tabVideos').classList.add('active');
+      document.getElementById('tabChannels').classList.remove('active');
+      document.getElementById('videosPane').classList.remove('hidden');
+      document.getElementById('channelsPane').classList.add('hidden');
+    });
+    document.getElementById('searchInput').addEventListener('input', renderChannels);
+    document.getElementById('vidSearchInput').addEventListener('input', renderVideos);
+    document.getElementById('onlyMissingUrl').addEventListener('change', renderVideos);
+    document.getElementById('onlyMissingHumanCap').addEventListener('change', renderVideos);
+
+    fetch('../../docs/youtube-channel-atlas.json')
+      .then(r => r.json())
+      .then(d => {
+        DATA = d;
+        renderStats(d.summary);
+        renderPills(d.channels);
+        renderChannels();
+        renderVideos();
+      })
+      .catch(err => {
+        document.getElementById('updatedTag').textContent = 'Failed to load atlas JSON: ' + err.message;
+      });
+  </script>
+</body>
+</html>

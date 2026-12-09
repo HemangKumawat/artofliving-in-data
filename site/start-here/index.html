@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Start Here — The Art of Living Global Official Guide</title>
+  <meta name="description" content="One clear global map of official Art of Living websites, apps, verified multilingual YouTube channels, peer-reviewed SKY research, and honest practice safety guidance." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NGO",
+        "@id": "https://www.artofliving.org/#organization",
+        "name": "The Art of Living Foundation",
+        "url": "https://www.artofliving.org/",
+        "foundingDate": "1981",
+        "founder": {
+          "@type": "Person",
+          "name": "Gurudev Sri Sri Ravi Shankar",
+          "url": "https://www.srisri.org/",
+          "sameAs": [
+            "https://www.wikidata.org/wiki/Q468374",
+            "https://www.youtube.com/@gurudev"
+          ]
+        },
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q1666330",
+          "https://www.youtube.com/@artofliving-official",
+          "https://www.iahv.org/",
+          "https://research.artofliving.org/",
+          "https://www.skybreath.org/"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which official Art of Living app should I install?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the Art of Living Official App for courses, daily guided meditations, and SKY follow-up support. Use bliss by Gurudev (formerly Sattva) for Vedic chants, guided meditations by Gurudev, and a meditation timer. Use Abhyaasa as a daily personal sadhana routine tracker."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I learn Sudarshan Kriya (SKY) from a YouTube video or app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Sudarshan Kriya is always taught live (in person or live online) by a certified Art of Living instructor so your breathing rhythm and health background are guided safely. Guided audio and local weekly follow-up sessions support practitioners after completing the course."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8f6f1;
+      --surface: #ffffff;
+      --surface-soft: #f1eee7;
+      --ink: #1e2a24;
+      --muted: #526159;
+      --accent: #1f513f;
+      --accent-soft: #e3efe9;
+      --warm: #b5651d;
+      --warm-soft: #fbf1e6;
+      --border: #dfd9cd;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 32px 20px 72px; }
+    header.hero {
+      background: linear-gradient(135deg, #1d4638 0%, #2b6350 100%);
+      color: #f8faf8;
+      border-radius: 20px;
+      padding: 44px 36px;
+      margin-bottom: 36px;
+      box-shadow: 0 12px 32px rgba(29, 70, 56, 0.14);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,0.16);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    header.hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      line-height: 1.18;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    header.hero p {
+      margin: 0;
+      max-width: 68ch;
+      font-size: 1.05rem;
+      color: rgba(248, 250, 248, 0.92);
+    }
+    nav.jump {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    nav.jump a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.22);
+    }
+    nav.jump a:hover { background: rgba(255,255,255,0.24); }
+    section { margin-bottom: 44px; }
+    h2 {
+      font-size: 1.45rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.015em;
+      color: var(--accent);
+    }
+    .lead { margin: 0 0 20px; color: var(--muted); max-width: 72ch; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card h3 { margin: 0; font-size: 1.06rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .tag {
+      align-self: flex-start;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .tag.warm { background: var(--warm-soft); color: var(--warm); }
+    .card a.cta {
+      margin-top: auto;
+      padding-top: 8px;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+    .card a.cta:hover { text-decoration: underline; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .filters button {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .filters button.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .safety {
+      background: var(--warm-soft);
+      border: 1px solid #ead1b6;
+      border-radius: var(--radius);
+      padding: 24px 26px;
+    }
+    .safety h3 { margin: 0 0 10px; color: #7c420e; }
+    .safety ul { margin: 0; padding-left: 20px; color: #463222; }
+    .safety li { margin-bottom: 8px; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="eyebrow">Official Global Directory · Clear &amp; Verified</span>
+      <h1>Start Here: The Art of Living Global Map</h1>
+      <p>
+        One calm, verified guide to official Art of Living websites, mobile apps, multilingual YouTube channels,
+        peer-reviewed SKY Breath science, and honest practice safety guidance.
+      </p>
+      <nav class="jump" aria-label="Page sections">
+        <a href="#pillars">5 Official Pillars</a>
+        <a href="#apps">Which App to Install</a>
+        <a href="#channels">Official Languages &amp; YouTube</a>
+        <a href="#safety">Practice Safety &amp; Follow-Up</a>
+      </nav>
+    </header>
+
+    <section id="pillars">
+      <h2>1. The 5 Official Pillars (How Everything Connects)</h2>
+      <p class="lead">Different initiatives serve different needs — here is the exact official front door for each.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Courses &amp; Centers</span>
+          <h3>The Art of Living</h3>
+          <p>SKY Breath Meditation (Part 1), Sahaj Samadhi, silent retreats, and certified local centers in 180+ countries.</p>
+          <a class="cta" href="https://www.artofliving.org/" target="_blank" rel="noopener">artofliving.org →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Gurudev's Words</span>
+          <h3>Gurudev Sri Sri Ravi Shankar</h3>
+          <p>Authentic talks, global interviews, peace mediation updates, and the digital Sri Sri Library text archive.</p>
+          <a class="cta" href="https://www.srisri.org/" target="_blank" rel="noopener">srisri.org →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Humanitarian NGO &amp; Global Projects</span>
+          <h3>IAHV &amp; Global Projects Atlas</h3>
+          <p>18 flagship river, tree, school, prison, veteran, disaster-relief, and peace initiatives mapped across 54 multi-source links &amp; global registries.</p>
+          <a class="cta" href="../projects/index.html">Open Global Projects Atlas →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Peer-Reviewed Science</span>
+          <h3>SSIAR &amp; Living Evidence Explorer</h3>
+          <p>157 verified peer-reviewed SKY &amp; Sahaj Samadhi studies and 25 registered clinical trials, with transparent exclusions and live Zotero bibliography.</p>
+          <a class="cta" href="../research/index.html">Open Living Evidence Explorer →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Global Gatherings</span>
+          <h3>World Culture Festival</h3>
+          <p>Landmark unity &amp; peace gatherings across Bengaluru, Berlin, New Delhi, and Washington D.C.</p>
+          <a class="cta" href="https://www.worldculturefestival.org/" target="_blank" rel="noopener">worldculturefestival.org →</a>
+        </article>
+        <article class="card">
+          <span class="tag warm">Education &amp; Ayurveda</span>
+          <h3>Sri Sri University &amp; Tattva</h3>
+          <p>Accredited higher education (srisriuniversity.edu.in) and Ayurvedic wellness products (srisritattva.com).</p>
+          <a class="cta" href="https://www.srisriuniversity.edu.in/" target="_blank" rel="noopener">srisriuniversity.edu.in →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="apps">
+      <h2>2. Which Official App Should I Install?</h2>
+      <p class="lead">Official apps appear under separate publisher names on Google Play and the Apple App Store. Pick only what matches your goal:</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Start Here · Courses &amp; SKY</span>
+          <h3>Art of Living Official App</h3>
+          <p>Best all-in-one companion if you are taking a course, want guided meditations, or need official SKY follow-up support.</p>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.artofliving.app" target="_blank" rel="noopener">Google Play / Official App →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Chants &amp; Timer</span>
+          <h3>bliss by Gurudev (Sattva)</h3>
+          <p>Best for a daily meditation timer, sacred Vedic chants, Gurudev's guided meditations, and habit streaks.</p>
+          <a class="cta" href="https://www.sattva.life/" target="_blank" rel="noopener">sattva.life →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Daily Routine</span>
+          <h3>Abhyaasa</h3>
+          <p>Focused companion for structuring your personal daily yoga, pranayama, and sadhana practice schedule.</p>
+          <a class="cta" href="https://www.artofliving.org/" target="_blank" rel="noopener">Learn more on artofliving.org →</a>
+        </article>
+        <article class="card">
+          <span class="tag warm">Ayurveda Store</span>
+          <h3>Sri Sri Tattva</h3>
+          <p>Ayurvedic wellness products, herbs, and spa services (separate from meditation course apps).</p>
+          <a class="cta" href="https://www.srisritattva.com/" target="_blank" rel="noopener">srisritattva.com →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="channels">
+      <h2>3. Verified Regional Portals &amp; Official YouTube Channels</h2>
+      <p class="lead">Filter by language to reach verified official channels directly (avoiding unofficial mirror pages and unverified bots), or browse the full <a href="../channels/index.html" style="color:var(--accent);font-weight:600;">Live Global YouTube Channel Directory &amp; Caption Census →</a>.</p>
+      <div class="filters" role="group" aria-label="Language filter">
+        <button type="button" class="active" data-lang="all">All Languages</button>
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="de">Deutsch</button>
+        <button type="button" data-lang="es">Español</button>
+        <button type="button" data-lang="pt">Português</button>
+        <button type="button" data-lang="in">हिन्दी / தமிழ் / ಕನ್ನಡ</button>
+        <button type="button" data-lang="ru">Русский</button>
+      </div>
+      <div class="grid" id="channel-grid">
+        <article class="card" data-lang="en">
+          <span class="tag">English · Official YouTube</span>
+          <h3>Gurudev Sri Sri Ravi Shankar</h3>
+          <p>Primary English talks, global summits, interviews, and Q&amp;A.</p>
+          <a class="cta" href="https://www.youtube.com/@gurudev" target="_blank" rel="noopener">youtube.com/@gurudev →</a>
+        </article>
+        <article class="card" data-lang="en">
+          <span class="tag">English · Official YouTube</span>
+          <h3>The Art of Living Global</h3>
+          <p>Guided meditations, breathwork explainers, and global community stories.</p>
+          <a class="cta" href="https://www.youtube.com/@artofliving-official" target="_blank" rel="noopener">youtube.com/@artofliving-official →</a>
+        </article>
+        <article class="card" data-lang="de">
+          <span class="tag">Deutsch · Portal &amp; YouTube</span>
+          <h3>Art of Living Germany / Austria</h3>
+          <p>Official German courses, Präventionskurse, Bad Antogast retreats, and German YouTube channel.</p>
+          <a class="cta" href="https://www.artofliving.org/de-de" target="_blank" rel="noopener">artofliving.org/de-de →</a>
+          <a class="cta" href="https://www.youtube.com/@TheArtofLivingDE" target="_blank" rel="noopener">youtube.com/@TheArtofLivingDE →</a>
+        </article>
+        <article class="card" data-lang="es">
+          <span class="tag">Español · Portal &amp; YouTube</span>
+          <h3>El Arte de Vivir</h3>
+          <p>Official Spanish portal for Latin America &amp; Spain plus verified Spanish YouTube channel.</p>
+          <a class="cta" href="https://www.elartedevivir.org/" target="_blank" rel="noopener">elartedevivir.org →</a>
+          <a class="cta" href="https://www.youtube.com/@elartedeviviroficial" target="_blank" rel="noopener">youtube.com/@elartedeviviroficial →</a>
+        </article>
+        <article class="card" data-lang="pt">
+          <span class="tag">Português · Portal</span>
+          <h3>Arte de Viver Brasil</h3>
+          <p>Official Portuguese portal for courses, centers, and service across Brazil.</p>
+          <a class="cta" href="https://www.artofliving.org/br-pt" target="_blank" rel="noopener">artofliving.org/br-pt →</a>
+        </article>
+        <article class="card" data-lang="in">
+          <span class="tag">हिन्दी · Official YouTube</span>
+          <h3>Gurudev in Hindi</h3>
+          <p>Official Hindi wisdom talks, meditations, and discourses.</p>
+          <a class="cta" href="https://www.youtube.com/@GurudevHindi" target="_blank" rel="noopener">youtube.com/@GurudevHindi →</a>
+        </article>
+        <article class="card" data-lang="in">
+          <span class="tag">தமிழ் &amp; ಕನ್ನಡ · Official YouTube</span>
+          <h3>Gurudev in Tamil &amp; Kannada</h3>
+          <p>Official Tamil and Kannada talks and regional wisdom channels.</p>
+          <a class="cta" href="https://www.youtube.com/c/GurudevSriSriRaviShankarinTamil" target="_blank" rel="noopener">Tamil Channel →</a>
+          <a class="cta" href="https://www.youtube.com/c/GurudevSriSriRaviShankarinKannada" target="_blank" rel="noopener">Kannada Channel →</a>
+        </article>
+        <article class="card" data-lang="ru">
+          <span class="tag">Русский · Official YouTube</span>
+          <h3>Шри Шри Рави Шанкар</h3>
+          <p>Official Russian wisdom channel and guided meditations.</p>
+          <a class="cta" href="https://www.youtube.com/@srisri-ru" target="_blank" rel="noopener">youtube.com/@srisri-ru →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="safety">
+      <h2>4. Practice Safety, Contraindications &amp; Local Follow-Up</h2>
+      <div class="safety">
+        <h3>Honest, Transparent Guidance for Beginners &amp; Practitioners</h3>
+        <ul>
+          <li><strong>Always learn Sudarshan Kriya (SKY) live from a certified instructor:</strong> Rhythmic breathing shifts physiology quickly; there is intentionally no DIY public audio guide on YouTube so every learner gets live feedback.</li>
+          <li><strong>Check with a doctor first if you have medical conditions:</strong> Pregnancy, epilepsy/seizure history, recent major surgery, uncontrolled hypertension/cardiac conditions, bipolar disorder, schizophrenia, or acute severe trauma require medical clearance and tailored teacher guidance (gentle alternatives like guided meditation or simple pranayama are available).</li>
+          <li><strong>Normal sensations &amp; when to pause:</strong> Mild tingling or emotional release can occur during breathwork. If you ever feel dizzy, overly intense, or distressed, pause immediately, breathe normally, rest, and speak with a certified local teacher or healthcare professional.</li>
+          <li><strong>Weekly local follow-up:</strong> After completing Part 1 / SKY Breath Meditation, join verified weekly group follow-ups through <a href="https://www.artofliving.org/us-en/centers" target="_blank" rel="noopener">your regional Art of Living center</a> or the Art of Living Official App.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <span>Art of Living Global Clarity Initiative · Static, privacy-friendly (0 trackers)</span>
+      <span>Machine-readable ecosystem spec: <a href="../../docs/llms-txt/artofliving.org.llms.txt">llms.txt</a> · <a href="../research/index.html">157 Verified Studies</a> · <a href="../../index.html">Art of Living in Data Home</a></span>
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.filters button');
+    const cards = document.querySelectorAll('#channel-grid .card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const lang = btn.dataset.lang;
+        cards.forEach(c => {
+          c.style.display = (lang === 'all' || c.dataset.lang === lang) ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
