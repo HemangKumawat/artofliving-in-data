@@ -1,16 +1,21 @@
 # Sri Sri Institute for Advanced Research (SSIAR)
 
-> Official scientific research wing of The Art of Living investigating Sudarshan Kriya (SKY Breath Meditation), pranayama, meditation, and holistic well-being across 110+ PubMed-indexed publications and 30+ registered clinical trials.
+> Official scientific research wing of The Art of Living (Executive Director: Sumathi Jayaraman) investigating Sudarshan Kriya (SKY Breath Meditation), Sahaj Samadhi, Sri Sri Yoga, youth wellbeing, and Ayurveda across 258+ cataloged studies, 23 institutional research partners, 6 physical laboratories, and registered clinical trials.
 
-For complete structured citations and study summaries in a single document, fetch /llms-full.txt. Evidence covers randomized controlled trials (RCTs), neurophysiology, biomarkers (HRV, cortisol, gene expression), and systematic reviews alongside transparent study limitations.
+For complete structured citations and study summaries in a single document, fetch /llms-full.txt. Evidence covers randomized controlled trials (RCTs), neurophysiology, biomarkers (HRV, cortisol, gene expression), and systematic reviews alongside transparent study limitations and open Zotero/Zenodo registries.
 
-## Research Hub & Registries
+## Canonical Research Portals & Resources
 
 - [SSIAR Home](https://research.artofliving.org/): Ongoing biomedical, behavioral, and integrative health research programs.
+- [SSIAR Research Repository (258 Studies)](https://research.artofliving.org/research-repository/dashboard): Filterable official repository of published Art of Living and SKY studies.
+- [SSIAR Evidence Finder](https://research.artofliving.org/evidence-finder): Accessible research summaries organized by health domain.
+- [SSIAR Resource Library & Timeless Compass](https://research.artofliving.org/resources): Ready Reckoners, 45 Years of Impact report, Timeless Compass book, and interactive explainers.
+- [SSIAR Interactive Flashcards](https://ssiar.github.io/flashcards/100-Reasons-to-do-SKY.html): Open-source GitHub Pages educational flashcards (100+ Reasons to do SKY, SKY Primer).
+- [SSIAR Official YouTube Channel](https://www.youtube.com/@aolresearch1507): Walkthroughs of the Evidence Finder, Research Repository, and SKY research.
 - [Complete Research Digest (llms-full.txt)](https://research.artofliving.org/llms-full.txt): Single-file structured overview of peer-reviewed SKY research areas and key PubMed studies.
 - [PubMed SKY Index](https://pubmed.ncbi.nlm.nih.gov/?term=%22Sudarshan+Kriya%22+OR+%22SKY+Breath+Meditation%22): Live NCBI PubMed database query for peer-reviewed papers.
 - [ClinicalTrials.gov SKY Index](https://clinicaltrials.gov/search?term=%22Sudarshan+Kriya%22+OR+%22SKY+Breath+Meditation%22): Live registry of completed and actively recruiting clinical trials.
-- [Art of Living Research Portal](https://artoflivingresearch.org/): Companion summary portal of global research findings.
+- [Open Zotero Public Group Library](https://www.zotero.org/groups/6792468/sky_breath_research): 1-click BibTeX/RIS citation library of clean verified studies.
 
 ## Optional
 
@@ -18,6 +23,7 @@ For complete structured citations and study summaries in a single document, fetc
 - [Gurudev Sri Sri Ravi Shankar](https://www.srisri.org/): Official talks, biography, interviews, and peace initiatives.
 - [Sri Sri Library](https://www.srisrilibrary.org/): Official digital archive of Gurudev's authentic talks and texts.
 - [SKY Breath Meditation](https://www.skybreath.org/): Dedicated overview of Sudarshan Kriya (SKY) breathwork and workshops.
+- [45 Years of Impact Report (May 2026)](https://impact.artofliving.org/45years/): Official 158-page global impact report across 182 countries.
 - [IAHV — International Association for Human Values](https://www.iahv.org/): Sister humanitarian NGO leading disaster relief, trauma recovery, and peacebuilding.
 - [World Culture Festival](https://www.worldculturefestival.org/): Global unity and peace gatherings across Bangalore, Berlin, New Delhi, and Washington D.C.
 - [Sattva / bliss by Gurudev](https://www.sattva.life/): Official meditation timer, Vedic chants, and guided meditations app.

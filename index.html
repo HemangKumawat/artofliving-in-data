@@ -771,6 +771,7 @@
             <a class="btn-primary" href="site/research/index.html">Open Research Explorer →</a>
             <a class="btn-link" href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Library ↗</a>
             <a class="btn-link" href="https://hemang.science/sky-open-science/" target="_blank" rel="noopener">Physiology Lab ↗</a>
+            <a class="btn-link" href="https://research.artofliving.org/research-repository/dashboard" target="_blank" rel="noopener">SSIAR Repo ↗</a>
           </div>
         </article>
 
@@ -1221,20 +1222,24 @@
       if (sciRes.status === 'fulfilled') {
         const s = sciRes.value.summary || {};
         const studies = s.pubmed_verified_count || 0;
+        const t1a = s.tier1a_pubmed_count || 0;
+        const t1b = s.tier1b_doi_count || 0;
+        const t2 = s.tier2_ssiar_nondoi_count || 0;
+        const t3 = s.tier3_venue_flagged_count || 0;
         const trials = s.trials_verified_count || 0;
         const rcts = s.pubmed_rct_count || 0;
         const revs = s.pubmed_review_count || 0;
         const excl = s.pubmed_excluded_count || 0;
         document.getElementById('kpi-studies').textContent = `${fmtNum(studies)} + ${fmtNum(trials)}`;
-        document.getElementById('kpi-studies-sub').textContent = `${studies} papers (${rcts} RCTs) + ${trials} clinical trials`;
-        document.getElementById('card-sci-years').textContent = `${s.year_min || 1998}–${s.year_max || 2026}`;
+        document.getElementById('kpi-studies-sub').textContent = `${t1a} PubMed · ${t1b} DOI · ${t2} Non-DOI + ${trials} trials`;
+        document.getElementById('card-sci-years').textContent = `${s.year_min || 1997}–${s.year_max || 2026}`;
         document.getElementById('card-sci-chips').innerHTML = `
-          <span class="chip">${studies} Verified Papers</span>
+          <span class="chip">${t1a + t1b} Tier 1 (PubMed + DOI)</span>
           <span class="chip">${rcts} RCTs · ${revs} Reviews</span>
-          <span class="chip">${trials} Trials · ${excl} Exclusions</span>
+          <span class="chip">${trials} Trials · ${excl} Quarantined${t3 ? ` · ${t3} Flagged` : ''}</span>
         `;
-        document.getElementById('ds-sci-cov').textContent = `${studies} studies · ${trials} trials · ${excl} exclusions`;
-        PILLARS.science.detail = `${studies} verified studies (${rcts} RCTs) + ${trials} clinical trials`;
+        document.getElementById('ds-sci-cov').textContent = `${studies} clean (${t1a + t1b} Tier 1) · ${trials} trials · ${excl} quarantined`;
+        PILLARS.science.detail = `${studies} clean studies (${t1a} PubMed, ${t1b} DOI, ${rcts} RCTs) + ${trials} clinical trials`;
       }
 
       if (projRes.status === 'fulfilled') {
