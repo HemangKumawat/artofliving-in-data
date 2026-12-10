@@ -1249,15 +1249,15 @@
 
         const fg = document.getElementById('filingsGrid');
         if (fg && Array.isArray(d.public_filings)) {
-          fg.innerHTML = d.public_filings.map(f => `
-            <article class="proj-card" style="cursor:default;">
-              <div class="proj-top">
-                <span class="dom-tag" style="color:var(--kg-mint);">${esc(f.category)}</span>
-                <span class="cov-pill">${esc(f.identifier)}</span>
+          fg.innerHTML = d.public_filings.map((f, i) => `
+            <article class="p-card" style="--card-c:${i < 3 ? '#47cc5e' : '#38bdf8'};cursor:default;">
+              <div class="p-top">
+                <span class="p-dom">${esc(f.category)}</span>
+                <span class="p-cov">${esc(f.identifier)}</span>
               </div>
               <h3>${esc(f.entity)}</h3>
-              <p class="proj-summary">${esc(f.metrics)}</p>
-              <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-family:var(--font-mono);font-size:11.5px;">
+              <p class="p-desc">${esc(f.metrics)}</p>
+              <div class="p-foot">
                 <a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:var(--kg-sky);text-decoration:none;">Primary Record ↗</a>
                 ${f.secondary_url ? `<a href="${esc(f.secondary_url)}" target="_blank" rel="noopener" style="color:var(--kg-mint);text-decoration:none;">Reference ↗</a>` : ''}
               </div>
