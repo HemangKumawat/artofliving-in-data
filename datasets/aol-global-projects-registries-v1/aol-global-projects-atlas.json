@@ -1,57 +1,57 @@
 {
   "summary": {
-    "generated_utc": "2026-12-05T16:38:53Z",
-    "project_count": 18,
+    "generated_utc": "2026-12-10T12:45:43Z",
+    "project_count": 23,
     "domain_count": 6,
     "registry_count": 7,
-    "total_sources": 54,
-    "applicable_registry_slots": 84,
-    "listed_slots": 15,
-    "partial_slots": 21,
-    "missing_slots": 48,
-    "overall_coverage_pct": 30,
+    "total_sources": 66,
+    "applicable_registry_slots": 106,
+    "listed_slots": 17,
+    "partial_slots": 23,
+    "missing_slots": 66,
+    "overall_coverage_pct": 27,
     "registry_breakdown": {
       "wikidata": {
         "listed": 1,
         "partial": 4,
-        "missing": 13,
+        "missing": 18,
         "na": 0
       },
       "ror_openalex": {
         "listed": 4,
-        "partial": 4,
+        "partial": 6,
         "missing": 0,
-        "na": 10
+        "na": 13
       },
       "zenodo": {
         "listed": 0,
         "partial": 2,
-        "missing": 15,
+        "missing": 20,
         "na": 1
       },
       "restor_1t": {
         "listed": 0,
         "partial": 0,
         "missing": 3,
-        "na": 15
+        "na": 20
       },
       "iati_unsdg": {
         "listed": 1,
         "partial": 4,
-        "missing": 11,
-        "na": 2
+        "missing": 15,
+        "na": 3
       },
       "candid_cn": {
         "listed": 5,
         "partial": 3,
-        "missing": 6,
-        "na": 4
+        "missing": 10,
+        "na": 5
       },
       "pubmed_trials": {
-        "listed": 4,
+        "listed": 6,
         "partial": 4,
         "missing": 0,
-        "na": 10
+        "na": 13
       }
     }
   },
@@ -423,12 +423,12 @@
       "dated_metrics": [
         {
           "date": "2026-12",
-          "claim": "1,399 scholarly works indexed in OpenAlex under verified ROR 03qpz0718",
-          "source": "OpenAlex Live API (2026-12-05)"
+          "claim": "1,431 scholarly works indexed in OpenAlex under verified ROR 03qpz0718",
+          "source": "OpenAlex Live API (2026-12-10)"
         },
         {
           "date": "2025-11",
-          "claim": "Published formal UN SDG 6.5.5 water security impact documentation",
+          "claim": "Published formal UN SDG 6.5.5 water security impact documentation and THE UN SDG Impact Reports (SDG 2, SDG 4, SDG 15)",
           "source": "srisriuniversity.edu.in"
         }
       ],
@@ -440,13 +440,18 @@
           "url": "https://www.srisriuniversity.edu.in/"
         },
         {
+          "type": "official",
+          "label": "SSRVM Educational Trust (1,300+ schools)",
+          "url": "https://ssrvm.org/"
+        },
+        {
           "type": "registry",
           "label": "ROR Registry (03qpz0718)",
           "url": "https://ror.org/03qpz0718"
         },
         {
           "type": "registry",
-          "label": "OpenAlex Institution Profile (1,399 works)",
+          "label": "OpenAlex Institution Profile (1,431 works)",
           "url": "https://openalex.org/I3129903175"
         },
         {
@@ -467,7 +472,7 @@
       "priority_action": "Link SSU's OpenAlex/ROR node cleanly to SSIAR & AoL Foundation on Wikidata; deposit annual SDG reports in an official Zenodo Community.",
       "coverage_pct": 80,
       "missing_count": 0,
-      "source_count": 4
+      "source_count": 5
     },
     {
       "id": "sky-schools-k12",
@@ -1104,6 +1109,309 @@
       "coverage_pct": 60,
       "missing_count": 1,
       "source_count": 4
+    },
+    {
+      "id": "waste-to-value-sustainability",
+      "name": "Waste-to-Value & Urban Sustainability",
+      "domain": "water-ecology",
+      "entities": [
+        "The Art of Living Social Projects (VVKI)",
+        "IAHV"
+      ],
+      "region": "India (18 decentralized solid-waste plants & 74+ urban/village clusters)",
+      "lat": 12.97,
+      "lon": 77.59,
+      "since": 2016,
+      "summary": "Decentralized solid-waste processing plants converting municipal and temple organic waste into compost, biogas, and zero-landfill village sanitation models.",
+      "dated_metrics": [
+        {
+          "date": "2026-05",
+          "claim": "18 solid-waste management plants operating across Indian cities and rural clusters",
+          "source": "Art of Living 45 Years of Impact Report (May 2026)"
+        }
+      ],
+      "drift_note": "Documented in the May 2026 45 Years of Impact report, but zero presence on Wikidata, Zenodo, or UN SDG 11/12 registries.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "45 Years of Impact Report (May 2026)",
+          "url": "https://impact.artofliving.org/45years/"
+        },
+        {
+          "type": "official",
+          "label": "Art of Living Water & Environment Portal",
+          "url": "https://waterconservation.artofliving.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Publish tonnage-diverted dataset across the 18 plants on Zenodo and register under UN SDG 11/12 actions.",
+      "coverage_pct": 0,
+      "missing_count": 4,
+      "source_count": 2
+    },
+    {
+      "id": "menstrual-health-dignity",
+      "name": "Menstrual Health & Rural Women's Hygiene",
+      "domain": "education-youth",
+      "entities": [
+        "The Art of Living Social Projects",
+        "IAHV",
+        "SSRDP"
+      ],
+      "region": "Rural India (schools & tribal belts)",
+      "lat": 21.15,
+      "lon": 79.09,
+      "since": 2018,
+      "summary": "Adolescent menstrual hygiene education, biodegradable sanitary pad access, and local women-led micro-enterprise units reducing school dropout among rural girls.",
+      "dated_metrics": [
+        {
+          "date": "2026-05",
+          "claim": "200,000+ rural adolescent girls and women reached with menstrual hygiene workshops and supplies",
+          "source": "Art of Living 45 Years of Impact Report (May 2026)"
+        }
+      ],
+      "drift_note": "Major women's health scale reported in May 2026 impact report with no structured entries in global health/NGO registries.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "45 Years of Impact Report (May 2026)",
+          "url": "https://impact.artofliving.org/45years/"
+        },
+        {
+          "type": "official",
+          "label": "Sri Sri Rural Development Programme (SSRDP)",
+          "url": "https://projects.ssrdp.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Log SDG 3 & SDG 5 outcomes in UN SDG Action Registry and pair with SSRDP annual impact disclosures.",
+      "coverage_pct": 0,
+      "missing_count": 4,
+      "source_count": 2
+    },
+    {
+      "id": "healthcare-workplace-burnout",
+      "name": "Healthcare Worker & Corporate Burnout Resilience",
+      "domain": "science-health",
+      "entities": [
+        "The Art of Living Corporate Programs",
+        "SSIAR",
+        "IAHV"
+      ],
+      "region": "Global (hospitals, frontline clinicians & enterprise workplaces across 50+ countries)",
+      "lat": 37.39,
+      "lon": -122.08,
+      "since": 2005,
+      "summary": "Evidence-backed breathwork and autonomic stress-recovery programs tailored for physicians, nurses, and high-stress corporate teams, evaluated in hospital RCTs and CTRI trials.",
+      "dated_metrics": [
+        {
+          "date": "2026-05",
+          "claim": "Global workplace and frontline clinician resilience tracks documented across healthcare and corporate cohorts",
+          "source": "45 Years of Impact Report (May 2026) & corporateprograms.artofliving.org"
+        },
+        {
+          "date": "2022",
+          "claim": "CTRI/2022/03/041417 & published healthcare-worker SKY burnout/insomnia trials",
+          "source": "CTRI India & PubMed"
+        }
+      ],
+      "drift_note": "Clinical burnout studies exist in PubMed/CTRI, but corporateprograms.artofliving.org does not cross-link live trial IDs or SSIAR evidence.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "Art of Living Corporate Programs",
+          "url": "https://corporateprograms.artofliving.org/"
+        },
+        {
+          "type": "official",
+          "label": "45 Years of Impact Report (May 2026)",
+          "url": "https://impact.artofliving.org/45years/"
+        },
+        {
+          "type": "official",
+          "label": "SSIAR Research Repository",
+          "url": "https://research.artofliving.org/research-repository/dashboard"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "partial",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "na",
+        "candid_cn": "na",
+        "pubmed_trials": "listed"
+      },
+      "priority_action": "Cross-link healthcare burnout RCTs and CTRI/2022/03/041417 directly on corporateprograms.artofliving.org and SSIAR.",
+      "coverage_pct": 38,
+      "missing_count": 2,
+      "source_count": 3
+    },
+    {
+      "id": "deaddiction-deradicalization",
+      "name": "Drug-Free India & Youth Deradicalization",
+      "domain": "prison-trauma",
+      "entities": [
+        "The Art of Living Foundation",
+        "IAHV",
+        "YLTP"
+      ],
+      "region": "India (Northeast, Kashmir, Bihar, Punjab) & conflict-affected youth corridors",
+      "lat": 26.14,
+      "lon": 91.74,
+      "since": 2007,
+      "summary": "Trauma-release breathwork, vocational reintegration, and peer-mentor rehabilitation for substance-dependent youth and surrendered militants/insurgents.",
+      "dated_metrics": [
+        {
+          "date": "2026-05",
+          "claim": "7,400+ former insurgents/militants rehabilitated alongside nationwide Drug-Free India pledges",
+          "source": "Art of Living 45 Years of Impact Report (May 2026)"
+        },
+        {
+          "date": "2016",
+          "claim": "CTRI/2016/07/007112 clinical trial on adjunct SKY in alcohol-dependent cohorts",
+          "source": "CTRI India & NIMHANS studies"
+        }
+      ],
+      "drift_note": "High peacebuilding and public-health significance, yet unindexed on Wikidata, IATI, and global peacebuilding datasets.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "45 Years of Impact Report (May 2026)",
+          "url": "https://impact.artofliving.org/45years/"
+        },
+        {
+          "type": "official",
+          "label": "IAHV Peacebuilding & Conflict Resolution",
+          "url": "https://www.iahv.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "partial",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "missing",
+        "pubmed_trials": "listed"
+      },
+      "priority_action": "Create neutral Wikidata item citing published NIMHANS/CTRI addiction trials and documented state rehabilitation records.",
+      "coverage_pct": 25,
+      "missing_count": 4,
+      "source_count": 2
+    },
+    {
+      "id": "iwc-himalayan-preservation",
+      "name": "International Women's Conference (IWC) & Himalayan Heritage",
+      "domain": "culture-ethics",
+      "entities": [
+        "The Art of Living Foundation",
+        "SSRDP (Himalay Unnati Mission)"
+      ],
+      "region": "Bengaluru, Himalayan states (Uttarakhand, Himachal, Ladakh) & 100+ countries",
+      "lat": 30.32,
+      "lon": 78.03,
+      "since": 2005,
+      "summary": "Biennial global women's leadership and social-impact conference paired with Himalay Unnati Mission ecological livelihood and cultural-heritage preservation programs.",
+      "dated_metrics": [
+        {
+          "date": "2026-05",
+          "claim": "Decade-plus biennial IWC summits uniting global women leaders alongside Himalay Unnati Mission mountain livelihood hubs",
+          "source": "45 Years of Impact Report (May 2026) & himalayunnatimission.ssrdp.org"
+        }
+      ],
+      "drift_note": "Active flagship cultural & mountain sustainability work missing structured entries across Wikidata and UN SDG 5/15 portals.",
+      "sources": [
+        {
+          "type": "official",
+          "label": "45 Years of Impact Report (May 2026)",
+          "url": "https://impact.artofliving.org/45years/"
+        },
+        {
+          "type": "official",
+          "label": "Himalay Unnati Mission (SSRDP)",
+          "url": "https://himalayunnatimission.ssrdp.org/"
+        }
+      ],
+      "registries": {
+        "wikidata": "missing",
+        "ror_openalex": "na",
+        "zenodo": "missing",
+        "restor_1t": "na",
+        "iati_unsdg": "missing",
+        "candid_cn": "missing",
+        "pubmed_trials": "na"
+      },
+      "priority_action": "Publish IWC & Himalay Unnati Mission datasets on Zenodo and link under UN SDG 5 (Gender Equality) & SDG 15.",
+      "coverage_pct": 0,
+      "missing_count": 4,
+      "source_count": 2
+    }
+  ],
+  "public_filings": [
+    {
+      "category": "US IRS Form 990 (FY2024)",
+      "entity": "Art of Living Foundation (USA)",
+      "identifier": "EIN 77-0240101",
+      "metrics": "Revenue: $12,700,658 · Expenses: $11,608,824 · Total Assets: $31,589,104 · Charity Navigator 4-Star (95%)",
+      "url": "https://projects.propublica.org/nonprofits/organizations/770240101",
+      "secondary_url": "https://www.charitynavigator.org/ein/770240101"
+    },
+    {
+      "category": "US IRS Form 990 (FY2024)",
+      "entity": "International Association for Human Values (IAHV USA)",
+      "identifier": "EIN 52-2178069",
+      "metrics": "Revenue: $3,292,423 · Expenses: $2,872,637 · Total Assets: $6,586,195 · UN ECOSOC Special Consultative Status",
+      "url": "https://projects.propublica.org/nonprofits/organizations/522178069",
+      "secondary_url": "https://ror.org/02pfg4167"
+    },
+    {
+      "category": "US IRS Form 990 (FY2024)",
+      "entity": "Ved Vignan Mahavidyapeeth (VVMVP USA)",
+      "identifier": "EIN 95-4456218",
+      "metrics": "Revenue: $10,790,556 · Expenses: $2,973,126 · Total Assets: $76,845,605 · Charity Navigator 3/4-Star",
+      "url": "https://projects.propublica.org/nonprofits/organizations/954456218",
+      "secondary_url": "https://www.vvmvp.org/"
+    },
+    {
+      "category": "UK Charity Commission",
+      "entity": "Art of Living UK, Art of Living Trust & IAHV UK",
+      "identifier": "Charities 1131480 · 1066198 · 1103261",
+      "metrics": "3 registered England & Wales charities with public annual financial accounts and trustee disclosures",
+      "url": "https://register-of-charities.charitycommission.gov.uk/charity-details/?regid=1131480&subid=0",
+      "secondary_url": "https://register-of-charities.charitycommission.gov.uk/charity-details/?regid=1103261&subid=0"
+    },
+    {
+      "category": "Third-Party Assurance & Global Reports",
+      "entity": "KPMG ISAE 3000 India Impact Assurance & May 2026 45 Years Report",
+      "identifier": "ISAE 3000 (Revised) + 158-page 2026 Report",
+      "metrics": "KPMG Assurance & Consulting LLP issued Independent Limited Assurance on India Impact Report (2018-2020); 45 Years of Impact published May 2026",
+      "url": "https://impact.artofliving.org/45years/",
+      "secondary_url": "https://waterconservation.artofliving.org/"
+    },
+    {
+      "category": "Academic & Open Media Registries",
+      "entity": "Sri Sri University (ROR) · Official Apps · Podcasts · Wikimedia Commons",
+      "identifier": "ROR 03qpz0718 · 1,431 OpenAlex works",
+      "metrics": "bliss by Gurudev (13.2K iOS ratings) · Art of Living Official App · 4 official podcasts (748 episodes EN/HI) · 1,894 Wikimedia Commons files",
+      "url": "https://ror.org/03qpz0718",
+      "secondary_url": "https://commons.wikimedia.org/w/index.php?search=%22Art+of+Living%22"
     }
   ]
 }

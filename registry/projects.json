@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0",
-  "updated_utc": "2026-12-04T16:00:00Z",
+  "schema_version": "1.1",
+  "updated_utc": "2026-12-10T12:45:00Z",
   "description": "Federated public index of verified Art of Living open-source volunteer projects worldwide. Projects retain full maintainer ownership whether hosted inside the canonical organization or linked from personal accounts.",
   "projects": [
     {
@@ -262,6 +262,176 @@
       "category": "AI & Knowledge",
       "license": "Public",
       "description": "Document OCR utility created under Art of Living International Center."
+    },
+    {
+      "id": "ssiar-flashcards",
+      "name": "SSIAR Interactive Research Flashcards",
+      "repo": "https://github.com/SSIAR/flashcards",
+      "owner": "@SSIAR",
+      "region": "India / Global",
+      "category": "Research & Science",
+      "license": "Public",
+      "description": "Interactive scientific study flashcards deployed at ssiar.github.io/flashcards by Sri Sri Institute for Advanced Research."
+    },
+    {
+      "id": "ssiar-interactivity",
+      "name": "SSIAR Interactive Science Modules",
+      "repo": "https://github.com/SSIAR/interactivity",
+      "owner": "@SSIAR",
+      "region": "India / Global",
+      "category": "Research & Science",
+      "license": "Public",
+      "description": "Interactive science visual modules supporting SSIAR evidence communication at ssiar.github.io/interactivity."
+    },
+    {
+      "id": "artofliving-in-data",
+      "name": "Art of Living in Data (Open Data Portal)",
+      "repo": "https://github.com/HemangKumawat/artofliving-in-data",
+      "owner": "@HemangKumawat",
+      "region": "Europe (Germany) / Global",
+      "category": "Research & Science",
+      "license": "CC-BY-4.0 / MIT",
+      "description": "Static open-data portal uniting SKY clinical studies, global projects, YouTube reach, and volunteer open-source indexes at data.atemabend.de."
+    },
+    {
+      "id": "sumeru-masa-lp",
+      "name": "MASA Sleep & Anxiety Protocol Web Platform",
+      "repo": "https://github.com/Sumeru-Design/MASA-LP",
+      "owner": "@Sumeru-Design",
+      "region": "India (Bengaluru) / USA",
+      "category": "Core Infrastructure",
+      "license": "Public",
+      "description": "Official Sumeru Design landing platform for the Art of Living Sleep & Anxiety Protocol (paired with sap-audit and sap-workspace)."
+    },
+    {
+      "id": "sumeru-sap-audit",
+      "name": "Sleep & Anxiety Program UX Audit",
+      "repo": "https://github.com/Sumeru-Design/sap-audit",
+      "owner": "@Sumeru-Design",
+      "region": "India (Bengaluru) / Global",
+      "category": "Core Infrastructure",
+      "license": "Public",
+      "description": "Structured digital audit of the Art of Living Sleep and Anxiety program by Sumeru Design."
+    },
+    {
+      "id": "aol-website-bot",
+      "name": "Cloudflare Workers AI Website Assistant",
+      "repo": "https://github.com/rakeshnsharma/aol-website-bot",
+      "owner": "@rakeshnsharma",
+      "region": "India (Bengaluru)",
+      "category": "AI & Knowledge",
+      "license": "Public",
+      "description": "Cloudflare Workers AI website assistant built for local Art of Living center discovery and program guidance."
+    },
+    {
+      "id": "rag-chatbot-aol-support",
+      "name": "RAG Chatbot AoL Support Assistant",
+      "repo": "https://github.com/Dipps511/RAG-Chatbot-AOL-Support-Assistant",
+      "owner": "@Dipps511",
+      "region": "Global",
+      "category": "AI & Knowledge",
+      "license": "Public",
+      "description": "Conversational AI volunteer and retrieval-augmented generation (RAG) support assistant for Art of Living wisdom and programs."
+    },
+    {
+      "id": "aol-intuition-program-web",
+      "name": "Intuition Program Children & Teens Site",
+      "repo": "https://github.com/karanthepm/ip",
+      "owner": "@karanthepm",
+      "region": "India / Global",
+      "category": "Chapter & Community",
+      "license": "Public",
+      "description": "Dedicated web showcase for the Art of Living Children & Teens Intuition Process program."
+    },
+    {
+      "id": "aol-bangalore-free-meditation",
+      "name": "Bangalore Free Meditation Programs Portal",
+      "repo": "https://github.com/tusharkansagara-ship-it/art-of-living-meditation",
+      "owner": "@tusharkansagara-ship-it",
+      "region": "India (Bengaluru)",
+      "category": "Chapter & Community",
+      "license": "Public",
+      "description": "Local community website for Art of Living free meditation programs in Sobha Dream Acres, Bengaluru."
+    },
+    {
+      "id": "aol-goa-kushavati",
+      "name": "Art of Living Kushavati District Portal",
+      "repo": "https://github.com/aolgoa9/kushavati",
+      "owner": "@aolgoa9",
+      "region": "India (Goa)",
+      "category": "Chapter & Community",
+      "license": "Public",
+      "description": "District program directory for Art of Living workshops and community events across Kushavati, Goa."
+    },
+    {
+      "id": "iahv-south-africa-assets",
+      "name": "IAHV South Africa Communications Assets",
+      "repo": "https://github.com/Craig-SA/iahv-assets",
+      "owner": "@Craig-SA",
+      "region": "Africa (South Africa)",
+      "category": "Chapter & Community",
+      "license": "Public",
+      "description": "Public web and email visual assets maintained for IAHV South Africa communications."
+    },
+    {
+      "id": "ssu-academic-erp-mvp",
+      "name": "Sri Sri University Academic ERP MVP",
+      "repo": "https://github.com/q1b/academic-erp-mvp",
+      "owner": "@q1b",
+      "region": "India (SSU Cuttack)",
+      "category": "Student Guild (SSU)",
+      "license": "Public",
+      "description": "Next.js academic ERP prototype built for Sri Sri University student and course workflows."
+    },
+    {
+      "id": "aol-laravel-project-suite",
+      "name": "Art of Living Laravel Project Suite",
+      "repo": "https://github.com/ravirajladha/artofliving",
+      "owner": "@ravirajladha",
+      "region": "India",
+      "category": "SKY Campus & Ops",
+      "license": "Public",
+      "description": "Collection of Laravel web applications supporting chapter and volunteer program workflows."
+    },
+    {
+      "id": "aolf-events-org",
+      "name": "Art-of-Living Official Events Repo",
+      "repo": "https://github.com/Art-of-Living/AOLF-Events",
+      "owner": "@Art-of-Living",
+      "region": "USA / Global",
+      "category": "Core Infrastructure",
+      "license": "Public",
+      "description": "Public events repository under github.com/Art-of-Living (linked to artofliving.org)."
+    },
+    {
+      "id": "aolf-foundation-srisri",
+      "name": "Art-of-Living-Foundation Web Prototype",
+      "repo": "https://github.com/Art-of-Living-Foundation/Srisri",
+      "owner": "@Art-of-Living-Foundation",
+      "region": "Global",
+      "category": "Core Infrastructure",
+      "license": "Public",
+      "description": "Web frontend prototype maintained under github.com/Art-of-Living-Foundation."
+    },
+    {
+      "id": "srisri-yoga-foundation-web",
+      "name": "Sri Sri Yoga Foundation Web Landing",
+      "repo": "https://github.com/srisriyogafoundation/srisriyogafoundation.github.io",
+      "owner": "@srisriyogafoundation",
+      "region": "India / Global",
+      "category": "Chapter & Community",
+      "license": "Public",
+      "description": "Static GitHub Pages site for Sri Sri Yoga Foundation."
+    },
+    {
+      "id": "sspt-demo-portal",
+      "name": "Sri Sri Publications Trust Portal Demo",
+      "repo": "https://github.com/srisript/aol.sspt.in",
+      "owner": "@srisript",
+      "region": "India (Bengaluru)",
+      "category": "Core Infrastructure",
+      "license": "Public",
+      "description": "Web prototype under Sri Sri Publications Trust (github.com/srisript)."
     }
   ]
 }

@@ -1141,8 +1141,8 @@
     <section id="velocity" class="block">
       <div class="sec-head">
         <div>
-          <h2>Publication velocity &amp; ClinicalTrials.gov radar.</h2>
-          <p>Click any year column to slice the constellation and ledger by year. Registered trials include terminated and withdrawn protocols at equal visibility.</p>
+          <h2>Publication velocity &amp; global clinical trials radar.</h2>
+          <p>Click any year column to slice the constellation and ledger by year. Registered protocols span ClinicalTrials.gov, CTRI (India), and ANZCTR (Australia), with terminated and withdrawn trials shown at equal visibility.</p>
         </div>
       </div>
 
@@ -1157,7 +1157,7 @@
 
         <div class="panel">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;">
-            <strong id="trialsPanelHeading" style="font-weight:500;font-size:15px;">ClinicalTrials.gov registry (verified protocols)</strong>
+            <strong id="trialsPanelHeading" style="font-weight:500;font-size:15px;">Global clinical trial registries (CT.gov · CTRI · ANZCTR)</strong>
             <span id="trialCountLbl" style="font-family:var(--font-mono);font-size:11.5px;color:var(--ink-muted);"></span>
           </div>
           <div class="status-ribbon" id="statusRibbon"></div>
@@ -1182,8 +1182,9 @@
           <option value="all">All Sources</option>
           <option value="PubMed">PubMed Indexed</option>
           <option value="DOI / Crossref">DOI / Crossref</option>
+          <option value="Preprint">Preprints (OSF / bioRxiv / medRxiv)</option>
           <option value="SSIAR Repository">SSIAR Repository</option>
-          <option value="clinical_trial">ClinicalTrials.gov</option>
+          <option value="clinical_trial">Global Trials (CT.gov / CTRI / ANZCTR)</option>
         </select>
         <select class="action-btn" id="programSelect" aria-label="Filter by Art of Living program">
           <option value="all">All AoL Programs</option>
@@ -1194,7 +1195,7 @@
           <option value="review">Systematic review / meta</option>
           <option value="pilot">Pilot / feasibility</option>
           <option value="observational">Observational / mechanistic</option>
-          <option value="clinical_trial">ClinicalTrials.gov protocols</option>
+          <option value="clinical_trial">Global clinical trial protocols</option>
         </select>
         <button class="action-btn" id="resetFiltersBtn" type="button">Reset filters</button>
         <button class="action-btn" id="dlJsonBtn" type="button">Download JSON</button>
@@ -2004,9 +2005,10 @@
     }
 
     function sourceBadgeHtml(n) {
-      if (n.kind === 'clinical_trial') return '<span class="tier-chip tc-tr">ClinicalTrials.gov</span>';
+      if (n.kind === 'clinical_trial') return `<span class="tier-chip tc-tr">${esc(n.registry || 'ClinicalTrials.gov')}</span>`;
       if (n.index_source === 'PubMed') return '<span class="tier-chip tc-1a">PubMed</span>';
       if (n.index_source === 'DOI / Crossref') return '<span class="tier-chip tc-1b">DOI / Crossref</span>';
+      if (n.index_source === 'Preprint') return '<span class="tier-chip tc-3">Preprint</span>';
       return '<span class="tier-chip tc-2">SSIAR Archive</span>';
     }
 
@@ -2015,10 +2017,11 @@
       const rows = ALL_NODES.filter(isNodeMatched);
       const cPm = rows.filter(r => r.index_source === 'PubMed').length;
       const cDoi = rows.filter(r => r.index_source === 'DOI / Crossref').length;
+      const cPre = rows.filter(r => r.index_source === 'Preprint').length;
       const cSs = rows.filter(r => r.index_source === 'SSIAR Repository').length;
       const cTr = rows.filter(r => r.kind === 'clinical_trial').length;
       document.getElementById('ledgerSummary').textContent =
-        `Showing ${rows.length} of ${ALL_NODES.length} records (${cPm} PubMed · ${cDoi} DOI · ${cSs} SSIAR Archive · ${cTr} ClinicalTrials.gov)`;
+        `Showing ${rows.length} of ${ALL_NODES.length} records (${cPm} PubMed · ${cDoi} DOI · ${cPre} Preprints · ${cSs} SSIAR Archive · ${cTr} Global Trials)`;
 
       document.getElementById('ledgerBody').innerHTML = rows.map(n => {
         const rigorHtml = n.kind === 'clinical_trial'

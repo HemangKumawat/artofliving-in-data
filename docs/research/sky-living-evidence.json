@@ -1,28 +1,29 @@
 {
   "schema_version": "2.1-unified-open",
   "summary": {
-    "generated_utc": "2026-12-10T12:22:40Z",
-    "pubmed_verified_count": 261,
+    "generated_utc": "2026-12-10T12:43:15Z",
+    "pubmed_verified_count": 264,
     "pubmed_indexed_count": 147,
-    "doi_indexed_count": 73,
+    "doi_indexed_count": 74,
+    "preprint_count": 2,
     "ssiar_archive_count": 41,
     "pubmed_excluded_count": 8,
-    "pubmed_with_doi": 206,
-    "pubmed_rct_count": 64,
-    "pubmed_review_count": 32,
+    "pubmed_with_doi": 209,
+    "pubmed_rct_count": 65,
+    "pubmed_review_count": 33,
     "pubmed_pilot_count": 13,
-    "pubmed_observational_count": 152,
-    "trials_verified_count": 27,
-    "trials_recruiting_count": 3,
-    "trials_completed_count": 12,
+    "pubmed_observational_count": 153,
+    "trials_verified_count": 37,
+    "trials_recruiting_count": 4,
+    "trials_completed_count": 20,
     "trials_terminated_or_withdrawn": 10,
     "ssiar_partners_count": 23,
     "ssiar_labs_count": 6,
     "year_min": 1997,
     "year_max": 2026,
-    "total_nodes": 288,
+    "total_nodes": 301,
     "programs": {
-      "SKY Breath": 226,
+      "SKY Breath": 229,
       "Sri Sri Yoga": 20,
       "Meditation (General)": 18,
       "YES! & Youth": 15,
@@ -44,7 +45,7 @@
       "key": "brain-eeg",
       "label": "Brain, EEG & Cognition",
       "color": "#5b6ee1",
-      "pubmed_count": 47,
+      "pubmed_count": 48,
       "rct_count": 6,
       "trial_count": 1
     },
@@ -52,9 +53,9 @@
       "key": "autonomic-hrv",
       "label": "Autonomic, HRV & Breath",
       "color": "#83d9bd",
-      "pubmed_count": 155,
-      "rct_count": 36,
-      "trial_count": 12
+      "pubmed_count": 158,
+      "rct_count": 37,
+      "trial_count": 17
     },
     {
       "key": "depression-ptsd",
@@ -62,15 +63,15 @@
       "color": "#ff4d79",
       "pubmed_count": 50,
       "rct_count": 23,
-      "trial_count": 18
+      "trial_count": 23
     },
     {
       "key": "stress-cortisol",
       "label": "Stress, Anxiety & Sleep",
       "color": "#47cc5e",
-      "pubmed_count": 133,
-      "rct_count": 44,
-      "trial_count": 20
+      "pubmed_count": 135,
+      "rct_count": 45,
+      "trial_count": 26
     },
     {
       "key": "immunity-biomarkers",
@@ -78,7 +79,7 @@
       "color": "#ffb703",
       "pubmed_count": 61,
       "rct_count": 13,
-      "trial_count": 0
+      "trial_count": 2
     },
     {
       "key": "youth-campus",
@@ -86,7 +87,7 @@
       "color": "#38bdf8",
       "pubmed_count": 28,
       "rct_count": 9,
-      "trial_count": 2
+      "trial_count": 4
     }
   ],
   "ssiar_institutional_context": {
@@ -6441,6 +6442,44 @@
       "index_source": "DOI / Crossref"
     },
     {
+      "id": "DOI:10.1016/j.sleep.2023.11.415",
+      "kind": "doi",
+      "pmid": "",
+      "year": 2024,
+      "pubdate": "2024",
+      "title": "Sudarshan Kriya Yoga (SKY) and its effects on stress/anxiety/well-being: a systematic review",
+      "authors": [
+        "Kowdley H.",
+        "Kowdley G.",
+        "Castro P.",
+        "Hameem Z.",
+        "Daquila D.",
+        "Joyner R."
+      ],
+      "journal": "Sleep Medicine",
+      "doi": "10.1016/j.sleep.2023.11.415",
+      "pubmed_url": "https://doi.org/10.1016/j.sleep.2023.11.415",
+      "doi_url": "https://doi.org/10.1016/j.sleep.2023.11.415",
+      "tags": [
+        "crossref-doi"
+      ],
+      "source_bucket": "crossref-recent",
+      "programs": [
+        "SKY Breath"
+      ],
+      "domains": [
+        "stress-cortisol",
+        "autonomic-hrv"
+      ],
+      "primary_domain": "stress-cortisol",
+      "rigor": "review",
+      "index_source": "DOI / Crossref",
+      "verification_status": "indexed_awaiting_human_pico",
+      "sources": [
+        "crossref"
+      ]
+    },
+    {
       "id": "OA:W4391234205",
       "kind": "openalex",
       "pmid": "",
@@ -7062,7 +7101,8 @@
       "country": "Ireland",
       "verification_status": "indexed_awaiting_human_pico",
       "sources": [
-        "ssiar"
+        "ssiar",
+        "preprint"
       ],
       "index_source": "DOI / Crossref"
     },
@@ -8782,6 +8822,77 @@
       "study_design_ssiar": "Observational Study (General)"
     },
     {
+      "id": "DOI:10.1101/2025.01.04.25319992",
+      "kind": "preprint",
+      "pmid": "",
+      "year": 2025,
+      "pubdate": "2025-01",
+      "title": "Effects of Sudarshan Kriya Yoga (SKY) Breath Meditation on Heart Rate Variability, Sleep and Mental Health in Healthy Individuals: A Pilot and Feasibility Randomized Controlled Trial",
+      "authors": [
+        "Ganesan V.",
+        "Fowler L.A.",
+        "Bajaj S.",
+        "Qu H.",
+        "Singh P.",
+        "Krishnan S.D."
+      ],
+      "journal": "medRxiv (Preprint)",
+      "doi": "10.1101/2025.01.04.25319992",
+      "pubmed_url": "https://doi.org/10.1101/2025.01.04.25319992",
+      "doi_url": "https://doi.org/10.1101/2025.01.04.25319992",
+      "tags": [
+        "preprint"
+      ],
+      "source_bucket": "preprints",
+      "programs": [
+        "SKY Breath"
+      ],
+      "domains": [
+        "autonomic-hrv",
+        "stress-cortisol"
+      ],
+      "primary_domain": "autonomic-hrv",
+      "rigor": "rct",
+      "index_source": "Preprint",
+      "verification_status": "indexed_awaiting_human_pico",
+      "sources": [
+        "preprint"
+      ]
+    },
+    {
+      "id": "DOI:10.31234/osf.io/xecn3_v2",
+      "kind": "preprint",
+      "pmid": "",
+      "year": 2026,
+      "pubdate": "2026",
+      "title": "Meditation Experience Shapes Posterior Alpha Dynamics Across Sudarshan Kriya Yoga Stages",
+      "authors": [
+        "Pillai A.K."
+      ],
+      "journal": "PsyArXiv / OSF Preprints",
+      "doi": "10.31234/osf.io/xecn3_v2",
+      "pubmed_url": "https://doi.org/10.31234/osf.io/xecn3_v2",
+      "doi_url": "https://doi.org/10.31234/osf.io/xecn3_v2",
+      "tags": [
+        "preprint"
+      ],
+      "source_bucket": "preprints",
+      "programs": [
+        "SKY Breath"
+      ],
+      "domains": [
+        "brain-eeg",
+        "autonomic-hrv"
+      ],
+      "primary_domain": "brain-eeg",
+      "rigor": "observational",
+      "index_source": "Preprint",
+      "verification_status": "indexed_awaiting_human_pico",
+      "sources": [
+        "preprint"
+      ]
+    },
+    {
       "id": "SSIAR:238",
       "kind": "ssiar",
       "pmid": "",
@@ -10320,8 +10431,40 @@
   ],
   "trials": [
     {
+      "id": "CTRI/2026/02/104036",
+      "kind": "clinical_trial",
+      "registry": "CTRI (India)",
+      "nct_id": "CTRI/2026/02/104036",
+      "title": "Genome-wide transcriptome profiling to study the impact of breath and meditation based Sudarshan Kriya Yoga in healthy adults",
+      "status": "RECRUITING",
+      "year": 2026,
+      "start_date": "2026-02",
+      "enrollment": null,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "CTRI Registered Site (India)",
+      "conditions": [
+        "Healthy Adults",
+        "Gene Expression"
+      ],
+      "interventions": [
+        "Sudarshan Kriya Yoga (SKY)"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "url": "https://trial.medpath.com/clinical-trial/d70309445e02f4e6/ctri/2026/02/104036-genome-wide-transcriptome-profiling-sudarshan-kriya-yoga",
+      "domains": [
+        "immunity-biomarkers",
+        "autonomic-hrv"
+      ],
+      "primary_domain": "immunity-biomarkers",
+      "rigor": "trial_active",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
       "id": "NCT07220421",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT07220421",
       "title": "Foundational Programs to Combat Clinician Stress",
       "status": "RECRUITING",
@@ -10355,6 +10498,7 @@
     {
       "id": "NCT06581523",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT06581523",
       "title": "Efficacy of a Breathwork Practice (SKY) on Well-Being of Individuals With Parkinson's Disease (iPD) and Care Partners",
       "status": "RECRUITING",
@@ -10385,6 +10529,7 @@
     {
       "id": "NCT07415460",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT07415460",
       "title": "Evaluating the Impact of SKY Breath Meditation on Stress, Well-being, and Connection in College Students",
       "status": "NOT_YET_RECRUITING",
@@ -10418,6 +10563,7 @@
     {
       "id": "NCT07510256",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT07510256",
       "title": "Effects of Breathwork and Meditation on Addiction Recovery",
       "status": "COMPLETED",
@@ -10448,6 +10594,7 @@
     {
       "id": "NCT05468112",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT05468112",
       "title": "Improving Wellbeing of SHP Personnel at UAB",
       "status": "WITHDRAWN",
@@ -10476,6 +10623,7 @@
     {
       "id": "NCT05523414",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT05523414",
       "title": "The Effect of SKY Breath Meditation on Health and Well-being",
       "status": "COMPLETED",
@@ -10509,6 +10657,7 @@
     {
       "id": "NCT05388110",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT05388110",
       "title": "SKY Breath Intervention",
       "status": "TERMINATED",
@@ -10540,6 +10689,7 @@
     {
       "id": "NCT05235828",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT05235828",
       "title": "Studying the Effectiveness and Implementation of Sudarshan Kriya Yoga for Canadian Veterans With PTSD",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -10573,6 +10723,7 @@
     {
       "id": "NCT04583748",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT04583748",
       "title": "Virtual Health Education vs Meditation in Irreversible Age-Related Vision Loss Patients and Their Caregivers",
       "status": "WITHDRAWN",
@@ -10605,8 +10756,76 @@
       "verification_status": "registered_protocol_unreviewed"
     },
     {
+      "id": "ACTRN12622000936729",
+      "kind": "clinical_trial",
+      "registry": "ANZCTR (Australia)",
+      "nct_id": "ACTRN12622000936729",
+      "title": "The BREATHE Study: Feasibility, safety, and acceptability of an adapted Sudarshan Kriya Yoga Campus Happiness Program (SKY-CHP) for youth anxiety and depression",
+      "status": "COMPLETED",
+      "year": 2022,
+      "start_date": "2022-07",
+      "enrollment": null,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "Orygen (National Centre of Excellence in Youth Mental Health, Australia)",
+      "conditions": [
+        "Anxiety",
+        "Depression",
+        "Youth Mental Health"
+      ],
+      "interventions": [
+        "Adapted SKY Campus Happiness Program (SKY-CHP)"
+      ],
+      "programs": [
+        "SKY Breath",
+        "YES! & Youth"
+      ],
+      "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=384043",
+      "domains": [
+        "youth-campus",
+        "stress-cortisol",
+        "depression-ptsd",
+        "autonomic-hrv"
+      ],
+      "primary_domain": "youth-campus",
+      "rigor": "trial_other",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
+      "id": "CTRI/2022/03/041417",
+      "kind": "clinical_trial",
+      "registry": "CTRI (India)",
+      "nct_id": "CTRI/2022/03/041417",
+      "title": "Effect of a yogic breathing technique (Sudarshan Kriya Yoga) on inflammatory and immune parameters among healthcare workers: a randomized controlled pilot study",
+      "status": "COMPLETED",
+      "year": 2022,
+      "start_date": "2022-03",
+      "enrollment": null,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "CTRI Registered Site (India)",
+      "conditions": [
+        "Healthcare Workers",
+        "Immune & Inflammatory Biomarkers"
+      ],
+      "interventions": [
+        "Sudarshan Kriya Yoga (SKY)"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "url": "https://ctri.nic.in/",
+      "domains": [
+        "immunity-biomarkers",
+        "stress-cortisol",
+        "autonomic-hrv"
+      ],
+      "primary_domain": "immunity-biomarkers",
+      "rigor": "trial_other",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
       "id": "NCT05956470",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT05956470",
       "title": "A Comprehensive Wellness Program (SKY) to Mitigate Physician Burnout",
       "status": "COMPLETED",
@@ -10641,6 +10860,7 @@
     {
       "id": "NCT03368560",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT03368560",
       "title": "A Breathing-Based Meditation Intervention for Patients With Treatment Resistant Late Life Depression",
       "status": "WITHDRAWN",
@@ -10670,6 +10890,7 @@
     {
       "id": "NCT04368676",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT04368676",
       "title": "Breath Regulation and Yogic Exercise An Online Therapy for Calm and Happiness During the COVID-19 Pandemic",
       "status": "TERMINATED",
@@ -10705,6 +10926,7 @@
     {
       "id": "NCT04481516",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT04481516",
       "title": "Yoga in NHS Health Care Workers With COVID-19 Related Stress",
       "status": "WITHDRAWN",
@@ -10731,8 +10953,40 @@
       "verification_status": "registered_protocol_unreviewed"
     },
     {
+      "id": "CTRI/2020/09/028086",
+      "kind": "clinical_trial",
+      "registry": "CTRI (India)",
+      "nct_id": "CTRI/2020/09/028086",
+      "title": "Efficacy trial of Sudarshan Kriya Yoga-based breath and meditation intervention",
+      "status": "COMPLETED",
+      "year": 2020,
+      "start_date": "2020-09",
+      "enrollment": null,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "CTRI Registered Site (India)",
+      "conditions": [
+        "Stress",
+        "Wellbeing"
+      ],
+      "interventions": [
+        "Sudarshan Kriya Yoga (SKY)"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "url": "https://ctri.nic.in/",
+      "domains": [
+        "stress-cortisol",
+        "autonomic-hrv"
+      ],
+      "primary_domain": "stress-cortisol",
+      "rigor": "trial_other",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
       "id": "NCT03229577",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT03229577",
       "title": "Yale Wellness Project",
       "status": "COMPLETED",
@@ -10763,6 +11017,7 @@
     {
       "id": "NCT03345381",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT03345381",
       "title": "Impact of Breathing Exercises and Meditation on Quality of Life in Dry Eye Disease Patients: A Pilot Study",
       "status": "UNKNOWN",
@@ -10798,6 +11053,7 @@
     {
       "id": "NCT04039568",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT04039568",
       "title": "Meditation Versus Education for Improving Depression in Chronic Pain, a Randomized Controlled Trial",
       "status": "COMPLETED",
@@ -10828,6 +11084,7 @@
     {
       "id": "NCT03534583",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT03534583",
       "title": "SKY vs. HEP in PTSD",
       "status": "TERMINATED",
@@ -10857,6 +11114,7 @@
     {
       "id": "NCT03564041",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT03564041",
       "title": "SSM vs HEP in Late-Life Depression",
       "status": "TERMINATED",
@@ -10885,8 +11143,74 @@
       "verification_status": "registered_protocol_unreviewed"
     },
     {
+      "id": "NCT03791645",
+      "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
+      "nct_id": "NCT03791645",
+      "title": "Evaluating The Efficacy Of A Mind-Body Intervention In Overcoming Opioid Addiction",
+      "status": "COMPLETED",
+      "year": 2018,
+      "start_date": "2018-10-27",
+      "enrollment": 61,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "Ohio State University",
+      "conditions": [
+        "Opioid Use",
+        "Opioid-use Disorder",
+        "Substance Use Disorders"
+      ],
+      "interventions": [
+        "Sky Intervention"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "domains": [
+        "depression-ptsd"
+      ],
+      "primary_domain": "depression-ptsd",
+      "rigor": "trial_other",
+      "url": "https://clinicaltrials.gov/study/NCT03791645",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
+      "id": "NCT03086980",
+      "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
+      "nct_id": "NCT03086980",
+      "title": "Automatic Self Transcending Meditation (ASTM) Versus Usual Care in Patients With Glaucoma",
+      "status": "UNKNOWN",
+      "year": 2017,
+      "start_date": "2017-08-01",
+      "enrollment": 142,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's",
+      "conditions": [
+        "Glaucoma",
+        "Depression",
+        "Anxiety",
+        "Quality of Life"
+      ],
+      "interventions": [
+        "Automatic Self Transcending Meditation",
+        "Treatment as Usual"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "domains": [
+        "stress-cortisol",
+        "depression-ptsd"
+      ],
+      "primary_domain": "stress-cortisol",
+      "rigor": "trial_other",
+      "url": "https://clinicaltrials.gov/study/NCT03086980",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
       "id": "NCT02749253",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT02749253",
       "title": "Sudarshan Kriya Yoga (SKY) in Post Traumatic Stress Disorder: a Feasibility Study",
       "status": "COMPLETED",
@@ -10916,6 +11240,7 @@
     {
       "id": "NCT02661906",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT02661906",
       "title": "A Pilot Study on Effect of SKY on Psychosocial Parameters of Type 2 Diabetic Patients After a 6 Days",
       "status": "COMPLETED",
@@ -10942,8 +11267,67 @@
       "verification_status": "registered_protocol_unreviewed"
     },
     {
+      "id": "NCT02749240",
+      "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
+      "nct_id": "NCT02749240",
+      "title": "A Feasibility (Pilot) Study of an Innovative Non-pharmacological Intervention Program in at Risk Youth",
+      "status": "COMPLETED",
+      "year": 2016,
+      "start_date": "2016-06",
+      "enrollment": 39,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's",
+      "conditions": [
+        "At Risk Youth"
+      ],
+      "interventions": [
+        "Youth Empowerment Seminar, YES!"
+      ],
+      "programs": [
+        "YES! & Youth"
+      ],
+      "domains": [
+        "youth-campus"
+      ],
+      "primary_domain": "youth-campus",
+      "rigor": "trial_other",
+      "url": "https://clinicaltrials.gov/study/NCT02749240",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
+      "id": "CTRI/2016/07/007112",
+      "kind": "clinical_trial",
+      "registry": "CTRI (India)",
+      "nct_id": "CTRI/2016/07/007112",
+      "title": "Effect of Sudarshan Kriya Yoga (SKY) adjunct to standard treatment in alcohol-dependent cohorts",
+      "status": "COMPLETED",
+      "year": 2016,
+      "start_date": "2016-07",
+      "enrollment": null,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "CTRI Registered Site (India)",
+      "conditions": [
+        "Alcohol Dependence Syndrome"
+      ],
+      "interventions": [
+        "Sudarshan Kriya Yoga (SKY) + Standard Care"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "url": "https://ctri.nic.in/",
+      "domains": [
+        "depression-ptsd"
+      ],
+      "primary_domain": "depression-ptsd",
+      "rigor": "trial_other",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
       "id": "NCT02366403",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT02366403",
       "title": "Breathing Meditation Intervention for Post Traumatic Stress Disorder",
       "status": "COMPLETED",
@@ -10975,6 +11359,7 @@
     {
       "id": "NCT04023968",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT04023968",
       "title": "Student Wellness Workshop Study",
       "status": "COMPLETED",
@@ -11009,6 +11394,7 @@
     {
       "id": "NCT02553252",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT02553252",
       "title": "SKY Versus WLC in PTSD",
       "status": "WITHDRAWN",
@@ -11038,6 +11424,7 @@
     {
       "id": "NCT02616549",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT02616549",
       "title": "Multicomponent Yoga Intervention for Major Depressive Disorder",
       "status": "COMPLETED",
@@ -11064,8 +11451,39 @@
       "verification_status": "registered_protocol_unreviewed"
     },
     {
+      "id": "CTRI/2014/01/004353",
+      "kind": "clinical_trial",
+      "registry": "CTRI (India)",
+      "nct_id": "CTRI/2014/01/004353",
+      "title": "Sudarshan Kriya Yoga improves quality of life in healthy people living with HIV (PLHIV): open-label randomized clinical trial",
+      "status": "COMPLETED",
+      "year": 2014,
+      "start_date": "2014-01",
+      "enrollment": null,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "ICMR National AIDS Research Institute (NARI), Pune",
+      "conditions": [
+        "HIV",
+        "Quality of Life"
+      ],
+      "interventions": [
+        "Sudarshan Kriya Yoga (SKY)"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "url": "https://ctri.nic.in/",
+      "domains": [
+        "stress-cortisol"
+      ],
+      "primary_domain": "stress-cortisol",
+      "rigor": "trial_other",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
       "id": "NCT01512303",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT01512303",
       "title": "Complementary and Alternative Interventions for Veterans With Posttraumatic Stress Disorder",
       "status": "TERMINATED",
@@ -11096,6 +11514,7 @@
     {
       "id": "NCT02828072",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT02828072",
       "title": "Sudarshan Kriya Yoga and Cardiac Autonomic Control in Patients With Anxiety-Depression Disorders",
       "status": "COMPLETED",
@@ -11128,6 +11547,7 @@
     {
       "id": "NCT00256477",
       "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
       "nct_id": "NCT00256477",
       "title": "A Controlled Breathing Course for Social & Emotional Health for Vietnam Veterans With Chronic PTSD-RCT",
       "status": "COMPLETED",
@@ -11153,6 +11573,38 @@
       "primary_domain": "depression-ptsd",
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT00256477",
+      "verification_status": "registered_protocol_unreviewed"
+    },
+    {
+      "id": "NCT00290225",
+      "kind": "clinical_trial",
+      "registry": "ClinicalTrials.gov",
+      "nct_id": "NCT00290225",
+      "title": "Yoga Breath Program and Client-Centered Exposure for Relief of PTSD in Tsunami Victims",
+      "status": "COMPLETED",
+      "year": 2005,
+      "start_date": "2005-06",
+      "enrollment": 180,
+      "study_type": "INTERVENTIONAL",
+      "sponsor": "Victim Services Center, Miami",
+      "conditions": [
+        "Posttraumatic Stress Disorder",
+        "Depression"
+      ],
+      "interventions": [
+        "Breath Water Sound Course and Traumatic Incident Reduction"
+      ],
+      "programs": [
+        "SKY Breath"
+      ],
+      "domains": [
+        "depression-ptsd",
+        "stress-cortisol",
+        "autonomic-hrv"
+      ],
+      "primary_domain": "depression-ptsd",
+      "rigor": "trial_other",
+      "url": "https://clinicaltrials.gov/study/NCT00290225",
       "verification_status": "registered_protocol_unreviewed"
     }
   ]

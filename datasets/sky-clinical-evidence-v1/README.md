@@ -6,7 +6,7 @@
 **SSIAR Canonical Research Repository:** https://research.artofliving.org/research-repository/dashboard
 
 ## Contents
-- `sky-clinical-studies.csv`: **261 published studies** (`1997–2026`; 147 PubMed-indexed, 73 Crossref/OpenAlex DOI-indexed, 41 SSIAR-cataloged records; 64 RCTs, 32 reviews).
-- `sky-clinical-trials.csv`: **27 registered SKY & Sahaj Samadhi clinical trial protocols** pulled live from ClinicalTrials.gov APIv2 (including recruiting, completed, terminated, and withdrawn protocols with equal prominence).
+- `sky-clinical-studies.csv`: **264 published studies** (`1997–2026`; 147 PubMed-indexed, 74 Crossref/OpenAlex DOI-indexed, 41 SSIAR-cataloged records; 65 RCTs, 33 reviews).
+- `sky-clinical-trials.csv`: **37 registered SKY & Sahaj Samadhi clinical trial protocols** pulled live from ClinicalTrials.gov APIv2 (including recruiting, completed, terminated, and withdrawn protocols with equal prominence).
 - `sky-excluded-records.csv`: **8 excluded records** (retracted PubMed IDs and acronym/phrase collisions) logged transparently.
 - `sky-living-evidence.json`: Full structured dataset with program tags, source provenance (`pubmed`, `openalex`, `ssiar`), 23 SSIAR institutional partners, and 6 labs.

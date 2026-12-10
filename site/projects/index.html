@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Global Projects &amp; Registry Atlas · Art of Living in Data</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
   <meta name="description" content="Multi-source interactive atlas of 18 flagship Art of Living and IAHV humanitarian, ecological, educational, peace, and science projects alongside live coverage across 7 generalized global registries." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -555,7 +556,7 @@
         <div>
           <h1>Global projects, corroborated across every registry.</h1>
           <p class="hero-sub">
-            One consolidated multi-source map of 18 flagship Art of Living and IAHV initiatives across water, reforestation, free schools, prisons, veterans, disaster relief, peace, and science, tracked against 7 generalized global registries.
+            One consolidated multi-source map of flagship Art of Living and IAHV initiatives across water, reforestation, waste-to-value, free schools, menstrual health, prisons, veterans, disaster relief, peace, and science, tracked against 7 generalized global registries and verified public filings.
           </p>
         </div>
         <div class="telemetry-strip">
@@ -581,7 +582,7 @@
         </div>
 
         <div class="canvas-wrap">
-          <canvas id="atlasCanvas" aria-label="Interactive world and constellation map of 18 Art of Living and IAHV global projects"></canvas>
+          <canvas id="atlasCanvas" aria-label="Interactive world and constellation map of Art of Living and IAHV global projects"></canvas>
           <div class="orb-tooltip" id="orbTooltip" role="status" aria-live="polite"></div>
         </div>
 
@@ -627,6 +628,16 @@
       <div style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:12px;" id="catalogSummary"></div>
       <div class="project-grid" id="projectGrid"></div>
     </section>
+
+    <section id="filings" class="block">
+      <div class="sec-head">
+        <div>
+          <h2>Verified public charity filings, assurance &amp; ecosystem records.</h2>
+          <p>Live public financial filings (US IRS Form 990 FY2024 totaling $115.0M in combined assets across US entities, UK Charity Commission), third-party ISAE 3000 assurance, ROR academic registries, and official digital reach.</p>
+        </div>
+      </div>
+      <div class="project-grid" id="filingsGrid"></div>
+    </section>
   </main>
 
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
@@ -636,7 +647,7 @@
   </aside>
 
   <footer>
-    <div>Consolidated Multi-Source Projects Atlas · 18 flagship initiatives · 54 verified links · Zero fabricated numbers.</div>
+    <div id="footerSummary">Consolidated Multi-Source Projects Atlas · Verified public filings &amp; links · Zero fabricated numbers.</div>
     <div>
       <a href="../../docs/projects/aol-global-projects-atlas.json">Raw Dataset (JSON)</a> ·
       <a href="../research/index.html">SKY Science Explorer</a> ·
@@ -1233,6 +1244,26 @@
         document.getElementById('mProjects').textContent = d.summary.project_count;
         document.getElementById('mSources').textContent = d.summary.total_sources;
         document.getElementById('mGaps').textContent = d.summary.missing_slots;
+        const fs = document.getElementById('footerSummary');
+        if (fs) fs.textContent = `Consolidated Multi-Source Projects Atlas · ${d.summary.project_count} flagship initiatives · ${d.summary.total_sources} verified links · Zero fabricated numbers.`;
+
+        const fg = document.getElementById('filingsGrid');
+        if (fg && Array.isArray(d.public_filings)) {
+          fg.innerHTML = d.public_filings.map(f => `
+            <article class="proj-card" style="cursor:default;">
+              <div class="proj-top">
+                <span class="dom-tag" style="color:var(--kg-mint);">${esc(f.category)}</span>
+                <span class="cov-pill">${esc(f.identifier)}</span>
+              </div>
+              <h3>${esc(f.entity)}</h3>
+              <p class="proj-summary">${esc(f.metrics)}</p>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-family:var(--font-mono);font-size:11.5px;">
+                <a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:var(--kg-sky);text-decoration:none;">Primary Record ↗</a>
+                ${f.secondary_url ? `<a href="${esc(f.secondary_url)}" target="_blank" rel="noopener" style="color:var(--kg-mint);text-decoration:none;">Reference ↗</a>` : ''}
+              </div>
+            </article>
+          `).join('');
+        }
 
         NODES = d.projects.map((p, idx) => ({
           ...p,

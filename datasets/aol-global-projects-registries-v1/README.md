@@ -4,7 +4,7 @@
 **License:** CC-BY-4.0 (Open Data)
 
 ## Contents
-- `aol-global-projects.csv`: **18 flagship humanitarian, ecological, educational, and peacebuilding initiatives** operated by The Art of Living Foundation and the International Association for Human Values (IAHV), linked to multi-source primary citations.
+- `aol-global-projects.csv`: **23 flagship humanitarian, ecological, educational, and peacebuilding initiatives** operated by The Art of Living Foundation and the International Association for Human Values (IAHV), linked to multi-source primary citations.
 - `aol-external-registry-matrix.csv`: Cross-platform external registry audit tracking presence vs. coverage gaps across Wikidata, Wikipedia, Restor, UN/FAO restoration & SDG registries, IATI, Candid, and academic indexes.
 - `aol-global-projects-atlas.json`: Complete structured JSON with coordinates, source lists, and registry details.
 
