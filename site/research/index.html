@@ -4,7 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SKY Living Evidence Explorer · Art of Living in Data</title>
-  <meta name="description" content="Interactive visual science instrument exploring credibility-tiered peer-reviewed studies (PubMed, Crossref/OpenAlex DOI, and SSIAR repository) and ClinicalTrials.gov protocols across Sudarshan Kriya Yoga (SKY), Sahaj Samadhi, and Art of Living programs, including transparent retractions, venue flags, and respiratory-HRV physiology." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
+  <meta name="description" content="Interactive visual science instrument exploring published studies across PubMed, Crossref/OpenAlex, SSIAR, and ClinicalTrials.gov on Sudarshan Kriya Yoga (SKY), Sahaj Samadhi, and Art of Living programs, alongside respiratory-HRV physiology." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -13,7 +14,7 @@
     "@context": "https://schema.org",
     "@type": "Dataset",
     "name": "Sudarshan Kriya Yoga (SKY) Living Evidence Registry",
-    "description": "Open, credibility-tiered scientific dataset unifying NCBI PubMed, Crossref/OpenAlex DOIs, SSIAR's repository, and ClinicalTrials.gov registrations on Sudarshan Kriya Yoga (SKY), Sahaj Samadhi, and Art of Living programs, with transparent retraction quarantines and predatory-venue flags.",
+    "description": "Open scientific bibliography unifying NCBI PubMed, Crossref/OpenAlex DOIs, SSIAR's repository, and ClinicalTrials.gov registrations on Sudarshan Kriya Yoga (SKY), Sahaj Samadhi, and Art of Living programs.",
     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
     "isAccessibleForFree": true,
     "distribution": {
@@ -988,8 +989,8 @@
           </p>
         </div>
         <div class="telemetry-strip" id="telemetryStrip">
-          <div class="metric" style="--m-accent: var(--nl-cobalt);"><div class="num" id="mPubmed">--</div><div class="cap" id="mPubmedCap">Clean verified studies (Tier 1+2)</div></div>
-          <div class="metric" style="--m-accent: var(--kg-emerald);"><div class="num" id="mRct">--</div><div class="cap">Clean RCTs &amp; controlled trials</div></div>
+          <div class="metric" style="--m-accent: var(--nl-cobalt);"><div class="num" id="mPubmed">--</div><div class="cap" id="mPubmedCap">Published studies indexed</div></div>
+          <div class="metric" style="--m-accent: var(--kg-emerald);"><div class="num" id="mRct">--</div><div class="cap">RCTs &amp; controlled trials</div></div>
           <div class="metric" style="--m-accent: var(--kg-coral);"><div class="num" id="mStopped">--</div><div class="cap">Terminated / withdrawn trials</div></div>
         </div>
       </div>
@@ -999,7 +1000,7 @@
           <div class="segmented" role="tablist" aria-label="Constellation layout mode" id="modeSwitch">
             <span class="seg-pill" id="segPill" aria-hidden="true"></span>
             <button class="seg-btn active" role="tab" aria-selected="true" data-mode="clusters" type="button">Mechanism Clusters</button>
-            <button class="seg-btn" role="tab" aria-selected="false" data-mode="timeline" type="button">Timeline River (1998–2026)</button>
+            <button class="seg-btn" role="tab" aria-selected="false" data-mode="timeline" type="button">Timeline River (1997–2026)</button>
             <button class="seg-btn" role="tab" aria-selected="false" data-mode="rigor" type="button">Evidence Rigor Rings</button>
           </div>
           <div class="stage-hint">
@@ -1011,7 +1012,7 @@
         </div>
 
         <div class="canvas-wrap" id="canvasWrap">
-          <canvas id="constellationCanvas" aria-label="Interactive force-directed map of 182 SKY research studies and clinical trials"></canvas>
+          <canvas id="constellationCanvas" aria-label="Interactive force-directed map of published Art of Living and SKY research studies and clinical trials"></canvas>
           <div class="orb-tooltip" id="orbTooltip" role="status" aria-live="polite"></div>
         </div>
 
@@ -1106,7 +1107,7 @@
         <div class="panel">
           <div class="osc-top">
             <div>
-              <h3 class="osc-title">Live Respiratory–HRV Confound Simulator</h3>
+              <h3 class="osc-title">Live Respiratory-HRV Confound Simulator</h3>
               <p class="osc-note">
                 Slow breathing near 6 bpm locks into baroreflex resonance and raises RSA/RMSSD mechanically, even without a lasting shift in vagal tone. True SKY trials must test post-practice spontaneous breathing against an active slow-breathing control.
               </p>
@@ -1148,7 +1149,7 @@
       <div class="split-grid">
         <div class="panel">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
-            <strong style="font-weight:500;font-size:15px;">PubMed publications by year (1998–2026)</strong>
+            <strong style="font-weight:500;font-size:15px;">Publications by year (1997–2026)</strong>
             <span id="yearFilterChip" style="font-family:var(--font-mono);font-size:11.5px;color:var(--kg-mint);">All years · Click bar to filter</span>
           </div>
           <svg class="chart-svg" id="velocityChart" viewBox="0 0 640 250" role="img" aria-label="PubMed SKY publication count by year"></svg>
@@ -1177,14 +1178,12 @@
 
       <div class="ledger-controls">
         <input class="search-box" id="ledgerSearch" type="search" placeholder="Search PTSD, cortisol, EEG, Sahaj, Ayurveda, PMID, NCT..." aria-label="Search evidence ledger" />
-        <select class="action-btn" id="tierSelect" aria-label="Filter by credibility tier">
-          <option value="clean">Clean Verified (Tier 1 + 2)</option>
-          <option value="tier1">Tier 1 Only (PubMed + DOI)</option>
-          <option value="tier1a_pubmed">Tier 1A: PubMed / MEDLINE</option>
-          <option value="tier1b_doi">Tier 1B: Peer-Reviewed DOI</option>
-          <option value="tier2_ssiar_nondoi">Tier 2: SSIAR Non-DOI</option>
-          <option value="tier3_venue_flagged">Tier 3: Venue-Flagged Only</option>
-          <option value="all">All Tiers (incl. Venue-Flagged)</option>
+        <select class="action-btn" id="sourceSelect" aria-label="Filter by database source">
+          <option value="all">All Sources</option>
+          <option value="PubMed">PubMed Indexed</option>
+          <option value="DOI / Crossref">DOI / Crossref</option>
+          <option value="SSIAR Repository">SSIAR Repository</option>
+          <option value="clinical_trial">ClinicalTrials.gov</option>
         </select>
         <select class="action-btn" id="programSelect" aria-label="Filter by Art of Living program">
           <option value="all">All AoL Programs</option>
@@ -1214,7 +1213,7 @@
               <th>Design / Status</th>
               <th>Title &amp; Source</th>
               <th>Mechanisms</th>
-              <th>Verification</th>
+              <th>Source</th>
             </tr>
           </thead>
           <tbody id="ledgerBody"></tbody>
@@ -1227,7 +1226,7 @@
       <div class="sec-head">
         <div>
           <h2>Governance, exclusions &amp; honesty rules.</h2>
-          <p>Scientific credibility depends on publishing what we excluded and what cannot yet be claimed.</p>
+          <p>Open science means publishing what we excluded and what cannot yet be claimed.</p>
         </div>
       </div>
       <div class="gov-grid" id="govGrid"></div>
@@ -1285,7 +1284,7 @@
       mode: 'clusters',
       domain: 'all',
       year: null,
-      tier: 'clean',
+      source: 'all',
       program: 'all',
       rigor: 'all',
       trialStatus: 'all',
@@ -1327,12 +1326,12 @@
     function isNodeMatched(n) {
       if (state.domain !== 'all' && !(n.domains || []).includes(state.domain)) return false;
       if (state.year && n.year !== state.year) return false;
-      if (state.tier === 'clean') {
-        if (n.evidence_tier === 'tier3_venue_flagged') return false;
-      } else if (state.tier === 'tier1') {
-        if (n.kind !== 'clinical_trial' && n.evidence_tier !== 'tier1a_pubmed' && n.evidence_tier !== 'tier1b_doi') return false;
-      } else if (state.tier !== 'all') {
-        if (n.kind === 'clinical_trial' || n.evidence_tier !== state.tier) return false;
+      if (state.source !== 'all') {
+        if (state.source === 'clinical_trial') {
+          if (n.kind !== 'clinical_trial') return false;
+        } else if (n.kind === 'clinical_trial' || n.index_source !== state.source) {
+          return false;
+        }
       }
       if (state.program !== 'all' && !(n.programs || []).includes(state.program)) return false;
       if (state.rigor !== 'all') {
@@ -1886,7 +1885,7 @@
     function renderVelocityChart() {
       const svg = document.getElementById('velocityChart');
       const byYear = {};
-      DATA.studies.filter(s => s.evidence_tier !== 'tier3_venue_flagged').forEach(s => {
+      DATA.studies.forEach(s => {
         if (!s.year || s.year < 1997) return;
         const y = byYear[s.year] || (byYear[s.year] = { rct: 0, rev: 0, obs: 0, total: 0 });
         if (s.rigor === 'rct') y.rct++;
@@ -1931,7 +1930,7 @@
         <line x1="${padL}" y1="${padT + ch}" x2="${640 - padR}" y2="${padT + ch}" stroke="rgba(131,217,189,0.2)" />
         ${bars}
         <polyline class="cum-path drawn" points="${cumPts.join(' ')}" />
-        <text x="${padL + 4}" y="14" fill="#83d9bd" font-family="JetBrains Mono, monospace" font-size="10">Cumulative clean total (${DATA.summary.pubmed_verified_count})</text>
+        <text x="${padL + 4}" y="14" fill="#83d9bd" font-family="JetBrains Mono, monospace" font-size="10">Cumulative total (${DATA.summary.pubmed_verified_count})</text>
       `;
 
       svg.querySelectorAll('.bar-col').forEach(g => {
@@ -2004,33 +2003,22 @@
       });
     }
 
-    const RIGOR_SORT = { rct: 1, review: 2, pilot: 3, observational: 4, trial_active: 1, trial_other: 2 };
-    function tierBadgeHtml(n) {
+    function sourceBadgeHtml(n) {
       if (n.kind === 'clinical_trial') return '<span class="tier-chip tc-tr">ClinicalTrials.gov</span>';
-      if (n.evidence_tier === 'tier1a_pubmed') return '<span class="tier-chip tc-1a">Tier 1A · PubMed</span>';
-      if (n.evidence_tier === 'tier1b_doi') return '<span class="tier-chip tc-1b">Tier 1B · DOI</span>';
-      if (n.evidence_tier === 'tier2_ssiar_nondoi') return '<span class="tier-chip tc-2">Tier 2 · SSIAR</span>';
-      return '<span class="tier-chip tc-3" title="' + esc(n.venue_flag || 'Verify journal venue before citing') + '">Tier 3 · Venue Flag</span>';
+      if (n.index_source === 'PubMed') return '<span class="tier-chip tc-1a">PubMed</span>';
+      if (n.index_source === 'DOI / Crossref') return '<span class="tier-chip tc-1b">DOI / Crossref</span>';
+      return '<span class="tier-chip tc-2">SSIAR Archive</span>';
     }
 
     function renderLedger() {
-      // Highest credibility on top: Tier 1A PubMed -> Tier 1B DOI -> Tier 2 SSIAR -> Tier 3 Flagged, then RCT/Review, then newest year
-      const rows = ALL_NODES.filter(isNodeMatched).sort((a, b) => {
-        const ta = a.kind === 'clinical_trial' ? 2.5 : (a.tier_rank || 9);
-        const tb = b.kind === 'clinical_trial' ? 2.5 : (b.tier_rank || 9);
-        if (ta !== tb) return ta - tb;
-        const ra = RIGOR_SORT[a.rigor] || 9;
-        const rb = RIGOR_SORT[b.rigor] || 9;
-        if (ra !== rb) return ra - rb;
-        return (b.year || 0) - (a.year || 0);
-      });
-      const c1a = rows.filter(r => r.evidence_tier === 'tier1a_pubmed').length;
-      const c1b = rows.filter(r => r.evidence_tier === 'tier1b_doi').length;
-      const c2  = rows.filter(r => r.evidence_tier === 'tier2_ssiar_nondoi').length;
-      const c3  = rows.filter(r => r.evidence_tier === 'tier3_venue_flagged').length;
-      const ctr = rows.filter(r => r.kind === 'clinical_trial').length;
+      // Preserve compiler order (PubMed & DOI RCTs first, then reviews & studies by year)
+      const rows = ALL_NODES.filter(isNodeMatched);
+      const cPm = rows.filter(r => r.index_source === 'PubMed').length;
+      const cDoi = rows.filter(r => r.index_source === 'DOI / Crossref').length;
+      const cSs = rows.filter(r => r.index_source === 'SSIAR Repository').length;
+      const cTr = rows.filter(r => r.kind === 'clinical_trial').length;
       document.getElementById('ledgerSummary').textContent =
-        `Showing ${rows.length} records sorted highest credibility first (${c1a} Tier 1A PubMed · ${c1b} Tier 1B DOI · ${c2} Tier 2 Non-DOI · ${ctr} ClinicalTrials${c3 ? ` · ${c3} Tier 3 Venue-Flagged` : ''})`;
+        `Showing ${rows.length} of ${ALL_NODES.length} records (${cPm} PubMed · ${cDoi} DOI · ${cSs} SSIAR Archive · ${cTr} ClinicalTrials.gov)`;
 
       document.getElementById('ledgerBody').innerHTML = rows.map(n => {
         const rigorHtml = n.kind === 'clinical_trial'
@@ -2048,7 +2036,7 @@
             <td>${rigorHtml}</td>
             <td><div style="font-weight:500;color:#fff;margin-bottom:2px;">${esc(n.title)}</div><div style="font-size:12px;color:var(--ink-muted);">${esc(src)}</div><div>${progsHtml}</div></td>
             <td>${domTags}</td>
-            <td>${tierBadgeHtml(n)}</td>
+            <td>${sourceBadgeHtml(n)}</td>
           </tr>`;
       }).join('');
 
@@ -2070,7 +2058,7 @@
       const partnersList = (ssiar.partners || []).slice(0, 12).map(p => esc(p.name)).join(' · ');
       document.getElementById('govGrid').innerHTML = `
         <div class="gov-card"><h3>Affiliation &amp; COI Disclosure</h3><p>${esc(g.coi_disclosure)}</p></div>
-        <div class="gov-card"><h3>Public Quarantine &amp; Exclusion Log (${(DATA.excluded_records || []).length})</h3><p>${esc(g.inclusion_rule)}</p>${exHtml}</div>
+        <div class="gov-card"><h3>Public Inclusion &amp; Exclusion Log (${(DATA.excluded_records || []).length})</h3><p>${esc(g.inclusion_rule)}</p>${exHtml}</div>
         <div class="gov-card"><h3>Do-Not-Claim Policy</h3><p>${esc(g.do_not_claim_policy)}</p></div>
         <div class="gov-card"><h3>SSIAR Partners &amp; Methodology</h3><p>${esc(g.respiratory_hrv_confound_note)}</p>${partnersList ? `<p style="margin-top:10px;font-size:12px;color:#9eb0d1;"><strong style="color:#83d9bd;">${(ssiar.partners || []).length} SSIAR Institutional Partners:</strong> ${partnersList} · <a href="${esc(ssiar.repository_url || 'https://research.artofliving.org/research-repository/dashboard')}" target="_blank" rel="noopener" style="color:#38bdf8;">SSIAR Repository ↗</a></p>` : ''}</div>
       `;
@@ -2083,7 +2071,7 @@
       }
       const slug = String(n.pmid || n.id || 'study').replace(/[^a-zA-Z0-9_]/g, '_');
       const key = `aol_${n.year || 'nd'}_${slug}`;
-      return `@article{${key},\n  title = {${n.title}},\n  author = {${(n.authors || []).join(' and ')}},\n  journal = {${n.journal || ''}},\n  year = {${n.year || ''}},\n  doi = {${n.doi || ''}},\n  note = {${n.tier_label || n.evidence_tier || ''}},\n  url = {${n.pubmed_url || n.doi_url || ''}}\n}`;
+      return `@article{${key},\n  title = {${n.title}},\n  author = {${(n.authors || []).join(' and ')}},\n  journal = {${n.journal || ''}},\n  year = {${n.year || ''}},\n  doi = {${n.doi || ''}},\n  url = {${n.pubmed_url || n.doi_url || ''}}\n}`;
     }
 
     function openSpecimen(n) {
@@ -2095,7 +2083,7 @@
       const srcStr = isTrial ? 'ClinicalTrials.gov APIv2' : (n.sources || [n.kind]).join(' + ').toUpperCase();
       document.getElementById('drawerContent').innerHTML = `
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-          ${tierBadgeHtml(n)}
+          ${sourceBadgeHtml(n)}
           <span style="font-family:var(--font-mono);font-size:11.5px;color:${n.color};">${esc(n.id)} · ${esc(isTrial ? n.status : n.rigor.toUpperCase())}</span>
         </div>
         <h3>${esc(n.title)}</h3>
@@ -2108,12 +2096,11 @@
                <dt>Conditions</dt><dd>${esc((n.conditions || []).join(', ') || 'n/a')}</dd>`
             : `<dt>Authors</dt><dd>${esc((n.authors || []).join(', ') || 'n/a')}</dd>
                <dt>DOI</dt><dd>${n.doi ? `<a href="${esc(n.doi_url)}" target="_blank" rel="noopener" style="color:var(--kg-mint);">${esc(n.doi)}</a>` : 'No DOI registered'}</dd>
-               <dt>Provenance</dt><dd>${esc(srcStr)}</dd>`}
+               <dt>Sources</dt><dd>${esc(srcStr)}</dd>`}
           <dt>Mechanisms</dt><dd>${(n.domains || []).map(k => esc(DOMAIN_SHORT[k])).join(' · ')}</dd>
         </dl>
-        ${n.venue_flag ? `<div class="status-note" style="border-color:rgba(255,183,3,0.45);background:rgba(255,183,3,0.10);color:#fde68a;margin-bottom:10px;"><strong>Venue Credibility Notice:</strong> ${esc(n.venue_flag)}</div>` : ''}
         <div class="status-note">
-          <strong>Verification gate:</strong> Corroborated via ${esc(srcStr)}. Effect size, comparator quality, and risk-of-bias fields remain intentionally blank until human PICO review.
+          <strong>Source note:</strong> Indexed via ${esc(srcStr)}. Effect size, comparator quality, and risk-of-bias fields remain intentionally blank until human PICO review.
         </div>
         <div class="drawer-actions">
           <a class="drawer-link" href="${esc(primaryUrl)}" target="_blank" rel="noopener">Open primary record ↗</a>
@@ -2202,8 +2189,8 @@
       renderLedger();
       if (REDUCED_MOTION) stepAndDrawConstellation();
     });
-    document.getElementById('tierSelect').addEventListener('change', e => {
-      state.tier = e.target.value;
+    document.getElementById('sourceSelect').addEventListener('change', e => {
+      state.source = e.target.value;
       renderLedger();
       if (REDUCED_MOTION) stepAndDrawConstellation();
     });
@@ -2218,9 +2205,9 @@
       if (REDUCED_MOTION) stepAndDrawConstellation();
     });
     document.getElementById('resetFiltersBtn').addEventListener('click', () => {
-      state.domain = 'all'; state.year = null; state.tier = 'clean'; state.program = 'all'; state.rigor = 'all'; state.query = '';
+      state.domain = 'all'; state.year = null; state.source = 'all'; state.program = 'all'; state.rigor = 'all'; state.query = '';
       document.getElementById('ledgerSearch').value = '';
-      document.getElementById('tierSelect').value = 'clean';
+      document.getElementById('sourceSelect').value = 'all';
       document.getElementById('programSelect').value = 'all';
       document.getElementById('rigorSelect').value = 'all';
       document.getElementById('yearFilterChip').textContent = 'All years · Click bar to filter';
@@ -2263,7 +2250,7 @@
       .then(d => {
         DATA = d;
         document.getElementById('mPubmed').textContent = d.summary.pubmed_verified_count;
-        document.getElementById('mPubmedCap').textContent = `Clean studies (${d.summary.tier1a_pubmed_count || 0} PubMed · ${d.summary.tier1b_doi_count || 0} DOI · ${d.summary.tier2_ssiar_nondoi_count || 0} Non-DOI)`;
+        document.getElementById('mPubmedCap').textContent = `${d.summary.pubmed_indexed_count || 0} PubMed · ${d.summary.doi_indexed_count || 0} DOI · ${d.summary.ssiar_archive_count || 0} SSIAR`;
         document.getElementById('mRct').textContent = d.summary.pubmed_rct_count;
         document.getElementById('mStopped').textContent = d.summary.trials_terminated_or_withdrawn;
         const th = document.getElementById('trialsPanelHeading');
@@ -2284,7 +2271,7 @@
             y: 260 + Math.sin(idx) * 140,
             tx: 450, ty: 260, vx: 0, vy: 0, scale: 1,
             phase: idx * 0.73,
-            _search: `${s.id} ${s.title} ${(s.authors||[]).join(' ')} ${s.journal} ${s.year} ${(s.domains||[]).join(' ')} ${(s.programs||[]).join(' ')} ${s.evidence_tier || ''}`.toLowerCase(),
+            _search: `${s.id} ${s.title} ${(s.authors||[]).join(' ')} ${s.journal} ${s.year} ${(s.domains||[]).join(' ')} ${(s.programs||[]).join(' ')} ${s.index_source || ''}`.toLowerCase(),
           })),
           ...d.trials.map((t, idx) => ({
             ...t,

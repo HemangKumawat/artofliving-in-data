@@ -1,23 +1,17 @@
 {
-  "schema_version": "2.0-tiered-unified",
+  "schema_version": "2.1-unified-open",
   "summary": {
-    "generated_utc": "2026-12-10T12:03:45Z",
+    "generated_utc": "2026-12-10T12:22:40Z",
     "pubmed_verified_count": 261,
-    "total_studies_all_tiers": 280,
-    "tier1_total_count": 220,
-    "tier1a_pubmed_count": 147,
-    "tier1b_doi_count": 73,
-    "tier2_ssiar_nondoi_count": 41,
-    "tier3_venue_flagged_count": 19,
+    "pubmed_indexed_count": 147,
+    "doi_indexed_count": 73,
+    "ssiar_archive_count": 41,
     "pubmed_excluded_count": 8,
-    "retracted_quarantined_count": 2,
     "pubmed_with_doi": 206,
     "pubmed_rct_count": 64,
     "pubmed_review_count": 32,
     "pubmed_pilot_count": 13,
     "pubmed_observational_count": 152,
-    "corroborated_ssiar_and_indexed": 130,
-    "unique_not_yet_in_ssiar": 23,
     "trials_verified_count": 27,
     "trials_recruiting_count": 3,
     "trials_completed_count": 12,
@@ -26,22 +20,22 @@
     "ssiar_labs_count": 6,
     "year_min": 1997,
     "year_max": 2026,
-    "total_nodes": 307,
+    "total_nodes": 288,
     "programs": {
-      "SKY Breath": 238,
-      "Sri Sri Yoga": 22,
-      "YES! & Youth": 19,
-      "Meditation (General)": 19,
-      "Sahaj Samadhi": 12,
-      "AMP & Intuition": 11,
-      "Ayurveda & Botanicals": 9,
+      "SKY Breath": 226,
+      "Sri Sri Yoga": 20,
+      "Meditation (General)": 18,
+      "YES! & Youth": 15,
+      "Sahaj Samadhi": 11,
+      "AMP & Intuition": 9,
+      "Ayurveda & Botanicals": 7,
       "Other AoL Program": 4,
       "IKS & Wisdom": 2
     }
   },
   "governance": {
-    "coi_disclosure": "Open-science tracker maintained by volunteer researchers affiliated with Art of Living Germany (Scientific Curation Lead: Pranitha Rokkam, UKE Hamburg; Tech & Pipelines: Hemang Kumawat). Synchronized with SSIAR's public repository and audited against PubMed retractions and predatory-journal flags.",
-    "inclusion_rule": "Studies are ranked highest credibility first: Tier 1A (PubMed/MEDLINE), Tier 1B (Peer-Reviewed Crossref/OpenAlex DOI), Tier 2 (SSIAR-cataloged non-DOI papers), and Tier 3 (Venue-Flagged — preserved transparently for completeness, never counted in Tier 1 totals). Retracted publications and acronym collisions are quarantined publicly below.",
+    "coi_disclosure": "Open-science tracker maintained by volunteer researchers affiliated with Art of Living Germany (Scientific Curation Lead: Pranitha Rokkam, UKE Hamburg; Tech & Pipelines: Hemang Kumawat). Synchronized with NCBI PubMed, Crossref/OpenAlex, SSIAR, and ClinicalTrials.gov.",
+    "inclusion_rule": "Published studies across Sudarshan Kriya Yoga (SKY), Sahaj Samadhi Meditation, Sri Sri Yoga, YES! / Youth, Ayurveda, and related Art of Living programs, paired with registered ClinicalTrials.gov protocols. Retracted records and acronym collisions are documented transparently below.",
     "do_not_claim_policy": "Effect sizes, pooled meta-analysis numbers, and clinical recommendations remain intentionally unpopulated until human PICO verification and active-control comparator adjudication are signed off. Terminated, withdrawn, unknown-status, and null trials are displayed with equal prominence.",
     "respiratory_hrv_confound_note": "During slow/paced breathing near ~6 breaths/min, RMSSD and RSA rise mechanically from respiratory rate and tidal volume alone without proving a tonic change in vagal tone (Laborde et al. 2022; Ritz 2024). Honest wearable SKY endpoints must measure post-practice spontaneous breathing against an active slow-breathing control."
   },
@@ -335,14 +329,11 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:42874820",
@@ -372,15 +363,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 2550,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -415,15 +403,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 2570,
       "study_design_ssiar": "Pilot Study"
     },
@@ -461,15 +446,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 511,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -511,15 +493,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 484,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -556,15 +535,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 485
     },
     {
@@ -596,15 +572,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 415,
       "study_design_ssiar": "Pilot Study"
     },
@@ -643,15 +616,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 478,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -685,17 +655,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 242,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:38321567",
@@ -730,15 +697,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 51
     },
     {
@@ -772,15 +736,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 186,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -819,15 +780,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 50,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -859,15 +817,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 118,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -903,15 +858,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 54,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -943,17 +895,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 400,
       "study_design_ssiar": "Double-Blind RCT",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:37536025",
@@ -983,17 +932,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 396,
       "study_design_ssiar": "Double-Blind RCT",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:38026380",
@@ -1023,17 +969,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 46,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:36989479",
@@ -1068,15 +1011,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 185,
       "study_design_ssiar": "Quasi-Experimental Study"
     },
@@ -1116,15 +1056,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 121,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1157,15 +1094,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 184,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1204,15 +1138,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 22,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1250,15 +1181,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 99,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1298,15 +1226,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 60,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1346,15 +1271,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 23
     },
     {
@@ -1389,15 +1311,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 25,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1430,15 +1349,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 27,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -1472,15 +1388,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 45,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1515,15 +1428,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 95
     },
     {
@@ -1556,15 +1466,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 100,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1602,15 +1509,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 21,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1652,15 +1556,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 391
     },
     {
@@ -1696,15 +1597,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 97,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -1736,15 +1634,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 6,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1782,15 +1677,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 75,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -1832,15 +1724,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 389
     },
     {
@@ -1877,15 +1766,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 5
     },
     {
@@ -1920,15 +1806,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 178,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -1962,15 +1845,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 82,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2006,15 +1886,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 177,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2048,15 +1925,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 417
     },
     {
@@ -2094,14 +1968,11 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:25158633",
@@ -2137,15 +2008,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 34,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2179,15 +2047,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 32,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2221,15 +2086,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 31,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2264,15 +2126,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 33
     },
     {
@@ -2305,15 +2164,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 38,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2349,15 +2205,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 35,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2393,15 +2246,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 107,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2439,15 +2289,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 106,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2479,17 +2326,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 170,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:10708840",
@@ -2521,15 +2365,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 167,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -2564,15 +2405,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 246,
       "study_design_ssiar": "Meta-Analysis"
     },
@@ -2605,15 +2443,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 249,
       "study_design_ssiar": "Systematic Review"
     },
@@ -2646,15 +2481,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 256
     },
     {
@@ -2690,14 +2522,11 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:40988827",
@@ -2726,15 +2555,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 769,
       "study_design_ssiar": "Narrative Review"
     },
@@ -2765,17 +2591,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 404,
       "study_design_ssiar": "Meta-Analysis",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:37923236",
@@ -2808,14 +2631,11 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:37063942",
@@ -2846,15 +2666,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 408,
       "study_design_ssiar": "Narrative Review"
     },
@@ -2887,17 +2704,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 376,
       "study_design_ssiar": "",
       "country": "Italy",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:35496325",
@@ -2926,17 +2740,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 405,
       "study_design_ssiar": "Review",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:34535521",
@@ -2970,15 +2781,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 24
     },
     {
@@ -3009,14 +2817,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:32155939",
@@ -3054,17 +2859,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 424,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:29456355",
@@ -3098,15 +2900,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 1
     },
     {
@@ -3137,17 +2936,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 12,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:22813667",
@@ -3176,17 +2972,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 14,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:22132353",
@@ -3215,17 +3008,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 15,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:20387774",
@@ -3256,17 +3046,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 62,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:20098228",
@@ -3295,17 +3082,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 16,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:19735239",
@@ -3334,17 +3118,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 65,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:16926053",
@@ -3376,17 +3157,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 129,
       "study_design_ssiar": "",
       "country": "United Kingdom",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:15750381",
@@ -3421,15 +3199,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 70,
       "study_design_ssiar": "Systematic Review"
     },
@@ -3460,17 +3235,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 68,
       "study_design_ssiar": "",
       "country": "United Kingdom",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:36288364",
@@ -3502,15 +3274,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "pilot",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 57
     },
     {
@@ -3543,15 +3312,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "pilot",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 402,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -3588,15 +3354,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "pilot",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 85,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -3632,15 +3395,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "pilot",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 67,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)"
     },
@@ -3675,15 +3435,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 248,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -3722,17 +3479,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 255,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:41805561",
@@ -3762,15 +3516,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 244,
       "study_design_ssiar": "Single-Case Study"
     },
@@ -3806,15 +3557,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 471,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -3851,17 +3599,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 468,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:40849592",
@@ -3895,15 +3640,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 768,
       "study_design_ssiar": "Quasi-Experimental Study"
     },
@@ -3937,15 +3679,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 49,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -3981,17 +3720,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 406,
       "study_design_ssiar": "Cross-Sectional Study",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:38309223",
@@ -4022,14 +3758,11 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:38258889",
@@ -4058,15 +3791,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 52
     },
     {
@@ -4099,15 +3829,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 53,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -4143,15 +3870,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 48
     },
     {
@@ -4186,15 +3910,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 55,
       "study_design_ssiar": "Two-Arm Non-Randomised Pre-Post Study"
     },
@@ -4229,15 +3950,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 126,
       "study_design_ssiar": "Two-Arm Pre-Post Study"
     },
@@ -4268,17 +3986,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 398,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:34097652",
@@ -4308,15 +4023,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 26,
       "study_design_ssiar": "Observational Study (General)"
     },
@@ -4351,15 +4063,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 43,
       "study_design_ssiar": "Observational Study (General)"
     },
@@ -4391,15 +4100,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 101
     },
     {
@@ -4429,17 +4135,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 395,
       "study_design_ssiar": "In-vitro Study",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:36120271",
@@ -4472,15 +4175,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 61,
       "study_design_ssiar": "Single-Arm Observational Study"
     },
@@ -4512,15 +4212,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 56
     },
     {
@@ -4554,17 +4251,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 428,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:34301513",
@@ -4598,15 +4292,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 382,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -4641,15 +4332,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 183,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -4684,15 +4372,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 58,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -4724,17 +4409,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 59,
       "study_design_ssiar": "Observational Study (General)",
       "country": "Turkey",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:34227848",
@@ -4763,15 +4445,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 102,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -4803,15 +4482,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 30,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -4847,15 +4523,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 28,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -4887,17 +4560,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 44,
       "study_design_ssiar": "Cross-Sectional Study",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:33623726",
@@ -4929,15 +4599,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 29,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -4972,15 +4639,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 423
     },
     {
@@ -5010,15 +4674,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 76,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -5050,17 +4711,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 131,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:32030021",
@@ -5090,15 +4748,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 74,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -5132,15 +4787,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 181,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -5175,15 +4827,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 2,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -5215,15 +4864,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 640,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -5258,15 +4904,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 641
     },
     {
@@ -5300,15 +4943,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 4,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -5342,15 +4982,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 3
     },
     {
@@ -5382,15 +5019,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 8,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -5424,15 +5058,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 179,
       "study_design_ssiar": "Case Series"
     },
@@ -5464,17 +5095,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 482,
       "study_design_ssiar": "",
       "country": "Italy",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:28546676",
@@ -5508,15 +5136,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 79,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -5554,15 +5179,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 7,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)"
     },
@@ -5594,15 +5216,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 9
     },
     {
@@ -5634,15 +5253,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 477,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)"
     },
@@ -5674,15 +5290,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 84,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)"
     },
@@ -5718,15 +5331,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 13,
       "study_design_ssiar": "Quasi-Experimental Study"
     },
@@ -5760,15 +5370,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 11
     },
     {
@@ -5801,17 +5408,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 37,
       "study_design_ssiar": "Two-Arm Pre-Post Study",
       "country": "United States",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:23613970",
@@ -5842,15 +5446,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 36,
       "study_design_ssiar": "Controlled Crossover Study"
     },
@@ -5882,15 +5483,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 39
     },
     {
@@ -5925,15 +5523,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 40,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -5965,17 +5560,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 41,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:22319901",
@@ -6005,15 +5597,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 42
     },
     {
@@ -6045,17 +5634,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 64,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)",
       "country": "Florida",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:21280542",
@@ -6085,15 +5671,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 63
     },
     {
@@ -6125,15 +5708,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 642,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -6167,15 +5747,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 66,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -6206,14 +5783,11 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "PMID:16422138",
@@ -6243,15 +5817,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 171
     },
     {
@@ -6287,15 +5858,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 17,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)"
     },
@@ -6330,15 +5898,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 69
     },
     {
@@ -6371,15 +5936,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 18,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -6413,15 +5975,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 71,
       "study_design_ssiar": "Quasi-Experimental Study"
     },
@@ -6455,15 +6014,12 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "pubmed",
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed",
+      "index_source": "PubMed",
       "ssiar_record_number": 168,
       "study_design_ssiar": "Quasi-Experimental Study"
     },
@@ -6495,17 +6051,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1a_pubmed",
-      "venue_flag": "",
       "ssiar_record_number": 72,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1a_pubmed_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 1,
-      "tier_label": "Tier 1A · PubMed"
+      "index_source": "PubMed"
     },
     {
       "id": "SSIAR:250",
@@ -6536,17 +6089,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 250,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "United States",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1177/09727531251318810",
@@ -6575,17 +6125,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 486,
       "study_design_ssiar": "",
       "country": "Uttarakhand",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.18502/tim.v9i4.17474",
@@ -6622,17 +6169,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 416,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1177/09727531251359827",
@@ -6663,17 +6207,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 767,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1002/ceas.70007",
@@ -6704,17 +6245,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 772,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "United States",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1016/j.ard.2025.05.794",
@@ -6749,17 +6287,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 237,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "United Kingdom",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4401484193",
@@ -6789,15 +6324,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 116
     },
     {
@@ -6828,15 +6360,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 123,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -6867,15 +6396,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "rct",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 105,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)"
     },
@@ -6908,14 +6434,11 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "review",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4391234205",
@@ -6947,15 +6470,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 119
     },
     {
@@ -6988,15 +6508,12 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 122
     },
     {
@@ -7029,17 +6546,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 409,
       "study_design_ssiar": "Narrative Review",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.4103/jopcs.jopcs_4_21",
@@ -7073,17 +6587,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "review",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 426,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.3390/nursrep16090318",
@@ -7114,17 +6625,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 2540,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "United States",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4408742320",
@@ -7156,15 +6664,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 392,
       "study_design_ssiar": "Pilot Study"
     },
@@ -7196,15 +6701,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 469,
       "study_design_ssiar": "Pilot Study"
     },
@@ -7239,17 +6741,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 112,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "SSIAR:383",
@@ -7285,17 +6784,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 383,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1007/s41782-021-00162-4",
@@ -7328,17 +6824,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 113,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W3169220566",
@@ -7369,15 +6862,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 114,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -7415,17 +6905,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "pilot",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 98,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.4103/jacr.jacr_94_25",
@@ -7459,17 +6946,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 252,
       "study_design_ssiar": "Single-Case Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1007/978-3-032-19974-4_22",
@@ -7498,17 +6982,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 2580,
       "study_design_ssiar": "In-vitro Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "SSIAR:251",
@@ -7539,17 +7020,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 251,
       "study_design_ssiar": "Two-Arm Non-Randomised Pre-Post Study",
       "country": "Ukraine",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.64898/2026.03.09.710276v1",
@@ -7579,17 +7057,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 243,
       "study_design_ssiar": "Two-Arm Pre-Post Study",
       "country": "Ireland",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.61113/impact.v2i2.1544",
@@ -7621,17 +7096,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 2560,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W7221449932",
@@ -7659,14 +7131,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.4103/ojp.ojp_11_25",
@@ -7701,17 +7170,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 771,
       "study_design_ssiar": "Two-Arm Non-Randomised Pre-Post Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4415760308",
@@ -7743,14 +7209,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1016/j.bbii.2025.100131",
@@ -7784,17 +7247,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 236,
       "study_design_ssiar": "Quasi-Experimental Study",
       "country": "United States",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "SSIAR:245",
@@ -7827,17 +7287,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 245,
       "study_design_ssiar": "Cross-Sectional Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "SSIAR:487",
@@ -7870,17 +7327,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 487,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W7116903950",
@@ -7908,14 +7362,11 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4416678089",
@@ -7944,14 +7395,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1044/2025_persp-24-00099",
@@ -7981,17 +7429,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 483,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4403862658",
@@ -8020,14 +7465,11 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4404867087",
@@ -8055,14 +7497,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4406684548",
@@ -8090,14 +7529,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.3233/his-240032",
@@ -8129,17 +7565,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 117,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.21926/obm.icm.2304059",
@@ -8172,17 +7605,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 120,
       "study_design_ssiar": "Single-Case Study",
       "country": "United States",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4309819679",
@@ -8215,15 +7645,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 125
     },
     {
@@ -8257,17 +7684,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 124,
       "study_design_ssiar": "Quasi-Experimental Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W4312259278",
@@ -8297,14 +7721,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.56490/ijhs.2022.4102",
@@ -8334,17 +7755,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 111,
       "study_design_ssiar": "Qualitative Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W3127612189",
@@ -8373,15 +7791,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 115
     },
     {
@@ -8412,17 +7827,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 134,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.5539/jsd.v13n5p92",
@@ -8451,17 +7863,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 413,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2936644512",
@@ -8492,14 +7901,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1177/1473225419889195",
@@ -8528,17 +7934,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 78,
       "study_design_ssiar": "Qualitative Study",
       "country": "Scotland",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "SSIAR:109",
@@ -8567,17 +7970,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 109,
       "study_design_ssiar": "",
       "country": "United Arab Emirates",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2904910553",
@@ -8609,15 +8009,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 73
     },
     {
@@ -8648,14 +8045,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2729789239",
@@ -8683,15 +8077,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 81
     },
     {
@@ -8730,17 +8121,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 425,
       "study_design_ssiar": "Quasi-Experimental Study",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2752250523",
@@ -8771,14 +8159,11 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2508591111",
@@ -8809,15 +8194,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 86,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -8853,15 +8235,12 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 77,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -8893,15 +8272,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 83,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -8933,15 +8309,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 87,
       "study_design_ssiar": "Observational Study (General)"
     },
@@ -8971,15 +8344,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 88
     },
     {
@@ -9008,14 +8378,11 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W1751610161",
@@ -9043,14 +8410,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2020268161",
@@ -9081,14 +8445,11 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2031530709",
@@ -9118,15 +8479,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 89
     },
     {
@@ -9155,14 +8513,11 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.1080/15555240.2011.540991",
@@ -9191,17 +8546,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 91,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.10520/ejc83597",
@@ -9232,17 +8584,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 160,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "South Africa",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "DOI:10.5298/1081-5937-39.2.03",
@@ -9272,17 +8621,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 108,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "SSIAR:127",
@@ -9314,17 +8660,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
       "ssiar_record_number": 127,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI"
+      "index_source": "DOI / Crossref"
     },
     {
       "id": "OA:W2082307724",
@@ -9354,15 +8697,12 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 110,
       "study_design_ssiar": "Single-Arm Pre-Post Study"
     },
@@ -9396,15 +8736,12 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 130,
       "study_design_ssiar": "Cross-Sectional Study"
     },
@@ -9435,15 +8772,12 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier1b_doi",
-      "venue_flag": "",
-      "verification_status": "tier1b_doi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "openalex",
         "ssiar"
       ],
-      "tier_rank": 2,
-      "tier_label": "Tier 1B · Peer-Reviewed DOI",
+      "index_source": "DOI / Crossref",
       "ssiar_record_number": 92,
       "study_design_ssiar": "Observational Study (General)"
     },
@@ -9476,17 +8810,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "rct",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 238,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:401",
@@ -9516,17 +8847,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "rct",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 401,
       "study_design_ssiar": "Double-Blind RCT",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:144",
@@ -9556,17 +8884,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 144,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:155",
@@ -9596,17 +8921,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "rct",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 155,
       "study_design_ssiar": "Randomised Controlled Trial (RCT)",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:774",
@@ -9644,17 +8966,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "review",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 774,
       "study_design_ssiar": "Narrative Review",
       "country": "Mexico",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:239",
@@ -9685,17 +9004,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "review",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 239,
       "study_design_ssiar": "Narrative Review",
       "country": "Colombia",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:420",
@@ -9725,17 +9041,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "review",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 420,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:153",
@@ -9765,17 +9078,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "review",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 153,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:254",
@@ -9806,17 +9116,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "pilot",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 254,
       "study_design_ssiar": "Master's Thesis / Research Proposal (Protocol)",
       "country": "United States",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:247",
@@ -9846,17 +9153,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 247,
       "study_design_ssiar": "Cross-Sectional Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:241",
@@ -9886,17 +9190,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 241,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:711",
@@ -9926,17 +9227,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 711,
       "study_design_ssiar": "Two-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:470",
@@ -9966,17 +9264,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 470,
       "study_design_ssiar": "Quasi-Experimental Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:172",
@@ -10007,17 +9302,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 172,
       "study_design_ssiar": "",
       "country": "Netherlands",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:414",
@@ -10046,17 +9338,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 414,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:403",
@@ -10085,17 +9374,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 403,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "United Arab Emirates",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:136",
@@ -10125,17 +9411,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 136,
       "study_design_ssiar": "Quasi-Experimental Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:137",
@@ -10165,17 +9448,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 137,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "United Kingdom",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:138",
@@ -10204,17 +9484,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 138,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:133",
@@ -10244,17 +9521,14 @@
       ],
       "primary_domain": "depression-ptsd",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 133,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:132",
@@ -10286,17 +9560,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 132,
       "study_design_ssiar": "Quasi-Experimental Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:139",
@@ -10325,17 +9596,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 139,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:418",
@@ -10364,17 +9632,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 418,
       "study_design_ssiar": "Cross-Sectional Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:141",
@@ -10404,17 +9669,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 141,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:142",
@@ -10447,17 +9709,14 @@
       ],
       "primary_domain": "youth-campus",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 142,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:143",
@@ -10486,17 +9745,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 143,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:146",
@@ -10526,17 +9782,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 146,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:480",
@@ -10565,17 +9818,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 480,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "West Bengal",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:475",
@@ -10607,17 +9857,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 475,
       "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:151",
@@ -10646,17 +9893,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 151,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:157",
@@ -10685,17 +9929,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 157,
       "study_design_ssiar": "Observational Study (General)",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:150",
@@ -10727,17 +9968,14 @@
       ],
       "primary_domain": "stress-cortisol",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 150,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:149",
@@ -10766,17 +10004,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 149,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:159",
@@ -10807,17 +10042,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 159,
       "study_design_ssiar": "Qualitative Study",
       "country": "United States",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:152",
@@ -10846,17 +10078,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 152,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:164",
@@ -10888,17 +10117,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 164,
       "study_design_ssiar": "",
       "country": "United States",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:162",
@@ -10927,17 +10153,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 162,
       "study_design_ssiar": "Qualitative Study",
       "country": "United States",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:163",
@@ -10966,17 +10189,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 163,
       "study_design_ssiar": "",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:154",
@@ -11006,17 +10226,14 @@
       ],
       "primary_domain": "brain-eeg",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 154,
       "study_design_ssiar": "Observational Study (General)",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:165",
@@ -11047,17 +10264,14 @@
       ],
       "primary_domain": "immunity-biomarkers",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 165,
       "study_design_ssiar": "Cross-Sectional Study",
       "country": "Delhi",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
+      "index_source": "SSIAR Repository"
     },
     {
       "id": "SSIAR:166",
@@ -11094,814 +10308,14 @@
       ],
       "primary_domain": "autonomic-hrv",
       "rigor": "observational",
-      "evidence_tier": "tier2_ssiar_nondoi",
-      "venue_flag": "",
       "ssiar_record_number": 166,
       "study_design_ssiar": "Single-Arm Pre-Post Study",
       "country": "India",
-      "verification_status": "tier2_ssiar_nondoi_verified",
+      "verification_status": "indexed_awaiting_human_pico",
       "sources": [
         "ssiar"
       ],
-      "tier_rank": 3,
-      "tier_label": "Tier 2 · SSIAR Non-DOI"
-    },
-    {
-      "id": "DOI:10.26502/acmcr.96550565",
-      "kind": "doi",
-      "pmid": "",
-      "year": 2023,
-      "pubdate": "2023",
-      "title": "The Efficacy of a Plant-Based Formulation in the Symptomatic Management of Mild COVID-19 Cases: A Double-Blind, Randomized Controlled Trial",
-      "authors": [
-        "Sanjib kumar Das",
-        "Durga Prasad Dash",
-        "Pradip Kumar Panda",
-        "Sandhya Sadana",
-        "Reddy M Ravi Kumar",
-        "Hari Venkatesh K.R.",
-        "Divya Kanchibhotla"
-      ],
-      "journal": "Archives of Clinical and Medical Case Reports",
-      "doi": "10.26502/acmcr.96550565",
-      "pubmed_url": "https://doi.org/10.26502/acmcr.96550565",
-      "doi_url": "https://doi.org/10.26502/acmcr.96550565",
-      "tags": [
-        "ssiar:ayurveda-&-botanicals",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "Ayurveda & Botanicals"
-      ],
-      "domains": [
-        "stress-cortisol",
-        "immunity-biomarkers"
-      ],
-      "primary_domain": "stress-cortisol",
-      "rigor": "rct",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged publisher domain (fortunejournals.com) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 399,
-      "study_design_ssiar": "Double-Blind RCT",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:156",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2014,
-      "pubdate": "2014",
-      "title": "Effect of Sudarshan Kriya Yoga on Cardiovascular Parameters and Comorbid Anxiety in Patients With Hypertension",
-      "authors": [
-        "Narnolia"
-      ],
-      "journal": "Scholars Journal of Applied Medical Sciences",
-      "doi": "",
-      "pubmed_url": "https://www.saspublishers.com/article/7351/download/",
-      "doi_url": "https://www.saspublishers.com/article/7351/download/",
-      "tags": [
-        "ssiar:sky-breath",
-        "journal-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "autonomic-hrv",
-        "stress-cortisol"
-      ],
-      "primary_domain": "autonomic-hrv",
-      "rigor": "rct",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Scholars Journal of Applied Medical Sciences) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 156,
-      "study_design_ssiar": "Randomised Controlled Trial (RCT)",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "DOI:10.4172/2324-8947.1000108",
-      "kind": "doi",
-      "pmid": "",
-      "year": 2013,
-      "pubdate": "2013",
-      "title": "Multi-Component Yoga Breath Program for Vietnam Veteran Post Traumatic Stress Disorder: Randomized Controlled Trial",
-      "authors": [
-        "Janis J.Carter",
-        "Patricia L. Gerbarg",
-        "Richard P. Brown",
-        "Robert Stuart Ware",
-        "Martin A. Katzman"
-      ],
-      "journal": "Journal of Traumatic Stress Disorders & Treatment",
-      "doi": "10.4172/2324-8947.1000108",
-      "pubmed_url": "https://doi.org/10.4172/2324-8947.1000108",
-      "doi_url": "https://doi.org/10.4172/2324-8947.1000108",
-      "tags": [
-        "ssiar:sky-breath",
-        "research-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "depression-ptsd",
-        "stress-cortisol",
-        "autonomic-hrv"
-      ],
-      "primary_domain": "depression-ptsd",
-      "rigor": "rct",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Journal of Traumatic Stress Disorders & Treatment) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 90,
-      "study_design_ssiar": "Randomised Controlled Trial (RCT)",
-      "country": "Canada",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:411",
-      "kind": "doi",
-      "pmid": "",
-      "year": 2023,
-      "pubdate": "2023",
-      "title": "A Practical Approach to the Eight Limbs of Yoga",
-      "authors": [
-        "Divya Sharma"
-      ],
-      "journal": "Annals of Yoga and Physical Therapy",
-      "doi": "10.26420/annyogaphysther.2023.1052",
-      "pubmed_url": "https://doi.org/10.26420/annyogaphysther.2023.1052",
-      "doi_url": "https://doi.org/10.26420/annyogaphysther.2023.1052",
-      "tags": [
-        "ssiar:sri-sri-yoga",
-        "review-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "Sri Sri Yoga"
-      ],
-      "domains": [
-        "stress-cortisol"
-      ],
-      "primary_domain": "stress-cortisol",
-      "rigor": "review",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Annals of Yoga and Physical Therapy) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 411,
-      "study_design_ssiar": "",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:158",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2014,
-      "pubdate": "2014",
-      "title": "Electroencephalographic Evaluation of Sudarshan Kriya",
-      "authors": [
-        "Meshram and Fulpatil"
-      ],
-      "journal": "International Journal of Science and Research",
-      "doi": "",
-      "pubmed_url": "https://www.ijsr.net/archive/v3i7/MDIwMTQ5NDk=.pdf",
-      "doi_url": "https://www.ijsr.net/archive/v3i7/MDIwMTQ5NDk=.pdf",
-      "tags": [
-        "ssiar:sky-breath",
-        "review-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "autonomic-hrv"
-      ],
-      "primary_domain": "autonomic-hrv",
-      "rigor": "review",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (International Journal of Science and Research) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 158,
-      "study_design_ssiar": "",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:397",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2024,
-      "pubdate": "2024",
-      "title": "Evaluating the Efficacy of a Traditional Siddha Formulation Among COVID-Infected Syrian Golden Hamsters: An In Vivo Study",
-      "authors": [
-        "Kanchibhotla"
-      ],
-      "journal": "Journal of Ayurveda and Holistic Medicine",
-      "doi": "",
-      "pubmed_url": "https://jahm.co.in/index.php/jahm/article/view/1100/786",
-      "doi_url": "https://jahm.co.in/index.php/jahm/article/view/1100/786",
-      "tags": [
-        "ssiar:ayurveda-&-botanicals",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "Ayurveda & Botanicals"
-      ],
-      "domains": [
-        "stress-cortisol",
-        "immunity-biomarkers"
-      ],
-      "primary_domain": "stress-cortisol",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Journal of Ayurveda and Holistic Medicine) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 397,
-      "study_design_ssiar": "In-vivo Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:161",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2023,
-      "pubdate": "2023",
-      "title": "Association of Sudarshan Kriya Yoga (A Yogic Breathing Practice) With Improved Cognitive Abilities: A Cross-Sectional Study on Adolescents",
-      "authors": [
-        "Subramanian Saumya and Kaushik Bharti Kanchibhotla Divya",
-        "Saumya Subramanian",
-        "Kaushik Bharti"
-      ],
-      "journal": "Journal of Positive School Psychology",
-      "doi": "",
-      "pubmed_url": "https://journalppw.com/index.php/jpsp/article/view/16145",
-      "doi_url": "https://journalppw.com/index.php/jpsp/article/view/16145",
-      "tags": [
-        "ssiar:sky-breath",
-        "ssiar:yes!-&-youth",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "SKY Breath",
-        "YES! & Youth"
-      ],
-      "domains": [
-        "youth-campus",
-        "brain-eeg",
-        "autonomic-hrv"
-      ],
-      "primary_domain": "youth-campus",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Journal of Positive School Psychology) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 161,
-      "study_design_ssiar": "Cross-Sectional Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:379",
-      "kind": "doi",
-      "pmid": "",
-      "year": 2021,
-      "pubdate": "2021",
-      "title": "Enhancement of the Cognitive Abilities in Visually Impaired Children Following a Yoga-Based Intervention",
-      "authors": [
-        "Molecular Biology and Genetics",
-        "Divya Kanchibhotla",
-        "Senthil Kumar Subramanian",
-        "Shashank Kulkarni"
-      ],
-      "journal": "Annals of Yoga and Physical Therapy",
-      "doi": "10.26420/annyogaphysther.2021.1046",
-      "pubmed_url": "https://doi.org/10.26420/annyogaphysther.2021.1046",
-      "doi_url": "https://doi.org/10.26420/annyogaphysther.2021.1046",
-      "tags": [
-        "ssiar:amp-&-intuition",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "AMP & Intuition"
-      ],
-      "domains": [
-        "brain-eeg",
-        "youth-campus"
-      ],
-      "primary_domain": "brain-eeg",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Annals of Yoga and Physical Therapy) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 379,
-      "study_design_ssiar": "Single-Arm Pre-Post Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:388",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2019,
-      "pubdate": "2019",
-      "title": "Effect of Automatic Self-Transcending Meditation on Mental Health by Reducing Stress and Improving Sleep in Adults",
-      "authors": [
-        "Kanchibhotla"
-      ],
-      "journal": "International Journal of Scientific Research and Reviews",
-      "doi": "",
-      "pubmed_url": "https://www.semanticscholar.org/paper/Effect-of-Automatic-Self-Transcending-Meditation-on-Divya-Shashank/adbfb327f9c1a7ce6ac26649319d94aae7151a2b",
-      "doi_url": "https://www.semanticscholar.org/paper/Effect-of-Automatic-Self-Transcending-Meditation-on-Divya-Shashank/adbfb327f9c1a7ce6ac26649319d94aae7151a2b",
-      "tags": [
-        "ssiar:meditation-(general)",
-        "ssiar:sahaj-samadhi",
-        "research-article"
-      ],
-      "source_bucket": "sahaj-samadhi",
-      "programs": [
-        "Meditation (General)",
-        "Sahaj Samadhi"
-      ],
-      "domains": [
-        "stress-cortisol",
-        "immunity-biomarkers"
-      ],
-      "primary_domain": "stress-cortisol",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (International Journal of Scientific Research and Reviews) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 388,
-      "study_design_ssiar": "Single-Arm Pre-Post Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:135",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2019,
-      "pubdate": "2019",
-      "title": "Effectiveness of Sudarshan Kriya Yoga Therapy for Reduction of Blood Pressure Among Hypertensive Clients in a Selected Rural Health Center",
-      "authors": [
-        "Patel and Dhaya"
-      ],
-      "journal": "International Journal of Science and Research",
-      "doi": "",
-      "pubmed_url": "https://www.ijsr.net/archive/v8i5/ART20198322.pdf",
-      "doi_url": "https://www.ijsr.net/archive/v8i5/ART20198322.pdf",
-      "tags": [
-        "ssiar:sky-breath",
-        "research-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "immunity-biomarkers",
-        "autonomic-hrv"
-      ],
-      "primary_domain": "immunity-biomarkers",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (International Journal of Science and Research) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 135,
-      "study_design_ssiar": "",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:378",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2019,
-      "pubdate": "2019",
-      "title": "Intuition Program: A Unique Yoga and Breathing Program That Enhances Intuitive Ability and Cognition in Children",
-      "authors": [
-        "Kanchibhotla"
-      ],
-      "journal": "International Journal of Current Advanced Research",
-      "doi": "",
-      "pubmed_url": "https://journalijcar.org/issues/intuition-program-unique-yoga-and-breathing-program-enhances-intuitive-ability-and-cognition",
-      "doi_url": "https://journalijcar.org/issues/intuition-program-unique-yoga-and-breathing-program-enhances-intuitive-ability-and-cognition",
-      "tags": [
-        "ssiar:amp-&-intuition",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "AMP & Intuition"
-      ],
-      "domains": [
-        "brain-eeg",
-        "youth-campus",
-        "autonomic-hrv"
-      ],
-      "primary_domain": "brain-eeg",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (International Journal of Current Advanced Research) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 378,
-      "study_design_ssiar": "Single-Arm Pre-Post Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:410",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2019,
-      "pubdate": "2019",
-      "title": "Yoga in India: A Study on Perception and Practice of Yoga Among the Indian Populace",
-      "authors": [
-        "Kanchibhotla and Rau"
-      ],
-      "journal": "International Journal of Current Advanced Research",
-      "doi": "",
-      "pubmed_url": "https://journalijcar.org/sites/default/files/issue-files/10139-A-2019.pdf",
-      "doi_url": "https://journalijcar.org/sites/default/files/issue-files/10139-A-2019.pdf",
-      "tags": [
-        "ssiar:sri-sri-yoga",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "Sri Sri Yoga"
-      ],
-      "domains": [
-        "stress-cortisol"
-      ],
-      "primary_domain": "stress-cortisol",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (International Journal of Current Advanced Research) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 410,
-      "study_design_ssiar": "Cross-Sectional Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:412",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2018,
-      "pubdate": "2018",
-      "title": "Yoga-Based Leadership Program and Perceived Stress Level of Rural Youth",
-      "authors": [
-        "Kanchibhotla"
-      ],
-      "journal": "Journal of Emerging Technologies and Innovative Research",
-      "doi": "",
-      "pubmed_url": "http://www.ssiar.org/latestpublicationpdf/12.pdf",
-      "doi_url": "http://www.ssiar.org/latestpublicationpdf/12.pdf",
-      "tags": [
-        "ssiar:sky-breath",
-        "ssiar:yes!-&-youth",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "SKY Breath",
-        "YES! & Youth"
-      ],
-      "domains": [
-        "youth-campus",
-        "stress-cortisol",
-        "autonomic-hrv"
-      ],
-      "primary_domain": "youth-campus",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Journal of Emerging Technologies and Innovative Research) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 412,
-      "study_design_ssiar": "Observational Study (General)",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "DOI:10.25215/0203.023",
-      "kind": "doi",
-      "pmid": "",
-      "year": 2015,
-      "pubdate": "2015",
-      "title": "Effectiveness of the Art of Living YES! Programme on School Students",
-      "authors": [
-        "Sweta Sharadkumar Chauhan"
-      ],
-      "journal": "International Journal of Indian Psychology",
-      "doi": "10.25215/0203.023",
-      "pubmed_url": "https://doi.org/10.25215/0203.023",
-      "doi_url": "https://doi.org/10.25215/0203.023",
-      "tags": [
-        "ssiar:sky-breath",
-        "ssiar:yes!-&-youth",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "SKY Breath",
-        "YES! & Youth"
-      ],
-      "domains": [
-        "youth-campus",
-        "autonomic-hrv"
-      ],
-      "primary_domain": "youth-campus",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (International Journal of Indian Psychology) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 94,
-      "study_design_ssiar": "Single-Arm Observational Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "DOI:10.25215/0204.070",
-      "kind": "doi",
-      "pmid": "",
-      "year": 2015,
-      "pubdate": "2015",
-      "title": "Effectiveness of the Art of Living YES+ Programme on College Students",
-      "authors": [
-        "Sweta Sharadkumar Chauhan"
-      ],
-      "journal": "International Journal of Indian Psychology",
-      "doi": "10.25215/0204.070",
-      "pubmed_url": "https://doi.org/10.25215/0204.070",
-      "doi_url": "https://doi.org/10.25215/0204.070",
-      "tags": [
-        "ssiar:sky-breath",
-        "ssiar:yes!-&-youth",
-        "research-article"
-      ],
-      "source_bucket": "aol-other-programs",
-      "programs": [
-        "SKY Breath",
-        "YES! & Youth"
-      ],
-      "domains": [
-        "youth-campus",
-        "autonomic-hrv"
-      ],
-      "primary_domain": "youth-campus",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (International Journal of Indian Psychology) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 93,
-      "study_design_ssiar": "Single-Arm Observational Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:421",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2015,
-      "pubdate": "2015",
-      "title": "Short-Term Effect of Sudarshan Kriya Yoga on Gingival Crevicular Fluid (GCF) Glucose Levels in Diabetic and Non-Diabetic Patients",
-      "authors": [
-        "Kripal"
-      ],
-      "journal": "Scholars Journal of Dental Sciences",
-      "doi": "",
-      "pubmed_url": "https://www.saspublishers.com/media/articles/SJDS_23A218-221.pdf",
-      "doi_url": "https://www.saspublishers.com/media/articles/SJDS_23A218-221.pdf",
-      "tags": [
-        "ssiar:sky-breath",
-        "research-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "autonomic-hrv"
-      ],
-      "primary_domain": "autonomic-hrv",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged publisher domain (saspublishers.com) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 421,
-      "study_design_ssiar": "",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:148",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2014,
-      "pubdate": "2014",
-      "title": "Quality of Life After Menopause: Effects of Hormone Replacement Therapy, Vitamin E, and Sudarshan Kriya Yoga Practice: A Comparative Study",
-      "authors": [
-        "H H Geetha",
-        "H. Chitra",
-        "N. S. Kubera",
-        "M Pranathi."
-      ],
-      "journal": "Biomedical Research",
-      "doi": "",
-      "pubmed_url": "https://www.alliedacademies.org/articles/quality-of-life-after-menopause-effects-of-hormone-replacement-therapyvitamin-e-and-sudarhana-kriya-yoga-practice-a-comparative-study.pdf",
-      "doi_url": "https://www.alliedacademies.org/articles/quality-of-life-after-menopause-effects-of-hormone-replacement-therapyvitamin-e-and-sudarhana-kriya-yoga-practice-a-comparative-study.pdf",
-      "tags": [
-        "ssiar:sky-breath",
-        "research-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "autonomic-hrv",
-        "stress-cortisol"
-      ],
-      "primary_domain": "autonomic-hrv",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged publisher domain (alliedacademies.org) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 148,
-      "study_design_ssiar": "Non-Randomised Controlled Trial (Non-RCT)",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:419",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2011,
-      "pubdate": "2011",
-      "title": "Short-Term Effect of Sudarshan Kriya Yoga on Lipid and Hormone Profile of Type 2 Diabetic Patients",
-      "authors": [
-        "A Vedamurthachar",
-        "Anita R. Bijoor",
-        "Agte Vaishali",
-        "Swathi B. Reddy",
-        "B S Lakshmi",
-        "Karnataka India"
-      ],
-      "journal": "Research Journal of Chemical Sciences",
-      "doi": "",
-      "pubmed_url": "https://www.isca.in/rjcs/Archives/v1/i9/14.ISCA-RJCS-2011-205.pdf",
-      "doi_url": "https://www.isca.in/rjcs/Archives/v1/i9/14.ISCA-RJCS-2011-205.pdf",
-      "tags": [
-        "ssiar:sky-breath",
-        "research-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "autonomic-hrv"
-      ],
-      "primary_domain": "autonomic-hrv",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Research Journal of Chemical Sciences) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 419,
-      "study_design_ssiar": "Single-Arm Pre-Post Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
-    },
-    {
-      "id": "SSIAR:476",
-      "kind": "ssiar",
-      "pmid": "",
-      "year": 2010,
-      "pubdate": "2010",
-      "title": "Study of Lipid Profile and Pulmonary Functions in Subjects Participating in Sudarshan Kriya Yoga",
-      "authors": [
-        "Anjum K. Sayyed",
-        "Jyotsna Arun Patil",
-        "Vilas U. Chavan",
-        "Shrirang N. Patil",
-        "Sujeet Narayan Charugulla",
-        "Ajit V. Sontakke",
-        "Neelima Kantak"
-      ],
-      "journal": "Al Ameen Journal of Medical Science",
-      "doi": "",
-      "pubmed_url": "https://www.semanticscholar.org/paper/Study-of-lipid-profile-and-pulmonary-functions-in-Sayyed-Patil/055c0492780c212915432a648ca83a1d395e2fad",
-      "doi_url": "https://www.semanticscholar.org/paper/Study-of-lipid-profile-and-pulmonary-functions-in-Sayyed-Patil/055c0492780c212915432a648ca83a1d395e2fad",
-      "tags": [
-        "ssiar:sky-breath",
-        "research-article"
-      ],
-      "source_bucket": "ssiar-repository",
-      "programs": [
-        "SKY Breath"
-      ],
-      "domains": [
-        "autonomic-hrv"
-      ],
-      "primary_domain": "autonomic-hrv",
-      "rigor": "observational",
-      "evidence_tier": "tier3_venue_flagged",
-      "venue_flag": "Flagged journal venue (Al Ameen Journal of Medical Science) — verify peer-review standing before citing in clinical claims",
-      "ssiar_record_number": 476,
-      "study_design_ssiar": "Single-Arm Pre-Post Study",
-      "country": "India",
-      "verification_status": "tier3_venue_flagged_verify",
-      "sources": [
-        "ssiar"
-      ],
-      "tier_rank": 4,
-      "tier_label": "Tier 3 · Venue Flag"
+      "index_source": "SSIAR Repository"
     }
   ],
   "trials": [
@@ -11934,8 +10348,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_active",
       "url": "https://clinicaltrials.gov/study/NCT07220421",
       "verification_status": "registered_protocol_unreviewed"
@@ -11966,8 +10378,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "brain-eeg",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_active",
       "url": "https://clinicaltrials.gov/study/NCT06581523",
       "verification_status": "registered_protocol_unreviewed"
@@ -12001,8 +10411,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "youth-campus",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_active",
       "url": "https://clinicaltrials.gov/study/NCT07415460",
       "verification_status": "registered_protocol_unreviewed"
@@ -12033,8 +10441,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT07510256",
       "verification_status": "registered_protocol_unreviewed"
@@ -12063,8 +10469,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT05468112",
       "verification_status": "registered_protocol_unreviewed"
@@ -12098,8 +10502,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT05523414",
       "verification_status": "registered_protocol_unreviewed"
@@ -12131,8 +10533,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT05388110",
       "verification_status": "registered_protocol_unreviewed"
@@ -12166,8 +10566,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_active",
       "url": "https://clinicaltrials.gov/study/NCT05235828",
       "verification_status": "registered_protocol_unreviewed"
@@ -12202,8 +10600,6 @@
         "depression-ptsd"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT04583748",
       "verification_status": "registered_protocol_unreviewed"
@@ -12238,8 +10634,6 @@
         "depression-ptsd"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT05956470",
       "verification_status": "registered_protocol_unreviewed"
@@ -12269,8 +10663,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT03368560",
       "verification_status": "registered_protocol_unreviewed"
@@ -12306,8 +10698,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT04368676",
       "verification_status": "registered_protocol_unreviewed"
@@ -12336,8 +10726,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT04481516",
       "verification_status": "registered_protocol_unreviewed"
@@ -12368,8 +10756,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT03229577",
       "verification_status": "registered_protocol_unreviewed"
@@ -12405,8 +10791,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT03345381",
       "verification_status": "registered_protocol_unreviewed"
@@ -12437,8 +10821,6 @@
         "depression-ptsd"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT04039568",
       "verification_status": "registered_protocol_unreviewed"
@@ -12468,8 +10850,6 @@
         "depression-ptsd"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT03534583",
       "verification_status": "registered_protocol_unreviewed"
@@ -12500,8 +10880,6 @@
         "depression-ptsd"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT03564041",
       "verification_status": "registered_protocol_unreviewed"
@@ -12531,8 +10909,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT02749253",
       "verification_status": "registered_protocol_unreviewed"
@@ -12561,8 +10937,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "autonomic-hrv",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT02661906",
       "verification_status": "registered_protocol_unreviewed"
@@ -12594,8 +10968,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT02366403",
       "verification_status": "registered_protocol_unreviewed"
@@ -12630,8 +11002,6 @@
         "youth-campus"
       ],
       "primary_domain": "stress-cortisol",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT04023968",
       "verification_status": "registered_protocol_unreviewed"
@@ -12661,8 +11031,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT02553252",
       "verification_status": "registered_protocol_unreviewed"
@@ -12691,8 +11059,6 @@
         "depression-ptsd"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT02616549",
       "verification_status": "registered_protocol_unreviewed"
@@ -12723,8 +11089,6 @@
         "stress-cortisol"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT01512303",
       "verification_status": "registered_protocol_unreviewed"
@@ -12757,8 +11121,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT02828072",
       "verification_status": "registered_protocol_unreviewed"
@@ -12789,8 +11151,6 @@
         "autonomic-hrv"
       ],
       "primary_domain": "depression-ptsd",
-      "evidence_tier": "clinical_trial",
-      "tier_rank": 1,
       "rigor": "trial_other",
       "url": "https://clinicaltrials.gov/study/NCT00256477",
       "verification_status": "registered_protocol_unreviewed"

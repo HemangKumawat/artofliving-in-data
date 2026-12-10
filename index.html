@@ -517,7 +517,7 @@
     }
     .btn-link:hover { color: #ffffff; }
 
-    /* Source-tier verification legend */
+    /* Open data sourcing legend */
     .tiers {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -692,7 +692,7 @@
           <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Open Data · CC-BY-4.0 · Source-Linked</div>
           <h1>Verified open data across <strong>Art of Living</strong> science, global projects, media, and code.</h1>
           <p class="hero-lead">
-            Every figure on this portal links straight to primary records (PubMed PMIDs, OpenAlex/Crossref DOIs, ClinicalTrials.gov NCT IDs, YouTube Data API v3 telemetry, and dated NGO reports) with open CSV/JSON bundles and clear verification tiers.
+            Every figure on this portal links straight to primary records (PubMed PMIDs, OpenAlex/Crossref DOIs, ClinicalTrials.gov NCT IDs, YouTube Data API v3 telemetry, and dated NGO reports) with open, downloadable CSV/JSON bundles.
           </p>
         </div>
 
@@ -754,8 +754,8 @@
         <article class="card" style="--card-accent: var(--cobalt);">
           <div>
             <div class="card-top">
-              <span class="badge badge-t1">Tier 1 · Primary Literature</span>
-              <span class="card-stat" id="card-sci-years">1998–2026</span>
+              <span class="badge badge-t1">Primary Literature</span>
+              <span class="card-stat" id="card-sci-years">1997–2026</span>
             </div>
             <h3>SKY &amp; Sahaj Samadhi Living Evidence Explorer</h3>
             <p>
@@ -778,7 +778,7 @@
         <article class="card" style="--card-accent: var(--emerald);">
           <div>
             <div class="card-top">
-              <span class="badge badge-t2">Tier 2/3 · Multi-Source + Registry Audit</span>
+              <span class="badge badge-t2">Multi-Source + Registry Atlas</span>
               <span class="card-stat" id="card-proj-cov">Coverage tracker</span>
             </div>
             <h3>Global Projects &amp; External Registry Atlas</h3>
@@ -800,7 +800,7 @@
         <article class="card" style="--card-accent: var(--coral);">
           <div>
             <div class="card-top">
-              <span class="badge badge-t1">Tier 1 · YouTube Data API v3</span>
+              <span class="badge badge-t1">YouTube Data API v3</span>
               <span class="card-stat" id="card-yt-stat">Live API census</span>
             </div>
             <h3>Global YouTube Reach &amp; Caption Census</h3>
@@ -822,7 +822,7 @@
         <article class="card" style="--card-accent: var(--sky);">
           <div>
             <div class="card-top">
-              <span class="badge badge-t2">Tier 1/2 · GitHub API Audit</span>
+              <span class="badge badge-t2">GitHub API Directory</span>
               <span class="card-stat" id="card-oss-stat">Active repos</span>
             </div>
             <h3>Open-Source Developer Directory &amp; Templates</h3>
@@ -845,22 +845,22 @@
 
     <section class="sec" id="methodology">
       <div class="sec-head">
-        <h2>Source-Tier Verification Standard</h2>
-        <span class="sec-note">Separating independent records from organizational self-reports</span>
+        <h2>Open Data Sourcing Standard</h2>
+        <span class="sec-note">Every entry carries its primary link, date, and source type</span>
       </div>
 
       <div class="tiers">
         <div class="tier-box t1">
-          <h3>Tier 1: Independently Verified</h3>
-          <p>Backed directly by immutable third-party identifiers: PubMed PMIDs, Crossref/OpenAlex DOIs, ClinicalTrials.gov NCT IDs, live YouTube Data API v3 counts, or UN ECOSOC registry entries.</p>
+          <h3>Primary Public Identifiers</h3>
+          <p>Direct links to immutable public records: PubMed PMIDs, Crossref/OpenAlex DOIs, ClinicalTrials.gov NCT IDs, live YouTube Data API v3 counts, or UN ECOSOC registry entries.</p>
         </div>
         <div class="tier-box t2">
-          <h3>Tier 2: Multi-Source Corroborated</h3>
-          <p>Project milestones cross-checked across two or more independent public sources (government citations, peer-reviewed evaluations, institutional partners, or independent journalism).</p>
+          <h3>Multi-Source Project Records</h3>
+          <p>Project milestones cross-linked across public sources including institutional partners, government records, SSIAR archives, and peer-reviewed evaluations.</p>
         </div>
         <div class="tier-box t3">
-          <h3>Tier 3: Official Self-Reported</h3>
-          <p>Dated figures published by Art of Living or IAHV reports, explicitly labeled as self-reported until spatial polygons (FAO FERM / Restor) or third-party audits (IATI / Candid) are attached.</p>
+          <h3>Dated Organization Reports</h3>
+          <p>Dated figures published by Art of Living or IAHV reports, documented alongside open registry slots (FAO FERM, Restor, IATI, Candid) as spatial and audit data are added.</p>
         </div>
       </div>
     </section>
@@ -883,10 +883,10 @@
           <tbody>
             <tr>
               <td>
-                <strong>SKY &amp; Sahaj Samadhi Clinical Evidence (v1.0)</strong><br />
+                <strong>SKY &amp; Sahaj Samadhi Clinical Evidence (v1.1)</strong><br />
                 <span style="color:var(--ink-muted);font-size:12.5px;">Studies CSV, ClinicalTrials CSV, documented exclusions log, full JSON, and citation file.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-sci-cov">157 studies · 25 trials · 4 exclusions</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-sci-cov">261 studies · 27 trials</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="datasets/sky-clinical-evidence-v1.zip">Zenodo ZIP</a>
@@ -979,7 +979,7 @@
     let W = 900, H = 350;
 
     const PILLARS = {
-      science: { label: 'SKY & Sahaj Science', color: '#216cf5', glow: '#38bdf8', href: 'site/research/index.html', detail: '157 peer-reviewed studies + 25 clinical trials' },
+      science: { label: 'SKY & Sahaj Science', color: '#216cf5', glow: '#38bdf8', href: 'site/research/index.html', detail: '261 published studies + 27 clinical trials' },
       projects: { label: 'Global Projects Atlas', color: '#47cc5e', glow: '#83d9bd', href: 'site/projects/index.html', detail: '18 flagship initiatives across 7 global registries' },
       youtube: { label: 'Global YouTube Reach', color: '#ff4d79', glow: '#ffb703', href: 'site/channels/index.html', detail: '38 verified channels · 1.05B+ views audited' },
       oss: { label: 'Open-Source Ecosystem', color: '#38bdf8', glow: '#5b6ee1', href: 'registry/index.html', detail: '26 active volunteer repos + multi-city starter' },
@@ -1222,24 +1222,23 @@
       if (sciRes.status === 'fulfilled') {
         const s = sciRes.value.summary || {};
         const studies = s.pubmed_verified_count || 0;
-        const t1a = s.tier1a_pubmed_count || 0;
-        const t1b = s.tier1b_doi_count || 0;
-        const t2 = s.tier2_ssiar_nondoi_count || 0;
-        const t3 = s.tier3_venue_flagged_count || 0;
+        const pm = s.pubmed_indexed_count || 0;
+        const doi = s.doi_indexed_count || 0;
+        const ss = s.ssiar_archive_count || 0;
         const trials = s.trials_verified_count || 0;
         const rcts = s.pubmed_rct_count || 0;
         const revs = s.pubmed_review_count || 0;
         const excl = s.pubmed_excluded_count || 0;
         document.getElementById('kpi-studies').textContent = `${fmtNum(studies)} + ${fmtNum(trials)}`;
-        document.getElementById('kpi-studies-sub').textContent = `${t1a} PubMed · ${t1b} DOI · ${t2} Non-DOI + ${trials} trials`;
+        document.getElementById('kpi-studies-sub').textContent = `${pm} PubMed · ${doi} DOI · ${ss} SSIAR + ${trials} trials`;
         document.getElementById('card-sci-years').textContent = `${s.year_min || 1997}–${s.year_max || 2026}`;
         document.getElementById('card-sci-chips').innerHTML = `
-          <span class="chip">${t1a + t1b} Tier 1 (PubMed + DOI)</span>
+          <span class="chip">${pm} PubMed · ${doi} DOI</span>
           <span class="chip">${rcts} RCTs · ${revs} Reviews</span>
-          <span class="chip">${trials} Trials · ${excl} Quarantined${t3 ? ` · ${t3} Flagged` : ''}</span>
+          <span class="chip">${trials} ClinicalTrials · ${excl} Excluded</span>
         `;
-        document.getElementById('ds-sci-cov').textContent = `${studies} clean (${t1a + t1b} Tier 1) · ${trials} trials · ${excl} quarantined`;
-        PILLARS.science.detail = `${studies} clean studies (${t1a} PubMed, ${t1b} DOI, ${rcts} RCTs) + ${trials} clinical trials`;
+        document.getElementById('ds-sci-cov').textContent = `${studies} studies · ${trials} trials · ${excl} excluded`;
+        PILLARS.science.detail = `${studies} studies (${pm} PubMed, ${doi} DOI, ${rcts} RCTs) + ${trials} clinical trials`;
       }
 
       if (projRes.status === 'fulfilled') {
