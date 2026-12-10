@@ -3,50 +3,281 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Art of Living Open-Source Ecosystem Registry</title>
+  <title>Open-Source Ecosystem Registry · Art of Living in Data</title>
+  <meta name="description" content="Federated open directory of active Art of Living volunteer and official GitHub repositories across India, Europe, and North America with full author credit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../templates/multi-city-chapter/tokens.css" />
   <style>
-    body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--ink); line-height: 1.55; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
-    header { background: var(--accent); color: #fff; border-radius: 18px; padding: 36px 32px; margin-bottom: 24px; }
-    header h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
-    header p { margin: 0; max-width: 72ch; color: rgba(255,255,255,0.9); }
-    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 20px; }
+    .container { max-width: 1380px; margin: 0 auto; padding: 0 24px 72px; }
+
+    .hero { padding: 34px 0 24px; }
+    .hero-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sky);
+      background: rgba(33, 108, 245, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 1.4rem + 2.3vw, 3.35rem);
+      font-weight: 300;
+      letter-spacing: -0.04em;
+      line-height: 1.06;
+      color: #ffffff;
+    }
+    .hero p { margin: 0; max-width: 72ch; color: var(--ink-muted); font-size: 15.5px; }
+    .hero code {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--sky);
+      background: rgba(33, 108, 245, 0.18);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .template-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, #216cf5 0%, #38bdf8 100%);
+      color: #040924;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(33, 108, 245, 0.38);
+      transition: transform 160ms var(--ease-out), filter 160ms var(--ease-std);
+    }
+    .template-cta:hover { filter: brightness(1.08); transform: translateY(-1px); color: #040924; }
+
+    /* Interactive Animated Playful Blue Repo Mesh Canvas */
+    .stage-shell {
+      position: relative;
+      background: radial-gradient(circle at 50% 48%, rgba(33, 108, 245, 0.24), rgba(5, 0, 41, 0.96) 72%);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 24px 68px rgba(0, 0, 0, 0.55);
+    }
+    .stage-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 18px;
+      background: rgba(9, 14, 51, 0.88);
+      border-bottom: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+    .canvas-wrap { position: relative; height: 240px; width: 100%; }
+    #repoCanvas { width: 100%; height: 100%; display: block; cursor: pointer; }
+    .repo-tip {
+      position: absolute;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate(-50%, -115%);
+      background: rgba(9, 14, 51, 0.95);
+      border: 1px solid var(--line-strong);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      color: #ffffff;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+      transition: opacity 140ms var(--ease-std);
+      max-width: 280px;
+      z-index: 10;
+    }
+    .repo-tip.show { opacity: 1; }
+    .repo-tip strong { display: block; color: var(--sky); }
+    .repo-tip span { color: var(--ink-muted); font-family: var(--font-mono); font-size: 11px; }
+
+    .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
     input[type="search"] {
-      flex: 1 1 260px; padding: 10px 14px; border: 1px solid var(--border);
-      border-radius: 10px; font-size: 0.95rem; background: var(--surface); color: var(--ink);
+      flex: 1 1 280px;
+      padding: 11px 15px;
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      background: rgba(9, 14, 51, 0.88);
+      color: var(--ink);
+      outline: none;
+      transition: border-color var(--dur-fast) var(--ease-std);
     }
-    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    input[type="search"]::placeholder { color: var(--ink-dim); }
+    input[type="search"]:focus { border-color: var(--sky); }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
     .chips button {
-      border: 1px solid var(--border); background: var(--surface); color: var(--ink);
-      padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; cursor: pointer;
+      border: 1px solid var(--line-subtle);
+      background: rgba(14, 22, 66, 0.68);
+      color: var(--ink-muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      cursor: pointer;
+      transition: all var(--dur-fast) var(--ease-std);
     }
-    .chips button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .count { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .chips button:hover { color: #ffffff; border-color: var(--line-strong); }
+    .chips button.active {
+      background: rgba(33, 108, 245, 0.30);
+      color: #ffffff;
+      border-color: var(--sky);
+      box-shadow: 0 0 16px rgba(33, 108, 245, 0.32);
+    }
+    .count {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 15px; }
     .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 18px 20px; display: flex; flex-direction: column; gap: 8px;
+      position: relative;
+      background: linear-gradient(180deg, rgba(16, 26, 76, 0.84), rgba(9, 14, 51, 0.94));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow: hidden;
+      transition: transform 220ms var(--ease-out), border-color var(--dur-fast) var(--ease-std);
     }
-    .meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.75rem; }
-    .pill { background: var(--accent-soft); color: var(--accent); font-weight: 600; padding: 2px 9px; border-radius: 999px; }
-    .pill.region { background: var(--warm-soft); color: var(--warm); }
-    .card h3 { margin: 2px 0 0; font-size: 1.04rem; }
-    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
-    .card .foot { margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; align-items: center; font-size: 0.86rem; }
-    .card a { color: var(--accent); font-weight: 600; text-decoration: none; }
-    .card a:hover { text-decoration: underline; }
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: var(--c-bar, var(--cobalt));
+      opacity: 0.85;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+    .meta { display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--font-mono); font-size: 11px; }
+    .pill {
+      background: rgba(33, 108, 245, 0.20);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.36);
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .pill.region {
+      background: rgba(131, 217, 189, 0.14);
+      color: #83d9bd;
+      border-color: rgba(131, 217, 189, 0.32);
+    }
+    .card h3 { margin: 2px 0 0; font-size: 16.5px; font-weight: 600; color: #ffffff; }
+    .card p { margin: 0; font-size: 13.5px; color: var(--ink-muted); }
+    .card .foot {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid rgba(131, 217, 189, 0.12);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-dim);
+    }
+    .card a {
+      color: var(--sky);
+      font-weight: 600;
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 7px;
+      background: rgba(33, 108, 245, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.34);
+    }
+    .card a:hover { background: rgba(33, 108, 245, 0.36); color: #ffffff; }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-subtle);
+      font-size: 12.5px;
+      color: var(--ink-dim);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a { color: var(--sky); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .container { padding: 0 14px 56px; }
+      .canvas-wrap { height: 200px; }
+      .grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>Art of Living Global Open-Source Registry</h1>
-      <p>
-        One federated directory of verified volunteer &amp; official repositories across India, Europe, North America,
-        Latin America, Africa, and the Middle East. Maintainers keep 100% credit and autonomy — list via PR in <code>registry/projects.json</code>.
-      </p>
-    </header>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Art of Living in Data</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="../site/research/index.html">SKY Science</a>
+        <a href="../site/projects/index.html">Global Projects</a>
+        <a href="../site/channels/index.html">YouTube Reach</a>
+        <a class="here" href="index.html">Open Source</a>
+        <a href="../site/start-here/index.html">Start Here</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-head">
+        <div>
+          <div class="eyebrow">Tier 1/2 · Federated Developer Directory</div>
+          <h1>Art of Living Global Open-Source Registry</h1>
+          <p>
+            One federated index of verified volunteer and official repositories across India, Europe, North America, Latin America, Africa, and the Middle East. Maintainers keep 100% credit and autonomy, and any project can be listed via PR in <code>registry/projects.json</code>.
+          </p>
+        </div>
+        <a class="template-cta" href="../templates/multi-city-chapter/index.html">Open Multi-City Chapter Template →</a>
+      </div>
+
+      <div class="stage-shell">
+        <div class="stage-bar">
+          <span>Interactive repository constellation · linked by category</span>
+          <span>Hover any star · Click to filter category or inspect</span>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="repoCanvas" aria-label="Interactive animated network constellation of Art of Living open-source repositories"></canvas>
+          <div class="repo-tip" id="repoTip" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
 
     <div class="toolbar">
       <input id="q" type="search" placeholder="Search projects, regions, maintainers (e.g. MCP, SKY, Germany, SSU)..." aria-label="Search registry" />
@@ -54,60 +285,210 @@
     </div>
     <div class="count" id="count"></div>
     <div class="grid" id="grid"></div>
-  </div>
 
-  <script id="fallback-data" type="application/json">[]</script>
+    <footer>
+      <span>Federated volunteer index · Zero trackers · Full maintainer attribution preserved.</span>
+      <span><a href="../templates/multi-city-chapter/index.html">Multi-City Template</a> · <a href="../index.html">Back to Portal Home</a></span>
+    </footer>
+  </main>
+
   <script>
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    const PALETTE = ['#216cf5', '#38bdf8', '#83d9bd', '#47cc5e', '#ffb703', '#ff4d79', '#5b6ee1'];
     let allProjects = [];
-    let activeCat = "All";
+    let activeCat = 'All';
+    let catColors = {};
+
+    const canvas = document.getElementById('repoCanvas');
+    const ctx = canvas.getContext('2d');
+    const tip = document.getElementById('repoTip');
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let W = 900, H = 240;
+    let nodes = [];
+    let mouse = { x: -999, y: -999, over: false };
+    let hovered = null;
+
+    function resizeCanvas() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = rect.width;
+      H = rect.height;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function buildMesh(projects) {
+      const cats = Array.from(new Set(projects.map(p => p.category)));
+      cats.forEach((c, i) => { catColors[c] = PALETTE[i % PALETTE.length]; });
+      nodes = projects.map((p, idx) => {
+        const ci = cats.indexOf(p.category);
+        const cx = (ci + 0.5) / Math.max(cats.length, 1);
+        const angle = (idx * 2.39996) % (Math.PI * 2);
+        const rad = 0.05 + ((idx % 4) * 0.032);
+        return {
+          p,
+          color: catColors[p.category] || '#38bdf8',
+          bx: Math.max(0.06, Math.min(0.94, cx + Math.cos(angle) * rad)),
+          by: Math.max(0.18, Math.min(0.84, 0.50 + Math.sin(angle) * (0.24 + (idx % 3) * 0.07))),
+          x: 0,
+          y: 0,
+          r: 6.5 + (idx % 3) * 2,
+          phase: idx * 0.83,
+        };
+      });
+    }
+
+    function drawMesh(t) {
+      ctx.clearRect(0, 0, W, H);
+      if (!nodes.length) return;
+      const dt = prefersReduced ? 0 : t;
+
+      for (const n of nodes) {
+        let tx = n.bx * W + Math.cos(dt * 0.0012 + n.phase) * 9;
+        let ty = n.by * H + Math.sin(dt * 0.0015 + n.phase) * 8;
+        if (mouse.over) {
+          const dx = tx - mouse.x;
+          const dy = ty - mouse.y;
+          const d = Math.hypot(dx, dy);
+          if (d < 95 && d > 1) {
+            const f = (1 - d / 95) * 14;
+            tx += (dx / d) * f;
+            ty += (dy / d) * f;
+          }
+        }
+        n.x = n.x ? n.x + (tx - n.x) * 0.14 : tx;
+        n.y = n.y ? n.y + (ty - n.y) * 0.14 : ty;
+      }
+
+      // Draw blue constellation connections between same-category repos
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i], b = nodes[j];
+          if (a.p.category !== b.p.category) continue;
+          const d = Math.hypot(a.x - b.x, a.y - b.y);
+          if (d < 175) {
+            const match = activeCat === 'All' || activeCat === a.p.category;
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(b.x, b.y);
+            ctx.strokeStyle = match ? 'rgba(56, 189, 248, 0.24)' : 'rgba(100, 120, 161, 0.05)';
+            ctx.lineWidth = 1.1;
+            ctx.stroke();
+          }
+        }
+      }
+
+      hovered = null;
+      let bestD = 34;
+      for (const n of nodes) {
+        const match = activeCat === 'All' || activeCat === n.p.category;
+        const dMouse = Math.hypot(mouse.x - n.x, mouse.y - n.y);
+        if (mouse.over && dMouse < n.r + 10 && dMouse < bestD) {
+          bestD = dMouse;
+          hovered = n;
+        }
+        ctx.save();
+        ctx.globalAlpha = match ? 1 : 0.18;
+        const glow = ctx.createRadialGradient(n.x, n.y, 1, n.x, n.y, n.r * 2.4);
+        glow.addColorStop(0, n.color);
+        glow.addColorStop(1, 'rgba(5, 0, 41, 0)');
+        ctx.fillStyle = glow;
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.r * 2.4, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, hovered === n ? n.r + 2.5 : n.r, 0, Math.PI * 2);
+        ctx.fillStyle = n.color;
+        ctx.fill();
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = hovered === n ? '#ffffff' : 'rgba(255,255,255,0.65)';
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      if (hovered) {
+        tip.innerHTML = `<strong>${esc(hovered.p.name)}</strong><span>${esc(hovered.p.owner)} · ${esc(hovered.p.category)} · Click to filter</span>`;
+        tip.style.left = Math.min(Math.max(hovered.x, 120), W - 120) + 'px';
+        tip.style.top = Math.max(hovered.y - hovered.r, 44) + 'px';
+        tip.classList.add('show');
+      } else {
+        tip.classList.remove('show');
+      }
+
+      if (!prefersReduced) requestAnimationFrame(drawMesh);
+    }
+
+    canvas.addEventListener('pointermove', e => {
+      const r = canvas.getBoundingClientRect();
+      mouse = { x: e.clientX - r.left, y: e.clientY - r.top, over: true };
+      if (prefersReduced) drawMesh(0);
+    });
+    canvas.addEventListener('pointerleave', () => {
+      mouse.over = false;
+      tip.classList.remove('show');
+    });
+    canvas.addEventListener('click', () => {
+      if (hovered) {
+        activeCat = activeCat === hovered.p.category ? 'All' : hovered.p.category;
+        document.querySelectorAll('#chips button').forEach(b => {
+          b.classList.toggle('active', b.dataset.cat === activeCat);
+        });
+        render();
+      }
+    });
+    window.addEventListener('resize', () => { resizeCanvas(); if (prefersReduced) drawMesh(0); });
 
     function render() {
-      const q = (document.getElementById("q").value || "").trim().toLowerCase();
+      const q = (document.getElementById('q').value || '').trim().toLowerCase();
       const filtered = allProjects.filter(p => {
-        if (activeCat !== "All" && p.category !== activeCat) return false;
+        if (activeCat !== 'All' && p.category !== activeCat) return false;
         if (!q) return true;
         return `${p.name} ${p.owner} ${p.region} ${p.category} ${p.description}`.toLowerCase().includes(q);
       });
-      document.getElementById("count").textContent = `Showing ${filtered.length} of ${allProjects.length} verified repositories`;
-      const grid = document.getElementById("grid");
-      grid.innerHTML = filtered.map(p => `
-        <article class="card">
+      document.getElementById('count').textContent = `Showing ${filtered.length} of ${allProjects.length} verified repositories`;
+      document.getElementById('grid').innerHTML = filtered.map(p => `
+        <article class="card" style="--c-bar:${esc(catColors[p.category] || '#216cf5')};">
           <div class="meta">
-            <span class="pill">${p.category}</span>
-            <span class="pill region">${p.region}</span>
+            <span class="pill">${esc(p.category)}</span>
+            <span class="pill region">${esc(p.region)}</span>
           </div>
-          <h3>${p.name}</h3>
-          <p>${p.description}</p>
+          <h3>${esc(p.name)}</h3>
+          <p>${esc(p.description)}</p>
           <div class="foot">
-            <span>${p.owner} · ${p.license}</span>
-            <a href="${p.repo}" target="_blank" rel="noopener">GitHub →</a>
+            <span>${esc(p.owner)} · ${esc(p.license)}</span>
+            <a href="${esc(p.repo)}" target="_blank" rel="noopener">GitHub →</a>
           </div>
         </article>
-      `).join("");
+      `).join('');
     }
 
     function init(projects) {
       allProjects = projects;
-      const cats = ["All", ...Array.from(new Set(projects.map(p => p.category)))];
-      const chips = document.getElementById("chips");
-      chips.innerHTML = cats.map(c => `<button type="button" class="${c === "All" ? "active" : ""}" data-cat="${c}">${c}</button>`).join("");
-      chips.querySelectorAll("button").forEach(btn => {
-        btn.addEventListener("click", () => {
+      buildMesh(projects);
+      const cats = ['All', ...Array.from(new Set(projects.map(p => p.category)))];
+      const chips = document.getElementById('chips');
+      chips.innerHTML = cats.map(c => `<button type="button" class="${c === 'All' ? 'active' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+      chips.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
           activeCat = btn.dataset.cat;
-          chips.querySelectorAll("button").forEach(b => b.classList.remove("active"));
-          btn.classList.add("active");
+          chips.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
           render();
         });
       });
-      document.getElementById("q").addEventListener("input", render);
+      document.getElementById('q').addEventListener('input', render);
       render();
+      requestAnimationFrame(drawMesh);
     }
 
-    fetch("./projects.json")
+    resizeCanvas();
+    fetch('./projects.json')
       .then(r => r.json())
       .then(d => init(d.projects || []))
       .catch(() => {
-        document.getElementById("count").textContent = "Serve via HTTP (e.g. python3 -m http.server) to load projects.json.";
+        document.getElementById('count').textContent = 'Serve via HTTP to load projects.json.';
       });
   </script>
 </body>

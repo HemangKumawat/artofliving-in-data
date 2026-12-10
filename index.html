@@ -3,185 +3,263 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Art of Living in Data — Open Evidence, Global Impact &amp; Telemetry</title>
+  <title>Art of Living in Data · Open Evidence, Global Impact &amp; Telemetry</title>
   <meta name="description" content="Open, source-linked data on Sudarshan Kriya Yoga (SKY) clinical studies, Art of Living and IAHV humanitarian projects, official YouTube reach, and open-source volunteer tools." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #fbfaf7;
-      --surface: #ffffff;
-      --surface-tint: #f4f1ea;
-      --ink: #152232;
-      --ink-soft: #4e5d6e;
-      --navy: #14365d;
-      --navy-dark: #0e2642;
-      --emerald: #147652;
-      --emerald-soft: #e9f6f0;
-      --ochre: #b64e24;
-      --ochre-soft: #fdf1eb;
-      --blue: #235898;
-      --blue-soft: #ecf3fb;
-      --border: #e3dfd6;
-      --border-strong: #cfc9bc;
-      --radius: 10px;
-      --shadow: 0 1px 2px rgba(20, 54, 93, 0.05), 0 8px 24px rgba(20, 54, 93, 0.04);
-      --font-serif: 'Newsreader', Georgia, serif;
-      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --bg-void: #050029;
+      --bg-deep: #090e33;
+      --bg-panel: #0e1642;
+      --bg-panel-hi: #152159;
+      --line-subtle: rgba(131, 217, 189, 0.16);
+      --line-strong: rgba(56, 189, 248, 0.44);
+
+      --ink: #f8fafc;
+      --ink-muted: #9eb0d1;
+      --ink-dim: #6e82ab;
+
+      --cobalt: #216cf5;
+      --sky: #38bdf8;
+      --indigo: #5b6ee1;
+      --mint: #83d9bd;
+      --emerald: #47cc5e;
+      --coral: #ff4d79;
+      --amber: #ffb703;
+
+      --ease-std: cubic-bezier(.2, 0, 0, 1);
+      --ease-out: cubic-bezier(.22, 1, .36, 1);
+      --dur-fast: 150ms;
+      --dur-base: 260ms;
+
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 9px;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
     body {
       margin: 0;
-      background: var(--bg);
-      color: var(--ink);
       font-family: var(--font-sans);
+      background:
+        radial-gradient(1220px 700px at 80% -12%, rgba(33, 108, 245, 0.34), transparent 64%),
+        radial-gradient(960px 620px at 10% 18%, rgba(56, 189, 248, 0.18), transparent 60%),
+        radial-gradient(760px 540px at 54% 96%, rgba(91, 110, 225, 0.16), transparent 64%),
+        var(--bg-void);
+      color: var(--ink);
       line-height: 1.58;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
-    a { color: var(--blue); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { color: #ffffff; }
 
-    /* Top Oxford-style editorial masthead */
+    /* Shared sticky top navigation bar */
     .topbar {
-      background: var(--navy);
-      color: #f8fafc;
-      border-bottom: 3px solid var(--ochre);
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(5, 0, 41, 0.82);
+      border-bottom: 1px solid var(--line-subtle);
     }
     .topbar-inner {
-      max-width: 1120px;
+      max-width: 1380px;
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 12px 24px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
+      flex-wrap: wrap;
     }
     .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
       text-decoration: none;
     }
-    .brand:hover { text-decoration: none; }
-    .brand-title {
-      font-family: var(--font-serif);
-      font-size: 1.32rem;
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: conic-gradient(from 140deg, #38bdf8, #216cf5, #5b6ee1, #83d9bd, #47cc5e, #38bdf8);
+      padding: 2px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 18px rgba(33, 108, 245, 0.48);
+      transition: transform 600ms var(--ease-out);
+    }
+    .brand:hover .brand-mark { transform: rotate(120deg) scale(1.06); }
+    .brand-mark span {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--bg-void);
+      display: block;
+    }
+    .brand-name {
       font-weight: 600;
-      letter-spacing: -0.01em;
+      font-size: 15px;
+      letter-spacing: -0.02em;
     }
-    .brand-sub {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: #b7cae0;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-    .topnav {
+    .nav-links {
       display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
       flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.88rem;
+    }
+    .nav-links a {
+      color: var(--ink-muted);
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
+    }
+    .nav-links a:hover {
+      color: #ffffff;
+      background: rgba(56, 189, 248, 0.11);
+    }
+    .nav-links a.here {
+      color: #ffffff;
+      background: rgba(33, 108, 245, 0.25);
+      border-color: rgba(56, 189, 248, 0.46);
       font-weight: 500;
     }
-    .topnav a {
-      color: #dce8f5;
-      padding: 2px 0;
-    }
-    .topnav a:hover { color: #ffffff; text-decoration: none; border-bottom: 1px solid #ffffff; }
 
-    .wrap {
-      max-width: 1120px;
+    .container {
+      max-width: 1380px;
       margin: 0 auto;
-      padding: 36px 20px 64px;
+      padding: 0 24px 72px;
     }
 
-    /* Editorial hero */
+    /* Hero section + playful live interactive cosmic-blue canvas stage */
     .hero {
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 32px;
+      padding: 34px 0 36px;
+    }
+    .hero-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(300px, 0.88fr);
+      gap: 28px;
+      align-items: end;
+      margin-bottom: 24px;
     }
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 600;
+      font-size: 11.5px;
+      font-weight: 500;
       letter-spacing: 0.05em;
       text-transform: uppercase;
-      color: var(--emerald);
-      background: var(--emerald-soft);
-      padding: 4px 10px;
+      color: var(--sky);
+      background: rgba(33, 108, 245, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      padding: 5px 12px;
       border-radius: 999px;
       margin-bottom: 14px;
     }
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--mint);
+      box-shadow: 0 0 10px var(--mint);
+      animation: pulseGlow 2.4s ease-in-out infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.65; }
+    }
     .hero h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.9rem, 3.8vw, 2.75rem);
+      margin: 0 0 12px;
+      font-size: clamp(2.1rem, 1.45rem + 2.5vw, 3.75rem);
+      font-weight: 300;
+      letter-spacing: -0.04em;
+      line-height: 1.04;
+      color: #ffffff;
+    }
+    .hero h1 strong {
       font-weight: 600;
-      line-height: 1.14;
-      letter-spacing: -0.02em;
-      color: var(--navy-dark);
-      margin: 0 0 14px;
-      max-width: 820px;
+      background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 52%, #83d9bd 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
     .hero-lead {
-      font-size: 1.03rem;
-      color: var(--ink-soft);
-      max-width: 760px;
-      margin: 0 0 24px;
+      margin: 0;
+      max-width: 66ch;
+      color: var(--ink-muted);
+      font-size: 15.5px;
     }
 
-    /* Live KPI strip */
+    /* Live KPI telemetry tiles */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px;
     }
     .kpi {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 18px;
-      box-shadow: var(--shadow);
+      background: linear-gradient(180deg, rgba(16, 26, 76, 0.82), rgba(9, 14, 51, 0.90));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 220ms var(--ease-out), border-color var(--dur-fast) var(--ease-std);
+    }
+    .kpi:hover {
+      transform: translateY(-2px);
+      border-color: var(--line-strong);
+    }
+    .kpi::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: var(--k-accent, var(--cobalt));
+      opacity: 0.9;
     }
     .kpi-label {
-      font-size: 0.76rem;
-      font-weight: 600;
+      font-family: var(--font-mono);
+      font-size: 11px;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--ink-soft);
-      margin-bottom: 6px;
+      letter-spacing: 0.05em;
+      color: var(--ink-dim);
+      margin-bottom: 5px;
     }
     .kpi-value {
       font-family: var(--font-mono);
-      font-size: 1.6rem;
+      font-size: 22px;
       font-weight: 600;
-      color: var(--navy);
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
       line-height: 1.15;
-      margin-bottom: 4px;
     }
     .kpi-sub {
-      font-size: 0.81rem;
-      color: var(--ink-soft);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 4px;
     }
-
     .skel {
       display: inline-block;
-      min-width: 64px;
-      height: 1.2em;
-      background: linear-gradient(90deg, #ede9e0 25%, #f5f2eb 50%, #ede9e0 75%);
+      min-width: 72px;
+      height: 1.15em;
+      background: linear-gradient(90deg, rgba(33, 108, 245, 0.16) 25%, rgba(56, 189, 248, 0.34) 50%, rgba(33, 108, 245, 0.16) 75%);
       background-size: 200% 100%;
-      animation: skelPulse 1.4s ease infinite;
-      border-radius: 4px;
+      animation: skelPulse 1.35s ease infinite;
+      border-radius: 6px;
       vertical-align: middle;
     }
     @keyframes skelPulse {
@@ -189,9 +267,103 @@
       100% { background-position: -200% 0; }
     }
 
-    /* Section headers */
+    /* Interactive Playful Blue Ecosystem Orbit Stage */
+    .stage-shell {
+      position: relative;
+      background: radial-gradient(circle at 50% 45%, rgba(33, 108, 245, 0.24), rgba(5, 0, 41, 0.96) 72%);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 26px 76px rgba(0, 0, 0, 0.56);
+    }
+    .stage-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: rgba(9, 14, 51, 0.88);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .stage-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .stage-btn {
+      border: 1px solid var(--line-subtle);
+      background: rgba(14, 22, 66, 0.72);
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all var(--dur-fast) var(--ease-std);
+    }
+    .stage-btn:hover { color: #ffffff; border-color: var(--line-strong); }
+    .stage-btn.active {
+      background: rgba(33, 108, 245, 0.30);
+      border-color: var(--sky);
+      color: #ffffff;
+      box-shadow: 0 0 18px rgba(33, 108, 245, 0.34);
+    }
+    .stage-hint {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+    .legend-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .legend-dot i {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .canvas-wrap {
+      position: relative;
+      height: 350px;
+      width: 100%;
+    }
+    #portalCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: pointer;
+    }
+    .orb-tooltip {
+      position: absolute;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate(-50%, -112%);
+      background: rgba(9, 14, 51, 0.94);
+      border: 1px solid var(--line-strong);
+      border-radius: 11px;
+      padding: 9px 13px;
+      font-size: 12.5px;
+      color: #ffffff;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+      transition: opacity 140ms var(--ease-std);
+      max-width: 280px;
+      z-index: 10;
+    }
+    .orb-tooltip.show { opacity: 1; }
+    .orb-tooltip strong { display: block; font-size: 13px; color: var(--sky); }
+    .orb-tooltip span { color: var(--ink-muted); font-size: 11.5px; }
+
+    /* Sections */
     .sec {
-      margin-bottom: 42px;
+      margin-top: 46px;
     }
     .sec-head {
       display: flex;
@@ -199,42 +371,62 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
     .sec h2 {
-      font-family: var(--font-serif);
-      font-size: 1.55rem;
-      font-weight: 600;
-      color: var(--navy-dark);
       margin: 0;
-      letter-spacing: -0.01em;
+      font-size: clamp(1.38rem, 1.15rem + 0.9vw, 1.85rem);
+      font-weight: 500;
+      letter-spacing: -0.025em;
+      color: #ffffff;
     }
     .sec-note {
-      font-size: 0.88rem;
-      color: var(--ink-soft);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-dim);
     }
 
-    /* 4 primary explorer cards */
+    /* Interactive 2x2 Explorer Cards with subtle pointer spotlight glow */
     .hub-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
     }
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-      box-shadow: var(--shadow);
+      position: relative;
+      background: linear-gradient(180deg, rgba(16, 26, 76, 0.84), rgba(9, 14, 51, 0.94));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 16px;
-      transition: border-color 0.16s ease, transform 0.16s ease;
+      overflow: hidden;
+      transition: transform 240ms var(--ease-out), border-color var(--dur-fast) var(--ease-std), box-shadow 240ms var(--ease-out);
     }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(460px circle at var(--mx, 50%) var(--my, 0%), rgba(33, 108, 245, 0.18), transparent 62%);
+      opacity: 0;
+      transition: opacity 220ms var(--ease-std);
+      pointer-events: none;
+    }
+    .card:hover::before { opacity: 1; }
     .card:hover {
-      border-color: var(--border-strong);
-      transform: translateY(-1px);
+      border-color: var(--line-strong);
+      transform: translateY(-3px);
+      box-shadow: 0 22px 54px rgba(3, 8, 42, 0.65);
+    }
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2.5px;
+      background: var(--card-accent, var(--cobalt));
+      opacity: 0.9;
     }
     .card-top {
       display: flex;
@@ -247,48 +439,48 @@
       display: inline-flex;
       align-items: center;
       font-family: var(--font-mono);
-      font-size: 0.71rem;
-      font-weight: 600;
+      font-size: 11px;
+      font-weight: 500;
       letter-spacing: 0.03em;
-      padding: 3px 9px;
+      padding: 4px 10px;
       border-radius: 999px;
+      border: 1px solid transparent;
     }
-    .badge-t1 { background: var(--emerald-soft); color: var(--emerald); }
-    .badge-t2 { background: var(--blue-soft); color: var(--blue); }
-    .badge-t3 { background: var(--ochre-soft); color: var(--ochre); }
+    .badge-t1 { background: rgba(71, 204, 94, 0.14); color: #86efac; border-color: rgba(71, 204, 94, 0.34); }
+    .badge-t2 { background: rgba(33, 108, 245, 0.20); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.38); }
+    .badge-t3 { background: rgba(255, 183, 3, 0.14); color: #fcd34d; border-color: rgba(255, 183, 3, 0.36); }
     .card-stat {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--ink-soft);
+      font-size: 12px;
+      color: var(--ink-muted);
     }
     .card h3 {
-      font-family: var(--font-serif);
-      font-size: 1.28rem;
-      font-weight: 600;
       margin: 0 0 8px;
-      color: var(--navy-dark);
-      line-height: 1.25;
+      font-size: 1.24rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      line-height: 1.28;
     }
     .card p {
       margin: 0;
-      font-size: 0.93rem;
-      color: var(--ink-soft);
+      font-size: 14px;
+      color: var(--ink-muted);
     }
     .card-metrics {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 12px;
+      gap: 7px;
+      margin-top: 13px;
     }
     .chip {
       font-family: var(--font-mono);
-      font-size: 0.75rem;
-      background: var(--surface-tint);
-      color: var(--ink);
+      font-size: 11.5px;
+      background: rgba(5, 0, 41, 0.64);
+      color: #dbeafe;
       padding: 4px 9px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
+      border-radius: 7px;
+      border: 1px solid rgba(56, 189, 248, 0.22);
     }
     .card-actions {
       display: flex;
@@ -296,152 +488,181 @@
       align-items: center;
       gap: 12px;
       padding-top: 14px;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid rgba(131, 217, 189, 0.12);
     }
     .btn-primary {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: var(--navy);
-      color: #ffffff;
-      font-size: 0.87rem;
-      font-weight: 600;
-      padding: 8px 14px;
-      border-radius: 7px;
+      background: linear-gradient(135deg, #216cf5 0%, #38bdf8 100%);
+      color: #040924;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
       text-decoration: none;
+      box-shadow: 0 8px 22px rgba(33, 108, 245, 0.38);
+      transition: transform 160ms var(--ease-out), filter 160ms var(--ease-std);
     }
-    .btn-primary:hover { background: var(--navy-dark); text-decoration: none; }
+    .btn-primary:hover {
+      color: #040924;
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
     .btn-link {
-      font-size: 0.85rem;
+      font-size: 13px;
       font-weight: 600;
-      color: var(--blue);
+      color: var(--mint);
     }
+    .btn-link:hover { color: #ffffff; }
 
-    /* Source-tier honesty legend */
+    /* Source-tier verification legend */
     .tiers {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 14px;
     }
     .tier-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-top-width: 3px;
-      border-radius: var(--radius);
-      padding: 16px 18px;
+      background: linear-gradient(180deg, rgba(14, 22, 66, 0.82), rgba(9, 14, 51, 0.90));
+      border: 1px solid var(--line-subtle);
+      border-top: 3px solid var(--cobalt);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      transition: border-color var(--dur-fast) var(--ease-std), transform 200ms var(--ease-out);
     }
+    .tier-box:hover { transform: translateY(-2px); border-color: var(--line-strong); }
     .tier-box.t1 { border-top-color: var(--emerald); }
-    .tier-box.t2 { border-top-color: var(--blue); }
-    .tier-box.t3 { border-top-color: var(--ochre); }
+    .tier-box.t2 { border-top-color: var(--sky); }
+    .tier-box.t3 { border-top-color: var(--amber); }
     .tier-box h3 {
-      font-size: 0.94rem;
-      font-weight: 700;
-      margin: 0 0 6px;
-      color: var(--ink);
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 0 7px;
+      color: #ffffff;
     }
     .tier-box p {
       margin: 0;
-      font-size: 0.86rem;
-      color: var(--ink-soft);
+      font-size: 13.5px;
+      color: var(--ink-muted);
     }
 
-    /* Open Datasets / Zenodo download table */
+    /* Open Datasets table */
     .table-wrap {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(14, 22, 66, 0.84), rgba(9, 14, 51, 0.94));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
       overflow-x: auto;
-      box-shadow: var(--shadow);
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.89rem;
-      min-width: 620px;
+      font-size: 13.5px;
+      min-width: 640px;
     }
     th, td {
       text-align: left;
-      padding: 13px 16px;
-      border-bottom: 1px solid var(--border);
+      padding: 15px 18px;
+      border-bottom: 1px solid rgba(131, 217, 189, 0.12);
       vertical-align: top;
     }
     th {
-      background: var(--surface-tint);
+      background: rgba(5, 0, 41, 0.56);
       font-family: var(--font-mono);
-      font-size: 0.74rem;
+      font-size: 11px;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--ink-soft);
+      letter-spacing: 0.06em;
+      color: var(--ink-dim);
       font-weight: 600;
     }
     tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(33, 108, 245, 0.08); }
     .dl-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 11.5px;
     }
     .dl-pill {
       display: inline-block;
-      padding: 3px 8px;
-      border-radius: 5px;
-      border: 1px solid var(--border-strong);
-      background: var(--bg);
-      color: var(--navy);
+      padding: 4px 10px;
+      border-radius: 7px;
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      background: rgba(33, 108, 245, 0.16);
+      color: #dbeafe;
       font-weight: 500;
+      transition: background var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
-    .dl-pill:hover { background: var(--blue-soft); text-decoration: none; border-color: var(--blue); }
+    .dl-pill:hover {
+      background: rgba(33, 108, 245, 0.36);
+      border-color: var(--sky);
+      color: #ffffff;
+    }
 
-    /* Secondary prototype strip */
+    /* Companion strip */
     .proto-strip {
-      background: var(--surface-tint);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 20px;
+      margin-top: 32px;
+      background: linear-gradient(135deg, rgba(33, 108, 245, 0.16), rgba(14, 22, 66, 0.88));
+      border: 1px solid rgba(56, 189, 248, 0.30);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      font-size: 0.9rem;
+      gap: 14px;
+      font-size: 14px;
     }
-    .proto-strip strong { color: var(--navy-dark); }
+    .proto-strip strong { color: #ffffff; }
+    .proto-strip code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      background: rgba(5, 0, 41, 0.65);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: var(--sky);
+    }
     .proto-links {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
       font-weight: 600;
-      font-size: 0.86rem;
+      font-size: 13px;
     }
 
     footer {
-      margin-top: 40px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-subtle);
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 10px;
-      font-size: 0.82rem;
-      color: var(--ink-soft);
+      font-size: 12.5px;
+      color: var(--ink-dim);
     }
 
-    @media (max-width: 900px) {
-      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 960px) {
+      .hero-head { grid-template-columns: 1fr; }
       .hub-grid { grid-template-columns: 1fr; }
       .tiers { grid-template-columns: 1fr; }
+      .canvas-wrap { height: 290px; }
     }
-    @media (max-width: 520px) {
-      .wrap { padding: 24px 14px 48px; }
-      .topbar-inner { padding: 12px 14px; }
-      .kpi { padding: 14px; }
-      .kpi-value { font-size: 1.38rem; }
+    @media (max-width: 560px) {
+      .container { padding: 0 14px 56px; }
+      .topbar-inner { padding: 10px 14px; }
+      .nav-links { gap: 4px; font-size: 12.5px; }
+      .nav-links a { padding: 5px 9px; }
+      .kpi-value { font-size: 19px; }
       .card { padding: 18px; }
+      .canvas-wrap { height: 250px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .skel { animation: none; }
-      .card { transition: none; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
     }
   </style>
 </head>
@@ -449,47 +670,75 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <span class="brand-title">Art of Living in Data</span>
-        <span class="brand-sub">Open Evidence &amp; Impact</span>
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Art of Living in Data</span>
       </a>
-      <nav class="topnav" aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="here" href="index.html">Home</a>
         <a href="site/research/index.html">SKY Science</a>
         <a href="site/projects/index.html">Global Projects</a>
         <a href="site/channels/index.html">YouTube Reach</a>
         <a href="registry/index.html">Open Source</a>
-        <a href="#datasets">Open Datasets</a>
+        <a href="site/start-here/index.html">Start Here</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="container">
     <section class="hero">
-      <div class="eyebrow">Open Data · CC-BY-4.0 · Source-Linked</div>
-      <h1>Verified open data on Art of Living science, global projects, media reach, and open-source tools.</h1>
-      <p class="hero-lead">
-        Every metric on this portal links directly to primary identifiers (PubMed PMIDs, Crossref/OpenAlex DOIs, ClinicalTrials.gov NCT records, YouTube Data API v3 telemetry, or dated NGO reports) with open CSV/JSON downloads and transparent verification tiers.
-      </p>
+      <div class="hero-head">
+        <div>
+          <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Open Data · CC-BY-4.0 · Source-Linked</div>
+          <h1>Verified open data across <strong>Art of Living</strong> science, global projects, media, and code.</h1>
+          <p class="hero-lead">
+            Every figure on this portal links straight to primary records (PubMed PMIDs, OpenAlex/Crossref DOIs, ClinicalTrials.gov NCT IDs, YouTube Data API v3 telemetry, and dated NGO reports) with open CSV/JSON bundles and clear verification tiers.
+          </p>
+        </div>
 
-      <div class="kpi-grid" aria-label="Live summary figures">
-        <div class="kpi">
-          <div class="kpi-label">Clinical Literature</div>
-          <div class="kpi-value" id="kpi-studies"><span class="skel"></span></div>
-          <div class="kpi-sub" id="kpi-studies-sub">Verified studies + trials</div>
+        <div class="kpi-grid" aria-label="Live summary figures">
+          <div class="kpi" style="--k-accent: var(--cobalt);">
+            <div class="kpi-label">Clinical Literature</div>
+            <div class="kpi-value" id="kpi-studies"><span class="skel"></span></div>
+            <div class="kpi-sub" id="kpi-studies-sub">Verified studies + trials</div>
+          </div>
+          <div class="kpi" style="--k-accent: var(--emerald);">
+            <div class="kpi-label">Global Projects</div>
+            <div class="kpi-value" id="kpi-projects"><span class="skel"></span></div>
+            <div class="kpi-sub" id="kpi-projects-sub">Flagship initiatives mapped</div>
+          </div>
+          <div class="kpi" style="--k-accent: var(--coral);">
+            <div class="kpi-label">Official YouTube</div>
+            <div class="kpi-value" id="kpi-yt"><span class="skel"></span></div>
+            <div class="kpi-sub" id="kpi-yt-sub">Verified channels &amp; views</div>
+          </div>
+          <div class="kpi" style="--k-accent: var(--sky);">
+            <div class="kpi-label">Open-Source Repos</div>
+            <div class="kpi-value" id="kpi-oss"><span class="skel"></span></div>
+            <div class="kpi-sub" id="kpi-oss-sub">Active volunteer tools indexed</div>
+          </div>
         </div>
-        <div class="kpi">
-          <div class="kpi-label">Global Projects</div>
-          <div class="kpi-value" id="kpi-projects"><span class="skel"></span></div>
-          <div class="kpi-sub" id="kpi-projects-sub">Flagship initiatives mapped</div>
+      </div>
+
+      <div class="stage-shell">
+        <div class="stage-toolbar">
+          <div class="stage-pills" role="group" aria-label="Highlight pillar">
+            <button class="stage-btn active" type="button" data-pillar="all">All 4 Live Pillars</button>
+            <button class="stage-btn" type="button" data-pillar="science">SKY Science</button>
+            <button class="stage-btn" type="button" data-pillar="projects">Global Projects</button>
+            <button class="stage-btn" type="button" data-pillar="youtube">YouTube Reach</button>
+            <button class="stage-btn" type="button" data-pillar="oss">Open Source</button>
+          </div>
+          <div class="stage-hint">
+            <span class="legend-dot"><i style="background: var(--cobalt);"></i>Science</span>
+            <span class="legend-dot"><i style="background: var(--emerald);"></i>Projects</span>
+            <span class="legend-dot"><i style="background: var(--coral);"></i>YouTube</span>
+            <span class="legend-dot"><i style="background: var(--sky);"></i>Open Source</span>
+            <span>Hover or click any orb to open its explorer</span>
+          </div>
         </div>
-        <div class="kpi">
-          <div class="kpi-label">Official YouTube</div>
-          <div class="kpi-value" id="kpi-yt"><span class="skel"></span></div>
-          <div class="kpi-sub" id="kpi-yt-sub">Verified channels &amp; views</div>
-        </div>
-        <div class="kpi">
-          <div class="kpi-label">Open-Source Repos</div>
-          <div class="kpi-value" id="kpi-oss"><span class="skel"></span></div>
-          <div class="kpi-sub" id="kpi-oss-sub">Active volunteer tools indexed</div>
+        <div class="canvas-wrap">
+          <canvas id="portalCanvas" aria-label="Interactive animated cosmic-blue constellation of Art of Living science, global projects, YouTube channels, and open-source repositories"></canvas>
+          <div class="orb-tooltip" id="orbTooltip" role="status" aria-live="polite"></div>
         </div>
       </div>
     </section>
@@ -497,15 +746,15 @@
     <section class="sec" id="explorers">
       <div class="sec-head">
         <h2>Interactive Data Explorers</h2>
-        <span class="sec-note">All figures hydrated live from open static JSON datasets</span>
+        <span class="sec-note">Hydrated live from static open JSON datasets</span>
       </div>
 
       <div class="hub-grid">
-        <article class="card">
+        <article class="card" style="--card-accent: var(--cobalt);">
           <div>
             <div class="card-top">
               <span class="badge badge-t1">Tier 1 · Primary Literature</span>
-              <span class="card-stat" id="card-sci-years">1998-2026</span>
+              <span class="card-stat" id="card-sci-years">1998–2026</span>
             </div>
             <h3>SKY &amp; Sahaj Samadhi Living Evidence Explorer</h3>
             <p>
@@ -514,16 +763,17 @@
             <div class="card-metrics" id="card-sci-chips">
               <span class="chip">PubMed + OpenAlex DOIs</span>
               <span class="chip">ClinicalTrials.gov</span>
-              <span class="chip">Transparent Exclusion Log</span>
+              <span class="chip">Exclusion Log</span>
             </div>
           </div>
           <div class="card-actions">
             <a class="btn-primary" href="site/research/index.html">Open Research Explorer →</a>
-            <a class="btn-link" href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Live Zotero Library ↗</a>
+            <a class="btn-link" href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Library ↗</a>
+            <a class="btn-link" href="https://hemang.science/sky-open-science/" target="_blank" rel="noopener">Physiology Lab ↗</a>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" style="--card-accent: var(--emerald);">
           <div>
             <div class="card-top">
               <span class="badge badge-t2">Tier 2/3 · Multi-Source + Registry Audit</span>
@@ -545,7 +795,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" style="--card-accent: var(--coral);">
           <div>
             <div class="card-top">
               <span class="badge badge-t1">Tier 1 · YouTube Data API v3</span>
@@ -567,7 +817,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" style="--card-accent: var(--sky);">
           <div>
             <div class="card-top">
               <span class="badge badge-t2">Tier 1/2 · GitHub API Audit</span>
@@ -632,9 +882,9 @@
             <tr>
               <td>
                 <strong>SKY &amp; Sahaj Samadhi Clinical Evidence (v1.0)</strong><br />
-                <span style="color:var(--ink-soft);font-size:0.83rem;">Studies CSV, ClinicalTrials CSV, documented exclusions log, full JSON, and citation file.</span>
+                <span style="color:var(--ink-muted);font-size:12.5px;">Studies CSV, ClinicalTrials CSV, documented exclusions log, full JSON, and citation file.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:0.82rem;" id="ds-sci-cov">157 studies · 25 trials · 4 exclusions</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-sci-cov">157 studies · 25 trials · 4 exclusions</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="datasets/sky-clinical-evidence-v1.zip">Zenodo ZIP</a>
@@ -647,9 +897,9 @@
             <tr>
               <td>
                 <strong>Art of Living &amp; IAHV Global Projects &amp; Registries (v1.0)</strong><br />
-                <span style="color:var(--ink-soft);font-size:0.83rem;">18 flagship projects with dated metrics, multi-source URLs, and 18x7 external registry matrix.</span>
+                <span style="color:var(--ink-muted);font-size:12.5px;">18 flagship projects with dated metrics, multi-source URLs, and 18x7 external registry matrix.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:0.82rem;" id="ds-proj-cov">18 projects · 54 sources · 7 registries</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-proj-cov">18 projects · 54 sources · 7 registries</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="datasets/aol-global-projects-registries-v1.zip">Zenodo ZIP</a>
@@ -662,9 +912,9 @@
             <tr>
               <td>
                 <strong>Global YouTube Channel Atlas &amp; Caption Census</strong><br />
-                <span style="color:var(--ink-soft);font-size:0.83rem;">Live YouTube Data API v3 telemetry across verified official channels and top 50 videos.</span>
+                <span style="color:var(--ink-muted);font-size:12.5px;">Live YouTube Data API v3 telemetry across verified official channels and top 50 videos.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:0.82rem;" id="ds-yt-cov">38 channels · 50 audited videos</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-yt-cov">38 channels · 50 audited videos</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="docs/youtube-channel-atlas.json">Atlas JSON</a>
@@ -676,12 +926,13 @@
       </div>
     </section>
 
-    <section class="proto-strip" aria-label="Additional companion prototypes">
+    <section class="proto-strip" aria-label="Companion public prototypes">
       <div>
-        <strong>Companion Public Prototypes:</strong> Newcomer orientation guide &amp; machine-readable <code>llms.txt</code> ecosystem specs.
+        <strong>Companion Public Guides:</strong> Newcomer orientation map, multi-city chapter starter, and machine-readable <code>llms.txt</code> ecosystem specs.
       </div>
       <div class="proto-links">
-        <a href="site/start-here/index.html">Newcomer Start Here Guide →</a>
+        <a href="site/start-here/index.html">Start Here Guide →</a>
+        <a href="templates/multi-city-chapter/index.html">Multi-City Template →</a>
         <a href="docs/llms-txt/artofliving.org.llms.txt">artofliving.org llms.txt →</a>
         <a href="docs/llms-txt/research.artofliving.org.llms.txt">research llms.txt →</a>
       </div>
@@ -689,7 +940,7 @@
 
     <footer>
       <span>Art of Living in Data · Volunteer Open-Data Initiative · Zero trackers, zero ads, static open files.</span>
-      <span>Data license: CC-BY-4.0 · Live bibliography: <a href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Group 6792468</a></span>
+      <span>CC-BY-4.0 · <a href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Group 6792468</a> · <a href="https://hemang.science/sky-open-science/" target="_blank" rel="noopener">SKY Open Science</a></span>
     </footer>
   </main>
 
@@ -702,6 +953,261 @@
       if (v >= 1e3) return (v / 1e3).toFixed(1) + 'K';
       return String(v);
     };
+
+    // Pointer spotlight on explorer cards
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('pointermove', e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+
+    // Interactive Playful Cosmic-Blue Constellation Canvas
+    const canvas = document.getElementById('portalCanvas');
+    const ctx = canvas.getContext('2d');
+    const tooltip = document.getElementById('orbTooltip');
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let activePillar = 'all';
+    let mouse = { x: -999, y: -999, over: false };
+    let hoveredOrb = null;
+    let orbs = [];
+    let stars = [];
+    let W = 900, H = 350;
+
+    const PILLARS = {
+      science: { label: 'SKY & Sahaj Science', color: '#216cf5', glow: '#38bdf8', href: 'site/research/index.html', detail: '157 peer-reviewed studies + 25 clinical trials' },
+      projects: { label: 'Global Projects Atlas', color: '#47cc5e', glow: '#83d9bd', href: 'site/projects/index.html', detail: '18 flagship initiatives across 7 global registries' },
+      youtube: { label: 'Global YouTube Reach', color: '#ff4d79', glow: '#ffb703', href: 'site/channels/index.html', detail: '38 verified channels · 1.05B+ views audited' },
+      oss: { label: 'Open-Source Ecosystem', color: '#38bdf8', glow: '#5b6ee1', href: 'registry/index.html', detail: '26 active volunteer repos + multi-city starter' },
+    };
+
+    function seedScene() {
+      stars = Array.from({ length: 58 }, (_, i) => ({
+        x: ((i * 73.13) % 100) / 100,
+        y: ((i * 41.77) % 100) / 100,
+        r: 0.7 + (i % 3) * 0.45,
+        phase: i * 0.65,
+      }));
+      const keys = Object.keys(PILLARS);
+      const specs = [
+        // 4 main hub orbs
+        { key: 'science', main: true, ring: 0.28, angle: -2.45, speed: 0.00028, r: 22 },
+        { key: 'projects', main: true, ring: 0.30, angle: -0.62, speed: 0.00024, r: 20 },
+        { key: 'youtube', main: true, ring: 0.29, angle: 0.85, speed: 0.00026, r: 20 },
+        { key: 'oss', main: true, ring: 0.27, angle: 2.38, speed: 0.00030, r: 19 },
+      ];
+      // Playful satellite data orbs around each pillar
+      keys.forEach((key, ki) => {
+        const count = key === 'science' ? 9 : key === 'youtube' ? 7 : 6;
+        for (let i = 0; i < count; i++) {
+          specs.push({
+            key,
+            main: false,
+            ring: 0.14 + ((i * 19 + ki * 7) % 27) / 100,
+            angle: (ki * Math.PI / 2) + (i / count) * 1.45 - 0.5,
+            speed: (i % 2 === 0 ? 1 : -1) * (0.00018 + (i % 4) * 0.00007),
+            r: 4.5 + (i % 4) * 1.8,
+            wobble: 0.4 + (i % 5) * 0.22,
+          });
+        }
+      });
+      orbs = specs.map((s, idx) => ({ ...s, idx, x: 0, y: 0, vx: 0, vy: 0 }));
+    }
+
+    function resize() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = rect.width;
+      H = rect.height;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function drawFrame(t) {
+      ctx.clearRect(0, 0, W, H);
+      const cx = W * 0.5;
+      const cy = H * 0.52;
+      const rx = Math.min(W * 0.42, 460);
+      const ry = Math.min(H * 0.40, 138);
+
+      // Soft ambient blue orbital rings
+      [0.42, 0.72, 1.0].forEach((scale, idx) => {
+        ctx.beginPath();
+        ctx.ellipse(cx, cy, rx * scale, ry * scale, 0, 0, Math.PI * 2);
+        ctx.strokeStyle = idx === 1 ? 'rgba(56, 189, 248, 0.16)' : 'rgba(131, 217, 189, 0.10)';
+        ctx.lineWidth = idx === 1 ? 1.2 : 1;
+        ctx.setLineDash(idx === 2 ? [4, 7] : []);
+        ctx.stroke();
+      });
+      ctx.setLineDash([]);
+
+      // Twinkling background starfield
+      for (const st of stars) {
+        const alpha = 0.22 + 0.35 * (0.5 + 0.5 * Math.sin(t * 0.0014 + st.phase));
+        ctx.fillStyle = `rgba(186, 230, 253, ${alpha.toFixed(2)})`;
+        ctx.beginPath();
+        ctx.arc(st.x * W, st.y * H, st.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Central luminous core pulse
+      const pulse = 1 + 0.08 * Math.sin(t * 0.0022);
+      const coreGrad = ctx.createRadialGradient(cx, cy, 4, cx, cy, 78 * pulse);
+      coreGrad.addColorStop(0, 'rgba(56, 189, 248, 0.42)');
+      coreGrad.addColorStop(0.45, 'rgba(33, 108, 245, 0.18)');
+      coreGrad.addColorStop(1, 'rgba(5, 0, 41, 0)');
+      ctx.fillStyle = coreGrad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, 78 * pulse, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Update positions
+      const dt = prefersReduced ? 0 : t;
+      for (const o of orbs) {
+        const ang = o.angle + dt * o.speed;
+        const spreadX = o.main ? rx * 0.86 : rx * (0.38 + o.ring * 1.9);
+        const spreadY = o.main ? ry * 0.84 : ry * (0.42 + o.ring * 1.85);
+        let tx = cx + Math.cos(ang) * spreadX;
+        let ty = cy + Math.sin(ang) * spreadY + (o.main ? Math.sin(dt * 0.0016 + o.idx) * 6 : Math.cos(dt * 0.002 + o.idx) * 4);
+        if (mouse.over) {
+          const dx = tx - mouse.x;
+          const dy = ty - mouse.y;
+          const d = Math.hypot(dx, dy);
+          if (d < 120 && d > 1) {
+            const push = (1 - d / 120) * (o.main ? 10 : 18);
+            tx += (dx / d) * push;
+            ty += (dy / d) * push;
+          }
+        }
+        o.x = o.x ? o.x + (tx - o.x) * 0.14 : tx;
+        o.y = o.y ? o.y + (ty - o.y) * 0.14 : ty;
+      }
+
+      // Draw glowing constellation links from satellites to their hub & hub to center
+      const mains = {};
+      for (const o of orbs) if (o.main) mains[o.key] = o;
+      for (const o of orbs) {
+        const active = activePillar === 'all' || activePillar === o.key;
+        const p = PILLARS[o.key];
+        const hub = mains[o.key];
+        if (!o.main && hub) {
+          ctx.beginPath();
+          ctx.moveTo(hub.x, hub.y);
+          ctx.lineTo(o.x, o.y);
+          ctx.strokeStyle = active ? 'rgba(56, 189, 248, 0.24)' : 'rgba(100, 120, 161, 0.06)';
+          ctx.lineWidth = active ? 1.1 : 0.7;
+          ctx.stroke();
+        } else if (o.main) {
+          const lg = ctx.createLinearGradient(cx, cy, o.x, o.y);
+          lg.addColorStop(0, active ? 'rgba(56, 189, 248, 0.40)' : 'rgba(100, 120, 161, 0.08)');
+          lg.addColorStop(1, active ? p.color : 'rgba(100, 120, 161, 0.10)');
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.lineTo(o.x, o.y);
+          ctx.strokeStyle = lg;
+          ctx.lineWidth = active ? 1.8 : 1;
+          ctx.stroke();
+        }
+      }
+
+      // Center core marker
+      ctx.beginPath();
+      ctx.arc(cx, cy, 11, 0, Math.PI * 2);
+      ctx.fillStyle = '#090e33';
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = '#38bdf8';
+      ctx.stroke();
+
+      // Hit test & render orbs
+      hoveredOrb = null;
+      let bestDist = 36;
+      for (const o of orbs) {
+        const active = activePillar === 'all' || activePillar === o.key;
+        const p = PILLARS[o.key];
+        const dist = Math.hypot(mouse.x - o.x, mouse.y - o.y);
+        if (mouse.over && dist < Math.max(o.r + 12, 22) && dist < bestDist) {
+          bestDist = dist;
+          hoveredOrb = o;
+        }
+        const alpha = active ? 1 : 0.18;
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        if (o.main) {
+          const glowR = o.r * (hoveredOrb === o ? 2.4 : 1.9);
+          const g = ctx.createRadialGradient(o.x, o.y, 2, o.x, o.y, glowR);
+          g.addColorStop(0, p.glow);
+          g.addColorStop(1, 'rgba(5, 0, 41, 0)');
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.arc(o.x, o.y, glowR, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.beginPath();
+          ctx.arc(o.x, o.y, o.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.fill();
+          ctx.lineWidth = 2.2;
+          ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+          ctx.stroke();
+
+          ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
+          ctx.fillStyle = '#f8fafc';
+          ctx.textAlign = 'center';
+          ctx.fillText(p.label, o.x, o.y + o.r + 17);
+        } else {
+          ctx.beginPath();
+          ctx.arc(o.x, o.y, o.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.glow;
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      if (hoveredOrb) {
+        const p = PILLARS[hoveredOrb.key];
+        tooltip.innerHTML = `<strong>${p.label}</strong><span>${p.detail} · Click to open →</span>`;
+        tooltip.style.left = Math.min(Math.max(hoveredOrb.x, 120), W - 120) + 'px';
+        tooltip.style.top = Math.max(hoveredOrb.y - hoveredOrb.r, 48) + 'px';
+        tooltip.classList.add('show');
+      } else {
+        tooltip.classList.remove('show');
+      }
+
+      if (!prefersReduced) requestAnimationFrame(drawFrame);
+    }
+
+    canvas.addEventListener('pointermove', e => {
+      const r = canvas.getBoundingClientRect();
+      mouse = { x: e.clientX - r.left, y: e.clientY - r.top, over: true };
+      if (prefersReduced) drawFrame(0);
+    });
+    canvas.addEventListener('pointerleave', () => {
+      mouse.over = false;
+      tooltip.classList.remove('show');
+    });
+    canvas.addEventListener('click', () => {
+      if (hoveredOrb) {
+        window.location.href = PILLARS[hoveredOrb.key].href;
+      }
+    });
+
+    document.querySelectorAll('.stage-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activePillar = btn.dataset.pillar;
+        document.querySelectorAll('.stage-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        if (prefersReduced) drawFrame(0);
+      });
+    });
+
+    window.addEventListener('resize', () => { resize(); if (prefersReduced) drawFrame(0); });
+    seedScene();
+    resize();
+    requestAnimationFrame(drawFrame);
 
     async function hydrate() {
       const [sciRes, projRes, ytRes, regRes] = await Promise.allSettled([
@@ -720,13 +1226,14 @@
         const excl = s.pubmed_excluded_count || 0;
         document.getElementById('kpi-studies').textContent = `${fmtNum(studies)} + ${fmtNum(trials)}`;
         document.getElementById('kpi-studies-sub').textContent = `${studies} papers (${rcts} RCTs) + ${trials} clinical trials`;
-        document.getElementById('card-sci-years').textContent = `${s.year_min || 1998}-${s.year_max || 2026}`;
+        document.getElementById('card-sci-years').textContent = `${s.year_min || 1998}–${s.year_max || 2026}`;
         document.getElementById('card-sci-chips').innerHTML = `
           <span class="chip">${studies} Verified Papers</span>
           <span class="chip">${rcts} RCTs · ${revs} Reviews</span>
-          <span class="chip">${trials} Trials · ${excl} Exclusions Logged</span>
+          <span class="chip">${trials} Trials · ${excl} Exclusions</span>
         `;
         document.getElementById('ds-sci-cov').textContent = `${studies} studies · ${trials} trials · ${excl} exclusions`;
+        PILLARS.science.detail = `${studies} verified studies (${rcts} RCTs) + ${trials} clinical trials`;
       }
 
       if (projRes.status === 'fulfilled') {
@@ -740,6 +1247,7 @@
           <span class="chip">${s.missing_slots || 0} Registry Gaps Mapped</span>
         `;
         document.getElementById('ds-proj-cov').textContent = `${s.project_count || 0} projects · ${s.total_sources || 0} sources · ${s.registry_count || 7} registries`;
+        PILLARS.projects.detail = `${s.project_count || 0} flagship projects · ${s.overall_coverage_pct || 0}% registry coverage`;
       }
 
       if (ytRes.status === 'fulfilled') {
@@ -753,6 +1261,7 @@
           <span class="chip">${s.top_videos_with_human_captions || 0}/${s.top_videos_audited || 50} Human Captions</span>
         `;
         document.getElementById('ds-yt-cov').textContent = `${s.verified_channels || 0} channels · ${s.top_videos_audited || 50} audited videos`;
+        PILLARS.youtube.detail = `${s.verified_channels || 0} official channels · ${fmtCompact(s.combined_views)} lifetime views`;
       }
 
       if (regRes.status === 'fulfilled') {
@@ -760,6 +1269,7 @@
         document.getElementById('kpi-oss').textContent = fmtNum(list.length);
         document.getElementById('kpi-oss-sub').textContent = `Active volunteer repos indexed`;
         document.getElementById('card-oss-stat').textContent = `${list.length} repos indexed`;
+        PILLARS.oss.detail = `${list.length} active volunteer repositories indexed`;
       }
     }
 

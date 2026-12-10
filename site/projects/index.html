@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Global Projects &amp; Registry Atlas — Art of Living &amp; IAHV</title>
+  <title>Global Projects &amp; Registry Atlas · Art of Living in Data</title>
   <meta name="description" content="Multi-source interactive atlas of 18 flagship Art of Living and IAHV humanitarian, ecological, educational, peace, and science projects alongside live coverage across 7 generalized global registries." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -45,8 +45,8 @@
       margin: 0;
       font-family: var(--font-sans);
       background:
-        radial-gradient(1200px 680px at 80% -10%, rgba(29, 46, 102, 0.52), transparent 65%),
-        radial-gradient(900px 560px at 14% 20%, rgba(71, 204, 94, 0.10), transparent 60%),
+        radial-gradient(1220px 680px at 80% -10%, rgba(33, 108, 245, 0.32), transparent 64%),
+        radial-gradient(940px 600px at 14% 20%, rgba(56, 189, 248, 0.16), transparent 60%),
         var(--bg-void);
       color: var(--ink);
       line-height: 1.55;
@@ -97,9 +97,22 @@
       display: block;
     }
     .brand-name { font-weight: 500; font-size: 15px; letter-spacing: -0.02em; }
-    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 13.5px; flex-wrap: wrap; }
-    .nav-links a { color: var(--ink-muted); text-decoration: none; transition: color var(--dur-fast) var(--ease-std); }
-    .nav-links a:hover, .nav-links a.here { color: var(--ink); }
+    .nav-links { display: flex; align-items: center; gap: 6px; font-size: 13.5px; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
+    }
+    .nav-links a:hover { color: #ffffff; background: rgba(56, 189, 248, 0.11); }
+    .nav-links a.here {
+      color: #ffffff;
+      background: rgba(33, 108, 245, 0.25);
+      border-color: rgba(56, 189, 248, 0.46);
+      font-weight: 500;
+    }
 
     .container { max-width: 1380px; margin: 0 auto; padding: 0 24px; }
 
@@ -521,16 +534,16 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#top">
+      <a class="brand" href="../../index.html">
         <span class="brand-mark" aria-hidden="true"><span></span></span>
-        <span class="brand-name">Art of Living &amp; IAHV Global Projects Atlas</span>
+        <span class="brand-name">Art of Living in Data</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="here" href="#atlas">Global Map</a>
-        <a href="#registries">External Registry Moat</a>
-        <a href="#catalog">All 18 Projects</a>
-        <a href="../research/index.html">SKY Science Explorer</a>
-        <a href="../channels/index.html">YouTube Atlas</a>
+        <a href="../../index.html">Home</a>
+        <a href="../research/index.html">SKY Science</a>
+        <a class="here" href="index.html">Global Projects</a>
+        <a href="../channels/index.html">YouTube Reach</a>
+        <a href="../../registry/index.html">Open Source</a>
         <a href="../start-here/index.html">Start Here</a>
       </nav>
     </div>

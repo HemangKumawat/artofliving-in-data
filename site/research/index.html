@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SKY Living Evidence Explorer — Open Peer-Reviewed Research Instrument</title>
-  <meta name="description" content="Interactive visual science instrument exploring 109 verified PubMed studies and 25 ClinicalTrials.gov protocols on Sudarshan Kriya Yoga (SKY), including active controls, null/terminated trials, and respiratory-HRV physiology." />
+  <title>SKY Living Evidence Explorer · Art of Living in Data</title>
+  <meta name="description" content="Interactive visual science instrument exploring 157 verified peer-reviewed studies and 25 ClinicalTrials.gov protocols on Sudarshan Kriya Yoga (SKY) and Sahaj Samadhi, including active controls, null/terminated trials, and respiratory-HRV physiology." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -13,7 +13,7 @@
     "@context": "https://schema.org",
     "@type": "Dataset",
     "name": "Sudarshan Kriya Yoga (SKY) Living Evidence Registry",
-    "description": "Open, curated scientific dataset indexing 109 verified PubMed publications (31 RCTs/clinical trials) and 25 ClinicalTrials.gov registrations on Sudarshan Kriya Yoga (SKY) and breath-based meditation, including terminated/withdrawn protocols and explicit exclusion logs.",
+    "description": "Open, curated scientific dataset indexing 157 verified peer-reviewed publications (36 RCTs/clinical trials) and 25 ClinicalTrials.gov registrations on Sudarshan Kriya Yoga (SKY) and Sahaj Samadhi meditation, including terminated/withdrawn protocols and explicit exclusion logs.",
     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
     "isAccessibleForFree": true,
     "distribution": {
@@ -67,8 +67,8 @@
       margin: 0;
       font-family: var(--font-sans);
       background:
-        radial-gradient(1200px 700px at 78% -10%, rgba(42, 0, 85, 0.65), transparent 65%),
-        radial-gradient(900px 600px at 12% 18%, rgba(33, 108, 245, 0.16), transparent 62%),
+        radial-gradient(1220px 700px at 80% -10%, rgba(33, 108, 245, 0.32), transparent 64%),
+        radial-gradient(960px 620px at 12% 18%, rgba(56, 189, 248, 0.16), transparent 62%),
         var(--bg-void);
       color: var(--ink);
       line-height: 1.55;
@@ -127,15 +127,25 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 6px;
       font-size: 13.5px;
+      flex-wrap: wrap;
     }
     .nav-links a {
       color: var(--ink-muted);
       text-decoration: none;
-      transition: color var(--dur-fast) var(--ease-std);
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
-    .nav-links a:hover { color: var(--ink); }
+    .nav-links a:hover { color: #ffffff; background: rgba(56, 189, 248, 0.11); }
+    .nav-links a.here {
+      color: #ffffff;
+      background: rgba(33, 108, 245, 0.25);
+      border-color: rgba(56, 189, 248, 0.46);
+      font-weight: 500;
+    }
     .coi-pill {
       font-family: var(--font-mono);
       font-size: 11.5px;
@@ -919,18 +929,17 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#top">
+      <a class="brand" href="../../index.html">
         <span class="brand-mark" aria-hidden="true"><span></span></span>
-        <span class="brand-name">SKY Living Evidence Explorer</span>
+        <span class="brand-name">Art of Living in Data</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#constellation">Constellation</a>
-        <a href="#mechanism">Mechanism Lab</a>
-        <a href="#velocity">Velocity &amp; Trials</a>
-        <a href="#ledger">Evidence Ledger</a>
+        <a href="../../index.html">Home</a>
+        <a class="here" href="index.html">SKY Science</a>
         <a href="../projects/index.html">Global Projects</a>
+        <a href="../channels/index.html">YouTube Reach</a>
+        <a href="../../registry/index.html">Open Source</a>
         <a href="../start-here/index.html">Start Here</a>
-        <a href="../channels/index.html">YouTube Atlas</a>
       </nav>
       <button class="coi-pill" id="coiJumpBtn" type="button">COI &amp; Inclusion Rules</button>
     </div>
@@ -974,7 +983,7 @@
         </div>
 
         <div class="canvas-wrap" id="canvasWrap">
-          <canvas id="constellationCanvas" aria-label="Interactive force-directed map of 134 SKY research studies and clinical trials"></canvas>
+          <canvas id="constellationCanvas" aria-label="Interactive force-directed map of 182 SKY research studies and clinical trials"></canvas>
           <div class="orb-tooltip" id="orbTooltip" role="status" aria-live="polite"></div>
         </div>
 
@@ -987,7 +996,7 @@
       <div class="sec-head">
         <div>
           <h2>Mechanism lab: breath rhythm vs. autonomic signal.</h2>
-          <p>Click any biological pathway to filter the 134-node evidence map, or sweep breathing rate on the oscilloscope to see why paced-breathing HRV spikes mechanically at ~6 breaths/min.</p>
+          <p>Click any biological pathway to filter the 182-node evidence map, or sweep breathing rate on the oscilloscope to see why paced-breathing HRV spikes mechanically at ~6 breaths/min.</p>
         </div>
       </div>
 

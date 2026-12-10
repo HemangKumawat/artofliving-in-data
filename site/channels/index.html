@@ -3,139 +3,489 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Global YouTube Channel Directory — The Art of Living</title>
-  <meta name="description" content="Verified multilingual directory of official Art of Living & Gurudev Sri Sri Ravi Shankar YouTube channels, live subscriber/video metrics, and caption/link coverage." />
+  <title>Global YouTube Channel Directory · Art of Living in Data</title>
+  <meta name="description" content="Verified multilingual directory of official Art of Living and Gurudev Sri Sri Ravi Shankar YouTube channels, live subscriber and video metrics, and caption and link coverage." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8f6f1;
-      --surface: #ffffff;
-      --surface-soft: #f1eee7;
-      --ink: #1e2a24;
-      --muted: #526159;
-      --accent: #1f513f;
-      --accent-soft: #e3efe9;
-      --warm: #b5651d;
-      --warm-soft: #fbf1e6;
-      --danger: #9f2d20;
-      --danger-soft: #fdecea;
-      --border: #dfd9cd;
-      --radius: 14px;
+      --bg-void: #050029;
+      --bg-deep: #090e33;
+      --bg-panel: #0e1642;
+      --line-subtle: rgba(131, 217, 189, 0.16);
+      --line-strong: rgba(56, 189, 248, 0.44);
+
+      --ink: #f8fafc;
+      --ink-muted: #9eb0d1;
+      --ink-dim: #6e82ab;
+
+      --cobalt: #216cf5;
+      --sky: #38bdf8;
+      --indigo: #5b6ee1;
+      --mint: #83d9bd;
+      --emerald: #47cc5e;
+      --coral: #ff4d79;
+      --amber: #ffb703;
+
+      --ease-std: cubic-bezier(.2, 0, 0, 1);
+      --ease-out: cubic-bezier(.22, 1, .36, 1);
+      --dur-fast: 150ms;
+
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 9px;
     }
-    * { box-sizing: border-box; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-      background: var(--bg);
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(1220px 680px at 82% -10%, rgba(33, 108, 245, 0.30), transparent 64%),
+        radial-gradient(920px 580px at 10% 18%, rgba(56, 189, 248, 0.16), transparent 60%),
+        radial-gradient(740px 520px at 74% 88%, rgba(255, 77, 121, 0.11), transparent 64%),
+        var(--bg-void);
       color: var(--ink);
-      line-height: 1.55;
+      line-height: 1.56;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 72px; }
-    .topnav {
-      display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
-      margin-bottom: 18px; font-size: 14px;
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(5, 0, 41, 0.82);
+      border-bottom: 1px solid var(--line-subtle);
     }
-    .topnav a { color: var(--accent); text-decoration: none; font-weight: 600; }
-    .topnav a:hover { text-decoration: underline; }
-    header.hero {
-      background: linear-gradient(135deg, #1d4638 0%, #2b6350 100%);
-      color: #f8faf8;
-      border-radius: 20px;
-      padding: 36px 32px;
-      margin-bottom: 24px;
-      box-shadow: 0 12px 32px rgba(29, 70, 56, 0.14);
+    .topbar-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: conic-gradient(from 140deg, #38bdf8, #216cf5, #5b6ee1, #83d9bd, #47cc5e, #38bdf8);
+      padding: 2px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 18px rgba(33, 108, 245, 0.45);
+      transition: transform 600ms var(--ease-out);
+    }
+    .brand:hover .brand-mark { transform: rotate(120deg) scale(1.06); }
+    .brand-mark span { width: 100%; height: 100%; border-radius: 50%; background: var(--bg-void); display: block; }
+    .brand-name { font-weight: 600; font-size: 15px; letter-spacing: -0.02em; }
+    .nav-links { display: flex; align-items: center; gap: 6px; font-size: 13.5px; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
+    }
+    .nav-links a:hover { color: #ffffff; background: rgba(56, 189, 248, 0.11); }
+    .nav-links a.here {
+      color: #ffffff;
+      background: rgba(33, 108, 245, 0.25);
+      border-color: rgba(56, 189, 248, 0.46);
+      font-weight: 500;
+    }
+
+    .container { max-width: 1380px; margin: 0 auto; padding: 0 24px 72px; }
+
+    .hero { padding: 34px 0 26px; }
+    .hero-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 22px;
     }
     .eyebrow {
-      display: inline-block; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
-      background: rgba(255,255,255,0.16); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sky);
+      background: rgba(33, 108, 245, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
     }
-    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; }
-    header.hero p { margin: 0; max-width: 740px; opacity: 0.92; font-size: 16px; }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 1.4rem + 2.3vw, 3.4rem);
+      font-weight: 300;
+      letter-spacing: -0.04em;
+      line-height: 1.06;
+      color: #ffffff;
+    }
+    .hero p { margin: 0; max-width: 68ch; color: var(--ink-muted); font-size: 15.5px; }
+    .snapshot-pill {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--mint);
+      background: rgba(131, 217, 189, 0.10);
+      border: 1px solid rgba(131, 217, 189, 0.30);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    /* Interactive Animated YouTube Galaxy Stage */
+    .stage-shell {
+      position: relative;
+      background: radial-gradient(circle at 50% 48%, rgba(33, 108, 245, 0.24), rgba(5, 0, 41, 0.96) 72%);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 24px 68px rgba(0, 0, 0, 0.55);
+    }
+    .stage-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 18px;
+      background: rgba(9, 14, 51, 0.88);
+      border-bottom: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+    .legend { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+    .canvas-wrap { position: relative; height: 270px; width: 100%; }
+    #ytCanvas { width: 100%; height: 100%; display: block; cursor: pointer; }
+    .yt-tip {
+      position: absolute;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate(-50%, -115%);
+      background: rgba(9, 14, 51, 0.95);
+      border: 1px solid var(--line-strong);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      color: #ffffff;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+      transition: opacity 140ms var(--ease-std);
+      max-width: 270px;
+      z-index: 10;
+    }
+    .yt-tip.show { opacity: 1; }
+    .yt-tip strong { display: block; color: var(--sky); }
+    .yt-tip span { color: var(--ink-muted); font-family: var(--font-mono); font-size: 11px; }
+
+    /* Telemetry Stats */
     .stats {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 12px; margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
     }
     .stat {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 16px 18px;
+      background: linear-gradient(180deg, rgba(16, 26, 76, 0.82), rgba(9, 14, 51, 0.92));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 15px 17px;
+      position: relative;
+      overflow: hidden;
     }
-    .stat .val { font-size: 24px; font-weight: 700; color: var(--accent); line-height: 1.15; }
-    .stat .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 4px; }
-    .tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+    .stat::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: var(--s-c, var(--cobalt));
+    }
+    .stat .val {
+      font-family: var(--font-mono);
+      font-size: 24px;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+    .stat .lbl {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    /* Tabs & filters */
+    .tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
     .tab-btn {
-      border: 1px solid var(--border); background: var(--surface); color: var(--ink);
-      padding: 9px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer;
+      border: 1px solid var(--line-subtle);
+      background: rgba(14, 22, 66, 0.72);
+      color: var(--ink-muted);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--dur-fast) var(--ease-std);
     }
-    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .controls {
-      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px;
+    .tab-btn:hover { color: #ffffff; border-color: var(--line-strong); }
+    .tab-btn.active {
+      background: linear-gradient(135deg, #216cf5 0%, #38bdf8 100%);
+      color: #040924;
+      border-color: transparent;
+      box-shadow: 0 6px 20px rgba(33, 108, 245, 0.36);
     }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
     .search {
-      flex: 1 1 260px; padding: 10px 14px; border-radius: 10px;
-      border: 1px solid var(--border); background: var(--surface); font-size: 14px; color: var(--ink);
+      flex: 1 1 280px;
+      padding: 11px 15px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-subtle);
+      background: rgba(9, 14, 51, 0.88);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color var(--dur-fast) var(--ease-std);
     }
-    .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .search::placeholder { color: var(--ink-dim); }
+    .search:focus { border-color: var(--sky); }
+    .check-lbl {
+      font-size: 13px;
+      color: var(--ink-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      background: rgba(14, 22, 66, 0.65);
+      border: 1px solid var(--line-subtle);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+    }
+    .check-lbl input { accent-color: var(--sky); }
+
+    .pills { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
     .pill {
-      border: 1px solid var(--border); background: var(--surface); color: var(--muted);
-      padding: 6px 12px; border-radius: 999px; font-size: 13px; cursor: pointer;
+      border: 1px solid var(--line-subtle);
+      background: rgba(14, 22, 66, 0.65);
+      color: var(--ink-muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      cursor: pointer;
+      transition: all var(--dur-fast) var(--ease-std);
     }
-    .pill.active { background: var(--warm-soft); border-color: var(--warm); color: var(--warm); font-weight: 600; }
-    .grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
+    .pill:hover { color: #ffffff; border-color: var(--line-strong); }
+    .pill.active {
+      background: rgba(33, 108, 245, 0.28);
+      border-color: var(--sky);
+      color: #ffffff;
     }
+
+    /* Channel cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 15px; }
     .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 18px; display: flex; flex-direction: column; gap: 10px;
+      background: linear-gradient(180deg, rgba(16, 26, 76, 0.84), rgba(9, 14, 51, 0.94));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 19px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      transition: transform 220ms var(--ease-out), border-color var(--dur-fast) var(--ease-std);
     }
-    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-    .card h3 { margin: 0; font-size: 16px; line-height: 1.3; }
-    .handle { font-size: 13px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .card h3 { margin: 0; font-size: 16px; font-weight: 600; color: #ffffff; line-height: 1.3; }
+    .handle { font-size: 12.5px; color: var(--sky); font-family: var(--font-mono); margin-top: 2px; }
     .badge {
-      display: inline-block; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px;
-      background: var(--accent-soft); color: var(--accent); white-space: nowrap;
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(71, 204, 94, 0.14);
+      color: #86efac;
+      border: 1px solid rgba(71, 204, 94, 0.34);
+      white-space: nowrap;
     }
-    .badge.warn { background: var(--warm-soft); color: var(--warm); }
-    .badge.miss { background: var(--danger-soft); color: var(--danger); }
-    .meta-row { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--muted); }
-    .meta-row strong { color: var(--ink); }
-    .card-actions { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--surface-soft); }
+    .badge.lang {
+      background: rgba(33, 108, 245, 0.22);
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.38);
+    }
+    .badge.warn {
+      background: rgba(255, 183, 3, 0.14);
+      color: #fcd34d;
+      border-color: rgba(255, 183, 3, 0.34);
+    }
+    .badge.miss {
+      background: rgba(255, 77, 121, 0.14);
+      color: #fda4af;
+      border-color: rgba(255, 77, 121, 0.36);
+    }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 10px; font-size: 13px; color: var(--ink-muted); align-items: center; }
+    .meta-row strong { color: #ffffff; font-family: var(--font-mono); font-weight: 600; }
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid rgba(131, 217, 189, 0.12);
+    }
     .btn {
-      display: inline-block; padding: 7px 13px; border-radius: 8px; font-size: 13px; font-weight: 600;
-      text-decoration: none; background: var(--accent); color: #fff;
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      background: linear-gradient(135deg, #216cf5 0%, #38bdf8 100%);
+      color: #040924;
+      transition: filter var(--dur-fast) var(--ease-std);
     }
-    .btn:hover { opacity: 0.92; }
-    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
-    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-    th, td { padding: 10px 12px; border-bottom: 1px solid var(--surface-soft); text-align: left; }
-    th { background: var(--surface-soft); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
-    td a { color: var(--accent); font-weight: 600; text-decoration: none; }
-    td a:hover { text-decoration: underline; }
+    .btn:hover { filter: brightness(1.08); }
+
+    /* Videos audit table */
+    .table-wrap {
+      overflow-x: auto;
+      background: linear-gradient(180deg, rgba(14, 22, 66, 0.84), rgba(9, 14, 51, 0.94));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 700px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid rgba(131, 217, 189, 0.11); text-align: left; }
+    th {
+      background: rgba(5, 0, 41, 0.56);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-dim);
+    }
+    tr:hover td { background: rgba(33, 108, 245, 0.08); }
+    td a { color: var(--sky); font-weight: 600; text-decoration: none; }
+    td a:hover { color: #ffffff; text-decoration: underline; }
+    td code { font-family: var(--font-mono); font-size: 12px; color: #dbeafe; }
+
     .hidden { display: none; }
-    footer { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+    .skel {
+      display: inline-block;
+      width: 64px;
+      height: 1em;
+      border-radius: 5px;
+      background: linear-gradient(90deg, rgba(33, 108, 245, 0.18) 25%, rgba(56, 189, 248, 0.36) 50%, rgba(33, 108, 245, 0.18) 75%);
+      background-size: 200% 100%;
+      animation: skelPulse 1.3s ease infinite;
+    }
+    @keyframes skelPulse { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-subtle);
+      font-size: 12.5px;
+      color: var(--ink-dim);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a { color: var(--sky); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .container { padding: 0 14px 56px; }
+      .topbar-inner { padding: 10px 14px; }
+      .nav-links { gap: 4px; font-size: 12.5px; }
+      .nav-links a { padding: 5px 9px; }
+      .canvas-wrap { height: 220px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <nav class="topnav">
-      <div>
-        <a href="../start-here/index.html">← Start Here Guide</a>
-        &nbsp;·&nbsp;
-        <a href="../projects/index.html">Global Projects Atlas</a>
-        &nbsp;·&nbsp;
-        <a href="../research/index.html">Living Evidence Explorer</a>
-        &nbsp;·&nbsp;
-        <a href="../../registry/index.html">OSS Registry</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Art of Living in Data</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../index.html">Home</a>
+        <a href="../research/index.html">SKY Science</a>
+        <a href="../projects/index.html">Global Projects</a>
+        <a class="here" href="index.html">YouTube Reach</a>
+        <a href="../../registry/index.html">Open Source</a>
+        <a href="../start-here/index.html">Start Here</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-head">
+        <div>
+          <div class="eyebrow">Tier 1 · YouTube Data API v3 Census</div>
+          <h1>Official Art of Living &amp; Gurudev Channels Worldwide</h1>
+          <p>Browse verified official channels by language, inspect live reach, and pinpoint where top videos are missing canonical links or human-edited subtitles.</p>
+        </div>
+        <div class="snapshot-pill" id="updatedTag"><span class="skel"></span></div>
       </div>
-      <div id="updatedTag" style="color:var(--muted);">Loading live YouTube atlas…</div>
-    </nav>
 
-    <header class="hero">
-      <div class="eyebrow">Verified YouTube Channel Directory</div>
-      <h1>Official Art of Living &amp; Gurudev Channels Worldwide</h1>
-      <p>Find verified official channels by language, check live reach, and see exactly where top videos are missing official links or human-edited subtitles. Generated directly from YouTube Data API v3 public endpoints.</p>
-    </header>
+      <div class="stage-shell">
+        <div class="stage-bar">
+          <div class="legend">
+            <span><i style="background: var(--sky);"></i>Bubble size = lifetime views</span>
+            <span><i style="background: var(--emerald);"></i>Official bio URL linked</span>
+            <span><i style="background: var(--coral);"></i>Missing bio URL</span>
+          </div>
+          <span>Hover any orb · Click to filter by that language</span>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="ytCanvas" aria-label="Interactive animated bubble map of official Art of Living YouTube channels sized by lifetime views"></canvas>
+          <div class="yt-tip" id="ytTip" role="status" aria-live="polite"></div>
+        </div>
+      </div>
 
-    <section class="stats" id="statsBar"></section>
+      <section class="stats" id="statsBar">
+        <div class="stat" style="--s-c: var(--cobalt);"><div class="val"><span class="skel"></span></div><div class="lbl">Verified Official Channels</div></div>
+        <div class="stat" style="--s-c: var(--sky);"><div class="val"><span class="skel"></span></div><div class="lbl">Combined Subscribers</div></div>
+        <div class="stat" style="--s-c: var(--emerald);"><div class="val"><span class="skel"></span></div><div class="lbl">Public Videos</div></div>
+        <div class="stat" style="--s-c: var(--mint);"><div class="val"><span class="skel"></span></div><div class="lbl">Lifetime Views</div></div>
+      </section>
+    </section>
 
     <div class="tabs">
       <button class="tab-btn active" id="tabChannels" type="button">Verified Channels</button>
@@ -144,8 +494,8 @@
 
     <div id="channelsPane">
       <div class="controls">
-        <input class="search" id="searchInput" type="search" placeholder="Search channel name, @handle, language, or country…" aria-label="Search channels" />
-        <span id="countLabel" style="font-size:13px;color:var(--muted);"></span>
+        <input class="search" id="searchInput" type="search" placeholder="Search channel name, @handle, language, or country..." aria-label="Search channels" />
+        <span id="countLabel" style="font-family:var(--font-mono);font-size:12.5px;color:var(--ink-muted);"></span>
       </div>
       <div class="pills" id="langPills"></div>
       <div class="grid" id="channelGrid"></div>
@@ -153,13 +503,9 @@
 
     <div id="videosPane" class="hidden">
       <div class="controls">
-        <input class="search" id="vidSearchInput" type="search" placeholder="Filter top videos by title, @channel, or caption language…" aria-label="Filter top videos" />
-        <label style="font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;">
-          <input type="checkbox" id="onlyMissingUrl" /> Missing official URL only
-        </label>
-        <label style="font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;">
-          <input type="checkbox" id="onlyMissingHumanCap" /> Missing human captions only
-        </label>
+        <input class="search" id="vidSearchInput" type="search" placeholder="Filter top videos by title, @channel, or caption language..." aria-label="Filter top videos" />
+        <label class="check-lbl"><input type="checkbox" id="onlyMissingUrl" /> Missing official URL only</label>
+        <label class="check-lbl"><input type="checkbox" id="onlyMissingHumanCap" /> Missing human captions only</label>
       </div>
       <div class="table-wrap">
         <table>
@@ -180,9 +526,10 @@
     </div>
 
     <footer>
-      Open public index built from YouTube Data API v3 read-only metadata. No cookies, no tracking, zero scraping.
+      <span>Open public index built from YouTube Data API v3 read-only metadata. Zero cookies, zero tracking.</span>
+      <span><a href="../../docs/youtube-channel-atlas.json">Download Raw Atlas JSON</a> · <a href="../../index.html">Back to Portal Home</a></span>
     </footer>
-  </div>
+  </main>
 
   <script>
     const fmt = n => new Intl.NumberFormat('en-US', { notation: n >= 1e6 ? 'compact' : 'standard', maximumFractionDigits: 2 }).format(n);
@@ -192,25 +539,167 @@
     let DATA = null;
     let activeLang = 'All';
 
+    // Interactive Playful Cosmic-Blue YouTube Bubble Canvas
+    const canvas = document.getElementById('ytCanvas');
+    const ctx = canvas.getContext('2d');
+    const tip = document.getElementById('ytTip');
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let W = 900, H = 270;
+    let nodes = [];
+    let mouse = { x: -999, y: -999, over: false };
+    let hovered = null;
+
+    function resizeCanvas() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = rect.width;
+      H = rect.height;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function buildBubbleNodes(channels) {
+      const maxViews = Math.max(...channels.map(c => c.views || 1), 1);
+      nodes = channels.slice(0, 32).map((c, idx) => {
+        const ratio = Math.pow((c.views || 1) / maxViews, 0.30);
+        const r = Math.max(7, Math.min(34, 7 + ratio * 28));
+        const col = (idx % 8) + 0.5;
+        const row = Math.floor(idx / 8) + 0.5;
+        return {
+          c,
+          r,
+          bx: (col / 8),
+          by: (row / 4.2),
+          x: 0,
+          y: 0,
+          phase: idx * 0.72,
+          speed: 0.0012 + (idx % 5) * 0.0003,
+        };
+      });
+    }
+
+    function drawBubbles(t) {
+      ctx.clearRect(0, 0, W, H);
+      if (!nodes.length) return;
+
+      // Subtle glowing horizontal frequency wave in background
+      ctx.beginPath();
+      for (let x = 0; x <= W; x += 18) {
+        const y = H * 0.5 + Math.sin(x * 0.012 + (prefersReduced ? 0 : t * 0.0014)) * 22;
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.14)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      hovered = null;
+      let bestD = 42;
+      const dt = prefersReduced ? 0 : t;
+
+      for (const n of nodes) {
+        const match = activeLang === 'All' || n.c.language === activeLang;
+        let tx = 44 + n.bx * (W - 88) + Math.cos(dt * n.speed + n.phase) * 9;
+        let ty = 34 + n.by * (H - 68) + Math.sin(dt * (n.speed * 1.15) + n.phase) * 8;
+        if (mouse.over) {
+          const dx = tx - mouse.x;
+          const dy = ty - mouse.y;
+          const d = Math.hypot(dx, dy);
+          if (d < 95 && d > 1) {
+            const f = (1 - d / 95) * 14;
+            tx += (dx / d) * f;
+            ty += (dy / d) * f;
+          }
+        }
+        n.x = n.x ? n.x + (tx - n.x) * 0.14 : tx;
+        n.y = n.y ? n.y + (ty - n.y) * 0.14 : ty;
+
+        const dMouse = Math.hypot(mouse.x - n.x, mouse.y - n.y);
+        if (mouse.over && dMouse < n.r + 8 && dMouse < bestD) {
+          bestD = dMouse;
+          hovered = n;
+        }
+
+        ctx.save();
+        ctx.globalAlpha = match ? 1 : 0.18;
+        const fill = n.c.has_canonical_in_bio ? '#216cf5' : '#ff4d79';
+        const rim = n.c.has_canonical_in_bio ? '#83d9bd' : '#ffb703';
+        const g = ctx.createRadialGradient(n.x, n.y, 1, n.x, n.y, n.r * 1.9);
+        g.addColorStop(0, n.c.has_canonical_in_bio ? 'rgba(56, 189, 248, 0.48)' : 'rgba(255, 77, 121, 0.42)');
+        g.addColorStop(1, 'rgba(5, 0, 41, 0)');
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.r * 1.9, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+        ctx.fillStyle = fill;
+        ctx.fill();
+        ctx.lineWidth = hovered === n ? 2.4 : 1.5;
+        ctx.strokeStyle = hovered === n ? '#ffffff' : rim;
+        ctx.stroke();
+
+        if (n.r >= 19) {
+          ctx.font = '600 10.5px "JetBrains Mono", monospace';
+          ctx.fillStyle = '#ffffff';
+          ctx.textAlign = 'center';
+          ctx.fillText(fmt(n.c.views), n.x, n.y + 3.5);
+        }
+        ctx.restore();
+      }
+
+      if (hovered) {
+        const c = hovered.c;
+        tip.innerHTML = `<strong>${esc(c.title)}</strong><span>${esc(c.handle || c.id)} · ${fmt(c.views)} views · ${esc(c.language)}</span>`;
+        tip.style.left = Math.min(Math.max(hovered.x, 120), W - 120) + 'px';
+        tip.style.top = Math.max(hovered.y - hovered.r, 46) + 'px';
+        tip.classList.add('show');
+      } else {
+        tip.classList.remove('show');
+      }
+
+      if (!prefersReduced) requestAnimationFrame(drawBubbles);
+    }
+
+    canvas.addEventListener('pointermove', e => {
+      const r = canvas.getBoundingClientRect();
+      mouse = { x: e.clientX - r.left, y: e.clientY - r.top, over: true };
+      if (prefersReduced) drawBubbles(0);
+    });
+    canvas.addEventListener('pointerleave', () => {
+      mouse.over = false;
+      tip.classList.remove('show');
+    });
+    canvas.addEventListener('click', () => {
+      if (hovered && DATA) {
+        activeLang = activeLang === hovered.c.language ? 'All' : hovered.c.language;
+        renderPills(DATA.channels);
+        renderChannels();
+      }
+    });
+    window.addEventListener('resize', () => { resizeCanvas(); if (prefersReduced) drawBubbles(0); });
+
     function renderStats(sm) {
       const cards = [
-        [sm.verified_channels, 'Verified Official Channels'],
-        [fmt(sm.combined_subscribers), 'Combined Subscribers'],
-        [fmtFull(sm.combined_videos), 'Public Videos'],
-        [fmt(sm.combined_views), 'Lifetime Views'],
-        [`${sm.top_videos_with_canonical_url}/${sm.top_videos_audited}`, 'Top Videos w/ Official URL'],
-        [`${sm.top_videos_with_human_captions}/${sm.top_videos_audited}`, 'Top Videos w/ Human Captions'],
+        [sm.verified_channels, 'Verified Official Channels', 'var(--cobalt)'],
+        [fmt(sm.combined_subscribers), 'Combined Subscribers', 'var(--sky)'],
+        [fmtFull(sm.combined_videos), 'Public Videos', 'var(--mint)'],
+        [fmt(sm.combined_views), 'Lifetime Views', 'var(--emerald)'],
+        [`${sm.top_videos_with_canonical_url}/${sm.top_videos_audited}`, 'Top Videos w/ Official URL', 'var(--amber)'],
+        [`${sm.top_videos_with_human_captions}/${sm.top_videos_audited}`, 'Top Videos w/ Human Captions', 'var(--coral)'],
       ];
-      document.getElementById('statsBar').innerHTML = cards.map(([v, l]) =>
-        `<div class="stat"><div class="val">${esc(v)}</div><div class="lbl">${esc(l)}</div></div>`
+      document.getElementById('statsBar').innerHTML = cards.map(([v, l, c]) =>
+        `<div class="stat" style="--s-c:${c};"><div class="val">${esc(v)}</div><div class="lbl">${esc(l)}</div></div>`
       ).join('');
-      document.getElementById('updatedTag').textContent = `Live API snapshot: ${sm.generated_utc.slice(0,10)}`;
+      document.getElementById('updatedTag').textContent = `Live API snapshot: ${sm.generated_utc.slice(0, 10)}`;
     }
 
     function renderPills(channels) {
       const counts = { All: channels.length };
       channels.forEach(c => { counts[c.language] = (counts[c.language] || 0) + 1; });
-      const langs = ['All', ...Object.keys(counts).filter(k => k !== 'All').sort((a,b) => counts[b] - counts[a])];
+      const langs = ['All', ...Object.keys(counts).filter(k => k !== 'All').sort((a, b) => counts[b] - counts[a])];
       const box = document.getElementById('langPills');
       box.innerHTML = langs.map(l =>
         `<button type="button" class="pill ${l === activeLang ? 'active' : ''}" data-lang="${esc(l)}">${esc(l)} (${counts[l]})</button>`
@@ -251,16 +740,16 @@
                 <h3>${esc(c.title)}</h3>
                 <div class="handle">${esc(c.handle || c.id)}</div>
               </div>
-              <span class="badge">${esc(c.language)}</span>
+              <span class="badge lang">${esc(c.language)}</span>
             </div>
             <div class="meta-row">
               <span><strong>${fmt(c.subs)}</strong> subs</span>
               <span><strong>${fmtFull(c.videos)}</strong> videos</span>
               <span><strong>${fmt(c.views)}</strong> views</span>
             </div>
-            <div class="meta-row">${featBadge} ${bioBadge} ${c.latest_upload_date ? `<span>Last upload: ${esc(c.latest_upload_date)}</span>` : ''}</div>
+            <div class="meta-row">${featBadge} ${bioBadge} ${c.latest_upload_date ? `<span>Last: ${esc(c.latest_upload_date)}</span>` : ''}</div>
             <div class="card-actions">
-              <span style="font-size:12px;color:var(--muted);">${esc(c.country || 'Global')}</span>
+              <span style="font-family:var(--font-mono);font-size:11.5px;color:var(--ink-dim);">${esc(c.country || 'Global')}</span>
               <a class="btn" href="${esc(href)}" target="_blank" rel="noopener">Open Channel ↗</a>
             </div>
           </article>`;
@@ -279,13 +768,13 @@
       });
       document.getElementById('videosBody').innerHTML = rows.map((v, i) => `
         <tr>
-          <td>${i + 1}</td>
+          <td style="font-family:var(--font-mono);color:var(--ink-dim);">${i + 1}</td>
           <td><code>${esc(v.channel_handle)}</code></td>
           <td><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></td>
-          <td>${fmt(v.views)}</td>
+          <td style="font-family:var(--font-mono);">${fmt(v.views)}</td>
           <td>${v.has_canonical_url ? '<span class="badge">Yes</span>' : '<span class="badge miss">Missing</span>'}</td>
           <td>${v.human_caption_langs.length ? `<code>${esc(v.human_caption_langs.join(', '))}</code>` : '<span class="badge warn">None</span>'}</td>
-          <td><code>${esc(v.auto_caption_langs.join(', ') || '—')}</code></td>
+          <td><code>${esc(v.auto_caption_langs.join(', ') || 'none')}</code></td>
         </tr>`).join('');
     }
 
@@ -306,6 +795,7 @@
     document.getElementById('onlyMissingUrl').addEventListener('change', renderVideos);
     document.getElementById('onlyMissingHumanCap').addEventListener('change', renderVideos);
 
+    resizeCanvas();
     fetch('../../docs/youtube-channel-atlas.json')
       .then(r => r.json())
       .then(d => {
@@ -314,9 +804,11 @@
         renderPills(d.channels);
         renderChannels();
         renderVideos();
+        buildBubbleNodes(d.channels);
+        requestAnimationFrame(drawBubbles);
       })
       .catch(err => {
-        document.getElementById('updatedTag').textContent = 'Failed to load atlas JSON: ' + err.message;
+        document.getElementById('updatedTag').textContent = 'Atlas fetch failed: ' + err.message;
       });
   </script>
 </body>

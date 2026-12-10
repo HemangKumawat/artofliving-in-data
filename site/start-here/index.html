@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Start Here — The Art of Living Global Official Guide</title>
+  <title>Start Here · The Art of Living Global Official Guide</title>
   <meta name="description" content="One clear global map of official Art of Living websites, apps, verified multilingual YouTube channels, peer-reviewed SKY research, and honest practice safety guidance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -58,213 +61,372 @@
   </script>
   <style>
     :root {
-      --bg: #f8f6f1;
-      --surface: #ffffff;
-      --surface-soft: #f1eee7;
-      --ink: #1e2a24;
-      --muted: #526159;
-      --accent: #1f513f;
-      --accent-soft: #e3efe9;
-      --warm: #b5651d;
-      --warm-soft: #fbf1e6;
-      --border: #dfd9cd;
-      --radius: 14px;
+      --bg-void: #050029;
+      --bg-deep: #090e33;
+      --bg-panel: #0e1642;
+      --line-subtle: rgba(131, 217, 189, 0.16);
+      --line-strong: rgba(56, 189, 248, 0.44);
+
+      --ink: #f8fafc;
+      --ink-muted: #9eb0d1;
+      --ink-dim: #6e82ab;
+
+      --cobalt: #216cf5;
+      --sky: #38bdf8;
+      --indigo: #5b6ee1;
+      --mint: #83d9bd;
+      --emerald: #47cc5e;
+      --coral: #ff4d79;
+      --amber: #ffb703;
+
+      --ease-std: cubic-bezier(.2, 0, 0, 1);
+      --ease-out: cubic-bezier(.22, 1, .36, 1);
+      --dur-fast: 150ms;
+
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 9px;
     }
-    * { box-sizing: border-box; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-      background: var(--bg);
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(1220px 680px at 82% -10%, rgba(33, 108, 245, 0.32), transparent 64%),
+        radial-gradient(940px 600px at 10% 18%, rgba(56, 189, 248, 0.16), transparent 60%),
+        radial-gradient(760px 540px at 56% 94%, rgba(131, 217, 189, 0.11), transparent 64%),
+        var(--bg-void);
       color: var(--ink);
-      line-height: 1.6;
+      line-height: 1.58;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
-    .wrap { max-width: 1060px; margin: 0 auto; padding: 32px 20px 72px; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(5, 0, 41, 0.82);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .topbar-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: conic-gradient(from 140deg, #38bdf8, #216cf5, #5b6ee1, #83d9bd, #47cc5e, #38bdf8);
+      padding: 2px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 18px rgba(33, 108, 245, 0.46);
+      transition: transform 600ms var(--ease-out);
+    }
+    .brand:hover .brand-mark { transform: rotate(120deg) scale(1.06); }
+    .brand-mark span { width: 100%; height: 100%; border-radius: 50%; background: var(--bg-void); display: block; }
+    .brand-name { font-weight: 600; font-size: 15px; letter-spacing: -0.02em; }
+    .nav-links { display: flex; align-items: center; gap: 6px; font-size: 13.5px; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
+    }
+    .nav-links a:hover { color: #ffffff; background: rgba(56, 189, 248, 0.11); }
+    .nav-links a.here {
+      color: #ffffff;
+      background: rgba(33, 108, 245, 0.25);
+      border-color: rgba(56, 189, 248, 0.46);
+      font-weight: 500;
+    }
+
+    .container { max-width: 1220px; margin: 0 auto; padding: 32px 24px 72px; }
+
+    /* Hero card with playful cosmic-blue animated breath-wave canvas */
     header.hero {
-      background: linear-gradient(135deg, #1d4638 0%, #2b6350 100%);
-      color: #f8faf8;
-      border-radius: 20px;
-      padding: 44px 36px;
-      margin-bottom: 36px;
-      box-shadow: 0 12px 32px rgba(29, 70, 56, 0.14);
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(16, 28, 86, 0.90) 0%, rgba(9, 14, 51, 0.96) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.30);
+      border-radius: var(--radius-lg);
+      padding: 42px 36px;
+      margin-bottom: 42px;
+      box-shadow: 0 24px 68px rgba(0, 0, 0, 0.56);
     }
+    #breathCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.72;
+    }
+    .hero-inner { position: relative; z-index: 2; }
     .eyebrow {
-      display: inline-block;
-      font-size: 12px;
-      letter-spacing: 0.1em;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      background: rgba(255,255,255,0.16);
-      padding: 4px 12px;
+      color: var(--sky);
+      background: rgba(33, 108, 245, 0.22);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      padding: 5px 12px;
       border-radius: 999px;
       margin-bottom: 14px;
     }
     header.hero h1 {
       margin: 0 0 12px;
-      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
-      line-height: 1.18;
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-size: clamp(2rem, 1.4rem + 2.3vw, 3.3rem);
+      line-height: 1.08;
+      font-weight: 300;
+      letter-spacing: -0.04em;
+      color: #ffffff;
     }
     header.hero p {
       margin: 0;
       max-width: 68ch;
-      font-size: 1.05rem;
-      color: rgba(248, 250, 248, 0.92);
+      font-size: 15.5px;
+      color: var(--ink-muted);
     }
     nav.jump {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 9px;
       margin-top: 24px;
     }
     nav.jump a {
-      color: #ffffff;
+      color: #e0f2fe;
       text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 15px;
       border-radius: 999px;
-      background: rgba(255,255,255,0.14);
-      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(33, 108, 245, 0.22);
+      border: 1px solid rgba(56, 189, 248, 0.36);
+      transition: background var(--dur-fast) var(--ease-std), transform 160ms var(--ease-out);
     }
-    nav.jump a:hover { background: rgba(255,255,255,0.24); }
-    section { margin-bottom: 44px; }
+    nav.jump a:hover { background: rgba(33, 108, 245, 0.42); color: #ffffff; transform: translateY(-1px); }
+
+    section { margin-bottom: 46px; }
     h2 {
-      font-size: 1.45rem;
+      font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.8rem);
+      font-weight: 500;
       margin: 0 0 8px;
-      letter-spacing: -0.015em;
-      color: var(--accent);
+      letter-spacing: -0.025em;
+      color: #ffffff;
     }
-    .lead { margin: 0 0 20px; color: var(--muted); max-width: 72ch; }
+    .lead { margin: 0 0 20px; color: var(--ink-muted); max-width: 74ch; font-size: 14.5px; }
+    .lead a { color: var(--sky); font-weight: 600; text-decoration: none; }
+    .lead a:hover { color: #ffffff; text-decoration: underline; }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
       gap: 16px;
     }
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px 22px;
+      position: relative;
+      background: linear-gradient(180deg, rgba(16, 26, 76, 0.84), rgba(9, 14, 51, 0.94));
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 21px 22px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 9px;
+      overflow: hidden;
+      transition: transform 220ms var(--ease-out), border-color var(--dur-fast) var(--ease-std);
     }
-    .card h3 { margin: 0; font-size: 1.06rem; }
-    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: var(--c-bar, var(--cobalt));
+      opacity: 0.85;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+    .card h3 { margin: 0; font-size: 17px; font-weight: 600; color: #ffffff; }
+    .card p { margin: 0; color: var(--ink-muted); font-size: 14px; }
     .tag {
       align-self: flex-start;
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 3px 9px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 10px;
       border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
+      background: rgba(33, 108, 245, 0.20);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.34);
     }
-    .tag.warm { background: var(--warm-soft); color: var(--warm); }
+    .tag.warm {
+      background: rgba(255, 183, 3, 0.14);
+      color: #fcd34d;
+      border-color: rgba(255, 183, 3, 0.34);
+    }
     .card a.cta {
       margin-top: auto;
-      padding-top: 8px;
-      color: var(--accent);
+      padding-top: 9px;
+      color: var(--mint);
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 13.5px;
       text-decoration: none;
     }
-    .card a.cta:hover { text-decoration: underline; }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
+    .card a.cta:hover { color: #ffffff; text-decoration: underline; }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
     .filters button {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      padding: 6px 14px;
+      border: 1px solid var(--line-subtle);
+      background: rgba(14, 22, 66, 0.72);
+      color: var(--ink-muted);
+      padding: 7px 14px;
       border-radius: 999px;
-      font-size: 0.88rem;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
       cursor: pointer;
+      transition: all var(--dur-fast) var(--ease-std);
     }
+    .filters button:hover { color: #ffffff; border-color: var(--line-strong); }
     .filters button.active {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
+      background: linear-gradient(135deg, #216cf5 0%, #38bdf8 100%);
+      color: #040924;
+      border-color: transparent;
+      font-weight: 700;
     }
+
     .safety {
-      background: var(--warm-soft);
-      border: 1px solid #ead1b6;
-      border-radius: var(--radius);
-      padding: 24px 26px;
+      background: linear-gradient(135deg, rgba(255, 183, 3, 0.11), rgba(14, 22, 66, 0.90));
+      border: 1px solid rgba(255, 183, 3, 0.36);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
     }
-    .safety h3 { margin: 0 0 10px; color: #7c420e; }
-    .safety ul { margin: 0; padding-left: 20px; color: #463222; }
-    .safety li { margin-bottom: 8px; }
+    .safety h3 { margin: 0 0 12px; color: #fde68a; font-size: 18px; }
+    .safety ul { margin: 0; padding-left: 20px; color: #dbeafe; }
+    .safety li { margin-bottom: 10px; font-size: 14px; }
+    .safety strong { color: #ffffff; }
+    .safety a { color: var(--sky); font-weight: 600; }
+
     footer {
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--line-subtle);
       padding-top: 20px;
-      color: var(--muted);
-      font-size: 0.88rem;
+      color: var(--ink-dim);
+      font-size: 12.5px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 10px;
     }
-    footer a { color: var(--accent); }
+    footer a { color: var(--sky); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .container { padding: 20px 14px 56px; }
+      header.hero { padding: 28px 20px; }
+      .topbar-inner { padding: 10px 14px; }
+      .nav-links { gap: 4px; font-size: 12.5px; }
+      .nav-links a { padding: 5px 9px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="hero">
-      <span class="eyebrow">Official Global Directory · Clear &amp; Verified</span>
-      <h1>Start Here: The Art of Living Global Map</h1>
-      <p>
-        One calm, verified guide to official Art of Living websites, mobile apps, multilingual YouTube channels,
-        peer-reviewed SKY Breath science, and honest practice safety guidance.
-      </p>
-      <nav class="jump" aria-label="Page sections">
-        <a href="#pillars">5 Official Pillars</a>
-        <a href="#apps">Which App to Install</a>
-        <a href="#channels">Official Languages &amp; YouTube</a>
-        <a href="#safety">Practice Safety &amp; Follow-Up</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Art of Living in Data</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../index.html">Home</a>
+        <a href="../research/index.html">SKY Science</a>
+        <a href="../projects/index.html">Global Projects</a>
+        <a href="../channels/index.html">YouTube Reach</a>
+        <a href="../../registry/index.html">Open Source</a>
+        <a class="here" href="index.html">Start Here</a>
       </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <header class="hero">
+      <canvas id="breathCanvas" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <span class="eyebrow">Official Global Directory · Clear &amp; Verified</span>
+        <h1>Start Here: The Art of Living Global Map</h1>
+        <p>
+          One calm, verified guide to official Art of Living websites, mobile apps, multilingual YouTube channels,
+          peer-reviewed SKY Breath science, and honest practice safety guidance.
+        </p>
+        <nav class="jump" aria-label="Page sections">
+          <a href="#pillars">5 Official Pillars</a>
+          <a href="#apps">Which App to Install</a>
+          <a href="#channels">Official Languages &amp; YouTube</a>
+          <a href="#safety">Practice Safety &amp; Follow-Up</a>
+        </nav>
+      </div>
     </header>
 
     <section id="pillars">
       <h2>1. The 5 Official Pillars (How Everything Connects)</h2>
-      <p class="lead">Different initiatives serve different needs — here is the exact official front door for each.</p>
+      <p class="lead">Different initiatives serve different needs; here is the exact official front door for each.</p>
       <div class="grid">
-        <article class="card">
+        <article class="card" style="--c-bar: var(--cobalt);">
           <span class="tag">Courses &amp; Centers</span>
           <h3>The Art of Living</h3>
           <p>SKY Breath Meditation (Part 1), Sahaj Samadhi, silent retreats, and certified local centers in 180+ countries.</p>
           <a class="cta" href="https://www.artofliving.org/" target="_blank" rel="noopener">artofliving.org →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--sky);">
           <span class="tag">Gurudev's Words</span>
           <h3>Gurudev Sri Sri Ravi Shankar</h3>
           <p>Authentic talks, global interviews, peace mediation updates, and the digital Sri Sri Library text archive.</p>
           <a class="cta" href="https://www.srisri.org/" target="_blank" rel="noopener">srisri.org →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--emerald);">
           <span class="tag">Humanitarian NGO &amp; Global Projects</span>
           <h3>IAHV &amp; Global Projects Atlas</h3>
           <p>18 flagship river, tree, school, prison, veteran, disaster-relief, and peace initiatives mapped across 54 multi-source links &amp; global registries.</p>
           <a class="cta" href="../projects/index.html">Open Global Projects Atlas →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--mint);">
           <span class="tag">Peer-Reviewed Science</span>
           <h3>SSIAR &amp; Living Evidence Explorer</h3>
           <p>157 verified peer-reviewed SKY &amp; Sahaj Samadhi studies and 25 registered clinical trials, with transparent exclusions and live Zotero bibliography.</p>
           <a class="cta" href="../research/index.html">Open Living Evidence Explorer →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--coral);">
           <span class="tag">Global Gatherings</span>
           <h3>World Culture Festival</h3>
           <p>Landmark unity &amp; peace gatherings across Bengaluru, Berlin, New Delhi, and Washington D.C.</p>
           <a class="cta" href="https://www.worldculturefestival.org/" target="_blank" rel="noopener">worldculturefestival.org →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--amber);">
           <span class="tag warm">Education &amp; Ayurveda</span>
           <h3>Sri Sri University &amp; Tattva</h3>
           <p>Accredited higher education (srisriuniversity.edu.in) and Ayurvedic wellness products (srisritattva.com).</p>
@@ -277,25 +439,25 @@
       <h2>2. Which Official App Should I Install?</h2>
       <p class="lead">Official apps appear under separate publisher names on Google Play and the Apple App Store. Pick only what matches your goal:</p>
       <div class="grid">
-        <article class="card">
+        <article class="card" style="--c-bar: var(--cobalt);">
           <span class="tag">Start Here · Courses &amp; SKY</span>
           <h3>Art of Living Official App</h3>
           <p>Best all-in-one companion if you are taking a course, want guided meditations, or need official SKY follow-up support.</p>
           <a class="cta" href="https://play.google.com/store/apps/details?id=com.artofliving.app" target="_blank" rel="noopener">Google Play / Official App →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--sky);">
           <span class="tag">Chants &amp; Timer</span>
           <h3>bliss by Gurudev (Sattva)</h3>
           <p>Best for a daily meditation timer, sacred Vedic chants, Gurudev's guided meditations, and habit streaks.</p>
           <a class="cta" href="https://www.sattva.life/" target="_blank" rel="noopener">sattva.life →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--mint);">
           <span class="tag">Daily Routine</span>
           <h3>Abhyaasa</h3>
           <p>Focused companion for structuring your personal daily yoga, pranayama, and sadhana practice schedule.</p>
-          <a class="cta" href="https://www.artofliving.org/" target="_blank" rel="noopener">Learn more on artofliving.org →</a>
+          <a class="cta" href="https://www.artofliving.org/" target="_blank" rel="noopener">Explore on artofliving.org →</a>
         </article>
-        <article class="card">
+        <article class="card" style="--c-bar: var(--amber);">
           <span class="tag warm">Ayurveda Store</span>
           <h3>Sri Sri Tattva</h3>
           <p>Ayurvedic wellness products, herbs, and spa services (separate from meditation course apps).</p>
@@ -306,7 +468,7 @@
 
     <section id="channels">
       <h2>3. Verified Regional Portals &amp; Official YouTube Channels</h2>
-      <p class="lead">Filter by language to reach verified official channels directly (avoiding unofficial mirror pages and unverified bots), or browse the full <a href="../channels/index.html" style="color:var(--accent);font-weight:600;">Live Global YouTube Channel Directory &amp; Caption Census →</a>.</p>
+      <p class="lead">Filter by language to reach verified official channels directly (avoiding unofficial mirror pages and unverified bots), or browse the full <a href="../channels/index.html">Live Global YouTube Channel Directory &amp; Caption Census →</a>.</p>
       <div class="filters" role="group" aria-label="Language filter">
         <button type="button" class="active" data-lang="all">All Languages</button>
         <button type="button" data-lang="en">English</button>
@@ -386,11 +548,12 @@
 
     <footer>
       <span>Art of Living Global Clarity Initiative · Static, privacy-friendly (0 trackers)</span>
-      <span>Machine-readable ecosystem spec: <a href="../../docs/llms-txt/artofliving.org.llms.txt">llms.txt</a> · <a href="../research/index.html">157 Verified Studies</a> · <a href="../../index.html">Art of Living in Data Home</a></span>
+      <span><a href="../../docs/llms-txt/artofliving.org.llms.txt">llms.txt</a> · <a href="../research/index.html">157 Verified Studies</a> · <a href="../../index.html">Art of Living in Data Home</a></span>
     </footer>
-  </div>
+  </main>
 
   <script>
+    // Language filter
     const buttons = document.querySelectorAll('.filters button');
     const cards = document.querySelectorAll('#channel-grid .card');
     buttons.forEach(btn => {
@@ -403,6 +566,67 @@
         });
       });
     });
+
+    // Playful Cosmic-Blue Breathing Halo Canvas inside Hero
+    const canvas = document.getElementById('breathCanvas');
+    const ctx = canvas.getContext('2d');
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let W = 900, H = 260;
+
+    function resize() {
+      const r = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = r.width; H = r.height;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function drawBreath(t) {
+      ctx.clearRect(0, 0, W, H);
+      const dt = prefersReduced ? 0 : t;
+      const cx = W * 0.84;
+      const cy = H * 0.50;
+      const breath = 0.5 + 0.5 * Math.sin(dt * 0.00115);
+
+      for (let i = 0; i < 4; i++) {
+        const rad = 46 + i * 44 + breath * (16 + i * 5);
+        ctx.beginPath();
+        ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+        ctx.strokeStyle = i % 2 === 0
+          ? `rgba(56, 189, 248, ${(0.24 - i * 0.045).toFixed(3)})`
+          : `rgba(131, 217, 189, ${(0.20 - i * 0.035).toFixed(3)})`;
+        ctx.lineWidth = 1.6;
+        ctx.stroke();
+      }
+
+      const g = ctx.createRadialGradient(cx, cy, 8, cx, cy, 170 + breath * 35);
+      g.addColorStop(0, 'rgba(33, 108, 245, 0.34)');
+      g.addColorStop(0.55, 'rgba(56, 189, 248, 0.12)');
+      g.addColorStop(1, 'rgba(5, 0, 41, 0)');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(cx, cy, 190 + breath * 35, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Gentle orbiting blue fireflies
+      for (let k = 0; k < 12; k++) {
+        const ang = k * 0.55 + dt * (0.00035 + (k % 3) * 0.00014);
+        const rr = 65 + (k % 4) * 34 + breath * 10;
+        const px = cx + Math.cos(ang) * rr;
+        const py = cy + Math.sin(ang) * rr * 0.72;
+        ctx.beginPath();
+        ctx.arc(px, py, 2.2 + (k % 2), 0, Math.PI * 2);
+        ctx.fillStyle = k % 3 === 0 ? '#83d9bd' : '#38bdf8';
+        ctx.fill();
+      }
+
+      if (!prefersReduced) requestAnimationFrame(drawBreath);
+    }
+
+    window.addEventListener('resize', () => { resize(); if (prefersReduced) drawBreath(0); });
+    resize();
+    requestAnimationFrame(drawBreath);
   </script>
 </body>
 </html>
