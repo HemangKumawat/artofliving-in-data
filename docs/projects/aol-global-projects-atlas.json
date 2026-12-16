@@ -1,14 +1,14 @@
 {
   "summary": {
-    "generated_utc": "2026-12-10T12:45:43Z",
+    "generated_utc": "2026-12-16T00:08:39Z",
     "project_count": 23,
     "domain_count": 6,
     "registry_count": 7,
-    "total_sources": 66,
+    "total_sources": 72,
     "applicable_registry_slots": 106,
     "listed_slots": 17,
-    "partial_slots": 23,
-    "missing_slots": 66,
+    "partial_slots": 24,
+    "missing_slots": 65,
     "overall_coverage_pct": 27,
     "registry_breakdown": {
       "wikidata": {
@@ -31,8 +31,8 @@
       },
       "restor_1t": {
         "listed": 0,
-        "partial": 0,
-        "missing": 3,
+        "partial": 1,
+        "missing": 2,
         "na": 20
       },
       "iati_unsdg": {
@@ -151,13 +151,23 @@
           "source": "Sri Sri University SDG 6.5.5 Report (Nov 2025)"
         },
         {
-          "date": "2026-09",
-          "claim": "75+ rivers rejuvenated; South Pennar reviewed on-site by ACIWRM (Govt. of Karnataka)",
-          "source": "@artofliving-official & @artofliving_sp (Sep 2026)"
+          "date": "2026-12",
+          "claim": "75 rivers/streams rejuvenated across 8 Indian states · 70,365+ JalTara structures across 140 villages · 90,500+ total recharge structures · Dual Winner at 6th National Water Awards (2024) & Jal Sanchay Jan Bhagidari Awards 1.0 (Ministry of Jal Shakti)",
+          "source": "vvki.artofliving.org (Dec 2026) & Ministry of Jal Shakti"
         }
       ],
-      "drift_note": "Country sites show older figures (e.g. iahv.lu still cites 27 rivers) while 2025-2026 SDG & video sources cite 70-75+.",
+      "drift_note": "VVKI has a dedicated GIS team (National Director Dr. Lingaraju Yale, Director of Water Projects Ashok Kumar Kharya, GIS Data Manager Shanthi Mudundi) and SSIAST already has a Restor.eco profile, yet 0 river/JalTara polygons are uploaded to Restor or UN FAO FERM.",
       "sources": [
+        {
+          "type": "official",
+          "label": "VVKI Water Conservation & JalTara Official Portal",
+          "url": "https://vvki.artofliving.org/water-conservation.php"
+        },
+        {
+          "type": "official",
+          "label": "VVKI River Rejuvenation Core Team & ISRO Advisory Council",
+          "url": "https://vvki.artofliving.org/our-people/river-rejuvenation-team.php"
+        },
         {
           "type": "official",
           "label": "Water Conservation Portal",
@@ -165,33 +175,38 @@
         },
         {
           "type": "third_party",
-          "label": "International Geospatial Excellence Award & Limca Record (via IAHV)",
-          "url": "https://www.iahv.org/in-en/art-of-living-receives-international-geospatial-excellence-award"
+          "label": "Business Standard — Dual National Water Awards (Ministry of Jal Shakti)",
+          "url": "https://www.business-standard.com/content/press-releases-ani/a-historic-day-the-art-of-living-awarded-two-national-recognitions-for-water-conservation-125112100024_1.html"
+        },
+        {
+          "type": "third_party",
+          "label": "The Wire — 6th National Water Awards & Jal Sanchay Jan Bhagidari Honours",
+          "url": "https://m.thewire.in/article/ptiprnews/art-of-living-wins-top-national-awards-for-reviving-rivers-and-strengthening-water-security"
+        },
+        {
+          "type": "registry",
+          "label": "Restor.eco (ETH Zurich) — Existing SSIAST Organization Profile",
+          "url": "https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a"
         },
         {
           "type": "academic",
           "label": "Sri Sri University SDG 6.5.5 Water Security Report (2025)",
           "url": "https://srisriuniversity.edu.in/wp-content/uploads/2025/11/SDG-6.5.5.pdf"
-        },
-        {
-          "type": "third_party",
-          "label": "Esri India GIS Achievement NPO Award & ACIWRM Review (@artofliving_sp)",
-          "url": "https://x.com/artofliving_sp"
         }
       ],
       "registries": {
         "wikidata": "missing",
         "ror_openalex": "na",
         "zenodo": "missing",
-        "restor_1t": "missing",
+        "restor_1t": "partial",
         "iati_unsdg": "partial",
         "candid_cn": "missing",
         "pubmed_trials": "na"
       },
-      "priority_action": "Create neutral Wikidata item for JalTara / River Rejuvenation; upload verified Kumudvathi & South Pennar polygons to Restor.eco and UN Water Action Agenda; archive annual GIS/water-table dataset on Zenodo.",
-      "coverage_pct": 10,
-      "missing_count": 4,
-      "source_count": 4
+      "priority_action": "Upload 1-2 pilot basin KML/GeoJSON polygons (Kumudvathi / Naganadhi) from VVKI GIS team to Restor.eco & UN FAO FERM; create neutral Wikidata item.",
+      "coverage_pct": 20,
+      "missing_count": 3,
+      "source_count": 7
     },
     {
       "id": "mission-green-earth",
@@ -213,13 +228,18 @@
           "source": "Mission Green Earth / Wikipedia"
         },
         {
-          "date": "2024+",
-          "claim": "81M+ to 100M+ cumulative saplings planted globally across chapters",
-          "source": "missiongreenearth.artofliving.org"
+          "date": "2026-12",
+          "claim": "91,200,000+ (9.12 crore+) trees planted worldwide across 36 countries and 26 Indian states",
+          "source": "vvki.artofliving.org (Dec 2026)"
         }
       ],
-      "drift_note": "No open polygon/survival-rate dataset is registered on Restor.eco or 1t.org despite massive scale.",
+      "drift_note": "SSIAST has an organization stub on Restor.eco, but zero Mission Green Earth plantation polygons or survival rates are registered on Restor.eco or WEF 1t.org.",
       "sources": [
+        {
+          "type": "official",
+          "label": "VVKI Official Impact Portal (91.2M+ Trees)",
+          "url": "https://vvki.artofliving.org/"
+        },
         {
           "type": "official",
           "label": "Mission Green Earth Portal",
@@ -231,9 +251,9 @@
           "url": "https://en.wikipedia.org/wiki/Art_of_Living_Foundation"
         },
         {
-          "type": "official",
-          "label": "Campaign Launch Announcement",
-          "url": "https://www.artofliving.org/art-living-launches-mission-green-earth-campaign"
+          "type": "registry",
+          "label": "Restor.eco — SSIAST Organization Profile",
+          "url": "https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a"
         }
       ],
       "registries": {
@@ -248,7 +268,7 @@
       "priority_action": "Register flagship reforestation sites on 1t.org (WEF) and Restor.eco (ETH Zurich) with satellite-verifiable boundaries; create Wikidata item linking UNMC/UNEP partnership.",
       "coverage_pct": 10,
       "missing_count": 4,
-      "source_count": 3
+      "source_count": 4
     },
     {
       "id": "sri-sri-natural-farming",
@@ -273,10 +293,20 @@
           "date": "2025",
           "claim": "100-village Natural Farming Awareness Campaign launched in Anand, Gujarat with Kotak Mahindra Bank CSR",
           "source": "NewsVoir Press Release (Kotak Mahindra Bank CSR)"
+        },
+        {
+          "date": "2026-12",
+          "claim": "2,328,997+ farmers trained across 23 Indian states + Government of Maharashtra MoU covering 1.3M hectares (13 lakh hectares)",
+          "source": "vvki.artofliving.org (Dec 2026)"
         }
       ],
-      "drift_note": "Strong corporate CSR proof (Kotak Mahindra) exists in press wires, but zero presence in Wikidata or open agriculture datasets.",
+      "drift_note": "Strong state MoU (Maharashtra 13L hectares) and corporate CSR proof exist, yet zero entries in Wikidata or open agriculture datasets.",
       "sources": [
+        {
+          "type": "official",
+          "label": "VVKI Official Impact Portal (2.33M+ Farmers & Maharashtra MoU)",
+          "url": "https://vvki.artofliving.org/"
+        },
         {
           "type": "third_party",
           "label": "NewsVoir — Art of Living & Kotak Mahindra Bank 100-Village Natural Farming (Anand)",
@@ -300,7 +330,7 @@
       "priority_action": "Publish CSR impact summaries (soil-carbon & farmer-income outcomes) on Zenodo with DOIs and register under UN SDG 2 / SDG 15 actions.",
       "coverage_pct": 0,
       "missing_count": 5,
-      "source_count": 2
+      "source_count": 3
     },
     {
       "id": "light-a-home-solar",
@@ -370,22 +400,22 @@
           "source": "artofliving.org/au-en/gift-smile-0 & VVKI reports"
         },
         {
-          "date": "2026-09",
-          "claim": ">90% student attendance even in remote monsoon-cut tribal villages (e.g. Dhiridih, Jharkhand)",
-          "source": "VVKI / @artofliving_sp (Sep 2026)"
+          "date": "2026-12",
+          "claim": "120,000+ free-school students reached across 2,032 villages in 22 Indian states (>90% attendance in remote tribal villages)",
+          "source": "vvki.artofliving.org (Dec 2026)"
         }
       ],
-      "drift_note": "Regional fundraising pages (e.g. au-en says 425 schools) lag behind newer VVKI totals (1,300+ schools) — prime consolidation target.",
+      "drift_note": "Regional fundraising pages (e.g. au-en says 425 schools) lag behind live VVKI totals (120,000+ students across 2,032 villages in 22 states).",
       "sources": [
+        {
+          "type": "official",
+          "label": "VVKI Official Impact Portal (120K+ Students · 2,032 Villages)",
+          "url": "https://vvki.artofliving.org/"
+        },
         {
           "type": "official",
           "label": "Gift a Smile Overview (Art of Living)",
           "url": "https://www.artofliving.org/au-en/gift-smile-0"
-        },
-        {
-          "type": "official",
-          "label": "VVKI Field Stories (@artofliving_sp)",
-          "url": "https://x.com/artofliving_sp"
         },
         {
           "type": "official",
@@ -957,13 +987,18 @@
       "summary": "Vocational skill training (tailoring, solar repair, carpentry, organic processing, entrepreneurship) and women's self-help collectives raising rural household livelihoods.",
       "dated_metrics": [
         {
-          "date": "2025",
-          "claim": "Active pan-India skill development and women's livelihood CSR partnerships via Art of Living Social Projects",
-          "source": "@artofliving_sp & NewsVoir CSR releases"
+          "date": "2026-12",
+          "claim": "420,000+ individuals trained in livelihood skills across 500+ districts in 23 states & UTs · 250,000+ youth trained via Karmayogi · Best NGO of the Year (Global CSR & ESG Awards 2024)",
+          "source": "vvki.artofliving.org (Dec 2026)"
         }
       ],
-      "drift_note": "Strong grassroots CSR footprint in India with zero presence on Wikidata, IATI, or global women-empowerment directories.",
+      "drift_note": "Massive grassroots livelihood scale (420K+ skilled, 250K+ Karmayogi youth) with zero presence on Wikidata, IATI, or global women-empowerment directories.",
       "sources": [
+        {
+          "type": "official",
+          "label": "VVKI Official Impact Portal (420K+ Skilled · 250K+ Youth)",
+          "url": "https://vvki.artofliving.org/"
+        },
         {
           "type": "official",
           "label": "Art of Living Social Projects (@artofliving_sp)",
@@ -971,8 +1006,8 @@
         },
         {
           "type": "official",
-          "label": "Art of Living Foundation Portal",
-          "url": "https://www.artofliving.org/"
+          "label": "SSRDP Projects Portal",
+          "url": "https://projects.ssrdp.org/"
         }
       ],
       "registries": {
@@ -987,7 +1022,7 @@
       "priority_action": "Publish CSR-audited trainee & placement figures cleanly under UN SDG 5 / SDG 8 + Zenodo.",
       "coverage_pct": 0,
       "missing_count": 4,
-      "source_count": 2
+      "source_count": 3
     },
     {
       "id": "world-culture-festival",

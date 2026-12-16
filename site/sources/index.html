@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global Proof &amp; Multilingual Sources · Art of Living in Data</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
+  <meta name="description" content="Searchable directory of government awards, UN records, university research, independent press, public charity filings, and multilingual Wikipedia references documenting Art of Living and IAHV work across countries and languages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-void: #050029;
+      --bg-deep: #090e33;
+      --bg-panel: #0e1642;
+      --bg-panel-hi: #152159;
+      --line-subtle: rgba(131, 217, 189, 0.16);
+      --line-strong: rgba(56, 189, 248, 0.44);
+      --ink: #f8fafc;
+      --ink-muted: #9eb0d1;
+      --ink-dim: #6e82ab;
+      --cobalt: #216cf5;
+      --sky: #38bdf8;
+      --mint: #83d9bd;
+      --emerald: #47cc5e;
+      --coral: #ff4d79;
+      --amber: #ffb703;
+      --indigo: #5b6ee1;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, monospace;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(1000px 620px at 82% -10%, rgba(33, 108, 245, 0.25), transparent 60%),
+        radial-gradient(880px 560px at 10% 8%, rgba(56, 189, 248, 0.14), transparent 58%),
+        linear-gradient(180deg, var(--bg-void) 0%, var(--bg-deep) 100%);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(5, 0, 41, 0.80);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .topbar-inner {
+      max-width: 1380px; margin: 0 auto; padding: 12px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14.5px; letter-spacing: -0.01em;
+    }
+    .brand-mark {
+      width: 24px; height: 24px; border-radius: 50%;
+      background: conic-gradient(from 180deg, var(--cobalt), var(--sky), var(--mint), var(--indigo), var(--cobalt));
+      padding: 2px; display: grid; place-items: center;
+      box-shadow: 0 0 18px rgba(33, 108, 245, 0.45);
+    }
+    .brand-mark span { width: 100%; height: 100%; border-radius: 50%; background: var(--bg-void); }
+    .nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--ink-muted); text-decoration: none; font-size: 13px;
+      padding: 6px 12px; border-radius: 999px; border: 1px solid transparent;
+      transition: color 180ms var(--ease-out), background 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+    .nav-links a:hover { color: #fff; background: rgba(33, 108, 245, 0.16); border-color: rgba(56, 189, 248, 0.28); }
+    .nav-links a.here { color: #fff; background: rgba(33, 108, 245, 0.24); border-color: rgba(56, 189, 248, 0.48); }
+
+    .container { max-width: 1380px; margin: 0 auto; padding: 0 24px 56px; }
+    .hero { padding: 36px 0 24px; }
+    .hero-head {
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 28px; align-items: end;
+      margin-bottom: 22px;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--mint); background: rgba(33, 108, 245, 0.14); border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px; font-size: clamp(2rem, 4.1vw, 3.35rem);
+      font-weight: 300; line-height: 1.08; letter-spacing: -0.03em;
+    }
+    .hero-sub { margin: 0; font-size: 15.5px; color: var(--ink-muted); max-width: 66ch; }
+
+    .telemetry-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .metric {
+      background: linear-gradient(180deg, rgba(14, 22, 66, 0.92), rgba(9, 14, 51, 0.92));
+      border: 1px solid var(--line-subtle); border-top: 2px solid var(--m-accent, var(--sky));
+      border-radius: var(--radius-md); padding: 14px 16px;
+    }
+    .metric .num { font-family: var(--font-mono); font-size: 26px; font-weight: 600; color: #fff; line-height: 1.1; }
+    .metric .cap { font-size: 12px; color: var(--ink-muted); margin-top: 4px; }
+
+    .stage-shell {
+      background: linear-gradient(180deg, rgba(14, 22, 66, 0.72), rgba(6, 5, 38, 0.94));
+      border: 1px solid var(--line-subtle); border-radius: var(--radius-lg); overflow: hidden;
+      box-shadow: 0 24px 64px rgba(2, 0, 24, 0.65);
+    }
+    .stage-toolbar {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      padding: 12px 16px; border-bottom: 1px solid var(--line-subtle);
+      background: rgba(5, 0, 41, 0.55);
+    }
+    .type-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .type-btn {
+      border: 1px solid var(--line-subtle); background: rgba(14, 22, 66, 0.7);
+      color: var(--ink-muted); font-family: var(--font-sans); font-size: 12px;
+      padding: 6px 12px; border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: all 160ms var(--ease-out);
+    }
+    .type-btn:hover { color: #fff; border-color: var(--line-strong); }
+    .type-btn.active { color: #fff; background: rgba(33, 108, 245, 0.28); border-color: var(--sky); }
+    .type-btn i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+    .canvas-wrap { position: relative; height: 290px; }
+    #proofCanvas { width: 100%; height: 100%; display: block; cursor: pointer; }
+    .orb-tooltip {
+      position: absolute; pointer-events: none; z-index: 10; max-width: 310px;
+      background: rgba(5, 0, 41, 0.95); border: 1px solid var(--line-strong);
+      border-radius: 10px; padding: 9px 12px; font-size: 12.5px; color: #fff;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6); opacity: 0; transform: translate(-50%, -115%);
+      transition: opacity 150ms var(--ease-out);
+    }
+    .orb-tooltip.show { opacity: 1; }
+    .orb-tooltip strong { display: block; color: var(--mint); font-size: 12.5px; margin-bottom: 2px; }
+    .orb-tooltip span { color: var(--ink-muted); font-size: 11.5px; }
+
+    .block { padding: 34px 0 8px; }
+    .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+    .sec-head h2 { margin: 0 0 4px; font-size: 1.55rem; font-weight: 500; letter-spacing: -0.02em; }
+    .sec-head p { margin: 0; font-size: 14px; color: var(--ink-muted); }
+
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; align-items: center; }
+    .search-box {
+      flex: 1 1 260px; background: rgba(14, 22, 66, 0.9); border: 1px solid var(--line-subtle);
+      color: var(--ink); font-family: var(--font-sans); font-size: 13.5px;
+      padding: 10px 14px; border-radius: 10px; outline: none;
+    }
+    .search-box:focus { border-color: var(--sky); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16); }
+    .action-btn {
+      background: rgba(14, 22, 66, 0.92); border: 1px solid var(--line-subtle);
+      color: var(--ink); font-family: var(--font-mono); font-size: 12px;
+      padding: 9px 12px; border-radius: 10px; cursor: pointer;
+      transition: border-color 160ms var(--ease-out), background 160ms var(--ease-out);
+    }
+    .action-btn:hover { border-color: var(--line-strong); background: rgba(33, 108, 245, 0.18); }
+
+    .source-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .s-card {
+      background: linear-gradient(180deg, rgba(14, 22, 66, 0.92), rgba(9, 14, 51, 0.95));
+      border: 1px solid var(--line-subtle); border-top: 2px solid var(--sc-c, var(--sky));
+      border-radius: var(--radius-md); padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+      transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out);
+    }
+    .s-card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+    .s-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .s-type { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.03em; color: var(--sc-c, var(--sky)); }
+    .s-geo {
+      font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-muted);
+      background: rgba(5, 0, 41, 0.72); border: 1px solid var(--line-subtle);
+      padding: 2px 8px; border-radius: 999px;
+    }
+    .s-card h3 { margin: 6px 0 4px; font-size: 15.5px; font-weight: 600; line-height: 1.32; color: #fff; }
+    .s-pub { font-family: var(--font-mono); font-size: 11px; color: var(--mint); margin-bottom: 6px; }
+    .s-desc { margin: 0; font-size: 13px; color: var(--ink-muted); }
+    .s-foot {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+      padding-top: 10px; border-top: 1px solid rgba(131, 217, 189, 0.12);
+      font-family: var(--font-mono); font-size: 11.5px;
+    }
+    .s-foot a { color: var(--sky); text-decoration: none; font-weight: 500; }
+    .s-foot a:hover { text-decoration: underline; }
+
+    .llms-banner {
+      margin-top: 26px; padding: 16px 20px; border-radius: var(--radius-md);
+      background: linear-gradient(90deg, rgba(33, 108, 245, 0.16), rgba(14, 22, 66, 0.9));
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+    }
+    .llms-banner strong { color: #fff; }
+    .llms-banner p { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-muted); }
+    .llms-banner a {
+      font-family: var(--font-mono); font-size: 12px; color: #fff; text-decoration: none;
+      background: var(--cobalt); padding: 9px 14px; border-radius: 10px; white-space: nowrap;
+    }
+
+    footer {
+      max-width: 1380px; margin: 36px auto 28px; padding: 20px 24px 0;
+      border-top: 1px solid var(--line-subtle);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      font-size: 12.5px; color: var(--ink-dim);
+    }
+    footer a { color: var(--mint); text-decoration: none; }
+
+    @media (max-width: 1020px) {
+      .hero-head { grid-template-columns: 1fr; }
+      .source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .source-grid { grid-template-columns: 1fr; }
+      .telemetry-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .metric { padding: 11px 10px; }
+      .metric .num { font-size: 20px; }
+      .topbar-inner { padding: 10px 14px; }
+      .container { padding: 0 14px 44px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Art of Living in Data</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../index.html">Home</a>
+        <a href="../research/index.html">SKY Science</a>
+        <a href="../projects/index.html">Global Projects</a>
+        <a class="here" href="index.html">Proof &amp; Sources</a>
+        <a href="../channels/index.html">YouTube Reach</a>
+        <a href="../../registry/index.html">Open Source</a>
+        <a href="../start-here/index.html">Start Here</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-head">
+        <div>
+          <div class="eyebrow">Multi-Country · Multi-Language · Primary Links</div>
+          <h1>Global Proof &amp; Primary Sources Library.</h1>
+          <p class="hero-sub">
+            Every government recognition, United Nations listing, university study, public charity filing, independent article, and multilingual Wikipedia reference documenting Art of Living and IAHV work across countries and languages, in one searchable index.
+          </p>
+        </div>
+        <div class="telemetry-strip">
+          <div class="metric" style="--m-accent: var(--sky);"><div class="num" id="mTotal">--</div><div class="cap">Indexed source links</div></div>
+          <div class="metric" style="--m-accent: var(--emerald);"><div class="num" id="mCountries">--</div><div class="cap">Countries &amp; regions</div></div>
+          <div class="metric" style="--m-accent: var(--amber);"><div class="num" id="mLangs">--</div><div class="cap">Languages linked</div></div>
+        </div>
+      </div>
+
+      <div class="stage-shell">
+        <div class="stage-toolbar">
+          <div class="type-pills" id="typePills" role="group" aria-label="Filter by source category"></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="proofCanvas" aria-label="Interactive animated constellation of global Art of Living verification sources by category"></canvas>
+          <div class="orb-tooltip" id="orbTooltip" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="directory">
+      <div class="sec-head">
+        <div>
+          <h2>Search every country, language &amp; external reference.</h2>
+          <p>Click any source card to open the original external record. Press <kbd style="font-family:var(--font-mono);background:rgba(255,255,255,0.08);padding:1px 6px;border-radius:4px;">/</kbd> to search instantly.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input class="search-box" id="searchInput" type="search" placeholder="Search Jal Shakti, Yale, Stanford, IRS 990, UK Charity, Wikipedia Deutsch, Colombia, Restor..." aria-label="Search proof sources" />
+        <select class="action-btn" id="countrySelect" aria-label="Filter by country or region">
+          <option value="all">All Countries / Regions</option>
+        </select>
+        <select class="action-btn" id="langSelect" aria-label="Filter by language">
+          <option value="all">All Languages</option>
+        </select>
+        <button class="action-btn" id="resetBtn" type="button">Reset</button>
+        <button class="action-btn" id="dlJsonBtn" type="button">Download JSON</button>
+        <button class="action-btn" id="dlCsvBtn" type="button">Download CSV</button>
+      </div>
+
+      <div style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:12px;" id="summaryLine"></div>
+      <div class="source-grid" id="sourceGrid"></div>
+
+      <div class="llms-banner">
+        <div>
+          <strong>Building an Art of Living website or using Claude / AI tools?</strong>
+          <p>Paste <code>https://data.atemabend.de/llms.txt</code> directly into your Claude or LLM workspace to pull all verified JSON datasets, VVKI metrics, clinical studies, and external proof URLs automatically.</p>
+        </div>
+        <a href="../../llms.txt">Open /llms.txt →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div id="footerLine">Global Proof &amp; Primary Sources Library · Direct external verification links · Zero trackers.</div>
+    <div>
+      <a href="../../docs/sources/global-proof-registry.json">Raw JSON</a> ·
+      <a href="../../llms.txt">AI / Claude llms.txt</a> ·
+      <a href="../projects/index.html">Global Projects</a> ·
+      <a href="../research/index.html">SKY Science</a>
+    </div>
+  </footer>
+
+  <script>
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let DATA = null;
+    let TYPE_MAP = {};
+    let state = { type: 'all', country: 'all', lang: 'all', q: '' };
+    let orbs = [], W = 900, H = 290, hovered = null, mouse = { x: -999, y: -999, over: false };
+
+    const canvas = document.getElementById('proofCanvas');
+    const ctx = canvas.getContext('2d');
+    const tip = document.getElementById('orbTooltip');
+
+    function resize() {
+      const r = canvas.parentElement.getBoundingClientRect();
+      W = Math.max(320, r.width); H = Math.max(240, r.height);
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function seedOrbs() {
+      const types = DATA.proof_types;
+      orbs = DATA.sources.map((s, idx) => {
+        const ti = Math.max(0, types.findIndex(t => t.key === s.proof_type));
+        const cx = (ti + 0.5) / types.length;
+        const ang = (idx * 2.39996) % (Math.PI * 2);
+        const rad = 0.03 + ((idx % 5) * 0.018);
+        return {
+          s,
+          color: TYPE_MAP[s.proof_type]?.color || '#38bdf8',
+          bx: Math.max(0.05, Math.min(0.95, cx + Math.cos(ang) * rad)),
+          by: Math.max(0.16, Math.min(0.84, 0.52 + Math.sin(ang) * (0.16 + (idx % 4) * 0.06))),
+          r: s.proof_type === 'gov_un' || s.proof_type === 'academic' ? 6.2 : 5.0,
+          phase: idx * 0.37,
+          x: 0, y: 0,
+        };
+      });
+    }
+
+    function isMatched(s) {
+      if (state.type !== 'all' && s.proof_type !== state.type) return false;
+      if (state.country !== 'all' && s.country !== state.country) return false;
+      if (state.lang !== 'all' && s.language !== state.lang) return false;
+      if (state.q && !s._search.includes(state.q)) return false;
+      return true;
+    }
+
+    function draw(now) {
+      const t = (now || 0) * 0.001;
+      ctx.clearRect(0, 0, W, H);
+      hovered = null;
+
+      // Subtle category columns + labels
+      const types = DATA?.proof_types || [];
+      ctx.font = '500 11px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      types.forEach((tp, i) => {
+        const cx = ((i + 0.5) / types.length) * W;
+        const dim = state.type !== 'all' && state.type !== tp.key;
+        ctx.fillStyle = dim ? 'rgba(158,176,209,0.28)' : tp.color;
+        ctx.fillText(tp.label.split(' ')[0], cx, 22);
+      });
+
+      // Soft constellation links within same type
+      ctx.lineWidth = 0.7;
+      for (let i = 0; i < orbs.length; i++) {
+        const o = orbs[i];
+        o.x = o.bx * W + Math.cos(t * 0.7 + o.phase) * (REDUCED ? 0 : 4);
+        o.y = o.by * H + Math.sin(t * 0.8 + o.phase) * (REDUCED ? 0 : 4);
+        if (mouse.over && Math.hypot(mouse.x - o.x, mouse.y - o.y) < o.r + 7) hovered = o;
+      }
+      for (let i = 0; i < orbs.length; i++) {
+        const a = orbs[i];
+        if (!isMatched(a.s)) continue;
+        for (let j = i + 1; j < Math.min(orbs.length, i + 7); j++) {
+          const b = orbs[j];
+          if (a.s.proof_type !== b.s.proof_type || !isMatched(b.s)) continue;
+          const d = Math.hypot(a.x - b.x, a.y - b.y);
+          if (d < 85) {
+            ctx.strokeStyle = 'rgba(56, 189, 248, 0.14)';
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+      }
+
+      for (const o of orbs) {
+        const active = isMatched(o.s);
+        ctx.save();
+        ctx.globalAlpha = active ? (hovered === o ? 1 : 0.88) : 0.15;
+        ctx.fillStyle = o.color;
+        if (hovered === o) { ctx.shadowColor = o.color; ctx.shadowBlur = 16; }
+        ctx.beginPath();
+        ctx.arc(o.x, o.y, hovered === o ? o.r + 2.5 : o.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      if (hovered) {
+        tip.innerHTML = `<strong>${esc(hovered.s.title)}</strong><span>${esc(hovered.s.country)} · ${esc(hovered.s.language)} · Click to open ↗</span>`;
+        tip.style.left = Math.min(Math.max(hovered.x, 140), W - 140) + 'px';
+        tip.style.top = Math.max(hovered.y - hovered.r, 44) + 'px';
+        tip.classList.add('show');
+      } else {
+        tip.classList.remove('show');
+      }
+      if (!REDUCED) requestAnimationFrame(draw);
+    }
+
+    function renderGrid() {
+      const list = DATA.sources.filter(isMatched);
+      document.getElementById('summaryLine').textContent = `Showing ${list.length} of ${DATA.sources.length} external verification & multilingual source records`;
+      document.getElementById('sourceGrid').innerHTML = list.map(s => {
+        const tp = TYPE_MAP[s.proof_type] || { label: s.proof_type, color: '#38bdf8' };
+        return `
+          <article class="s-card" style="--sc-c:${tp.color};">
+            <div>
+              <div class="s-top">
+                <span class="s-type">${esc(tp.label)}</span>
+                <span class="s-geo">${esc(s.country)} · ${esc(s.language)}</span>
+              </div>
+              <h3>${esc(s.title)}</h3>
+              <div class="s-pub">${esc(s.publisher)} · ${esc(s.year)}</div>
+              <p class="s-desc">${esc(s.summary)}</p>
+            </div>
+            <div class="s-foot">
+              <span style="color:var(--ink-dim);">${esc(s.pillar.slice(0, 32))}</span>
+              <a href="${esc(s.url)}" target="_blank" rel="noopener">Open Source ↗</a>
+            </div>
+          </article>`;
+      }).join('');
+    }
+
+    function renderPills() {
+      const counts = DATA.summary.by_type || {};
+      const html = [`<button class="type-btn ${state.type === 'all' ? 'active' : ''}" data-type="all" type="button">All (${DATA.sources.length})</button>`]
+        .concat(DATA.proof_types.map(t =>
+          `<button class="type-btn ${state.type === t.key ? 'active' : ''}" data-type="${t.key}" type="button"><i style="background:${t.color};"></i>${esc(t.label)} (${counts[t.key] || 0})</button>`
+        )).join('');
+      const el = document.getElementById('typePills');
+      el.innerHTML = html;
+      el.querySelectorAll('.type-btn').forEach(b => {
+        b.addEventListener('click', () => {
+          state.type = b.dataset.type;
+          renderPills(); renderGrid();
+          if (REDUCED) draw(0);
+        });
+      });
+    }
+
+    function downloadFile(name, mime, content) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([content], { type: mime }));
+      a.download = name; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    }
+
+    canvas.addEventListener('pointermove', e => {
+      const r = canvas.getBoundingClientRect();
+      mouse = { x: e.clientX - r.left, y: e.clientY - r.top, over: true };
+      if (REDUCED) draw(0);
+    });
+    canvas.addEventListener('pointerleave', () => { mouse.over = false; tip.classList.remove('show'); });
+    canvas.addEventListener('click', () => { if (hovered) window.open(hovered.s.url, '_blank', 'noopener'); });
+    document.getElementById('searchInput').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); renderGrid(); });
+    document.getElementById('countrySelect').addEventListener('change', e => { state.country = e.target.value; renderGrid(); });
+    document.getElementById('langSelect').addEventListener('change', e => { state.lang = e.target.value; renderGrid(); });
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      state = { type: 'all', country: 'all', lang: 'all', q: '' };
+      document.getElementById('searchInput').value = '';
+      document.getElementById('countrySelect').value = 'all';
+      document.getElementById('langSelect').value = 'all';
+      renderPills(); renderGrid();
+    });
+    document.getElementById('dlJsonBtn').addEventListener('click', () => downloadFile('aol-global-proof-sources.json', 'application/json', JSON.stringify(DATA, null, 2)));
+    document.getElementById('dlCsvBtn').addEventListener('click', () => {
+      const hdr = ['id','title','publisher','proof_type','country','language','pillar','year','url'];
+      const rows = [hdr.join(',')].concat(DATA.sources.filter(isMatched).map(s => hdr.map(k => `"${String(s[k] ?? '').replace(/"/g, '""')}"`).join(',')));
+      downloadFile('aol-global-proof-sources.csv', 'text/csv', rows.join('\n'));
+    });
+    window.addEventListener('keydown', e => {
+      if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); document.getElementById('searchInput').focus(); }
+    });
+    window.addEventListener('resize', () => { resize(); if (REDUCED) draw(0); });
+
+    fetch('../../docs/sources/global-proof-registry.json')
+      .then(r => r.json())
+      .then(d => {
+        DATA = d;
+        TYPE_MAP = Object.fromEntries(d.proof_types.map(t => [t.key, t]));
+        d.sources.forEach(s => { s._search = `${s.title} ${s.publisher} ${s.country} ${s.language} ${s.pillar} ${s.summary} ${s.url}`.toLowerCase(); });
+        document.getElementById('mTotal').textContent = d.summary.total_sources;
+        document.getElementById('mCountries').textContent = d.summary.country_count;
+        document.getElementById('mLangs').textContent = d.summary.language_count;
+        document.getElementById('footerLine').textContent = `Global Proof & Primary Sources Library · ${d.summary.total_sources} verified links across ${d.summary.country_count} regions & ${d.summary.language_count} languages.`;
+
+        const cs = document.getElementById('countrySelect');
+        Object.entries(d.summary.countries || {}).forEach(([k, v]) => {
+          const o = document.createElement('option'); o.value = k; o.textContent = `${k} (${v})`; cs.appendChild(o);
+        });
+        const ls = document.getElementById('langSelect');
+        Object.entries(d.summary.languages || {}).forEach(([k, v]) => {
+          const o = document.createElement('option'); o.value = k; o.textContent = `${k} (${v})`; ls.appendChild(o);
+        });
+
+        renderPills();
+        renderGrid();
+        seedOrbs();
+        resize();
+        requestAnimationFrame(draw);
+      })
+      .catch(err => {
+        document.getElementById('summaryLine').textContent = 'Could not load global-proof-registry.json: ' + err.message;
+      });
+  </script>
+</body>
+</html>

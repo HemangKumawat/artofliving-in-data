@@ -1,6 +1,6 @@
 # Art of Living & SKY Breath Meditation — Open Clinical & Scientific Bibliography Dataset (v1.1)
 
-**Release Date:** 2026-12-10  
+**Release Date:** 2026-12-16  
 **License:** CC-BY-4.0 (Open Data)  
 **Live Zotero Companion Library:** https://www.zotero.org/groups/6792468/sky_breath_research  
 **SSIAR Canonical Research Repository:** https://research.artofliving.org/research-repository/dashboard

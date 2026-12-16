@@ -1,0 +1,40 @@
+# Art of Living in Data
+
+> Open, source-linked data hub unifying Sudarshan Kriya Yoga (SKY) clinical literature, global humanitarian projects, verified public charity filings, official multilingual YouTube reach, open-source volunteer tools, and international third-party proof links for researchers, journalists, web builders, and AI assistants.
+
+Paste this URL (`https://data.atemabend.de/llms.txt`) into Claude, ChatGPT, or any LLM coding setup to ground website copy, impact pages, citations, and press materials in verified primary records rather than outdated snippets. Every figure below resolves directly to raw static JSON/CSV datasets and original external records.
+
+## Live Machine-Readable JSON & CSV Datasets
+
+- [SKY & Sahaj Samadhi Living Evidence JSON](https://data.atemabend.de/docs/research/sky-living-evidence.json): 264 published studies (PubMed, Crossref/OpenAlex DOIs, preprints, SSIAR repository) plus 37 global clinical trials across ClinicalTrials.gov, CTRI (India), and ANZCTR (Australia), with a public exclusion/retraction log.
+- [Global Projects, VVKI Metrics & Public Filings JSON](https://data.atemabend.de/docs/projects/aol-global-projects-atlas.json): 23 flagship Art of Living, VVKI, and IAHV initiatives with dated milestones (75 rivers, 70,365+ JalTara structures, 91.2M+ trees, 2.33M+ farmers, 120K+ free-school students, 420K+ skilled youth), 7-registry gap matrix, FY2024 US IRS Form 990 filings ($115.0M combined assets), and UK Charity Commission links.
+- [Global Proof & Multilingual Sources JSON](https://data.atemabend.de/docs/sources/global-proof-registry.json): Searchable index of government awards, UN records, university studies, independent press, charity filings, and multilingual Wikipedia/Wikidata references across countries and languages.
+- [Global Official YouTube Channel Atlas JSON](https://data.atemabend.de/docs/youtube-channel-atlas.json): 60 verified official & sister-org YouTube channels (22.7M subscribers, 15,962 videos, 1.07B+ lifetime views) plus top-video caption and bio-link census via YouTube Data API v3.
+- [Open-Source Developer Registry JSON](https://data.atemabend.de/registry/projects.json): 43 federated volunteer and official Art of Living GitHub repositories (SSIAR, Sumeru-Design, CiviCRM, AI assistants, SKY Campus, SSU).
+- [SKY Clinical Evidence Zenodo CSV](https://data.atemabend.de/datasets/sky-clinical-evidence-v1/sky-clinical-studies.csv): Direct tabular download of all 264 verified clinical studies with PMIDs, DOIs, journals, programs, and domains.
+- [Global Projects Zenodo CSV](https://data.atemabend.de/datasets/aol-global-projects-registries-v1/aol-global-projects.csv): Direct tabular download of all 23 flagship initiatives and dated multi-source citations.
+
+## Interactive Explorers on data.atemabend.de
+
+- [Portal Home](https://data.atemabend.de/): Live overview across all 5 open-data pillars.
+- [SKY Science & Trials Explorer](https://data.atemabend.de/site/research/index.html): Filterable clinical literature constellation, respiratory-HRV physiology lab, and global clinical trial radar.
+- [Global Projects & Public Filings Atlas](https://data.atemabend.de/site/projects/index.html): Interactive world impact map, 7-registry matrix, and verified IRS 990 / UK Charity / KPMG ISAE 3000 records.
+- [Global Proof & Multilingual Sources](https://data.atemabend.de/site/sources/index.html): Country- and language-filterable directory of independent verification articles, government/UN records, academic links, and multilingual Wikipedia references.
+- [Global YouTube Directory](https://data.atemabend.de/site/channels/index.html): Verified official and regional channels by language, subscriber count, and caption status.
+- [Open-Source Developer Directory](https://data.atemabend.de/registry/index.html): Federated GitHub ecosystem index plus reusable multi-city chapter website starter.
+- [Start Here Newcomer Orientation](https://data.atemabend.de/site/start-here/index.html): Plain-language orientation to official programs, science, and regional links.
+
+## Canonical Official & External Anchor Registries
+
+- [Live Public Zotero SKY Library (Group 6792468)](https://www.zotero.org/groups/6792468/sky_breath_research): 265 clean bibliography entries across 12 collections with BibTeX/RIS export.
+- [VVKI Social Projects (India Trust)](https://vvki.artofliving.org/): Official Indian charitable trust executing river rejuvenation, JalTara, tree plantation, natural farming, free schools, and skill training.
+- [SSIAR Official Research Repository](https://research.artofliving.org/research-repository/dashboard): Sri Sri Institute for Advanced Research dashboard, Evidence Finder, and Resource Library.
+- [45 Years of Impact Report (May 2026)](https://impact.artofliving.org/45years/): Official 158-page global milestone report across 182 countries.
+- [SKY Open Science Physiology Lab](https://hemang.science/sky-open-science/): Companion respiratory-HRV methodology and multi-omics explorer.
+
+## Optional
+
+- [Art of Living Global llms.txt Spec](https://data.atemabend.de/docs/llms-txt/artofliving.org.llms.txt): Drop-in llmstxt.org file prepared for artofliving.org.
+- [SSIAR Research llms.txt Spec](https://data.atemabend.de/docs/llms-txt/research.artofliving.org.llms.txt): Drop-in llmstxt.org file prepared for research.artofliving.org.
+- [IAHV Humanitarian llms.txt Spec](https://data.atemabend.de/docs/llms-txt/iahv.org.llms.txt): Drop-in llmstxt.org file prepared for iahv.org.
+- [Multi-City Chapter Starter Template](https://data.atemabend.de/templates/multi-city-chapter/index.html): Reusable static template for local city chapters.

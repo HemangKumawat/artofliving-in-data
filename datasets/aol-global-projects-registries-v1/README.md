@@ -1,6 +1,6 @@
 # Art of Living & IAHV Global Projects and External Registry Coverage Dataset (v1.0)
 
-**Release Date:** 2026-12-10  
+**Release Date:** 2026-12-16  
 **License:** CC-BY-4.0 (Open Data)
 
 ## Contents
