@@ -1,0 +1,49 @@
+domain_group,label,url,final_url,http_status,health,via,llms_txt,has_jsonld,metrics_count,pdf_count,title
+water-ecology,VVKI River Rejuvenation,https://vvki.artofliving.org/,https://vvki.artofliving.org/,200,ok,direct,html_fallback,False,17,0,Vyakti Vikas Kendra India (VVKI) | The Art of Living Social Projects
+water-ecology,AoL Water Conservation / JalTara,https://waterconservation.artofliving.org/,https://waterconservation.artofliving.org/,200,ok,direct,http_404,True,15,0,"NGO for Water Conservation in India, Top NGO in India for Social Projects"
+water-ecology,AoL Social Projects Portal,https://www.artofliving.org/in-en/projects,https://www.artofliving.org/in-en/social-impact,200,ok,direct,live,True,18,1,Social Impact - The Art of Living
+water-ecology,AoL River Rejuvenation Page,https://www.artofliving.org/in-en/projects/river-rejuvenation,https://waterconservation.artofliving.org/impact-river-rejuvenation.php,200,ok,direct,http_404,True,10,0,Water Conservation
+water-ecology,Mission Green Earth,https://www.artofliving.org/in-en/projects/mission-green-earth,https://www.artofliving.org/in-en/projects/mission-green-earth,404,http_404,direct,not_checked,False,0,0,
+water-ecology,Sri Sri Natural Farming,https://www.artofliving.org/in-en/projects/natural-farming,https://www.artofliving.org/in-en/organic-farming,200,ok,direct,live,True,6,0,Organic Farming - The Art of Living
+water-ecology,SSRDP Main Portal,https://www.ssrdp.org/,https://www.ssrdp.org/,525,http_525,direct,not_checked,False,0,0,
+water-ecology,SSRDP Projects,https://projects.ssrdp.org/,https://projects.ssrdp.org/,200,ok,direct,http_404,False,0,0,SSRDP - Sri Sri Rural Development Programme
+water-ecology,SSRDP Skills,https://skills.ssrdp.org/,https://skills.ssrdp.org/,0,error: The read operation timed out,direct,not_checked,False,0,0,
+water-ecology,Himalay Unnati Mission,https://himalayunnatimission.ssrdp.org/,https://himalayunnatimission.ssrdp.org/,200,ok,direct,http_404,True,1,0,Save Himalayas- Himalay Unnati Mission
+education-youth,Gift a Smile (Official),https://www.giftasmile.org/,https://www.giftasmile.org/,200,ok,direct,live,False,0,0,
+education-youth,Gift a Smile (AoL India),https://www.artofliving.org/in-en/projects/gift-a-smile,https://www.artofliving.org/in-en/projects/gift-a-smile,404,http_404,direct,not_checked,False,0,0,
+education-youth,SSRVM Educational Trust,https://www.ssrvm.org/,https://ssrvm.org/,200,ok,direct,live,True,18,0,Top Schools in India with Progressive Education | SSRVM Trust
+education-youth,Sri Sri University,https://srisriuniversity.edu.in/,https://srisriuniversity.edu.in/,200,ok,direct,http_404,True,2,21,Sri Sri University - The Best of East and the Best of West
+education-youth,SKY Schools (US),https://www.skyschools.org/,https://skyschools.org/,200,ok,direct,http_404,True,2,0,SKY Schools – (Formerly YES! for Schools)
+education-youth,SKY Campus Happiness,https://www.skycampushappiness.org/,https://www.skycampushappiness.org/,200,ok,direct,http_404,False,0,0,SKY Campus Happiness | Breathwork & Campus Well-Being
+education-youth,Youth Leadership Training Program,https://www.artofliving.org/in-en/projects/youth-leadership-training-program,https://www.artofliving.org/in-en/projects/youth-leadership-training-program,404,http_404,direct,not_checked,False,0,0,
+humanitarian-peace,IAHV Global,https://www.iahv.org/,https://www.iahv.org/,200,ok,direct,http_404,False,8,0,Peace is possible within our lifetime. The Re- Awakening of Human Values is key
+humanitarian-peace,IAHV US,https://www.iahv.org/us-en/,https://www.iahv.org/us-en/,500,http_500,direct,not_checked,False,0,0,
+humanitarian-peace,IAHV Prison Program,https://www.iahv.org/us-en/programs/prison-program/,https://www.iahv.org/us-en/programs/prison-program/,500,http_500,direct,not_checked,False,0,0,
+humanitarian-peace,Project Welcome Home Troops,https://www.pwht.org/,https://www.pwht.org/,0,error: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1085)>,direct,not_checked,False,0,0,
+humanitarian-peace,Cities4Peace (IAHV),https://cities.iahv.org/,https://cities4peace.org/,200,ok,direct,http_404,False,0,1,Cities4Peace | Cities4Peace
+humanitarian-peace,World Forum for Ethics in Business,https://www.wfeb.org/,https://www.wfeb.org/,200,ok,direct,http_404,True,0,0,- World Forum for Ethics in Business
+humanitarian-peace,AoL Women Empowerment,https://www.artofliving.org/in-en/projects/women-empowerment,https://www.artofliving.org/in-en/women-empowerment,200,ok,direct,live,True,4,0,Women Empowerment - The Art of Living
+humanitarian-peace,AoL Prison Program (Global),https://www.artofliving.org/in-en/projects/prison-program,https://www.artofliving.org/in-en/prison-program,200,ok,direct,live,True,5,0,Prison Program - The Art of Living
+health-science,SSIAR Research Portal,https://research.artofliving.org/,https://research.artofliving.org/,200,ok,direct,http_404,False,1,0,Sri Sri Institute for Advanced Research
+health-science,Sri Sri Ayurveda Hospital,https://www.srisriayurvedahospital.org/,https://srisriayurvedahospital.org/,200,ok,direct,http_404,True,1,0,Sri Sri Ayurveda Hospital - Best Ayurveda Hospital in India
+health-science,SSCASRH Ayurvedic College,https://www.sscasrh.org/,https://www.sscasrh.org/,0,error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismat,direct,not_checked,False,0,0,
+health-science,Sri Sri Tattva,https://www.srisritattva.com/,https://www.srisritattva.com/,200,ok,direct,live,True,0,0,Sri Sri Tattva
+health-science,Sri Sri School of Yoga,https://www.srisrischoolofyoga.org/,https://srisrischoolofyoga.org/eu/,200,ok,direct,http_404,False,1,0,Sri Sri School of Yoga – European authentic yoga school
+health-science,SKY Breath Portal,https://www.skybreath.org/,https://www.artofliving.org/de-de/,200,ok,direct,live,True,0,0,Art of Living Deutschland: Atem- und Meditationskurse
+ashrams-global,Art of Living Global,https://www.artofliving.org/,https://www.artofliving.org/de-de/,200,ok,direct,live,True,0,0,Art of Living Deutschland: Atem- und Meditationskurse
+ashrams-global,Bangalore International Ashram,https://www.bangaloreashram.org/,https://www.bangaloreashram.org/,200,ok,direct,live,True,8,0,Art of Living International Center
+ashrams-global,Art of Living Retreat Center (Boone NC),https://artoflivingretreatcenter.org/,https://artoflivingretreatcenter.org/,200,ok,direct,live,True,1,0,Wellness Retreat Center in North Carolina | Art of Living Retreat Center
+ashrams-global,Gurudev Official (srisri.org),https://www.srisri.org/,https://gurudev.artofliving.org/,200,ok,direct,live,True,3,0,Gurudev Sri Sri Ravi Shankar
+ashrams-global,Sri Sri Library,https://www.srisrilibrary.org/,https://www.srisrilibrary.org/,200,ok,direct,html_fallback,False,0,0,Sri Sri Library
+ashrams-global,World Culture Festival,https://www.worldculturefestival.org/,https://worldculturefest.org/,200,ok,direct,http_404,True,8,0,World Culture Festival: Join the celebration of the year - World Culture Festival — US Edition
+ashrams-global,Bliss by Gurudev,https://www.blissbygurudev.com/,https://www.blissbygurudev.com/,200,ok,direct,http_404,False,1,0,"bliss - Guided Meditations, Chants & Mantras · by Gurudev · Art of Living"
+regional,Art of Living Germany,https://www.artofliving.org/de-de,https://www.artofliving.org/de-de/,200,ok,direct,live,True,0,0,Art of Living Deutschland: Atem- und Meditationskurse
+regional,Art of Living Europe (Bad Antogast),https://www.artofliving.org/eu-en,https://www.artofliving.org/eu-en/,200,ok,direct,live,True,1,0,The Art of Living Europe | The Art of Living
+regional,Art of Living US,https://www.artofliving.org/us-en,https://www.artofliving.org/us-en,200,ok,direct,live,False,0,0,"Art of Living | Meditation, Breathwork & Wellness Programs"
+regional,Art of Living UK,https://www.artofliving.org/uk-en,https://www.artofliving.org/uk-en/,200,ok,direct,live,True,2,0,The Art of Living | United Kingdom
+regional,Art of Living Canada,https://www.artofliving.org/ca-en,https://www.artofliving.org/ca-en/,200,ok,direct,live,True,0,0,The Art of Living Canada | The Art of Living
+regional,Art of Living Australia,https://www.artofliving.org/au-en,https://www.artofliving.org/au-en/,200,ok,direct,live,True,2,0,Meditation & Breathwork Classes | Art of Living Australia
+regional,Arte de Viver Brazil,https://www.artofliving.org/br-pt,https://www.artofliving.org/br-pt/,200,ok,direct,live,True,0,0,"Arte de Viver Brasil | Respiração, Meditação e Yoga"
+regional,El Arte de Vivir (LatAm/Spain),https://www.elartedevivir.org/,https://www.artofliving.org/de-de/,200,ok,direct,live,True,0,0,Art of Living Deutschland: Atem- und Meditationskurse
+regional,Art of Living South Africa,https://www.artofliving.org/za-en,https://www.artofliving.org/za-en/,200,ok,direct,live,True,0,0,The Art of Living South Africa | The Art of Living
+regional,Art of Living Ukraine,https://www.artofliving.org/ua-uk,https://www.artofliving.org/ua-uk/,200,ok,direct,live,True,0,0,Мистецтво життя Україна | Мистецтво Життя

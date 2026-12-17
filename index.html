@@ -887,31 +887,72 @@
           <tbody>
             <tr>
               <td>
-                <strong>VVKI India River Rejuvenation Watersheds &amp; Structures (WGS84 GIS)</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Cleaned 234 watershed polygons (GeoJSON + KML), 4,924 implemented GPS structures (CSV/GeoJSON), QA audit, and FERM metadata sheet.</span>
+                <strong>Master Open Data Catalog (All Gathered AoL Datasets)</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">Single JSON and Markdown index uniting all 9 harvested Art of Living, IAHV, VVKI, and SSU open datasets for websites, registries, and AI assistants.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">234 watersheds · 32,085 pts</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">9 datasets, 5 countries, 48 portals</td>
               <td>
                 <div class="dl-links">
-                  <a class="dl-pill" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 WS GeoJSON</a>
-                  <a class="dl-pill" href="docs/water/upload-packs/01-pilot-implemented-watersheds.geojson">Implemented WS</a>
-                  <a class="dl-pill" href="docs/water/upload-packs/05-pilot-implemented-structures-4924.csv">4,924 GPS CSV</a>
-                  <a class="dl-pill" href="docs/water/vvki-qa-audit.json">QA Audit JSON</a>
+                  <a class="dl-pill" href="docs/master-data-catalog.json">Master JSON</a>
+                  <a class="dl-pill" href="docs/master-data-catalog.md">Catalog MD</a>
+                  <a class="dl-pill" href="llms.txt">llms.txt</a>
                 </div>
               </td>
             </tr>
             <tr>
               <td>
-                <strong>SKY &amp; Sahaj Samadhi Clinical Evidence (v1.1)</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Studies CSV, ClinicalTrials CSV, documented exclusions log, full JSON, and citation file.</span>
+                <strong>Global Public Charity Filings (US, Canada, Australia, UK, New Zealand)</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">Live government registry harvest: 43 multi-year US IRS 990 rows ($115.0M FY24 assets), Canada CRA T3010 (CAD $8.86M), Australia ACNC (AUD $4.86M, 1,100 volunteers), UK FY25, and NZ.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-sci-cov">264 studies · 37 trials</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">10 entities, 43 US 990 rows</td>
               <td>
                 <div class="dl-links">
-                  <a class="dl-pill" href="datasets/sky-clinical-evidence-v1.zip">Zenodo ZIP</a>
+                  <a class="dl-pill" href="docs/filings/aol-global-charity-filings.csv">Entities CSV</a>
+                  <a class="dl-pill" href="docs/filings/aol-us-990-timeseries.csv">US 990 CSV</a>
+                  <a class="dl-pill" href="docs/filings/aol-global-charity-filings.json">Filings JSON</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>KPMG ISAE 3000 Independently Assured India Impact Report (2018-2020)</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">13 externally assured spreads and the full IFAC ISAE 3000 limited assurance statement extracted from the 196-page India Impact Report PDF.</span>
+              </td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">13 assured spreads, 196 pp</td>
+              <td>
+                <div class="dl-links">
+                  <a class="dl-pill" href="docs/filings/kpmg-isae3000-assured-spreads.csv">Assured CSV</a>
+                  <a class="dl-pill" href="docs/filings/kpmg-isae3000-india-impact-2018-2020.json">Full JSON</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>VVKI India River Rejuvenation Watersheds &amp; Structures (WGS84 GIS)</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">Cleaned 234 watershed polygons, 4,924 implemented GPS pins, 1,074 India-WRIS river channels, Tawaraj Kheda micro-drainage (MH), and QA audit.</span>
+              </td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">234 watersheds, 32,085 pts, 1,074 rivers</td>
+              <td>
+                <div class="dl-links">
+                  <a class="dl-pill" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 WS GeoJSON</a>
+                  <a class="dl-pill" href="docs/water/upload-packs/05-pilot-implemented-structures-4924.csv">4,924 GPS CSV</a>
+                  <a class="dl-pill" href="docs/water/upload-packs/06-tawaraj-kheda-maharashtra.geojson">Tawaraj MH</a>
+                  <a class="dl-pill" href="docs/water/upload-packs/07-vvki-watershed-river-channels.geojson">1,074 Rivers</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>SKY &amp; Sahaj Samadhi Clinical Evidence + OpenAlex &amp; Sri Sri University Census</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">264 curated studies, 37 trials, 196 newly discovered OpenAlex/Europe PMC SKY works (6,770 citations across 31 countries), plus 1,428 Sri Sri University works (11,280 citations).</span>
+              </td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-sci-cov">264 studies, 37 trials, 1,428 SSU</td>
+              <td>
+                <div class="dl-links">
                   <a class="dl-pill" href="datasets/sky-clinical-evidence-v1/sky-clinical-studies.csv">Studies CSV</a>
-                  <a class="dl-pill" href="datasets/sky-clinical-evidence-v1/sky-clinical-trials.csv">Trials CSV</a>
-                  <a class="dl-pill" href="datasets/sky-clinical-evidence-v1/CITATION.cff">CITATION.cff</a>
+                  <a class="dl-pill" href="docs/research/aol-new-studies-delta.csv">196 Delta CSV</a>
+                  <a class="dl-pill" href="docs/research/sri-sri-university-openalex.csv">SSU OpenAlex CSV</a>
+                  <a class="dl-pill" href="docs/research/aol-global-research-census.json">Census JSON</a>
                 </div>
               </td>
             </tr>
@@ -932,10 +973,38 @@
             </tr>
             <tr>
               <td>
+                <strong>48 Official Global Portals (Health, Live Extracted Claims &amp; Discovered PDFs)</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">Live HTTP/SSL/llms.txt/JSON-LD sweep across AoL, IAHV, VVKI, SSRDP, Education, Ayurveda, and regional portals, plus 135 extracted claims and 23 official PDFs.</span>
+              </td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">48 portals, 135 claims, 23 PDFs</td>
+              <td>
+                <div class="dl-links">
+                  <a class="dl-pill" href="docs/portals/aol-global-portals-health.csv">Health CSV</a>
+                  <a class="dl-pill" href="docs/portals/aol-extracted-impact-claims.csv">Claims CSV</a>
+                  <a class="dl-pill" href="docs/portals/aol-discovered-pdfs.csv">PDFs CSV</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Digital Footprint: iOS Apps, Podcasts, Wikidata &amp; 12-Month Wikipedia Views</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">14 official iOS apps (13,922 ratings), 4 official podcasts (748 episodes), 7 Wikidata entity audits, and 435,299 real human Wikipedia pageviews (last 12 months).</span>
+              </td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">14 apps, 748 eps, 435K wiki views</td>
+              <td>
+                <div class="dl-links">
+                  <a class="dl-pill" href="docs/footprint/aol-apps-and-podcasts.csv">Apps &amp; Pods CSV</a>
+                  <a class="dl-pill" href="docs/footprint/aol-wikidata-wikipedia-audit.csv">Wikidata CSV</a>
+                  <a class="dl-pill" href="docs/footprint/aol-digital-footprint.json">Footprint JSON</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
                 <strong>Global YouTube Channel Atlas &amp; Caption Census</strong><br />
                 <span style="color:var(--ink-muted);font-size:12.5px;">Live YouTube Data API v3 telemetry across verified official channels and top 50 videos.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-yt-cov">60 channels · 50 audited videos</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-yt-cov">60 channels, 50 audited videos</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="docs/youtube-channel-atlas.json">Atlas JSON</a>

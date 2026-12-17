@@ -1,0 +1,629 @@
+{
+  "generated_utc": "2026-12-17T14:13:22Z",
+  "portal_url": "https://data.atemabend.de/",
+  "repo_url": "https://github.com/HemangKumawat/artofliving-in-data",
+  "purpose": "Open, structured collection of publicly verifiable Art of Living, IAHV, VVKI, SSRDP, SSU, and sister-entity datasets, metrics, filings, studies, and GIS layers gathered in one place for global distribution and easy reference.",
+  "totals": {
+    "structured_datasets": 9,
+    "charity_entities_5_countries": 10,
+    "us_990_filing_year_rows": 43,
+    "kpmg_assured_spreads": 13,
+    "sky_curated_studies": 264,
+    "sky_newly_discovered_openalex_epmc": 196,
+    "sky_openalex_citations": 6770,
+    "sky_clinical_trials": 37,
+    "sri_sri_university_openalex_works": 1428,
+    "sri_sri_university_citations": 11280,
+    "vvki_watershed_polygons": 234,
+    "vvki_geotagged_structures": 32085,
+    "vvki_clipped_river_channels": 1074,
+    "official_portals_probed": 48,
+    "live_extracted_portal_claims": 135,
+    "discovered_official_pdfs": 23,
+    "ios_apps": 14,
+    "official_podcasts_episodes": 748,
+    "wikipedia_12m_human_views": 435299,
+    "proof_sources_29_countries": 120,
+    "youtube_channels": 61,
+    "github_open_source_repos": 43
+  },
+  "datasets": [
+    {
+      "id": "global-charity-filings",
+      "category": "Financial & Legal Filings",
+      "title": "Global Public Charity Filings (US IRS 990, Canada CRA T3010, Australia ACNC, UK Charity Commission, New Zealand)",
+      "records": 10,
+      "sub_records": "43 multi-year US 990 rows across 5 countries",
+      "headline": "US FY24 $115.02M assets / $26.78M rev; CA FY24 CAD $8.86M assets; AU FY24 AUD $4.86M assets (1,100 vols); UK FY25 £178,907 rev",
+      "files": {
+        "json": "docs/filings/aol-global-charity-filings.json",
+        "csv_entities": "docs/filings/aol-global-charity-filings.csv",
+        "csv_us_timeseries": "docs/filings/aol-us-990-timeseries.csv"
+      }
+    },
+    {
+      "id": "kpmg-isae3000-impact",
+      "category": "Third-Party Assured Impact",
+      "title": "KPMG ISAE 3000 Independently Assured India Impact Report (2018-2020)",
+      "records": 13,
+      "sub_records": "101 PDF spreads (196 printed pages) extracted",
+      "headline": "IFAC ISAE 3000 (revised) Limited Assurance by KPMG Assurance & Consulting Services LLP across 11 thematic chapters + 8 trusts / 44 trustees",
+      "files": {
+        "json": "docs/filings/kpmg-isae3000-india-impact-2018-2020.json",
+        "csv": "docs/filings/kpmg-isae3000-assured-spreads.csv"
+      }
+    },
+    {
+      "id": "sky-and-ssu-research",
+      "category": "Peer-Reviewed Science & Trials",
+      "title": "SKY / Sahaj Samadhi Clinical Evidence + OpenAlex & Europe PMC Census + Sri Sri University Output",
+      "records": 460,
+      "sub_records": "264 curated clinical studies + 196 OpenAlex/EuropePMC delta + 37 clinical trials + 1,428 Sri Sri University works",
+      "headline": "SKY/Sahaj corpus: 266 OpenAlex works (6,770 citations across 31 countries) + 181 Europe PMC works; Sri Sri University (ROR 03qpz0718): 1,428 works (11,280 citations)",
+      "files": {
+        "json_living": "docs/research/sky-living-evidence.json",
+        "json_census": "docs/research/aol-global-research-census.json",
+        "csv_delta": "docs/research/aol-new-studies-delta.csv",
+        "csv_trials": "docs/research/aol-clinical-trials-live.csv",
+        "csv_ssu": "docs/research/sri-sri-university-openalex.csv"
+      }
+    },
+    {
+      "id": "vvki-water-gis",
+      "category": "Geospatial & Ecology",
+      "title": "VVKI India River Rejuvenation & Watershed GIS Atlas (Cleaned WGS84)",
+      "records": 32085,
+      "sub_records": "234 watersheds (167,601 km²), 1,074 India-WRIS river channels, 288 Tawaraj Kheda micro-streams",
+      "headline": "4,924 implemented + 27,161 planned structures across 1,376 deduplicated villages (18.6M population); 8 turnkey FERM/Restor GeoJSON/KML/CSV packs",
+      "files": {
+        "json_atlas": "docs/water/vvki-water-atlas-web.json",
+        "json_companion": "docs/water/vvki-companion-gis-web.json",
+        "geojson_all234": "docs/water/upload-packs/00-all-234-watersheds-clean.geojson",
+        "geojson_pins": "docs/water/upload-packs/05-pilot-implemented-structures-4924.geojson",
+        "geojson_tawaraj": "docs/water/upload-packs/06-tawaraj-kheda-maharashtra.geojson",
+        "geojson_rivers": "docs/water/upload-packs/07-vvki-watershed-river-channels.geojson"
+      }
+    },
+    {
+      "id": "global-portals-harvest",
+      "category": "Official Web Portals & Live Metrics",
+      "title": "48 Official Art of Living, IAHV, VVKI, SSRDP, Education, Ayurveda & Regional Portals Sweep",
+      "records": 48,
+      "sub_records": "39 live (HTTP 200), 135 live extracted impact claims, 23 official PDFs",
+      "headline": "22/48 serve llms.txt; 28/48 include schema.org JSON-LD; 9 broken/SSL-error endpoints flagged",
+      "files": {
+        "json": "docs/portals/aol-global-portals-harvest.json",
+        "csv_health": "docs/portals/aol-global-portals-health.csv",
+        "csv_claims": "docs/portals/aol-extracted-impact-claims.csv",
+        "csv_pdfs": "docs/portals/aol-discovered-pdfs.csv"
+      }
+    },
+    {
+      "id": "digital-cultural-footprint",
+      "category": "Apps, Podcasts, Wikidata & Wikipedia",
+      "title": "Official iOS Apps, Podcasts, Wikidata Entities, 12-Month Wikipedia Views & Wikimedia Commons",
+      "records": 25,
+      "sub_records": "14 apps (13,922 ratings), 4 official podcasts (748 eps), 7 Wikidata entities",
+      "headline": "435,299 real human Wikipedia views (last 12m); 0 Commons media files; 0/7 core Wikidata entities have YouTube/GitHub IDs linked",
+      "files": {
+        "json": "docs/footprint/aol-digital-footprint.json",
+        "csv_media": "docs/footprint/aol-apps-and-podcasts.csv",
+        "csv_wikidata": "docs/footprint/aol-wikidata-wikipedia-audit.csv"
+      }
+    },
+    {
+      "id": "global-projects-atlas",
+      "category": "Humanitarian & Global Programs",
+      "title": "Art of Living & IAHV Global Projects Atlas & External Registry Matrix",
+      "records": 23,
+      "sub_records": "23 flagship global initiatives across 6 domains mapped against 14 external public registries",
+      "headline": "Dated metrics, drift notes, official entity ownership, and registry coverage gaps",
+      "files": {
+        "json": "docs/projects/aol-global-projects-atlas.json",
+        "csv_projects": "datasets/aol-global-projects-registries-v1/aol-global-projects.csv",
+        "csv_matrix": "datasets/aol-global-projects-registries-v1/aol-external-registry-matrix.csv"
+      }
+    },
+    {
+      "id": "global-proof-registry",
+      "category": "Multilingual Primary Sources",
+      "title": "Global Proof & Primary Sources Registry (29 Countries / 24 Languages)",
+      "records": 120,
+      "sub_records": "Government/UN, academic, media, charity filings, multilingual Wikipedia, official portals",
+      "headline": "120 verified direct-URL citations across 29 countries and 24 languages",
+      "files": {
+        "json": "docs/sources/global-proof-registry.json"
+      }
+    },
+    {
+      "id": "open-source-and-youtube",
+      "category": "Open Source & Global Video Reach",
+      "title": "Official Multilingual YouTube Channels (61) & Open-Source GitHub Ecosystem",
+      "records": 104,
+      "sub_records": "61 verified YouTube channels + 43 open-source repositories",
+      "headline": "Live YouTube channel reach telemetry & consolidated GitHub open-source project directory",
+      "files": {
+        "json_repos": "registry/projects.json",
+        "page_channels": "site/channels/index.html"
+      }
+    }
+  ],
+  "charity_filings_snapshot": [
+    {
+      "country": "United States",
+      "registry": "IRS Form 990 (ProPublica Nonprofit Explorer)",
+      "registration_id": "52-2178069",
+      "name": "International Association For Human Values",
+      "city": "Washington",
+      "region": "DC",
+      "status": "Registered 501(c)(3)",
+      "ruling_date": "2000-02-01",
+      "currency": "USD",
+      "latest_fiscal_year": 2024,
+      "latest_revenue": 3292423,
+      "latest_expenses": 2872637,
+      "latest_assets": 6586195,
+      "latest_net_assets": 6152056,
+      "volunteers_reported": null,
+      "filings_count": 14,
+      "years_covered": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "website": "",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/522178069"
+    },
+    {
+      "country": "United States",
+      "registry": "IRS Form 990 (ProPublica Nonprofit Explorer)",
+      "registration_id": "77-0240101",
+      "name": "Art Of Living Foundation",
+      "city": "Walnut Creek",
+      "region": "CA",
+      "status": "Registered 501(c)(3)",
+      "ruling_date": "1995-02-01",
+      "currency": "USD",
+      "latest_fiscal_year": 2024,
+      "latest_revenue": 12700658,
+      "latest_expenses": 11608824,
+      "latest_assets": 31589104,
+      "latest_net_assets": 27886121,
+      "volunteers_reported": null,
+      "filings_count": 15,
+      "years_covered": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "website": "",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/770240101"
+    },
+    {
+      "country": "United States",
+      "registry": "IRS Form 990 (ProPublica Nonprofit Explorer)",
+      "registration_id": "95-4456218",
+      "name": "Ved Vignan Mahavidyapeeth",
+      "city": "Nashua",
+      "region": "NH",
+      "status": "Registered 501(c)(3)",
+      "ruling_date": "1994-02-01",
+      "currency": "USD",
+      "latest_fiscal_year": 2024,
+      "latest_revenue": 10790556,
+      "latest_expenses": 2973126,
+      "latest_assets": 76845605,
+      "latest_net_assets": 76190683,
+      "volunteers_reported": null,
+      "filings_count": 14,
+      "years_covered": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "website": "",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/954456218"
+    },
+    {
+      "country": "United Kingdom",
+      "registry": "Charity Commission for England and Wales",
+      "registration_id": "1131480",
+      "name": "ART OF LIVING FOUNDATION (UK)",
+      "city": "",
+      "region": "England & Wales",
+      "status": "Registered",
+      "ruling_date": "",
+      "currency": "GBP",
+      "latest_fiscal_year": 2025,
+      "latest_revenue": 55741,
+      "latest_expenses": 43217,
+      "latest_assets": null,
+      "latest_net_assets": null,
+      "volunteers_reported": null,
+      "filings_count": 1,
+      "years_covered": [
+        2025
+      ],
+      "website": "",
+      "source_url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/4046548/charity-overview"
+    },
+    {
+      "country": "United Kingdom",
+      "registry": "Charity Commission for England and Wales",
+      "registration_id": "1103261",
+      "name": "THE INTERNATIONAL ASSOCIATION FOR HUMAN VALUES",
+      "city": "",
+      "region": "England & Wales",
+      "status": "Registered",
+      "ruling_date": "",
+      "currency": "GBP",
+      "latest_fiscal_year": 2025,
+      "latest_revenue": 123166,
+      "latest_expenses": 105126,
+      "latest_assets": null,
+      "latest_net_assets": null,
+      "volunteers_reported": 40,
+      "filings_count": 1,
+      "years_covered": [
+        2025
+      ],
+      "website": "",
+      "source_url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/4004896/charity-overview"
+    },
+    {
+      "country": "Australia",
+      "registry": "Australian Charities and Not-for-profits Commission (ACNC / data.gov.au)",
+      "registration_id": "ABN 51108440348",
+      "name": "Art Of Living Foundation Ltd",
+      "city": "Gwelup",
+      "region": "WA",
+      "status": "Registered (Medium)",
+      "ruling_date": "03/12/2012",
+      "currency": "AUD",
+      "latest_fiscal_year": 2024,
+      "latest_revenue": 2450939,
+      "latest_expenses": 1605693,
+      "latest_assets": 4710434,
+      "latest_net_assets": 4410859,
+      "volunteers_reported": 1000,
+      "filings_count": 1,
+      "years_covered": [
+        2024
+      ],
+      "website": "http://artofliving.org.au",
+      "source_url": "https://www.acnc.gov.au/charity/charities?search=51108440348"
+    },
+    {
+      "country": "Australia",
+      "registry": "Australian Charities and Not-for-profits Commission (ACNC / data.gov.au)",
+      "registration_id": "ABN 64126479187",
+      "name": "International Association For Human Values (Australia) Ltd",
+      "city": "Canning Vale",
+      "region": "WA",
+      "status": "Registered (Small)",
+      "ruling_date": "03/12/2012",
+      "currency": "AUD",
+      "latest_fiscal_year": 2024,
+      "latest_revenue": 1703,
+      "latest_expenses": 8889,
+      "latest_assets": 154398,
+      "latest_net_assets": 150881,
+      "volunteers_reported": 100,
+      "filings_count": 1,
+      "years_covered": [
+        2024
+      ],
+      "website": "www.iahv.org.au",
+      "source_url": "https://www.acnc.gov.au/charity/charities?search=64126479187"
+    },
+    {
+      "country": "Canada",
+      "registry": "Canada Revenue Agency (CRA T3010 via open.canada.ca)",
+      "registration_id": "132743527RR0001",
+      "name": "ART OF LIVING FOUNDATION/FONDATION L'ART DE VIVRE",
+      "city": "ST-MATHIEU DU PARC",
+      "region": "QC",
+      "status": "Registered Charity",
+      "ruling_date": "",
+      "currency": "CAD",
+      "latest_fiscal_year": 2024,
+      "latest_revenue": 3632507,
+      "latest_expenses": 2262836,
+      "latest_assets": 8559772,
+      "latest_net_assets": 8045878,
+      "volunteers_reported": null,
+      "filings_count": 1,
+      "years_covered": [
+        2024
+      ],
+      "website": "",
+      "source_url": "https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyRprtngPrd?q.srchNmFltr=132743527RR0001"
+    },
+    {
+      "country": "Canada",
+      "registry": "Canada Revenue Agency (CRA T3010 via open.canada.ca)",
+      "registration_id": "871270757RR0001",
+      "name": "International Association for Human Values - Association internationale pour les valeurs humaines",
+      "city": "SAINT-MATHIEU-DU-PARC",
+      "region": "QC",
+      "status": "Registered Charity",
+      "ruling_date": "",
+      "currency": "CAD",
+      "latest_fiscal_year": 2024,
+      "latest_revenue": 79071,
+      "latest_expenses": 26943,
+      "latest_assets": 301137,
+      "latest_net_assets": 292755,
+      "volunteers_reported": null,
+      "filings_count": 1,
+      "years_covered": [
+        2024
+      ],
+      "website": "",
+      "source_url": "https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyRprtngPrd?q.srchNmFltr=871270757RR0001"
+    },
+    {
+      "country": "New Zealand",
+      "registry": "New Zealand Charities Services (OData)",
+      "registration_id": "CC37868",
+      "name": "Art Of Living Foundation Of New Zealand",
+      "city": "Auckland",
+      "region": "Blockhouse Bay",
+      "status": "Registered",
+      "ruling_date": "2008-06-30",
+      "currency": "NZD",
+      "latest_fiscal_year": "",
+      "latest_revenue": null,
+      "latest_expenses": null,
+      "latest_assets": null,
+      "latest_net_assets": null,
+      "volunteers_reported": null,
+      "filings_count": 0,
+      "years_covered": [],
+      "website": "http://www.artofliving.org",
+      "source_url": "https://register.charities.govt.nz/Charity/CC37868"
+    }
+  ],
+  "wikidata_snapshot": [
+    {
+      "qid": "Q1666330",
+      "label_en": "Art of Living foundation",
+      "description_en": "organization",
+      "wikipedia_editions_count": 17,
+      "enwiki_title": "Art of Living Foundation",
+      "enwiki_pageviews_12m": 62260,
+      "multilang_pageviews_12m_sum": 66274,
+      "pageviews_by_lang": {
+        "en": 62260,
+        "hi": 1150,
+        "de": 984,
+        "ru": 1837,
+        "uk": 43
+      },
+      "official_websites_P856": [
+        "http://www.artofliving.org/"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1666330"
+    },
+    {
+      "qid": "Q468374",
+      "label_en": "Gurudev Sri Sri Ravi Shankar",
+      "description_en": "Indian guru and spiritual leader (born 1956)",
+      "wikipedia_editions_count": 36,
+      "enwiki_title": "Ravi Shankar (spiritual leader)",
+      "enwiki_pageviews_12m": 315811,
+      "multilang_pageviews_12m_sum": 356433,
+      "pageviews_by_lang": {
+        "en": 315811,
+        "hi": 7959,
+        "de": 8601,
+        "es": 8525,
+        "pt": 1520,
+        "ru": 9242,
+        "fr": 4415,
+        "uk": 360
+      },
+      "official_websites_P856": [
+        "http://srisriravishankar.org/"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q468374"
+    },
+    {
+      "qid": "Q2498013",
+      "label_en": "International Association for Human Values",
+      "description_en": "organization",
+      "wikipedia_editions_count": 2,
+      "enwiki_title": "",
+      "enwiki_pageviews_12m": null,
+      "multilang_pageviews_12m_sum": 0,
+      "pageviews_by_lang": {},
+      "official_websites_P856": [
+        "http://www.iahv.org/"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [
+        "02pfg4167"
+      ],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2498013"
+    },
+    {
+      "qid": "Q19947196",
+      "label_en": "sudarshan kriya",
+      "description_en": "",
+      "wikipedia_editions_count": 1,
+      "enwiki_title": "",
+      "enwiki_pageviews_12m": null,
+      "multilang_pageviews_12m_sum": 0,
+      "pageviews_by_lang": {},
+      "official_websites_P856": [],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19947196"
+    },
+    {
+      "qid": "Q140421074",
+      "label_en": "Sudarshan Kriya",
+      "description_en": "yogic breathing technique",
+      "wikipedia_editions_count": 1,
+      "enwiki_title": "Sudarshan Kriya",
+      "enwiki_pageviews_12m": 7366,
+      "multilang_pageviews_12m_sum": 7366,
+      "pageviews_by_lang": {
+        "en": 7366
+      },
+      "official_websites_P856": [],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q140421074"
+    },
+    {
+      "qid": "Q7586288",
+      "label_en": "Sri Sri University",
+      "description_en": "state private university in Cuttack, Odisha, India",
+      "wikipedia_editions_count": 3,
+      "enwiki_title": "Sri Sri University",
+      "enwiki_pageviews_12m": 5226,
+      "multilang_pageviews_12m_sum": 5226,
+      "pageviews_by_lang": {
+        "en": 5226
+      },
+      "official_websites_P856": [
+        "http://www.srisriuniversity.edu.in",
+        "https://www.srisriuniversity.edu.in"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [
+        "03qpz0718"
+      ],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7586288"
+    },
+    {
+      "qid": "Q99287006",
+      "label_en": "Sri Sri University Faculty of Management Studies",
+      "description_en": "campus",
+      "wikipedia_editions_count": 0,
+      "enwiki_title": "",
+      "enwiki_pageviews_12m": null,
+      "multilang_pageviews_12m_sum": 0,
+      "pageviews_by_lang": {},
+      "official_websites_P856": [],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q99287006"
+    }
+  ],
+  "portal_health_issues": [
+    {
+      "label": "Mission Green Earth",
+      "url": "https://www.artofliving.org/in-en/projects/mission-green-earth",
+      "http_status": 404,
+      "health": "http_404"
+    },
+    {
+      "label": "SSRDP Main Portal",
+      "url": "https://www.ssrdp.org/",
+      "http_status": 525,
+      "health": "http_525"
+    },
+    {
+      "label": "SSRDP Skills",
+      "url": "https://skills.ssrdp.org/",
+      "http_status": 0,
+      "health": "error: The read operation timed out"
+    },
+    {
+      "label": "Gift a Smile (AoL India)",
+      "url": "https://www.artofliving.org/in-en/projects/gift-a-smile",
+      "http_status": 404,
+      "health": "http_404"
+    },
+    {
+      "label": "Youth Leadership Training Program",
+      "url": "https://www.artofliving.org/in-en/projects/youth-leadership-training-program",
+      "http_status": 404,
+      "health": "http_404"
+    },
+    {
+      "label": "IAHV US",
+      "url": "https://www.iahv.org/us-en/",
+      "http_status": 500,
+      "health": "http_500"
+    },
+    {
+      "label": "IAHV Prison Program",
+      "url": "https://www.iahv.org/us-en/programs/prison-program/",
+      "http_status": 500,
+      "health": "http_500"
+    },
+    {
+      "label": "Project Welcome Home Troops",
+      "url": "https://www.pwht.org/",
+      "http_status": 0,
+      "health": "error: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1085)>"
+    },
+    {
+      "label": "SSCASRH Ayurvedic College",
+      "url": "https://www.sscasrh.org/",
+      "http_status": 0,
+      "health": "error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismat"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "generated_utc": "2026-12-17T14:13:13Z",
+  "summary": {
+    "ios_apps_found": 14,
+    "ios_apps_total_ratings": 13922,
+    "podcasts_found": 4,
+    "podcasts_total_episodes": 748,
+    "wikidata_entities_audited": 7,
+    "wikipedia_12m_human_views_tracked": 435299,
+    "commons_art_of_living_files": 0,
+    "commons_gurudev_files": 0,
+    "warnings": []
+  },
+  "ios_apps": [
+    {
+      "kind": "ios_app",
+      "id": "930904592",
+      "name": "bliss by Gurudev",
+      "publisher": "SHANKARA INC",
+      "bundle_id": "com.artofliving.meditation",
+      "rating_avg": 4.82,
+      "rating_count": 13245,
+      "episodes_or_version": "9.9.6",
+      "release_date": "2014-12-21",
+      "genres": "Health & Fitness, Education",
+      "url": "https://apps.apple.com/us/app/bliss-by-gurudev/id930904592?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1469587414",
+      "name": "Art of Living Official App",
+      "publisher": "Art of Living Foundation",
+      "bundle_id": "com.artofliving.app",
+      "rating_avg": 4.65,
+      "rating_count": 448,
+      "episodes_or_version": "4.49",
+      "release_date": "2019-07-14",
+      "genres": "Health & Fitness, Utilities",
+      "url": "https://apps.apple.com/us/app/art-of-living-official-app/id1469587414?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1234160250",
+      "name": "Art of Living Meditation, Yoga",
+      "publisher": "Sri Sri Publications Trust",
+      "bundle_id": "com.sspt.aol.artofliving",
+      "rating_avg": 4.23,
+      "rating_count": 91,
+      "episodes_or_version": "36.11.27",
+      "release_date": "2017-10-26",
+      "genres": "Health & Fitness, Music",
+      "url": "https://apps.apple.com/us/app/art-of-living-meditation-yoga/id1234160250?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1050868032",
+      "name": "Abhyaasa",
+      "publisher": "Sumeru Software Solutions Private Limited",
+      "bundle_id": "com.sumerusolutions.abhyasa",
+      "rating_avg": 3.54,
+      "rating_count": 50,
+      "episodes_or_version": "4.1.8",
+      "release_date": "2015-11-11",
+      "genres": "Health & Fitness",
+      "url": "https://apps.apple.com/us/app/abhyaasa/id1050868032?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1471406339",
+      "name": "Official: AOL Teacher App",
+      "publisher": "Art of Living Foundation",
+      "bundle_id": "com.aoljourney.teacher.app",
+      "rating_avg": 4.92,
+      "rating_count": 25,
+      "episodes_or_version": "2.2612.2",
+      "release_date": "2019-07-20",
+      "genres": "Health & Fitness, Utilities",
+      "url": "https://apps.apple.com/us/app/official-aol-teacher-app/id1471406339?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "845936330",
+      "name": "Daily Quotes - Art of Living",
+      "publisher": "SWORD SOFTWARE N TECHNOLOGIES PRIVATE LIMITED",
+      "bundle_id": "com.ssntpl.ios.inspiration",
+      "rating_avg": 4.76,
+      "rating_count": 21,
+      "episodes_or_version": "2.0.3",
+      "release_date": "2014-04-10",
+      "genres": "Lifestyle, Health & Fitness",
+      "url": "https://apps.apple.com/us/app/daily-quotes-art-of-living/id845936330?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "331083202",
+      "name": "Gurudev Sri Sri",
+      "publisher": "GMAN LABS LIMITED LIABILITY COMPANY",
+      "bundle_id": "com.archana.com.srisri",
+      "rating_avg": 4.25,
+      "rating_count": 20,
+      "episodes_or_version": "9.01",
+      "release_date": "2009-09-25",
+      "genres": "Reference, Utilities",
+      "url": "https://apps.apple.com/us/app/gurudev-sri-sri/id331083202?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1497876885",
+      "name": "Sri Sri Tattva.",
+      "publisher": "SRIVEDA SATTVA PRIVATE LIMITED",
+      "bundle_id": "ios.app.srisritattvain",
+      "rating_avg": 3.25,
+      "rating_count": 8,
+      "episodes_or_version": "6.2",
+      "release_date": "2020-02-06",
+      "genres": "Shopping, Food & Drink",
+      "url": "https://apps.apple.com/us/app/sri-sri-tattva/id1497876885?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1520350813",
+      "name": "Sri Sri School of Yoga",
+      "publisher": "Sumeru Software Solutions Private Limited",
+      "bundle_id": "com.srisrischoolofyoga.courses",
+      "rating_avg": 5.0,
+      "rating_count": 7,
+      "episodes_or_version": "1.4.0",
+      "release_date": "2020-07-22",
+      "genres": "Education",
+      "url": "https://apps.apple.com/us/app/sri-sri-school-of-yoga/id1520350813?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1491874764",
+      "name": "Art of Living Matrimony",
+      "publisher": "Sumeru Global Support Solutions Private Limited",
+      "bundle_id": "com.artofliving.matrimony",
+      "rating_avg": 2.0,
+      "rating_count": 5,
+      "episodes_or_version": "5.1",
+      "release_date": "2020-01-08",
+      "genres": "Social Networking",
+      "url": "https://apps.apple.com/us/app/art-of-living-matrimony/id1491874764?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "1454828273",
+      "name": "Art of Living Ashrams",
+      "publisher": "Kuya Software Innovations Limited",
+      "bundle_id": "com.artofliving",
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "episodes_or_version": "1.1",
+      "release_date": "2019-05-17",
+      "genres": "Health & Fitness",
+      "url": "https://apps.apple.com/us/app/art-of-living-ashrams/id1454828273?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "6785572567",
+      "name": "Art of Living Retreat Center",
+      "publisher": "Saiabhiram Velamakanni",
+      "bundle_id": "com.aolrc.guestexperience",
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "episodes_or_version": "1.0.5",
+      "release_date": "2026-07-13",
+      "genres": "Lifestyle, Health & Fitness",
+      "url": "https://apps.apple.com/us/app/art-of-living-retreat-center/id6785572567?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "6749433869",
+      "name": "Art of Living Appointment",
+      "publisher": "Sumeru Digital Solutions Private Limited",
+      "bundle_id": "com.sumerudigital.appointmentv1",
+      "rating_avg": null,
+      "rating_count": 0,
+      "episodes_or_version": "1.0.10",
+      "release_date": "2025-12-09",
+      "genres": "Lifestyle, Utilities",
+      "url": "https://apps.apple.com/us/app/art-of-living-appointment/id6749433869?uo=4"
+    },
+    {
+      "kind": "ios_app",
+      "id": "6784137047",
+      "name": "Intuition Lab",
+      "publisher": "Art of Living Foundation",
+      "bundle_id": "com.ac9.maitri.app",
+      "rating_avg": null,
+      "rating_count": 0,
+      "episodes_or_version": "2.2611.1",
+      "release_date": "2026-07-24",
+      "genres": "Health & Fitness, Utilities",
+      "url": "https://apps.apple.com/us/app/intuition-lab/id6784137047?uo=4"
+    }
+  ],
+  "podcasts": [
+    {
+      "kind": "podcast",
+      "id": "1716691643",
+      "name": "Art of Living with Gurudev",
+      "publisher": "Art Of Living",
+      "bundle_id": "",
+      "rating_avg": null,
+      "rating_count": 0,
+      "episodes_or_version": "296",
+      "release_date": "2024-02-03",
+      "genres": "Spirituality, Podcasts, Religion & Spirituality",
+      "url": "https://podcasts.apple.com/us/podcast/art-of-living-with-gurudev/id1716691643?uo=4"
+    },
+    {
+      "kind": "podcast",
+      "id": "1716692325",
+      "name": "Jeevan Jeene Ki Kala Gurudev ke Sath",
+      "publisher": "Art Of Living",
+      "bundle_id": "",
+      "rating_avg": null,
+      "rating_count": 0,
+      "episodes_or_version": "268",
+      "release_date": "2023-12-30",
+      "genres": "Spirituality, Podcasts, Religion & Spirituality",
+      "url": "https://podcasts.apple.com/us/podcast/jeevan-jeene-ki-kala-gurudev-ke-sath/id1716692325?uo=4"
+    },
+    {
+      "kind": "podcast",
+      "id": "1716691733",
+      "name": "Meditate with Gurudev - The Art of Living",
+      "publisher": "Art Of Living",
+      "bundle_id": "",
+      "rating_avg": null,
+      "rating_count": 0,
+      "episodes_or_version": "118",
+      "release_date": "2024-02-03",
+      "genres": "Mental Health, Podcasts, Health & Fitness",
+      "url": "https://podcasts.apple.com/us/podcast/meditate-with-gurudev-the-art-of-living/id1716691733?uo=4"
+    },
+    {
+      "kind": "podcast",
+      "id": "1716692238",
+      "name": "Meditate with Gurudev (Hindi Podcast) - The Art of Living",
+      "publisher": "Art Of Living",
+      "bundle_id": "",
+      "rating_avg": null,
+      "rating_count": 0,
+      "episodes_or_version": "66",
+      "release_date": "2024-01-09",
+      "genres": "Mental Health, Podcasts, Health & Fitness",
+      "url": "https://podcasts.apple.com/us/podcast/meditate-with-gurudev-hindi-podcast-the-art-of-living/id1716692238?uo=4"
+    }
+  ],
+  "wikidata_entities": [
+    {
+      "qid": "Q1666330",
+      "label_en": "Art of Living foundation",
+      "description_en": "organization",
+      "wikipedia_editions_count": 17,
+      "enwiki_title": "Art of Living Foundation",
+      "enwiki_pageviews_12m": 62260,
+      "multilang_pageviews_12m_sum": 66274,
+      "pageviews_by_lang": {
+        "en": 62260,
+        "hi": 1150,
+        "de": 984,
+        "ru": 1837,
+        "uk": 43
+      },
+      "official_websites_P856": [
+        "http://www.artofliving.org/"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1666330"
+    },
+    {
+      "qid": "Q468374",
+      "label_en": "Gurudev Sri Sri Ravi Shankar",
+      "description_en": "Indian guru and spiritual leader (born 1956)",
+      "wikipedia_editions_count": 36,
+      "enwiki_title": "Ravi Shankar (spiritual leader)",
+      "enwiki_pageviews_12m": 315811,
+      "multilang_pageviews_12m_sum": 356433,
+      "pageviews_by_lang": {
+        "en": 315811,
+        "hi": 7959,
+        "de": 8601,
+        "es": 8525,
+        "pt": 1520,
+        "ru": 9242,
+        "fr": 4415,
+        "uk": 360
+      },
+      "official_websites_P856": [
+        "http://srisriravishankar.org/"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q468374"
+    },
+    {
+      "qid": "Q2498013",
+      "label_en": "International Association for Human Values",
+      "description_en": "organization",
+      "wikipedia_editions_count": 2,
+      "enwiki_title": "",
+      "enwiki_pageviews_12m": null,
+      "multilang_pageviews_12m_sum": 0,
+      "pageviews_by_lang": {},
+      "official_websites_P856": [
+        "http://www.iahv.org/"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [
+        "02pfg4167"
+      ],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2498013"
+    },
+    {
+      "qid": "Q19947196",
+      "label_en": "sudarshan kriya",
+      "description_en": "",
+      "wikipedia_editions_count": 1,
+      "enwiki_title": "",
+      "enwiki_pageviews_12m": null,
+      "multilang_pageviews_12m_sum": 0,
+      "pageviews_by_lang": {},
+      "official_websites_P856": [],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19947196"
+    },
+    {
+      "qid": "Q140421074",
+      "label_en": "Sudarshan Kriya",
+      "description_en": "yogic breathing technique",
+      "wikipedia_editions_count": 1,
+      "enwiki_title": "Sudarshan Kriya",
+      "enwiki_pageviews_12m": 7366,
+      "multilang_pageviews_12m_sum": 7366,
+      "pageviews_by_lang": {
+        "en": 7366
+      },
+      "official_websites_P856": [],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q140421074"
+    },
+    {
+      "qid": "Q7586288",
+      "label_en": "Sri Sri University",
+      "description_en": "state private university in Cuttack, Odisha, India",
+      "wikipedia_editions_count": 3,
+      "enwiki_title": "Sri Sri University",
+      "enwiki_pageviews_12m": 5226,
+      "multilang_pageviews_12m_sum": 5226,
+      "pageviews_by_lang": {
+        "en": 5226
+      },
+      "official_websites_P856": [
+        "http://www.srisriuniversity.edu.in",
+        "https://www.srisriuniversity.edu.in"
+      ],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [
+        "03qpz0718"
+      ],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7586288"
+    },
+    {
+      "qid": "Q99287006",
+      "label_en": "Sri Sri University Faculty of Management Studies",
+      "description_en": "campus",
+      "wikipedia_editions_count": 0,
+      "enwiki_title": "",
+      "enwiki_pageviews_12m": null,
+      "multilang_pageviews_12m_sum": 0,
+      "pageviews_by_lang": {},
+      "official_websites_P856": [],
+      "youtube_P2397": [],
+      "github_P2037": [],
+      "irs_ein_P1297": [],
+      "uk_charity_P3057": [],
+      "ror_P6782": [],
+      "wikidata_url": "https://www.wikidata.org/wiki/Q99287006"
+    }
+  ],
+  "wikimedia_commons": [
+    {
+      "query": "Sri Sri Ravi Shankar",
+      "total_files": 0,
+      "search_url": "https://commons.wikimedia.org/w/index.php?search=Sri%20Sri%20Ravi%20Shankar&ns6=1"
+    },
+    {
+      "query": "Art of Living",
+      "total_files": 0,
+      "search_url": "https://commons.wikimedia.org/w/index.php?search=Art%20of%20Living%20Foundation&ns6=1"
+    },
+    {
+      "query": "World Culture Festival",
+      "total_files": 0,
+      "search_url": "https://commons.wikimedia.org/w/index.php?search=World%20Culture%20Festival&ns6=1"
+    },
+    {
+      "query": "Sudarshan Kriya",
+      "total_files": 0,
+      "search_url": "https://commons.wikimedia.org/w/index.php?search=Sudarshan%20Kriya&ns6=1"
+    }
+  ]
+}

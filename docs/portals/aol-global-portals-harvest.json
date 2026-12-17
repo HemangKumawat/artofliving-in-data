@@ -1,0 +1,1419 @@
+{
+  "summary": {
+    "generated_utc": "2026-12-17T14:09:01Z",
+    "portals_probed": 48,
+    "portals_live_200": 39,
+    "portals_broken_or_blocked": 9,
+    "portals_with_llms_txt": 22,
+    "portals_with_jsonld": 28,
+    "total_extracted_impact_claims": 135,
+    "total_discovered_pdfs": 23
+  },
+  "portals": [
+    {
+      "domain_group": "water-ecology",
+      "label": "VVKI River Rejuvenation",
+      "url": "https://vvki.artofliving.org/",
+      "final_url": "https://vvki.artofliving.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "html_fallback",
+      "has_jsonld": false,
+      "title": "Vyakti Vikas Kendra India (VVKI) | The Art of Living Social Projects",
+      "description": "VVKI, The Art of Living",
+      "metrics_count": 17,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "1,20,000+ Students",
+          "context": "aste Management Women Empowerment --> Making an Impact 1,20,000+ Students reached in 2,032 villages across 22 states 75 Rivers/streams and their tri"
+        },
+        {
+          "metric": "2,032 villages",
+          "context": "ent --> Making an Impact 1,20,000+ Students reached in 2,032 villages across 22 states 75 Rivers/streams and their tributaries being rejuvenated"
+        },
+        {
+          "metric": "22 states",
+          "context": "ct 1,20,000+ Students reached in 2,032 villages across 22 states 75 Rivers/streams and their tributaries being rejuvenated across 8 states"
+        },
+        {
+          "metric": "75 Rivers",
+          "context": "0+ Students reached in 2,032 villages across 22 states 75 Rivers/streams and their tributaries being rejuvenated across 8 states 23,28,997+"
+        },
+        {
+          "metric": "8 states",
+          "context": "streams and their tributaries being rejuvenated across 8 states 23,28,997+ Farmers trained in natural farming across 23 states 2,50,000+ Y"
+        },
+        {
+          "metric": "23,28,997+ Farmers",
+          "context": "nd their tributaries being rejuvenated across 8 states 23,28,997+ Farmers trained in natural farming across 23 states 2,50,000+ Youth trained in Ind"
+        },
+        {
+          "metric": "23 states",
+          "context": "s 23,28,997+ Farmers trained in natural farming across 23 states 2,50,000+ Youth trained in India through Karmayogi 4,20,000+ Individuals t"
+        },
+        {
+          "metric": "2,50,000+ Youth",
+          "context": "7+ Farmers trained in natural farming across 23 states 2,50,000+ Youth trained in India through Karmayogi 4,20,000+ Individuals trained in liveli"
+        },
+        {
+          "metric": "500 districts",
+          "context": ",000+ Individuals trained in livelihood skills in over 500 districts of 23 states and union territories in India 9,12,00,000+ Trees planted wor"
+        },
+        {
+          "metric": "9,12,00,000+ Trees",
+          "context": "districts of 23 states and union territories in India 9,12,00,000+ Trees planted worldwide (36 countries and 26 Indian states) ❯ 84,000+ Students E"
+        },
+        {
+          "metric": "36 countries",
+          "context": "itories in India 9,12,00,000+ Trees planted worldwide (36 countries and 26 Indian states) ❯ 84,000+ Students Educated Under Free Schools ❯ 70"
+        },
+        {
+          "metric": "84,000+ Students",
+          "context": "lanted worldwide (36 countries and 26 Indian states) ❯ 84,000+ Students Educated Under Free Schools ❯ 70 Rivers Streams Being Rejuvenated ❯ 22,00,"
+        },
+        {
+          "metric": "70 Rivers",
+          "context": "ates) ❯ 84,000+ Students Educated Under Free Schools ❯ 70 Rivers Streams Being Rejuvenated ❯ 22,00,000+ Farmers Trained in Natural Farming"
+        },
+        {
+          "metric": "22,00,000+ Farmers",
+          "context": "r Free Schools ❯ 70 Rivers Streams Being Rejuvenated ❯ 22,00,000+ Farmers Trained in Natural Farming Method ❯ 2,45,000+ Rural Youth Transformed into"
+        },
+        {
+          "metric": "3,10,000+ People",
+          "context": "hod ❯ 2,45,000+ Rural Youth Transformed into Leaders ❯ 3,10,000+ People Trained in Various Skills Under Skill Development Project ❯ 8,12,00,000+ T"
+        },
+        {
+          "metric": "8,12,00,000+ Trees",
+          "context": "ed in Various Skills Under Skill Development Project ❯ 8,12,00,000+ Trees Planted --> Our ﬁrst and foremost commitment is to do seva (service) in th"
+        },
+        {
+          "metric": "6 acres",
+          "context": ". Madan Pandrinath Jadhav Farmer, Jalna District I had 6 acres of land, of which one acre produced crops. Previously, there was mud after"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "AoL Water Conservation / JalTara",
+      "url": "https://waterconservation.artofliving.org/",
+      "final_url": "https://waterconservation.artofliving.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "NGO for Water Conservation in India, Top NGO in India for Social Projects",
+      "description": "Top NGO in India for Social Projects. Art of Living is the leading NGO for water conservation in India. Learn about our initiatives, projects, and contributions for the society.",
+      "metrics_count": 15,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "70+ Rivers",
+          "context": "to India's Water Security Proven Track Record – Rivers 70+ Rivers/Streams Being Rejuvenated 1,05,000+ Recharge Structures Built 9,12,00,000+"
+        },
+        {
+          "metric": "9,12,00,000+ Trees",
+          "context": "Being Rejuvenated 1,05,000+ Recharge Structures Built 9,12,00,000+ Trees Planted Along River Basins 3.45 crore People Benefited 59,000+ Sq Kms Area"
+        },
+        {
+          "metric": "3.45 crore People",
+          "context": "es Built 9,12,00,000+ Trees Planted Along River Basins 3.45 crore People Benefited 59,000+ Sq Kms Area Influenced 20,000+ Village benefitted in 8 s"
+        },
+        {
+          "metric": "20,000+ Village",
+          "context": "crore People Benefited 59,000+ Sq Kms Area Influenced 20,000+ Village benefitted in 8 states Proven Track Records – JalTara 140 Villages Impacte"
+        },
+        {
+          "metric": "8 states",
+          "context": "+ Sq Kms Area Influenced 20,000+ Village benefitted in 8 states Proven Track Records – JalTara 140 Villages Impacted 57,480 Recharge Struc"
+        },
+        {
+          "metric": "140 Villages",
+          "context": "benefitted in 8 states Proven Track Records – JalTara 140 Villages Impacted 57,480 Recharge Structures Built 90,000+ Trees Planted 1,212 Cror"
+        },
+        {
+          "metric": "90,000+ Trees",
+          "context": "140 Villages Impacted 57,480 Recharge Structures Built 90,000+ Trees Planted 1,212 Crore litre Ground Water Recharge 2,01,200 Acres of Land Cov"
+        },
+        {
+          "metric": "2,01,200 Acres",
+          "context": "Trees Planted 1,212 Crore litre Ground Water Recharge 2,01,200 Acres of Land Covered 14 Feet Ground Water table increase Plan 2023 - JalTara 25"
+        },
+        {
+          "metric": "2,50,000 Trees",
+          "context": "rge Structures 7,575 Crore Litre Ground Water Recharge 2,50,000 Trees to be Planted Vision for 5 Years - JalTara 100,000 No. of Villages 5 crore"
+        },
+        {
+          "metric": "10 crore Trees",
+          "context": "ge Structures 15 Trillion Litres Ground Water Recharge 10 crore Trees to be Planted --> donate now Water Crisis Over 78% of Monsoon Rainwater fl"
+        },
+        {
+          "metric": "2022 Farmer",
+          "context": "ge increase in Water Table is 14 ft March 2021 - March 2022 Farmer Income is More Than Doubled Average Increase in Farmer's Income is 120% In"
+        },
+        {
+          "metric": "6 acres",
+          "context": "illage. Balasaheb Bahekar Farmer, Jalna District I had 6 acres of land, of which one acre produced crops. Previously, there was mud after"
+        },
+        {
+          "metric": "32 acres",
+          "context": "ra came into existence in our village last year. I own 32 acres of land for farming where 40 JalTara recharge structures were constructed."
+        },
+        {
+          "metric": "40 JalTara",
+          "context": "ge last year. I own 32 acres of land for farming where 40 JalTara recharge structures were constructed. Earlier, where there were 8-10 crore"
+        },
+        {
+          "metric": "180 countries",
+          "context": "now Our Associations donate now About Us Operating in 180 countries, The Art of Living is a non-profit, educational and humanitarian organizat"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "AoL Social Projects Portal",
+      "url": "https://www.artofliving.org/in-en/projects",
+      "final_url": "https://www.artofliving.org/in-en/social-impact",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Social Impact - The Art of Living",
+      "description": "Impact We empower communities through stress relief and skill development programs 45 years of service 100 crore+ lives touched globally 75 rivers/streams being rejuvenated across India 1,20,000+ students provided education 4,75,000+ people trained in liveliho",
+      "metrics_count": 18,
+      "pdf_count": 1,
+      "metrics": [
+        {
+          "metric": "75 rivers",
+          "context": "s of service --> 100 crore+ lives touched globally --> 75 rivers/streams being rejuvenated across India --> 1,20,000+ students provided edu"
+        },
+        {
+          "metric": "1,20,000+ students",
+          "context": "> 75 rivers/streams being rejuvenated across India --> 1,20,000+ students provided education --> 4,75,000+ people trained in livelihood initiatives"
+        },
+        {
+          "metric": "4,75,000+ people",
+          "context": "ss India --> 1,20,000+ students provided education --> 4,75,000+ people trained in livelihood initiatives --> 35 lakhs farmers trained in natural"
+        },
+        {
+          "metric": "35 lakhs farmers",
+          "context": "4,75,000+ people trained in livelihood initiatives --> 35 lakhs farmers trained in natural farming Download detailed report Social Impact 45 years"
+        },
+        {
+          "metric": "200+ studies",
+          "context": "0+ specialized programs across all sections of society 200+ studies across 5 continents, 40+ institutions, 79% independent research Peacebuild"
+        },
+        {
+          "metric": "56 lakh beneficiaries",
+          "context": "nt research Peacebuilding & Trauma Relief in War Zones 56 lakh beneficiaries across conflict zones 1.65 lakh stress-relief workshops across 12+ conflic"
+        },
+        {
+          "metric": "40+ countries",
+          "context": "bally 1.50 lakh+ children through Intuition Process in 40+ countries Skill Development 4,75,000+ youth skilled in over 500 districts of 24 stat"
+        },
+        {
+          "metric": "4,75,000+ youth",
+          "context": "h Intuition Process in 40+ countries Skill Development 4,75,000+ youth skilled in over 500 districts of 24 states and union territories 3.50 lakh"
+        },
+        {
+          "metric": "500 districts",
+          "context": "ries Skill Development 4,75,000+ youth skilled in over 500 districts of 24 states and union territories 3.50 lakh+ rural beneficiaries through"
+        },
+        {
+          "metric": "24 states",
+          "context": "pment 4,75,000+ youth skilled in over 500 districts of 24 states and union territories 3.50 lakh+ rural beneficiaries through YLTP (est. 19"
+        },
+        {
+          "metric": "100+ countries",
+          "context": "hip 5 lakh+ corporate leaders trained, 600+ companies, 100+ countries 4 lakh+ public servants trained across 350+ ministries & departments 10,00"
+        },
+        {
+          "metric": "1,11,000+ women",
+          "context": "ders engaged across 500+ conferences Women Empowerment 1,11,000+ women trained in vocational & entrepreneurship skills 10 lakh+ pledges taken to"
+        },
+        {
+          "metric": "1,15,000+ farmers",
+          "context": "l Farming 35 lakhs+ farmers trained in natural farming 1,15,000+ farmers specially trained in suicide-prone districts 58,025 acres+ converted to cl"
+        },
+        {
+          "metric": "58,025 acres",
+          "context": "+ farmers specially trained in suicide-prone districts 58,025 acres+ converted to climate-resilient agriculture Disaster Relief 56 lakh+ peopl"
+        },
+        {
+          "metric": "8,00,000+ prison",
+          "context": "Trauma Relief, Long-term Rehabilitation Prison Program 8,00,000+ prison inmates transformed globally 65 countries where prison programs are active"
+        },
+        {
+          "metric": "65 countries",
+          "context": "Program 8,00,000+ prison inmates transformed globally 65 countries where prison programs are active 6,000+ inmates & 500 staff in Denmark. Of"
+        },
+        {
+          "metric": "6,000+ inmates",
+          "context": "globally 65 countries where prison programs are active 6,000+ inmates & 500 staff in Denmark. Officially recognized by Denmark's justice system"
+        },
+        {
+          "metric": "5,500+ youth",
+          "context": "s in 80 Punjab villages in addiction recovery programs 5,500+ youth trained to lead addiction recovery initiatives Preventing Extremism 7,400+"
+        }
+      ],
+      "pdfs": [
+        "https://www.artofliving.org/sites/www.artofliving.org/files/wysiwyg_imageupload/KPMG%20IMPACT%20REPORT%20V14-New3-4%20%281%29.pdf"
+      ]
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "AoL River Rejuvenation Page",
+      "url": "https://www.artofliving.org/in-en/projects/river-rejuvenation",
+      "final_url": "https://waterconservation.artofliving.org/impact-river-rejuvenation.php",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "Water Conservation",
+      "description": "",
+      "metrics_count": 10,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "75 Rivers",
+          "context": "s been able to contribute to India’s water security as 75 Rivers/Streams Being Rejuvenated 1,05,366+ Recharge Structures Built 7,00,000+ Tr"
+        },
+        {
+          "metric": "7,00,000+ Trees",
+          "context": "Being Rejuvenated 1,05,366+ Recharge Structures Built 7,00,000+ Trees Planted Along River Basins 3,45,00,000+ People Benefitted 20,000+ Villages"
+        },
+        {
+          "metric": "3,45,00,000+ People",
+          "context": "tures Built 7,00,000+ Trees Planted Along River Basins 3,45,00,000+ People Benefitted 20,000+ Villages Covered 59,000+ Sq Kms Area Influenced 8 State"
+        },
+        {
+          "metric": "20,000+ Villages",
+          "context": "nted Along River Basins 3,45,00,000+ People Benefitted 20,000+ Villages Covered 59,000+ Sq Kms Area Influenced 8 States Work-in-Progress Community"
+        },
+        {
+          "metric": "8 States",
+          "context": "0,000+ Villages Covered 59,000+ Sq Kms Area Influenced 8 States Work-in-Progress Community Engagement and Employment Generation Generated"
+        },
+        {
+          "metric": "1,05,366+ structures",
+          "context": "develop a long-term, sustainable solution. DONATE NOW 1,05,366+ structures have been built The main principle behind restoring the rivers and other w"
+        },
+        {
+          "metric": "19,400 villages",
+          "context": "ed to be a boon for farmers and residents of more than 19,400 villages in India. With the sufficient availability of water, groundwater levels ha"
+        },
+        {
+          "metric": "6 acres",
+          "context": "illage. Balasaheb Bahekar Farmer, Jalna District I had 6 acres of land, of which one acre produced crops. Previously, there was mud after"
+        },
+        {
+          "metric": "32 acres",
+          "context": "ra came into existence in our village last year. I own 32 acres of land for farming where 40 JalTara recharge structures were constructed."
+        },
+        {
+          "metric": "40 JalTara",
+          "context": "ge last year. I own 32 acres of land for farming where 40 JalTara recharge structures were constructed. Earlier, where there were 8-10 crore"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "Mission Green Earth",
+      "url": "https://www.artofliving.org/in-en/projects/mission-green-earth",
+      "final_url": "https://www.artofliving.org/in-en/projects/mission-green-earth",
+      "http_status": 404,
+      "health": "http_404",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "Sri Sri Natural Farming",
+      "url": "https://www.artofliving.org/in-en/projects/natural-farming",
+      "final_url": "https://www.artofliving.org/in-en/organic-farming",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Organic Farming - The Art of Living",
+      "description": "Empowering farmers with natural farming techniques Preserving soil quality, protecting biodiversity, and uplifting farmers of India. Strategy Training and hand-holding farmers in natural farming techniques Impact High yield production at low cost Outreach 35 l",
+      "metrics_count": 6,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "35 lakhs farmers",
+          "context": "Impact High yield production at low cost --> Outreach 35 lakhs farmers trained in natural farming techniques Overview Strategy Training Impact Ov"
+        },
+        {
+          "metric": "16 tons",
+          "context": "ing Project has begun this revolution. --> I harvested 16 tons of green chilli in a month in mere 1.5 acres of farmland. When my district"
+        },
+        {
+          "metric": "1.5 acres",
+          "context": "I harvested 16 tons of green chilli in a month in mere 1.5 acres of farmland. When my district was hit by drought, all the farmers received"
+        },
+        {
+          "metric": "5 acres",
+          "context": "y trained small and marginal farmers who own less than 5 acres of land. Their costs per acre have reduced to 1/5th of the cost to chemica"
+        },
+        {
+          "metric": "200+ studies",
+          "context": "nkar --> Sudarshan Kriya --> Sudarshan Kriya research (200+ studies) --> Gurudev's tour schedule --> Find a center near you --> Contact Us Eve"
+        },
+        {
+          "metric": "182 countries",
+          "context": "ions based on breathwork, meditation, and yoga in over 182 countries. Gift a program Give the gift of peace to someone you love --> Get the Art"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "SSRDP Main Portal",
+      "url": "https://www.ssrdp.org/",
+      "final_url": "https://www.ssrdp.org/",
+      "http_status": 525,
+      "health": "http_525",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "SSRDP Projects",
+      "url": "https://projects.ssrdp.org/",
+      "final_url": "https://projects.ssrdp.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": false,
+      "title": "SSRDP - Sri Sri Rural Development Programme",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "SSRDP Skills",
+      "url": "https://skills.ssrdp.org/",
+      "final_url": "https://skills.ssrdp.org/",
+      "http_status": 0,
+      "health": "error: The read operation timed out",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "water-ecology",
+      "label": "Himalay Unnati Mission",
+      "url": "https://himalayunnatimission.ssrdp.org/",
+      "final_url": "https://himalayunnatimission.ssrdp.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "Save Himalayas- Himalay Unnati Mission",
+      "description": "Himalay Unnati Mission is a movement to protect, foster & resurrect the biological, cultural and spiritual heritage of the Himalayas.",
+      "metrics_count": 1,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "25 youth",
+          "context": "ing from the small town of Badgam near Srinagar, these 25 youth were engaged in labour, farming or were on the lookout for employment oppo"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "education-youth",
+      "label": "Gift a Smile (Official)",
+      "url": "https://www.giftasmile.org/",
+      "final_url": "https://www.giftasmile.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "education-youth",
+      "label": "Gift a Smile (AoL India)",
+      "url": "https://www.artofliving.org/in-en/projects/gift-a-smile",
+      "final_url": "https://www.artofliving.org/in-en/projects/gift-a-smile",
+      "http_status": 404,
+      "health": "http_404",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "education-youth",
+      "label": "SSRVM Educational Trust",
+      "url": "https://www.ssrvm.org/",
+      "final_url": "https://ssrvm.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Top Schools in India with Progressive Education | SSRVM Trust",
+      "description": "SSRVM is one of the top-rated schools in India. We are one of the most innovative schools in India using a holistic approach to learning as a focal point of education.",
+      "metrics_count": 18,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "60,000+ Students",
+          "context": "tals in India & abroad 120+ Institutions 0.5 M+ Alumni 60,000+ Students 5500+ Educators Head Office {\"props\":{\"pageProps\":{\"data\":[{\"id\":1,\"Title\""
+        },
+        {
+          "metric": "30 Teacher",
+          "context": "ampus\\n\\n- Specialised mentors for various subjects, 1:30 Teacher-Student Ratio\\n\\n- Presence in Kolkata, Kollam, Hyderabad and Siliguri\\n\\n"
+        },
+        {
+          "metric": "2 student",
+          "context": "nt\":\"A resounding cheer for Vuppula Yuvansh, our Grade 2 student from Sri Sri Academy Hyderabad, who has brought immense pride and glory to"
+        },
+        {
+          "metric": "16.9 lakh participants",
+          "context": "ptitude Olympiad — emerging as the top performer among 16.9 lakh participants across 12 countries!\",\"documentId\":\"ji6zd5ptkzqxxyz9i5jkbo4k\"},{\"id\":50,\"T"
+        },
+        {
+          "metric": "12 countries",
+          "context": "the top performer among 16.9 lakh participants across 12 countries!\",\"documentId\":\"ji6zd5ptkzqxxyz9i5jkbo4k\"},{\"id\":50,\"Title\":\"Proud Moment"
+        },
+        {
+          "metric": "100 beds",
+          "context": "icinal plants.\\n- Research \\u0026 Development Centre.A 100 beds hospital facility for teaching.\\n- Separate hostels for boys and girls.\\n\""
+        },
+        {
+          "metric": "268 Beds",
+          "context": "macy, and casualty care facilities for emergencies.\\n- 268 Beds with variety of choices of accommodation facilities available for a comfor"
+        },
+        {
+          "metric": "120 schools",
+          "context": "\":20,\"Title\":\"SSRVM – Borivali secured 14th rank among 120 schools in the National Level Inter-school Rhyme Recitation Competition\",\"createdA"
+        },
+        {
+          "metric": "14+ States",
+          "context": "aditional values and modern education.\\n\",\"Content_5\":\"14+ States in India and 2 International Schools in Oman and Nepal\",\"Content_6\":\"25 ye"
+        },
+        {
+          "metric": "2 Students",
+          "context": "\"x4f28wu127d07sho7f78c76u\"},{\"id\":16,\"Title\":\"Sep 24 – 2 Students\",\"createdAt\":\"2023-08-04T22:28:23.842Z\",\"updatedAt\":\"2023-09-23T06:51:35.5"
+        },
+        {
+          "metric": "12 student",
+          "context": "yzmm3g8x41dz\"},{\"id\":41,\"Title\":\"Kunj Desai, our Grade 12 student from SSRVM Surat\",\"createdAt\":\"2024-12-17T11:15:02.325Z\",\"updatedAt\":\"2024"
+        },
+        {
+          "metric": "7 student",
+          "context": "34.972Z\",\"content\":\"Kudos to Prem Prajapati, our Grade 7 student from SSRVM Surat, for securing the Bronze Medal in Vaulting Table – Artist"
+        },
+        {
+          "metric": "1000 participants",
+          "context": "85Z\",\"content\":\"Competing against top schools and over 1000 participants from across the region, our champions secured an impressive lead to book t"
+        },
+        {
+          "metric": "19 schools",
+          "context": "blishedAt\":\"2025-09-22T05:28:01.799Z\",\"content\":\"Among 19 schools and 742 participants, our 65 spirited champions made us proud by securing"
+        },
+        {
+          "metric": "742 participants",
+          "context": "5-09-22T05:28:01.799Z\",\"content\":\"Among 19 schools and 742 participants, our 65 spirited champions made us proud by securing 119 medals—20 Gold |"
+        },
+        {
+          "metric": "12,723 participants",
+          "context": "t of the largest simultaneous Hindu text recital, with 12,723 participants, organised by the International Children's Forum of BAPS Swaminarayan Sans"
+        },
+        {
+          "metric": "5 students",
+          "context": "64Z\",\"content\":\"Heartiest congratulations to our Grade 5 students, Tanvi B. J. and Sanvi Vijay, for securing Gold in Rhythmic Yoga at the CB"
+        },
+        {
+          "metric": "101 Schools",
+          "context": "tutes offering B.P.Ed, B.Ed, B.Tc (D.El.Ed). There are 101 Schools across 16 states including 2 Schools in Nepal and Oman. Over 0.5 million a"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "education-youth",
+      "label": "Sri Sri University",
+      "url": "https://srisriuniversity.edu.in/",
+      "final_url": "https://srisriuniversity.edu.in/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "Sri Sri University - The Best of East and the Best of West",
+      "description": "Envisioned by Sri Sri Ravi Shankar Ji, Sri Sri University stands as one of the top universities in India and among the top university colleges in Bhubaneswar, integrating the best of the East and the West.",
+      "metrics_count": 2,
+      "pdf_count": 21,
+      "metrics": [
+        {
+          "metric": "188 acres",
+          "context": "e Course Offering - 9 Faculties Green Campus Sprawling 188 acres serene campus Why Sri Sri University? Start-Up Hub 120+ Startups - Govt. A"
+        },
+        {
+          "metric": "1100+ Students",
+          "context": "h McLennan, to cite a few. 440+ Companies participated 1100+ Students placed Why Sri Sri University? 100+ Awards Recognized Nationally and Inter"
+        }
+      ],
+      "pdfs": [
+        "https://srisriuniversity.edu.in/wp-content/uploads/2026/05/Notification-Reconstitution-of-Academic-Council.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2024/11/Notification-StaffFaculty-Grievance-Rederessal-Committee.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2026/11/Notification-Announcement-for-XIIIth-Convocation-2026.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2026/09/Notice-Phd-Entrance-Exam.-Schedule-Sept-26.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2025/11/Notification-on-Admission-Closure-Dates-for-the-Academic-Year-2025&ndash;26.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2021/02/UGC.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2022/07/UGC-12B-Sri-Sri-University.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2021/02/AIU-MEMBERSHIP-LETTER.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2024/05/All-India-Council-for-Technical-Education-2024-2025.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2021/03/RTI-Disclosures.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2023/06/ARIIA-_-Annual-Report-2022-23.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2021/02/IIA-CERTIFICATE-Architecture-3.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2021/08/Code-of-Conduct-ver-04.08.2021.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2023/07/Self-Study-Report_SSU_2023.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2021/02/OR07_20180529165052.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2023/10/AISHE-CERTIFICATE-2021-2022.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2023/09/RBI-Policy-Challenge-2023.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2026/06/EOA-Report-2026-2027_SSU_MBA.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2026/02/AISHE-CERTIFICATE-2023_0001.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2025/06/CoA.pdf",
+        "https://srisriuniversity.edu.in/wp-content/uploads/2026/10/Revised-Code-of-Conduct.pdf"
+      ]
+    },
+    {
+      "domain_group": "education-youth",
+      "label": "SKY Schools (US)",
+      "url": "https://www.skyschools.org/",
+      "final_url": "https://skyschools.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "SKY Schools – (Formerly YES! for Schools)",
+      "description": "",
+      "metrics_count": 2,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "170,000 STUDENTS",
+          "context": "orkshop Credits: CTLEs / CEUs CELEBRATING 20 YEARS AND 170,000 STUDENTS! JOIN OUR FREE ONLINE SESSIONS Breathwork & Meditation Intro for Educators"
+        },
+        {
+          "metric": "11 students",
+          "context": "received 263 office referrals. That year, we suspended 11 students. With the work of the SKY Schools program, this past year, we had 1 suspen"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "education-youth",
+      "label": "SKY Campus Happiness",
+      "url": "https://www.skycampushappiness.org/",
+      "final_url": "https://www.skycampushappiness.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": false,
+      "title": "SKY Campus Happiness | Breathwork & Campus Well-Being",
+      "description": "Evidence-based breathwork, meditation, leadership and community programs helping college students, faculty and staff manage stress and thrive.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "education-youth",
+      "label": "Youth Leadership Training Program",
+      "url": "https://www.artofliving.org/in-en/projects/youth-leadership-training-program",
+      "final_url": "https://www.artofliving.org/in-en/projects/youth-leadership-training-program",
+      "http_status": 404,
+      "health": "http_404",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "IAHV Global",
+      "url": "https://www.iahv.org/",
+      "final_url": "https://www.iahv.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": false,
+      "title": "Peace is possible within our lifetime. The Re- Awakening of Human Values is key",
+      "description": "IAHV offers researched and evidence-based programs to solve root causes of society’s concerns allowing Human Values to flourish again worldwide.",
+      "metrics_count": 8,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "1 million people",
+          "context": "ip model with Doctors For You. The aim is to vaccinate 1 million people in rural areas using mobile vaccination vans and static centres, including"
+        },
+        {
+          "metric": "60 countries",
+          "context": "into a globally recognised program implemented in over 60 countries and has benefited more than 400,000 prisoners and staff worldwide. Veteran"
+        },
+        {
+          "metric": "400,000 prisoners",
+          "context": "ented in over 60 countries and has benefited more than 400,000 prisoners and staff worldwide. Veterans USA SKY Kids (Formerly ART Excel) supports t"
+        },
+        {
+          "metric": "200,000 people",
+          "context": "mbia Signs Peace Treaty The armed conflict that killed 200,000 people, ended with a Peace Treaty between the FARC and Colombian government on Se"
+        },
+        {
+          "metric": "311,000 people",
+          "context": "lopment EMPOWERING OUR YOUTH: From 2018-20, we skilled 311,000 people at our skills development centres. ‍ Economic citizenship is crucial in ou"
+        },
+        {
+          "metric": "66,700 acres",
+          "context": "e COMBATING CLIMATE CHANGE: From 2018-20, we converted 66,700 acres and trained 28,100 people (25% women) in climate-resilient natural farming"
+        },
+        {
+          "metric": "28,100 people",
+          "context": "E: From 2018-20, we converted 66,700 acres and trained 28,100 people (25% women) in climate-resilient natural farming techniques with indigenou"
+        },
+        {
+          "metric": "73,600 children",
+          "context": "rving quality. people Providing values based education 73,600 children receive free education in our schools. 39% of them are pre-schoolers from"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "IAHV US",
+      "url": "https://www.iahv.org/us-en/",
+      "final_url": "https://www.iahv.org/us-en/",
+      "http_status": 500,
+      "health": "http_500",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "IAHV Prison Program",
+      "url": "https://www.iahv.org/us-en/programs/prison-program/",
+      "final_url": "https://www.iahv.org/us-en/programs/prison-program/",
+      "http_status": 500,
+      "health": "http_500",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "Project Welcome Home Troops",
+      "url": "https://www.pwht.org/",
+      "final_url": "https://www.pwht.org/",
+      "http_status": 0,
+      "health": "error: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1085)>",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "Cities4Peace (IAHV)",
+      "url": "https://cities.iahv.org/",
+      "final_url": "https://cities4peace.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": false,
+      "title": "Cities4Peace | Cities4Peace",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 1,
+      "metrics": [],
+      "pdfs": [
+        "https://cities4peace.org/wp-content/uploads/2024/04/C4P-Annual-Report-2023-External.pdf"
+      ]
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "World Forum for Ethics in Business",
+      "url": "https://www.wfeb.org/",
+      "final_url": "https://www.wfeb.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "- World Forum for Ethics in Business",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "AoL Women Empowerment",
+      "url": "https://www.artofliving.org/in-en/projects/women-empowerment",
+      "final_url": "https://www.artofliving.org/in-en/women-empowerment",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Women Empowerment - The Art of Living",
+      "description": "Challenge Gender inequality fuelled by orthodox mindsets of the community Strategy Galvanizing masses towards collective action conducting skill-training for women Outreach 1,11,000+ women trained in vocational skills Overview Strategy Impact Overview In India",
+      "metrics_count": 4,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "1,11,000+ women",
+          "context": "ction conducting skill-training for women --> Outreach 1,11,000+ women trained in vocational skills Overview Strategy Impact Overview In India, a"
+        },
+        {
+          "metric": "62 women",
+          "context": "har --> 1,10,000+ --> smokeless chulhas distributed by 62 women entrepreneurs --> 1,11,000+ --> rural women trained in vocational skills -"
+        },
+        {
+          "metric": "200+ studies",
+          "context": "nkar --> Sudarshan Kriya --> Sudarshan Kriya research (200+ studies) --> Gurudev's tour schedule --> Find a center near you --> Contact Us Eve"
+        },
+        {
+          "metric": "182 countries",
+          "context": "ions based on breathwork, meditation, and yoga in over 182 countries. Gift a program Give the gift of peace to someone you love --> Get the Art"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "humanitarian-peace",
+      "label": "AoL Prison Program (Global)",
+      "url": "https://www.artofliving.org/in-en/projects/prison-program",
+      "final_url": "https://www.artofliving.org/in-en/prison-program",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Prison Program - The Art of Living",
+      "description": "Transforming the lives of prisoners Rehabilitating prisoners with trauma-relief care and skill training. Challenge Inmates stuck in a cycle of violence Strategy Transforming inmates with proven techniques to reduce anger, stress & violence Outreach Transformed",
+      "metrics_count": 5,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "8,00,000+ inmates",
+          "context": "uce anger , stress & violence --> Outreach Transformed 8,00,000+ inmates & staff worldwide with a global presence in over 65 countries Overview Cha"
+        },
+        {
+          "metric": "65 countries",
+          "context": "mates & staff worldwide with a global presence in over 65 countries Overview Challenge Strategy Impact Stories Overview We believe that every"
+        },
+        {
+          "metric": "100 prisons",
+          "context": "armed insurgents Reformed --> 3.5 lakhs --> inmates In 100 prisons in India reformed --> 49 --> skill development centers In prisons across I"
+        },
+        {
+          "metric": "200+ studies",
+          "context": "nkar --> Sudarshan Kriya --> Sudarshan Kriya research (200+ studies) --> Gurudev's tour schedule --> Find a center near you --> Contact Us Eve"
+        },
+        {
+          "metric": "182 countries",
+          "context": "ions based on breathwork, meditation, and yoga in over 182 countries. Gift a program Give the gift of peace to someone you love --> Get the Art"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "health-science",
+      "label": "SSIAR Research Portal",
+      "url": "https://research.artofliving.org/",
+      "final_url": "https://research.artofliving.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": false,
+      "title": "Sri Sri Institute for Advanced Research",
+      "description": "The Art of Living’s research wing in Bengaluru, bridging ancient systems of knowledge and modern science through research on breathwork, meditation and yoga.",
+      "metrics_count": 1,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "30 countries",
+          "context": "h, with 80% of studies conducted independently , spans 30 countries across six continents , exploring SKY’s impact on physical, mental, social"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "health-science",
+      "label": "Sri Sri Ayurveda Hospital",
+      "url": "https://www.srisriayurvedahospital.org/",
+      "final_url": "https://srisriayurvedahospital.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "Sri Sri Ayurveda Hospital - Best Ayurveda Hospital in India",
+      "description": "Sri Sri Ayurveda Hospital bring authentic forms of ayurveda, naturopathy, yoga therapy, HBOT and other supportive therapies for all your contemporary needs.",
+      "metrics_count": 1,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "324 beds",
+          "context": "ern state of the art diagnostic facilities that offers 324 beds for patients, consulted by highly experienced doctors and attended with th"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "health-science",
+      "label": "SSCASRH Ayurvedic College",
+      "url": "https://www.sscasrh.org/",
+      "final_url": "https://www.sscasrh.org/",
+      "http_status": 0,
+      "health": "error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismat",
+      "via": "direct",
+      "llms_txt": "not_checked",
+      "has_jsonld": false,
+      "title": "",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "health-science",
+      "label": "Sri Sri Tattva",
+      "url": "https://www.srisritattva.com/",
+      "final_url": "https://www.srisritattva.com/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Sri Sri Tattva",
+      "description": "Sri Sri Tattva | Grocery | Ayurveda | Personal Care | Health Care | Home Care | Ghee | Herbal Juices | Incense | Fragrance",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "health-science",
+      "label": "Sri Sri School of Yoga",
+      "url": "https://www.srisrischoolofyoga.org/",
+      "final_url": "https://srisrischoolofyoga.org/eu/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": false,
+      "title": "Sri Sri School of Yoga – European authentic yoga school",
+      "description": "",
+      "metrics_count": 1,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "2027 Teacher",
+          "context": "a Tihomirović. Know more Online · 200H 30 Jan – 27 Mar 2027 Teacher Training Online 8 weeks from anywhere, with 3.5 hours live on Zoom every w"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "health-science",
+      "label": "SKY Breath Portal",
+      "url": "https://www.skybreath.org/",
+      "final_url": "https://www.artofliving.org/de-de/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Art of Living Deutschland: Atem- und Meditationskurse",
+      "description": "Lerne die SKY Atem-Meditation im Art of Living Teil 1 Kurs: 3 Tage, vor Ort in vielen Städten oder online. Dazu Stille Retreats im Schwarzwald. Termine ansehen.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "ashrams-global",
+      "label": "Art of Living Global",
+      "url": "https://www.artofliving.org/",
+      "final_url": "https://www.artofliving.org/de-de/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Art of Living Deutschland: Atem- und Meditationskurse",
+      "description": "Lerne die SKY Atem-Meditation im Art of Living Teil 1 Kurs: 3 Tage, vor Ort in vielen Städten oder online. Dazu Stille Retreats im Schwarzwald. Termine ansehen.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "ashrams-global",
+      "label": "Bangalore International Ashram",
+      "url": "https://www.bangaloreashram.org/",
+      "final_url": "https://www.bangaloreashram.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Art of Living International Center",
+      "description": "The Art of Living: Find solutions for a stress-free and happy life through breath, meditation and yoga. A holistic and practical approach for modern times, based on ancient wisdom from Gurudev Sri Sri Ravi Shankar!",
+      "metrics_count": 8,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "10,000+ centers",
+          "context": "> Attractions --> A global movement... 45 years Legacy 10,000+ centers in 182 countries 100 crore+ lives touched --> Welcome Home! A sacred space"
+        },
+        {
+          "metric": "182 countries",
+          "context": "global movement... 45 years Legacy 10,000+ centers in 182 countries 100 crore+ lives touched --> Welcome Home! A sacred space for inner transf"
+        },
+        {
+          "metric": "250 acres",
+          "context": "nter Get an experience of heaven on Earth! Spread over 250 acres, The Art of Living International Center is the perfect place for you to ma"
+        },
+        {
+          "metric": "180 countries",
+          "context": "lth and wellness has ignited a global movement in over 180 countries, uplifting the lives of more than 500 million people. Learn more Contribut"
+        },
+        {
+          "metric": "500 million people",
+          "context": "n over 180 countries, uplifting the lives of more than 500 million people. Learn more Contribute To a Cause Dhyan Mandir Anna Daan Vaidic Heritage S"
+        },
+        {
+          "metric": "22 States",
+          "context": "daan Sri Sri Gaushala The Art of Living Free Schools - 22 States | 1000+ Schools | 100,000+ Students Donate Now A life changing experience"
+        },
+        {
+          "metric": "1000+ Schools",
+          "context": "Gaushala The Art of Living Free Schools - 22 States | 1000+ Schools | 100,000+ Students Donate Now A life changing experience --> “My biggest"
+        },
+        {
+          "metric": "100,000+ Students",
+          "context": "t of Living Free Schools - 22 States | 1000+ Schools | 100,000+ Students Donate Now A life changing experience --> “My biggest takeaway – Being hea"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "ashrams-global",
+      "label": "Art of Living Retreat Center (Boone NC)",
+      "url": "https://artoflivingretreatcenter.org/",
+      "final_url": "https://artoflivingretreatcenter.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Wellness Retreat Center in North Carolina | Art of Living Retreat Center",
+      "description": "Join us at the wellness retreat center to restore balance and clarity. Embrace meditation, yoga, and ancient wisdom for renewal.",
+      "metrics_count": 1,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "380 acres",
+          "context": "ith accommodations for up to 600 guests, surrounded by 380 acres of pristine forest that inspire clarity, connection, and creativity. Learn"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "ashrams-global",
+      "label": "Gurudev Official (srisri.org)",
+      "url": "https://www.srisri.org/",
+      "final_url": "https://gurudev.artofliving.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Gurudev Sri Sri Ravi Shankar",
+      "description": "Gurudev Sri Sri Ravi Shankar is a humanitarian and a spiritual leader. The Art of Living Foundation has reached lives of millions in over 182 countries.",
+      "metrics_count": 3,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "800,000 prison",
+          "context": "nsforming tools to break the cycle of violence to over 800,000 prison inmates. Learn More Ayodhya Conflict Resolution The little known story abo"
+        },
+        {
+          "metric": "143 countries",
+          "context": "nd analytics firm @Gallup to measure meditation across 143 countries. The study found that ... nearly 1.3 billion people worldwide meditate at"
+        },
+        {
+          "metric": "1.3 billion people",
+          "context": "across 143 countries. The study found that ... nearly 1.3 billion people worldwide meditate at least once a month, and regular meditators tend to b"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "ashrams-global",
+      "label": "Sri Sri Library",
+      "url": "https://www.srisrilibrary.org/",
+      "final_url": "https://www.srisrilibrary.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "html_fallback",
+      "has_jsonld": false,
+      "title": "Sri Sri Library",
+      "description": "Founded by H H Sri Sri Ravi Shankar, a global humanitarian peace icon, our library is a collection of thousands of old books, videos and audios.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "ashrams-global",
+      "label": "World Culture Festival",
+      "url": "https://www.worldculturefestival.org/",
+      "final_url": "https://worldculturefest.org/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": true,
+      "title": "World Culture Festival: Join the celebration of the year - World Culture Festival — US Edition",
+      "description": "World Culture Festival is coming to the National Mall in Washington DC. Renew, groove, dance, sing, and connect with millions of people who long for more unity and less division.",
+      "metrics_count": 8,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "180 countries",
+          "context": "going to be a huge event!” “Food, dance and music from 180 countries! That is cool.” “more than 50 world leaders and a myriad of performers and"
+        },
+        {
+          "metric": "110 Countries",
+          "context": "s and Performers 2,500 Spiritual and Religious Leaders 110 Countries represented 2011 BERLIN 70,000 ATTENDEES INCLUDING: 6,000 Artists & Dignit"
+        },
+        {
+          "metric": "151 Countries",
+          "context": "0,000 ATTENDEES INCLUDING: 6,000 Artists & Dignitaries 151 Countries represented 2006 BANGALORE 2.5 MILLION ATTENDEES INCLUDING: 3,800 Musician"
+        },
+        {
+          "metric": "150 countries",
+          "context": "ons. Borders faded as millions came together from over 150 countries to experience and celebrate His Holiness Sri Sri Ravi Shankar's message. F"
+        },
+        {
+          "metric": "3.5 acres",
+          "context": "'s message. From erecting the world's largest stage of 3.5 acres (until WCF 2016, when the stage was seven acres) to managing the 243 acres"
+        },
+        {
+          "metric": "243 acres",
+          "context": "2016, when the stage was seven acres) to managing the 243 acres of ground at Jakkar airfield, a team of 20,000 volunteers put together a s"
+        },
+        {
+          "metric": "20,000 volunteers",
+          "context": "the 243 acres of ground at Jakkar airfield, a team of 20,000 volunteers put together a sensational three-day event. For the first time in the hist"
+        },
+        {
+          "metric": "3.5 million people",
+          "context": "016 in New Delhi, India, and was attended by more than 3.5 million people. The festival also set a world record for having the largest stage in hist"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "ashrams-global",
+      "label": "Bliss by Gurudev",
+      "url": "https://www.blissbygurudev.com/",
+      "final_url": "https://www.blissbygurudev.com/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "http_404",
+      "has_jsonld": false,
+      "title": "bliss - Guided Meditations, Chants & Mantras · by Gurudev · Art of Living",
+      "description": "Meditation has ancient roots — so does bliss. Guided meditations, Vedic chants, mantras, a meditation timer and tracker. Where ancient meets modern, in the palm of your hand.",
+      "metrics_count": 1,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "206 countries",
+          "context": "Get it on Google Play 27.6M Meditation Sessions across 206 countries, on the other side. Scroll through As featured in → Welcome to bliss ✨ New"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living Germany",
+      "url": "https://www.artofliving.org/de-de",
+      "final_url": "https://www.artofliving.org/de-de/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Art of Living Deutschland: Atem- und Meditationskurse",
+      "description": "Lerne die SKY Atem-Meditation im Art of Living Teil 1 Kurs: 3 Tage, vor Ort in vielen Städten oder online. Dazu Stille Retreats im Schwarzwald. Termine ansehen.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living Europe (Bad Antogast)",
+      "url": "https://www.artofliving.org/eu-en",
+      "final_url": "https://www.artofliving.org/eu-en/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "The Art of Living Europe | The Art of Living",
+      "description": "Discover inner peace and personal transformation with The Art of Living, a global leader in yoga, meditation & well-being programs & initiatives",
+      "metrics_count": 1,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "180 countries",
+          "context": "ditation and practical wisdom to millions of people in 180 countries. “Whenever you are in love and feel joyous, your mind is in the present. T"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living US",
+      "url": "https://www.artofliving.org/us-en",
+      "final_url": "https://www.artofliving.org/us-en",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": false,
+      "title": "Art of Living | Meditation, Breathwork & Wellness Programs",
+      "description": "Discover inner peace and personal transformation with The Art of Living, a global leader in meditation, breathwork, and wellness programs founded by Gurudev Sri Sri Ravi Shankar.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living UK",
+      "url": "https://www.artofliving.org/uk-en",
+      "final_url": "https://www.artofliving.org/uk-en/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "The Art of Living | United Kingdom",
+      "description": "Discover inner peace and personal transformation with The Art of Living, a global leader in yoga, meditation & well-being programmes & initiatives",
+      "metrics_count": 2,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "182 countries",
+          "context": "Art of Living Our Reach in Numbers 45 years of service 182 countries in over 10,000 cities 40,000+ instructors 1 Billion people reached Page Fo"
+        },
+        {
+          "metric": "1 Billion people",
+          "context": "82 countries in over 10,000 cities 40,000+ instructors 1 Billion people reached Page Footer CONTACT US ukinfo@artofliving.org ABOUT US Sudarshan K"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living Canada",
+      "url": "https://www.artofliving.org/ca-en",
+      "final_url": "https://www.artofliving.org/ca-en/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "The Art of Living Canada | The Art of Living",
+      "description": "",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living Australia",
+      "url": "https://www.artofliving.org/au-en",
+      "final_url": "https://www.artofliving.org/au-en/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Meditation & Breathwork Classes | Art of Living Australia",
+      "description": "Join a free breathwork and meditation session with Art of Living Australia. Learn simple techniques to manage stress, sleep better and feel calmer.",
+      "metrics_count": 2,
+      "pdf_count": 0,
+      "metrics": [
+        {
+          "metric": "800 million people",
+          "context": "erra, regional Australia, and online — trusted by over 800 million people worldwide. LEARN MORE Meditation classes throughout Australia Explore Art"
+        },
+        {
+          "metric": "180 countries",
+          "context": "ion and practical wisdom to millions of people in over 180 countries. “Whenever you are in love and feel joyous, your mind is in the present. T"
+        }
+      ],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Arte de Viver Brazil",
+      "url": "https://www.artofliving.org/br-pt",
+      "final_url": "https://www.artofliving.org/br-pt/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Arte de Viver Brasil | Respiração, Meditação e Yoga",
+      "description": "Descubra os cursos de respiração, meditação e yoga da Arte de Viver. Aprenda o Sudarshan Kriya e reduza estresse, ansiedade e melhore sua qualidade de vida.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "El Arte de Vivir (LatAm/Spain)",
+      "url": "https://www.elartedevivir.org/",
+      "final_url": "https://www.artofliving.org/de-de/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Art of Living Deutschland: Atem- und Meditationskurse",
+      "description": "Lerne die SKY Atem-Meditation im Art of Living Teil 1 Kurs: 3 Tage, vor Ort in vielen Städten oder online. Dazu Stille Retreats im Schwarzwald. Termine ansehen.",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living South Africa",
+      "url": "https://www.artofliving.org/za-en",
+      "final_url": "https://www.artofliving.org/za-en/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "The Art of Living South Africa | The Art of Living",
+      "description": "Discover inner peace and personal transformation with The Art of Living, a global leader in yoga, meditation & well-being programs & initiatives",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    },
+    {
+      "domain_group": "regional",
+      "label": "Art of Living Ukraine",
+      "url": "https://www.artofliving.org/ua-uk",
+      "final_url": "https://www.artofliving.org/ua-uk/",
+      "http_status": 200,
+      "health": "ok",
+      "via": "direct",
+      "llms_txt": "live",
+      "has_jsonld": true,
+      "title": "Мистецтво життя Україна | Мистецтво Життя",
+      "description": "Відкрийте для себе внутрішній спокій і особисту трансформацію з The Art of Living, світовим лідером у програмах і ініціативах з йоги, медитації та благополуччя",
+      "metrics_count": 0,
+      "pdf_count": 0,
+      "metrics": [],
+      "pdfs": []
+    }
+  ]
+}
