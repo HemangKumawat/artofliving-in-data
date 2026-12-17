@@ -82,15 +82,15 @@
       color: var(--ink);
       text-decoration: none;
     }
+    :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
     .brand-mark {
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: conic-gradient(from 140deg, #38bdf8, #216cf5, #5b6ee1, #83d9bd, #47cc5e, #38bdf8);
+      background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
       padding: 2px;
       display: grid;
       place-items: center;
-      box-shadow: 0 0 18px rgba(33, 108, 245, 0.45);
       transition: transform 600ms var(--ease-out);
     }
     .brand:hover .brand-mark { transform: rotate(120deg) scale(1.06); }
@@ -129,9 +129,7 @@
       align-items: center;
       gap: 8px;
       font-family: var(--font-mono);
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      font-size: 12px;
       color: var(--sky);
       background: rgba(33, 108, 245, 0.18);
       border: 1px solid rgba(56, 189, 248, 0.34);
@@ -183,7 +181,7 @@
     }
     .legend { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
     .legend span { display: inline-flex; align-items: center; gap: 6px; }
-    .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+    .legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
     .canvas-wrap { position: relative; height: 270px; width: 100%; }
     #ytCanvas { width: 100%; height: 100%; display: block; cursor: pointer; }
     .yt-tip {
@@ -253,14 +251,13 @@
       font-size: 14px;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--dur-fast) var(--ease-std);
+      transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
     .tab-btn:hover { color: #ffffff; border-color: var(--line-strong); }
     .tab-btn.active {
-      background: linear-gradient(135deg, #216cf5 0%, #38bdf8 100%);
-      color: #040924;
-      border-color: transparent;
-      box-shadow: 0 6px 20px rgba(33, 108, 245, 0.36);
+      background: var(--cobalt);
+      color: #ffffff;
+      border-color: rgba(56, 189, 248, 0.5);
     }
     .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
     .search {
@@ -300,7 +297,7 @@
       font-family: var(--font-mono);
       font-size: 12px;
       cursor: pointer;
-      transition: all var(--dur-fast) var(--ease-std);
+      transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
     .pill:hover { color: #ffffff; border-color: var(--line-strong); }
     .pill.active {
@@ -321,9 +318,9 @@
       gap: 11px;
       min-width: 0;
       overflow-wrap: anywhere;
-      transition: transform 220ms var(--ease-out), border-color var(--dur-fast) var(--ease-std);
+      transition: border-color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std);
     }
-    .card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+    .card:hover { border-color: var(--line-strong); background: rgba(20, 32, 87, 0.92); }
     .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
     .card h3 { margin: 0; font-size: 16px; font-weight: 600; color: #ffffff; line-height: 1.3; }
     .handle { font-size: 12.5px; color: var(--sky); font-family: var(--font-mono); margin-top: 2px; }
@@ -764,7 +761,7 @@
             <div class="meta-row">${featBadge} ${bioBadge} ${c.latest_upload_date ? `<span>Last: ${esc(c.latest_upload_date)}</span>` : ''}</div>
             <div class="card-actions">
               <span style="font-family:var(--font-mono);font-size:11.5px;color:var(--ink-dim);">${esc(c.country || 'Global')}</span>
-              <a class="btn" href="${esc(href)}" target="_blank" rel="noopener">Open Channel ↗</a>
+              <a class="btn" href="${esc(href)}" target="_blank" rel="noopener">Open Channel</a>
             </div>
           </article>`;
       }).join('');

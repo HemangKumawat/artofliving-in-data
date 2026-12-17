@@ -59,7 +59,8 @@
     }
 
     a { color: var(--sky); text-decoration: none; }
-    a:hover { color: #ffffff; }
+    a:hover, a:focus-visible { color: #ffffff; }
+    :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
 
     /* Shared sticky top navigation bar */
     .topbar {
@@ -92,11 +93,10 @@
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: conic-gradient(from 140deg, #38bdf8, #216cf5, #5b6ee1, #83d9bd, #47cc5e, #38bdf8);
+      background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
       padding: 2px;
       display: grid;
       place-items: center;
-      box-shadow: 0 0 18px rgba(33, 108, 245, 0.48);
       transition: transform 600ms var(--ease-out);
     }
     .brand:hover .brand-mark { transform: rotate(120deg) scale(1.06); }
@@ -159,28 +159,14 @@
       align-items: center;
       gap: 8px;
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 500;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
       color: var(--sky);
       background: rgba(33, 108, 245, 0.18);
       border: 1px solid rgba(56, 189, 248, 0.34);
       padding: 5px 12px;
       border-radius: 999px;
       margin-bottom: 14px;
-    }
-    .pulse-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--mint);
-      box-shadow: 0 0 10px var(--mint);
-      animation: pulseGlow 2.4s ease-in-out infinite;
-    }
-    @keyframes pulseGlow {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.45); opacity: 0.65; }
     }
     .hero h1 {
       margin: 0 0 12px;
@@ -192,10 +178,7 @@
     }
     .hero h1 strong {
       font-weight: 600;
-      background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 52%, #83d9bd 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      color: var(--sky);
     }
     .hero-lead {
       margin: 0;
@@ -217,11 +200,11 @@
       padding: 13px 15px;
       position: relative;
       overflow: hidden;
-      transition: transform 220ms var(--ease-out), border-color var(--dur-fast) var(--ease-std);
+      transition: border-color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std);
     }
     .kpi:hover {
-      transform: translateY(-2px);
       border-color: var(--line-strong);
+      background: rgba(20, 32, 87, 0.92);
     }
     .kpi::after {
       content: "";
@@ -233,9 +216,7 @@
     }
     .kpi-label {
       font-family: var(--font-mono);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
+      font-size: 11.5px;
       color: var(--ink-dim);
       margin-bottom: 5px;
     }
@@ -302,14 +283,13 @@
       padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
-      transition: all var(--dur-fast) var(--ease-std);
+      transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
     .stage-btn:hover { color: #ffffff; border-color: var(--line-strong); }
     .stage-btn.active {
       background: rgba(33, 108, 245, 0.30);
       border-color: var(--sky);
       color: #ffffff;
-      box-shadow: 0 0 18px rgba(33, 108, 245, 0.34);
     }
     .stage-hint {
       display: flex;
@@ -326,9 +306,9 @@
       gap: 6px;
     }
     .legend-dot i {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
       display: inline-block;
     }
     .canvas-wrap {
@@ -404,7 +384,7 @@
       justify-content: space-between;
       gap: 16px;
       overflow: hidden;
-      transition: transform 240ms var(--ease-out), border-color var(--dur-fast) var(--ease-std), box-shadow 240ms var(--ease-out);
+      transition: border-color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std);
     }
     .card::before {
       content: "";
@@ -418,8 +398,7 @@
     .card:hover::before { opacity: 1; }
     .card:hover {
       border-color: var(--line-strong);
-      transform: translateY(-3px);
-      box-shadow: 0 22px 54px rgba(3, 8, 42, 0.65);
+      background: rgba(18, 29, 82, 0.94);
     }
     .card::after {
       content: "";
@@ -495,20 +474,20 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: linear-gradient(135deg, #216cf5 0%, #38bdf8 100%);
-      color: #040924;
+      background: var(--cobalt);
+      color: #ffffff;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 9px 15px;
       border-radius: var(--radius-sm);
+      border: 1px solid rgba(56, 189, 248, 0.45);
       text-decoration: none;
-      box-shadow: 0 8px 22px rgba(33, 108, 245, 0.38);
-      transition: transform 160ms var(--ease-out), filter 160ms var(--ease-std);
+      transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-std);
     }
     .btn-primary:hover {
-      color: #040924;
-      filter: brightness(1.08);
-      transform: translateY(-1px);
+      color: #ffffff;
+      background-color: #2c78ff;
+      border-color: var(--sky);
     }
     .btn-link {
       font-size: 13px;
@@ -529,9 +508,9 @@
       border-top: 3px solid var(--cobalt);
       border-radius: var(--radius-md);
       padding: 18px 20px;
-      transition: border-color var(--dur-fast) var(--ease-std), transform 200ms var(--ease-out);
+      transition: border-color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std);
     }
-    .tier-box:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+    .tier-box:hover { border-color: var(--line-strong); background: rgba(18, 29, 82, 0.92); }
     .tier-box.t1 { border-top-color: var(--emerald); }
     .tier-box.t2 { border-top-color: var(--sky); }
     .tier-box.t3 { border-top-color: var(--amber); }
@@ -691,7 +670,7 @@
     <section class="hero">
       <div class="hero-head">
         <div>
-          <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Open Data · CC-BY-4.0 · Source-Linked</div>
+          <div class="eyebrow">Open Data (CC-BY-4.0, Source-Linked)</div>
           <h1>Verified open data across <strong>Art of Living</strong> science, global projects, media, and code.</h1>
           <p class="hero-lead">
             Every figure on this portal links straight to primary records (PubMed PMIDs, OpenAlex/Crossref DOIs, ClinicalTrials.gov NCT IDs, YouTube Data API v3 telemetry, and dated NGO reports) with open, downloadable CSV/JSON bundles.
@@ -770,10 +749,10 @@
             </div>
           </div>
           <div class="card-actions">
-            <a class="btn-primary" href="site/research/index.html">Open Research Explorer →</a>
-            <a class="btn-link" href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Library ↗</a>
-            <a class="btn-link" href="https://hemang.science/sky-open-science/" target="_blank" rel="noopener">Physiology Lab ↗</a>
-            <a class="btn-link" href="https://research.artofliving.org/research-repository/dashboard" target="_blank" rel="noopener">SSIAR Repo ↗</a>
+            <a class="btn-primary" href="site/research/index.html">Open Research Explorer</a>
+            <a class="btn-link" href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Library</a>
+            <a class="btn-link" href="https://hemang.science/sky-open-science/" target="_blank" rel="noopener">Physiology Lab</a>
+            <a class="btn-link" href="https://research.artofliving.org/research-repository/dashboard" target="_blank" rel="noopener">SSIAR Repo</a>
           </div>
         </article>
 
@@ -789,12 +768,12 @@
             </p>
             <div class="card-metrics" id="card-proj-chips">
               <span class="chip">23 Flagship Projects</span>
-              <span class="chip">66 Primary Sources</span>
+              <span class="chip">72 Primary Sources</span>
               <span class="chip">7 External Registries</span>
             </div>
           </div>
           <div class="card-actions">
-            <a class="btn-primary" href="site/projects/index.html">Open Projects Atlas →</a>
+            <a class="btn-primary" href="site/projects/index.html">Open Projects Atlas</a>
             <a class="btn-link" href="datasets/aol-global-projects-registries-v1/aol-global-projects.csv">Download CSV</a>
           </div>
         </article>
@@ -803,7 +782,7 @@
           <div>
             <div class="card-top">
               <span class="badge badge-t1">Live ArcGIS GIS Harvest</span>
-              <span class="card-stat">234 Watersheds · 167,601 km²</span>
+              <span class="card-stat">234 Watersheds, 167,601 km²</span>
             </div>
             <h3>India Rivers &amp; Watersheds GIS Atlas</h3>
             <p>
@@ -816,9 +795,9 @@
             </div>
           </div>
           <div class="card-actions">
-            <a class="btn-primary" href="site/water/index.html">Open Water &amp; Rivers Atlas →</a>
+            <a class="btn-primary" href="site/water/index.html">Open Water &amp; Rivers Atlas</a>
             <a class="btn-link" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 Watersheds GeoJSON</a>
-            <a class="btn-link" href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">Source ArcGIS ↗</a>
+            <a class="btn-link" href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">Source ArcGIS</a>
           </div>
         </article>
 
@@ -839,7 +818,7 @@
             </div>
           </div>
           <div class="card-actions">
-            <a class="btn-primary" href="site/channels/index.html">Open YouTube Directory →</a>
+            <a class="btn-primary" href="site/channels/index.html">Open YouTube Directory</a>
             <a class="btn-link" href="docs/youtube-channel-atlas.json">Raw JSON</a>
           </div>
         </article>
@@ -861,8 +840,8 @@
             </div>
           </div>
           <div class="card-actions">
-            <a class="btn-primary" href="registry/index.html">Open Dev Registry →</a>
-            <a class="btn-link" href="templates/multi-city-chapter/index.html">Multi-City Template →</a>
+            <a class="btn-primary" href="registry/index.html">Open Dev Registry</a>
+            <a class="btn-link" href="templates/multi-city-chapter/index.html">Multi-City Template</a>
           </div>
         </article>
       </div>
@@ -941,7 +920,7 @@
                 <strong>Art of Living &amp; IAHV Global Projects &amp; Registries (v1.1)</strong><br />
                 <span style="color:var(--ink-muted);font-size:12.5px;">23 flagship projects with dated metrics, multi-source URLs, verified public filings, and 23x7 external registry matrix.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-proj-cov">23 projects · 66 sources · 7 registries</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-proj-cov">23 projects, 72 sources, 7 registries</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="datasets/aol-global-projects-registries-v1.zip">Zenodo ZIP</a>
@@ -973,16 +952,16 @@
         <strong>Companion Public Guides:</strong> Newcomer orientation map, multi-city chapter starter, and machine-readable <code>llms.txt</code> ecosystem specs.
       </div>
       <div class="proto-links">
-        <a href="site/sources/index.html">Proof &amp; Sources Library →</a>
-        <a href="llms.txt">AI / Claude llms.txt →</a>
-        <a href="site/start-here/index.html">Start Here Guide →</a>
-        <a href="templates/multi-city-chapter/index.html">Multi-City Template →</a>
+        <a href="site/sources/index.html">Proof &amp; Sources Library</a>
+        <a href="llms.txt">AI / Claude llms.txt</a>
+        <a href="site/start-here/index.html">Start Here Guide</a>
+        <a href="templates/multi-city-chapter/index.html">Multi-City Template</a>
       </div>
     </section>
 
     <footer>
-      <span>Art of Living in Data · Volunteer Open-Data Initiative · Zero trackers, zero ads, static open files.</span>
-      <span>CC-BY-4.0 · <a href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Group 6792468</a> · <a href="https://hemang.science/sky-open-science/" target="_blank" rel="noopener">SKY Open Science</a></span>
+      <span>Art of Living in Data: volunteer open-data initiative, zero trackers, zero ads, static open files.</span>
+      <span>CC-BY-4.0 / <a href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Zotero Group 6792468</a> / <a href="https://hemang.science/sky-open-science/" target="_blank" rel="noopener">SKY Open Science</a></span>
     </footer>
   </main>
 

@@ -108,7 +108,7 @@
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: conic-gradient(from 180deg, #47cc5e, #83d9bd, #216cf5, #5b6ee1, #ff4d79, #47cc5e);
+      background: conic-gradient(from 160deg, var(--kg-sky), var(--nl-cobalt), var(--kg-mint), var(--kg-emerald), var(--kg-sky));
       padding: 2px;
       display: grid;
       place-items: center;
@@ -265,21 +265,12 @@
       padding: 3px;
       gap: 2px;
     }
-    .seg-pill {
-      position: absolute;
-      top: 3px;
-      bottom: 3px;
-      left: 3px;
-      border-radius: 999px;
-      background: var(--nl-cobalt);
-      transition: transform 320ms var(--ease-out), width 320ms var(--ease-out);
-      z-index: 0;
-      pointer-events: none;
-    }
+    :where(a, button, input, select):focus-visible { outline: 2px solid var(--kg-sky); outline-offset: 2px; }
+    .seg-pill { display: none; }
     .seg-btn {
       position: relative;
       z-index: 1;
-      border: 0;
+      border: 1px solid transparent;
       background: transparent;
       color: var(--ink-muted);
       font-family: var(--font-sans);
@@ -288,9 +279,9 @@
       padding: 7px 14px;
       border-radius: 999px;
       cursor: pointer;
-      transition: color var(--dur-fast) var(--ease-std);
+      transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
-    .seg-btn.active { color: #ffffff; }
+    .seg-btn.active { color: #ffffff; background: var(--nl-cobalt); border-color: rgba(56, 189, 248, 0.45); }
     .seg-btn:focus-visible { outline: 2px solid var(--kg-mint); outline-offset: 2px; }
 
     .stage-hint {
@@ -309,9 +300,9 @@
       color: var(--ink-muted);
     }
     .legend-dot i {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
       display: inline-block;
     }
 
@@ -407,9 +398,9 @@
       border-color: var(--pill-c, var(--nl-cobalt));
     }
     .domain-pill .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
       background: var(--pill-c, #fff);
     }
     .domain-pill .cnt {
@@ -475,11 +466,9 @@
     }
     .organ-node {
       cursor: pointer;
-      transition: transform 220ms var(--ease-out), opacity 180ms var(--ease-std);
-      transform-box: fill-box;
-      transform-origin: center;
+      transition: opacity 180ms var(--ease-std), filter 180ms var(--ease-std);
     }
-    .organ-node:hover { transform: scale(1.06); }
+    .organ-node:hover { filter: brightness(1.18); }
     .organ-cards {
       display: flex;
       flex-direction: column;
@@ -556,7 +545,7 @@
       padding: 6px 10px;
       border-radius: var(--radius-sm);
       cursor: pointer;
-      transition: all var(--dur-fast) var(--ease-std);
+      transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
     .preset-btn:hover { color: #fff; border-color: var(--line-strong); }
     .preset-btn.active {
@@ -972,7 +961,6 @@
         <a href="../../registry/index.html">Open Source</a>
         <a href="../start-here/index.html">Start Here</a>
       </nav>
-      <button class="coi-pill" id="coiJumpBtn" type="button">COI &amp; Inclusion Rules</button>
     </div>
   </header>
 
@@ -988,6 +976,7 @@
           </p>
           <p class="coi-line">
             <strong>Transparency notice:</strong> Open-science tracker maintained by volunteer researchers affiliated with Art of Living Germany (Scientific Lead: Pranitha Rokkam, UKE Hamburg). Effect sizes stay intentionally unpopulated until human PICO review.
+            <button class="coi-pill" id="coiJumpBtn" type="button" style="margin-left:8px;vertical-align:middle;">COI &amp; Inclusion Rules</button>
           </p>
         </div>
         <div class="telemetry-strip" id="telemetryStrip">
@@ -1159,7 +1148,7 @@
 
         <div class="panel">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;">
-            <strong id="trialsPanelHeading" style="font-weight:500;font-size:15px;">Global clinical trial registries (CT.gov · CTRI · ANZCTR)</strong>
+            <strong id="trialsPanelHeading" style="font-weight:500;font-size:15px;">Global clinical trial registries (CT.gov, CTRI, ANZCTR)</strong>
             <span id="trialCountLbl" style="font-family:var(--font-mono);font-size:11.5px;color:var(--ink-muted);"></span>
           </div>
           <div class="status-ribbon" id="statusRibbon"></div>
@@ -1246,7 +1235,7 @@
   <footer>
     <div>Open SKY Living Evidence Explorer · Live NCBI PubMed + ClinicalTrials.gov data · Zero tracking, zero fabricated effect sizes.</div>
     <div>
-      <a href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Live Zotero Library ↗</a> ·
+      <a href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Live Zotero Library</a> /
       <a href="../../docs/research/sky-living-evidence.json">Raw Dataset (JSON)</a> ·
       <a href="../start-here/index.html">Start Here</a> ·
       <a href="../channels/index.html">YouTube Atlas</a>
@@ -2065,7 +2054,7 @@
         <div class="gov-card"><h3>Affiliation &amp; COI Disclosure</h3><p>${esc(g.coi_disclosure)}</p></div>
         <div class="gov-card"><h3>Public Inclusion &amp; Exclusion Log (${(DATA.excluded_records || []).length})</h3><p>${esc(g.inclusion_rule)}</p>${exHtml}</div>
         <div class="gov-card"><h3>Do-Not-Claim Policy</h3><p>${esc(g.do_not_claim_policy)}</p></div>
-        <div class="gov-card"><h3>SSIAR Partners &amp; Methodology</h3><p>${esc(g.respiratory_hrv_confound_note)}</p>${partnersList ? `<p style="margin-top:10px;font-size:12px;color:#9eb0d1;"><strong style="color:#83d9bd;">${(ssiar.partners || []).length} SSIAR Institutional Partners:</strong> ${partnersList} · <a href="${esc(ssiar.repository_url || 'https://research.artofliving.org/research-repository/dashboard')}" target="_blank" rel="noopener" style="color:#38bdf8;">SSIAR Repository ↗</a></p>` : ''}</div>
+        <div class="gov-card"><h3>SSIAR Partners &amp; Methodology</h3><p>${esc(g.respiratory_hrv_confound_note)}</p>${partnersList ? `<p style="margin-top:10px;font-size:12px;color:#9eb0d1;"><strong style="color:#83d9bd;">${(ssiar.partners || []).length} SSIAR Institutional Partners:</strong> ${partnersList} — <a href="${esc(ssiar.repository_url || 'https://research.artofliving.org/research-repository/dashboard')}" target="_blank" rel="noopener" style="color:#38bdf8;">SSIAR Repository</a></p>` : ''}</div>
       `;
     }
 
@@ -2108,8 +2097,8 @@
           <strong>Source note:</strong> Indexed via ${esc(srcStr)}. Effect size, comparator quality, and risk-of-bias fields remain intentionally blank until human PICO review.
         </div>
         <div class="drawer-actions">
-          <a class="drawer-link" href="${esc(primaryUrl)}" target="_blank" rel="noopener">Open primary record ↗</a>
-          ${!isTrial && n.pmid && n.doi_url ? `<a class="action-btn" href="${esc(n.pubmed_url)}" target="_blank" rel="noopener" style="text-decoration:none;">PubMed ↗</a>` : ''}
+          <a class="drawer-link" href="${esc(primaryUrl)}" target="_blank" rel="noopener">Open primary record</a>
+          ${!isTrial && n.pmid && n.doi_url ? `<a class="action-btn" href="${esc(n.pubmed_url)}" target="_blank" rel="noopener" style="text-decoration:none;">PubMed</a>` : ''}
           <button class="action-btn" id="copyOneBibBtn" type="button">Copy BibTeX</button>
         </div>
       `;

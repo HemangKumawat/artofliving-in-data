@@ -64,11 +64,11 @@
       display: inline-flex; align-items: center; gap: 10px;
       color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14.5px; letter-spacing: -0.01em;
     }
+    :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
     .brand-mark {
       width: 24px; height: 24px; border-radius: 50%;
-      background: conic-gradient(from 180deg, var(--cobalt), var(--sky), var(--mint), var(--indigo), var(--cobalt));
+      background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
       padding: 2px; display: grid; place-items: center;
-      box-shadow: 0 0 18px rgba(33, 108, 245, 0.45);
     }
     .brand-mark span { width: 100%; height: 100%; border-radius: 50%; background: var(--bg-void); }
     .nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -88,7 +88,7 @@
     }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
-      font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      font-family: var(--font-mono); font-size: 12px;
       color: var(--mint); background: rgba(33, 108, 245, 0.14); border: 1px solid rgba(56, 189, 248, 0.28);
       padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
     }
@@ -123,11 +123,11 @@
       color: var(--ink-muted); font-family: var(--font-sans); font-size: 12px;
       padding: 6px 12px; border-radius: 999px; cursor: pointer;
       display: inline-flex; align-items: center; gap: 6px;
-      transition: all 160ms var(--ease-out);
+      transition: color 160ms var(--ease-out), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out);
     }
     .type-btn:hover { color: #fff; border-color: var(--line-strong); }
     .type-btn.active { color: #fff; background: rgba(33, 108, 245, 0.28); border-color: var(--sky); }
-    .type-btn i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .type-btn i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
 
     .canvas-wrap { position: relative; height: 290px; }
     #proofCanvas { width: 100%; height: 100%; display: block; cursor: pointer; }
@@ -168,9 +168,9 @@
       border: 1px solid var(--line-subtle); border-top: 2px solid var(--sc-c, var(--sky));
       border-radius: var(--radius-md); padding: 16px;
       display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out);
+      transition: border-color 200ms var(--ease-out), background-color 200ms var(--ease-out);
     }
-    .s-card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+    .s-card:hover { border-color: var(--line-strong); background: rgba(20, 32, 87, 0.94); }
     .s-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
     .s-type { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.03em; color: var(--sc-c, var(--sky)); }
     .s-geo {
@@ -248,7 +248,7 @@
     <section class="hero">
       <div class="hero-head">
         <div>
-          <div class="eyebrow">Multi-Country · Multi-Language · Primary Links</div>
+          <div class="eyebrow">Multi-country, multi-language primary links</div>
           <h1>Global Proof &amp; Primary Sources Library.</h1>
           <p class="hero-sub">
             Every government recognition, United Nations listing, university study, public charity filing, independent article, and multilingual Wikipedia reference documenting Art of Living and IAHV work across countries and languages, in one searchable index.
@@ -301,13 +301,13 @@
           <strong>Building an Art of Living website or using Claude / AI tools?</strong>
           <p>Paste <code>https://data.atemabend.de/llms.txt</code> directly into your Claude or LLM workspace to pull all verified JSON datasets, VVKI metrics, clinical studies, and external proof URLs automatically.</p>
         </div>
-        <a href="../../llms.txt">Open /llms.txt →</a>
+        <a href="../../llms.txt">Open /llms.txt</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div id="footerLine">Global Proof &amp; Primary Sources Library · Direct external verification links · Zero trackers.</div>
+    <div id="footerLine">Global Proof &amp; Primary Sources Library: direct external verification links, zero trackers.</div>
     <div>
       <a href="../../docs/sources/global-proof-registry.json">Raw JSON</a> ·
       <a href="../../llms.txt">AI / Claude llms.txt</a> ·
@@ -414,7 +414,7 @@
       }
 
       if (hovered) {
-        tip.innerHTML = `<strong>${esc(hovered.s.title)}</strong><span>${esc(hovered.s.country)} · ${esc(hovered.s.language)} · Click to open ↗</span>`;
+        tip.innerHTML = `<strong>${esc(hovered.s.title)}</strong><span>${esc(hovered.s.country)} (${esc(hovered.s.language)}), click to open</span>`;
         tip.style.left = Math.min(Math.max(hovered.x, 140), W - 140) + 'px';
         tip.style.top = Math.max(hovered.y - hovered.r, 44) + 'px';
         tip.classList.add('show');
@@ -442,7 +442,7 @@
             </div>
             <div class="s-foot">
               <span style="color:var(--ink-dim);">${esc(s.pillar.slice(0, 32))}</span>
-              <a href="${esc(s.url)}" target="_blank" rel="noopener">Open Source ↗</a>
+              <a href="${esc(s.url)}" target="_blank" rel="noopener">Open Source</a>
             </div>
           </article>`;
       }).join('');

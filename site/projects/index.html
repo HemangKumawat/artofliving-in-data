@@ -41,7 +41,7 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; background: var(--bg-void); }
+    html { scroll-behavior: smooth; background: var(--bg-void); overflow-x: clip; }
     body {
       margin: 0;
       font-family: var(--font-sans);
@@ -85,7 +85,7 @@
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: conic-gradient(from 120deg, #47cc5e, #38bdf8, #216cf5, #5b6ee1, #ff4d79, #ffb703, #47cc5e);
+      background: conic-gradient(from 160deg, var(--kg-sky), var(--nl-cobalt), var(--kg-mint), var(--kg-emerald), var(--kg-sky));
       padding: 2px;
       display: grid;
       place-items: center;
@@ -189,27 +189,20 @@
     .segmented {
       position: relative;
       display: inline-flex;
+      flex-wrap: wrap;
       background: rgba(5, 0, 41, 0.86);
       border: 1px solid var(--line-subtle);
       border-radius: 999px;
       padding: 3px;
       gap: 2px;
+      max-width: 100%;
     }
-    .seg-pill {
-      position: absolute;
-      top: 3px;
-      bottom: 3px;
-      left: 3px;
-      border-radius: 999px;
-      background: var(--nl-cobalt);
-      transition: transform 320ms var(--ease-out), width 320ms var(--ease-out);
-      z-index: 0;
-      pointer-events: none;
-    }
+    :where(a, button, input, select):focus-visible { outline: 2px solid var(--kg-sky); outline-offset: 2px; }
+    .seg-pill { display: none; }
     .seg-btn {
       position: relative;
       z-index: 1;
-      border: 0;
+      border: 1px solid transparent;
       background: transparent;
       color: var(--ink-muted);
       font-family: var(--font-sans);
@@ -218,9 +211,9 @@
       padding: 7px 14px;
       border-radius: 999px;
       cursor: pointer;
-      transition: color var(--dur-fast) var(--ease-std);
+      transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
-    .seg-btn.active { color: #ffffff; }
+    .seg-btn.active { color: #ffffff; background: var(--nl-cobalt); border-color: rgba(56, 189, 248, 0.45); }
 
     .stage-hint {
       font-family: var(--font-mono);
@@ -232,7 +225,7 @@
       flex-wrap: wrap;
     }
     .legend-dot { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-muted); }
-    .legend-dot i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+    .legend-dot i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
 
     .canvas-wrap {
       position: relative;
@@ -297,11 +290,11 @@
       font-size: 12.5px;
       font-weight: 500;
       cursor: pointer;
-      transition: all var(--dur-fast) var(--ease-std);
+      transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
     .domain-pill:hover { color: #fff; border-color: var(--line-strong); }
     .domain-pill.active { color: #fff; background: rgba(33, 108, 245, 0.24); border-color: var(--pill-c, var(--nl-cobalt)); }
-    .domain-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--pill-c, #fff); }
+    .domain-pill .dot { width: 10px; height: 10px; border-radius: 3px; background: var(--pill-c, #fff); }
     .domain-pill .cnt { font-family: var(--font-mono); font-size: 11px; opacity: 0.8; }
 
     section.block { padding: 54px 0 12px; }
@@ -328,6 +321,8 @@
       border: 1px solid var(--line-subtle);
       border-radius: var(--radius-lg);
       padding: 20px;
+      min-width: 0;
+      max-width: 100%;
     }
     .reg-cards {
       display: grid;
@@ -423,7 +418,7 @@
     /* Project Portfolio Grid (Muck-Rack style multi-source cards) */
     .project-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
       gap: 16px;
     }
     .p-card {
@@ -435,9 +430,11 @@
       flex-direction: column;
       gap: 10px;
       cursor: pointer;
-      transition: border-color var(--dur-fast) var(--ease-std), transform 200ms var(--ease-out);
+      min-width: 0;
+      overflow-wrap: anywhere;
+      transition: border-color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std);
     }
-    .p-card:hover { border-color: var(--line-strong); transform: translateY(-2px); }
+    .p-card:hover { border-color: var(--line-strong); background: rgba(20, 32, 87, 0.94); }
     .p-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
     .p-dom { font-family: var(--font-mono); font-size: 11px; color: var(--card-c, var(--kg-mint)); }
     .p-cov { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); white-space: nowrap; }
@@ -997,7 +994,7 @@
         tooltip.innerHTML = `
           <div class="tt-meta"><span>${esc(DOM_MAP[hovered.domain].label)}</span><span>${hovered.coverage_pct}% registries · ${hovered.source_count} sources</span></div>
           <div class="tt-title">${esc(hovered.name)}</div>
-          <div class="tt-sub">Est. ${hovered.since} · ${esc(hovered.region.split('(')[0].trim())} · Click for multi-source dossier</div>
+          <div class="tt-sub">Est. ${hovered.since}, ${esc(hovered.region.split('(')[0].trim())} — click for dossier</div>
         `;
         const tx = Math.min(W - 354, Math.max(12, hovered.x + 20));
         const ty = Math.min(H - 126, Math.max(12, hovered.y - 24));
@@ -1254,7 +1251,7 @@
         document.getElementById('mSources').textContent = d.summary.total_sources;
         document.getElementById('mGaps').textContent = d.summary.missing_slots;
         const fs = document.getElementById('footerSummary');
-        if (fs) fs.textContent = `Consolidated Multi-Source Projects Atlas · ${d.summary.project_count} flagship initiatives · ${d.summary.total_sources} verified links · Zero fabricated numbers.`;
+        if (fs) fs.textContent = `Consolidated Multi-Source Projects Atlas (${d.summary.project_count} flagship initiatives, ${d.summary.total_sources} verified links, zero fabricated numbers).`;
 
         const fg = document.getElementById('filingsGrid');
         if (fg && Array.isArray(d.public_filings)) {
@@ -1267,8 +1264,8 @@
               <h3>${esc(f.entity)}</h3>
               <p class="p-desc">${esc(f.metrics)}</p>
               <div class="p-foot">
-                <a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:var(--kg-sky);text-decoration:none;">Primary Record ↗</a>
-                ${f.secondary_url ? `<a href="${esc(f.secondary_url)}" target="_blank" rel="noopener" style="color:var(--kg-mint);text-decoration:none;">Reference ↗</a>` : ''}
+                <a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:var(--kg-sky);text-decoration:none;">Primary Record</a>
+                ${f.secondary_url ? `<a href="${esc(f.secondary_url)}" target="_blank" rel="noopener" style="color:var(--kg-mint);text-decoration:none;">Reference</a>` : ''}
               </div>
             </article>
           `).join('');
