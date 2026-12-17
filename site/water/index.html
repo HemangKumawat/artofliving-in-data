@@ -358,6 +358,12 @@
       left: 14px;
       top: 14px;
       z-index: 8;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      max-width: calc(100% - 76px);
+    }
+    .bm-group {
       display: inline-flex;
       gap: 2px;
       padding: 3px;
@@ -383,6 +389,75 @@
       color: #ffffff;
       background-color: var(--cobalt);
       border-color: rgba(56, 189, 248, 0.45);
+    }
+    .layer-chip {
+      border: 1px solid var(--line-subtle);
+      background: rgba(5, 0, 41, 0.88);
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      min-height: 36px;
+      transition: color 150ms var(--ease-out), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+    .layer-chip:hover { color: #ffffff; border-color: var(--line-strong); }
+    .layer-chip.active {
+      color: #ffffff;
+      background-color: rgba(33, 108, 245, 0.28);
+      border-color: var(--sky);
+    }
+
+    .timeline-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 16px;
+      background: rgba(5, 0, 41, 0.72);
+      border-top: 1px solid var(--line-subtle);
+    }
+    .tl-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1 1 340px;
+    }
+    .tl-btn {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      min-height: 32px;
+      white-space: nowrap;
+      transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+    }
+    .tl-btn:hover { border-color: var(--line-strong); background-color: var(--bg-panel-hi); }
+    .tl-btn.active { background-color: var(--cobalt); border-color: rgba(56, 189, 248, 0.5); color: #ffffff; }
+    .tl-slider {
+      flex: 1 1 180px;
+      min-width: 120px;
+      accent-color: var(--sky);
+      cursor: pointer;
+    }
+    .tl-readout {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      color: var(--mint);
+      white-space: nowrap;
+    }
+    .tl-hint {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
     }
 
     .sat-attrib {
@@ -876,9 +951,13 @@
       <div class="stage-grid">
         <div class="map-pane">
           <canvas id="waterCanvas" aria-label="Interactive hydrological map of 234 Art of Living VVKI river rejuvenation watershed polygons and recharge structure clusters across India"></canvas>
-          <div class="basemap-toggle" id="basemapSwitch" role="group" aria-label="Map basemap style">
-            <button class="bm-btn active" type="button" data-basemap="cosmic" aria-pressed="true">Cosmic Map</button>
-            <button class="bm-btn" type="button" data-basemap="satellite" aria-pressed="false">Satellite</button>
+          <div class="basemap-toggle" role="group" aria-label="Map basemap and companion overlays">
+            <div class="bm-group" id="basemapSwitch">
+              <button class="bm-btn active" type="button" data-basemap="cosmic" aria-pressed="true">Cosmic Map</button>
+              <button class="bm-btn" type="button" data-basemap="satellite" aria-pressed="false">Satellite</button>
+            </div>
+            <button class="layer-chip active" id="riversToggleBtn" type="button" aria-pressed="true">Rivers (1,074)</button>
+            <button class="layer-chip" id="tawarajJumpBtn" type="button" aria-pressed="false">Tawaraj Kheda (MH)</button>
           </div>
           <div class="map-controls" role="group" aria-label="Map zoom and flow controls">
             <button class="map-btn" id="zoomInBtn" type="button" aria-label="Zoom in" title="Zoom in">+</button>
@@ -888,8 +967,8 @@
           </div>
           <div class="map-legend" id="mapLegend">
             <span class="leg-item"><span class="leg-swatch" style="background: rgba(71, 204, 94, 0.42); border-color: #47cc5e;"></span>Implemented watershed</span>
-            <span class="leg-item"><span class="leg-swatch" style="background: rgba(56, 189, 248, 0.24); border-color: #38bdf8;"></span>Delineated watershed</span>
-            <span class="leg-item"><span class="leg-swatch ring"></span>Recharge ripple cluster</span>
+            <span class="leg-item"><span class="leg-swatch" style="background: rgba(56, 189, 248, 0.24); border-color: #38bdf8;"></span>River channel</span>
+            <span class="leg-item"><span class="leg-swatch ring"></span>Structures / GPS pins</span>
           </div>
           <div class="sat-attrib" id="satAttrib">Imagery: Esri World Imagery</div>
           <div class="map-tooltip" id="mapTooltip" role="status" aria-live="polite"></div>
@@ -923,6 +1002,17 @@
             <a class="btn-secondary" href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">Source ArcGIS Dashboard</a>
           </div>
         </aside>
+      </div>
+
+      <div class="timeline-bar" aria-label="Implemented construction timeline scrubber">
+        <div class="tl-controls">
+          <button class="tl-btn" id="tlPlayBtn" type="button" aria-pressed="false">Play 2013-2026</button>
+          <button class="tl-btn active" id="tlAllBtn" type="button" aria-pressed="true">All Years</button>
+          <label for="yearSlider" class="skip-link">Filter implemented structures up to construction year</label>
+          <input class="tl-slider" id="yearSlider" type="range" min="2013" max="2026" step="1" value="2026" aria-label="Implemented structures up to year" />
+          <span class="tl-readout" id="tlReadout">All years (4,924)</span>
+        </div>
+        <div class="tl-hint" id="gpsPinHint">Zoom in (z &ge; 8.6) or click a project to inspect individual GPS pins</div>
       </div>
     </section>
 
@@ -1023,7 +1113,8 @@
           <h3>Companion GIS assets &amp; remaining layers to connect</h3>
           <ul class="qa-list">
             <li><strong>Official source dashboard:</strong> <a href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">VVKI ArcGIS River Rejuvenation Footprints</a> (234 watersheds and 32,085 points).</li>
-            <li><strong>Field StoryMap &amp; basin narratives:</strong> <a href="https://storymaps.arcgis.com/stories/e0838ab9b8ef477fb7b408baad4c6237" target="_blank" rel="noopener">Art of Living River Rejuvenation StoryMap</a>.</li>
+            <li><strong>Merged companion ArcGIS layers:</strong> 1,074 India-WRIS river polylines clipped from <code>RRP_Rivers</code> plus 288 micro-drainage streams and village boundaries for <strong>Tawaraj Kheda (Dharashiv, Maharashtra)</strong>.</li>
+            <li><strong>Preservation finding on older portal:</strong> 49 older items on <code>rrp-aol.maps.arcgis.com</code> (including 19 Garanihalla-2 Challakere KMLs and StoryMap) currently return ArcGIS <code>403 SB_0006</code> (subscription canceled), underlining the value of mirroring open GeoJSON to GitHub, Zenodo, FERM, and Restor.</li>
             <li><strong>Next layers needed from VVKI GIS:</strong> 96.0% of currently exposed structure points are in Karnataka (30,808 of 32,085). Exposing Maharashtra <strong>JalTara (70,365+ structures)</strong> and multi-state <strong>Tree Plantation (91.2M+ trees)</strong> layers will unlock full national coverage on FERM, Restor, and WEF 1t.org.</li>
             <li><strong>Existing Restor.eco anchor:</strong> <a href="https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a" target="_blank" rel="noopener">SSIAST Restor Organization Profile</a>.</li>
           </ul>
@@ -1062,7 +1153,24 @@
         'Tapi': '#f59e0b',
       };
 
+      const PIN_COLORS = {
+        'Recharge Well': '#47cc5e',
+        'Boulder Check': '#38bdf8',
+        'Recharge Borewell': '#83d9bd',
+        'Plantations': '#a3e635',
+        'Water Pool': '#22d3ee',
+        'Gabion Structure': '#fbbf24',
+        'Recharge Shaft': '#60a5fa',
+        'Springshed': '#2dd4bf',
+      };
+
       let DATA = null;
+      let COMPANION = null;
+      let IMPL_PINS = null;
+      let pinsLoading = false;
+      let pinsPromise = null;
+      let tlTimer = null;
+      let lastPinHintText = '';
       let state = {
         mode: 'implemented',
         basemap: 'cosmic',
@@ -1070,8 +1178,14 @@
         query: '',
         selectedWsId: null,
         selectedProject: null,
+        selectedPin: null,
         hoveredWsId: null,
+        hoveredPin: null,
         flowActive: !REDUCED_MOTION,
+        showRivers: true,
+        tawarajActive: false,
+        yearFilter: null,
+        timelinePlaying: false,
       };
 
       // Exact Web Mercator (EPSG:3857) normalized world coordinates [0..1] for sub-pixel satellite alignment
@@ -1110,6 +1224,13 @@
       const stateFilterEl = document.getElementById('stateFilter');
       const searchInputEl = document.getElementById('searchInput');
       const flowToggleBtn = document.getElementById('flowToggleBtn');
+      const riversToggleBtn = document.getElementById('riversToggleBtn');
+      const tawarajJumpBtn = document.getElementById('tawarajJumpBtn');
+      const tlPlayBtn = document.getElementById('tlPlayBtn');
+      const tlAllBtn = document.getElementById('tlAllBtn');
+      const yearSlider = document.getElementById('yearSlider');
+      const tlReadout = document.getElementById('tlReadout');
+      const gpsPinHint = document.getElementById('gpsPinHint');
 
       function readUrlState() {
         const p = new URLSearchParams(window.location.search);
@@ -1120,6 +1241,13 @@
         if (p.get('state')) state.stateFilter = p.get('state');
         if (p.get('q')) state.query = p.get('q');
         if (p.get('proj')) state.selectedProject = p.get('proj');
+        if (p.get('rivers') === '0') state.showRivers = false;
+        if (p.get('focus') === 'tawaraj') {
+          state.tawarajActive = true;
+          state.basemap = 'satellite';
+        }
+        const yr = parseInt(p.get('year'), 10);
+        if (!Number.isNaN(yr) && yr >= 2013 && yr <= 2026) state.yearFilter = yr;
       }
 
       function writeUrlState() {
@@ -1129,6 +1257,9 @@
         if (state.stateFilter !== 'all') p.set('state', state.stateFilter);
         if (state.query) p.set('q', state.query);
         if (state.selectedProject) p.set('proj', state.selectedProject);
+        if (!state.showRivers) p.set('rivers', '0');
+        if (state.tawarajActive) p.set('focus', 'tawaraj');
+        if (state.yearFilter != null) p.set('year', String(state.yearFilter));
         const qs = p.toString();
         const nextUrl = window.location.pathname + (qs ? '?' + qs : '') + window.location.hash;
         window.history.replaceState(null, '', nextUrl);
@@ -1143,6 +1274,182 @@
         });
         satAttribEl.classList.toggle('show', state.basemap === 'satellite');
         writeUrlState();
+      }
+
+      function syncCompanionControls() {
+        riversToggleBtn.classList.toggle('active', state.showRivers);
+        riversToggleBtn.setAttribute('aria-pressed', state.showRivers ? 'true' : 'false');
+        tawarajJumpBtn.classList.toggle('active', state.tawarajActive);
+        tawarajJumpBtn.setAttribute('aria-pressed', state.tawarajActive ? 'true' : 'false');
+      }
+
+      function setPinHint(text) {
+        if (text !== lastPinHintText) {
+          lastPinHintText = text;
+          gpsPinHint.textContent = text;
+        }
+      }
+
+      function ensureImplPins() {
+        if (IMPL_PINS) return Promise.resolve(IMPL_PINS);
+        if (pinsPromise) return pinsPromise;
+        pinsLoading = true;
+        setPinHint('Loading 4,924 individual GPS pins...');
+        pinsPromise = fetch('../../docs/water/upload-packs/05-pilot-implemented-structures-4924.geojson')
+          .then((res) => {
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            return res.json();
+          })
+          .then((fc) => {
+            IMPL_PINS = (fc.features || []).map((f) => {
+              const p = f.properties || {};
+              const coords = (f.geometry && f.geometry.coordinates) || [0, 0];
+              return {
+                id: p.record_id || '',
+                lon: coords[0],
+                lat: coords[1],
+                project: p.project || '',
+                type: p.structure_type || 'Structure',
+                status: p.status || 'Implemented',
+                year: typeof p.year === 'number' ? p.year : null,
+                village: p.village || '',
+                taluk: p.taluk || '',
+                district: p.district || '',
+                state: p.state || '',
+                ws: p.watershed_code || '',
+                river: p.river_name || '',
+                basin: p.basin || '',
+                sub: p.sub_basin || '',
+                pop: p.village_population || 0,
+                csr: p.partner_csr_govt || '',
+              };
+            });
+            pinsLoading = false;
+            updateTimelineReadout();
+            return IMPL_PINS;
+          })
+          .catch((err) => {
+            pinsLoading = false;
+            pinsPromise = null;
+            setPinHint(`Could not load individual GPS pins (${err.message})`);
+            return null;
+          });
+        return pinsPromise;
+      }
+
+      function isPinVisibleByFilter(p) {
+        if (state.stateFilter !== 'all' && p.state !== state.stateFilter) return false;
+        if (state.selectedProject && p.project !== state.selectedProject) return false;
+        if (state.yearFilter != null) {
+          if (p.year == null || p.year > state.yearFilter) return false;
+        }
+        return true;
+      }
+
+      function updateTimelineReadout() {
+        const isAll = state.yearFilter == null;
+        tlAllBtn.classList.toggle('active', isAll);
+        tlAllBtn.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        yearSlider.value = String(isAll ? 2026 : state.yearFilter);
+
+        if (isAll) {
+          const total = DATA ? DATA.kpis.structures_implemented : 4924;
+          tlReadout.textContent = `All years (${fmt(total)})`;
+          return;
+        }
+        if (!IMPL_PINS) {
+          tlReadout.textContent = `Through ${state.yearFilter} (loading...)`;
+          return;
+        }
+        let count = 0;
+        for (const p of IMPL_PINS) {
+          if (isPinVisibleByFilter(p)) count += 1;
+        }
+        tlReadout.textContent = `Through ${state.yearFilter}: ${fmt(count)} dated`;
+      }
+
+      function stopTimeline() {
+        if (tlTimer) {
+          clearInterval(tlTimer);
+          tlTimer = null;
+        }
+        state.timelinePlaying = false;
+        tlPlayBtn.classList.remove('active');
+        tlPlayBtn.setAttribute('aria-pressed', 'false');
+        tlPlayBtn.textContent = 'Play 2013-2026';
+      }
+
+      function setYearFilter(yr) {
+        state.yearFilter = yr == null ? null : Math.max(2013, Math.min(2026, yr));
+        if (state.yearFilter != null) {
+          if (state.mode === 'planned') {
+            state.mode = 'implemented';
+            modeSwitch.querySelectorAll('.seg-btn').forEach((b) => {
+              const on = b.getAttribute('data-mode') === 'implemented';
+              b.classList.toggle('active', on);
+              b.setAttribute('aria-selected', on ? 'true' : 'false');
+            });
+          }
+          ensureImplPins();
+        }
+        updateTimelineReadout();
+        writeUrlState();
+      }
+
+      function toggleTimelinePlay() {
+        if (state.timelinePlaying) {
+          stopTimeline();
+          return;
+        }
+        ensureImplPins();
+        state.timelinePlaying = true;
+        tlPlayBtn.classList.add('active');
+        tlPlayBtn.setAttribute('aria-pressed', 'true');
+        tlPlayBtn.textContent = 'Pause';
+        const startYr = state.yearFilter == null || state.yearFilter >= 2026 ? 2013 : state.yearFilter;
+        setYearFilter(startYr);
+        tlTimer = setInterval(() => {
+          if (state.yearFilter == null || state.yearFilter >= 2026) {
+            stopTimeline();
+            return;
+          }
+          setYearFilter(state.yearFilter + 1);
+        }, REDUCED_MOTION ? 950 : 650);
+      }
+
+      function focusBbox(minLon, minLat, maxLon, maxLat, padFactor = 1.35) {
+        const wx0 = lonToWx(minLon), wx1 = lonToWx(maxLon);
+        const wy0 = latToWy(maxLat), wy1 = latToWy(minLat);
+        targetCam.wx = (wx0 + wx1) / 2;
+        targetCam.wy = (wy0 + wy1) / 2;
+        const spanWx = Math.max(0.0005, (wx1 - wx0) * padFactor);
+        const spanWy = Math.max(0.0005, (wy1 - wy0) * padFactor);
+        const desiredZ = Math.min(Math.log2(W / (spanWx * 256)), Math.log2(H / (spanWy * 256)));
+        targetCam.z = Math.max(3.4, Math.min(13.8, desiredZ));
+      }
+
+      function focusTawarajKheda() {
+        if (!COMPANION || !COMPANION.tawaraj_kheda) return;
+        const tk = COMPANION.tawaraj_kheda;
+        let [minLon, minLat, maxLon, maxLat] = tk.bbox || [76.257, 18.340, 76.290, 18.389];
+        for (const line of (tk.streams || [])) {
+          for (const pt of line) {
+            if (pt[0] < minLon) minLon = pt[0];
+            if (pt[0] > maxLon) maxLon = pt[0];
+            if (pt[1] < minLat) minLat = pt[1];
+            if (pt[1] > maxLat) maxLat = pt[1];
+          }
+        }
+        state.tawarajActive = true;
+        state.selectedWsId = null;
+        state.selectedProject = null;
+        state.selectedPin = null;
+        setBasemap('satellite');
+        syncCompanionControls();
+        focusBbox(minLon, minLat, maxLon, maxLat, 1.24);
+        triggerRipple((minLon + maxLon) / 2, (minLat + maxLat) / 2, '#83d9bd');
+        writeUrlState();
+        renderInspector();
       }
 
       function moveSegPill() {}
@@ -1254,14 +1561,7 @@
         }
         const b = computeBounds(list);
         if (!b) return;
-        const wx0 = lonToWx(b.minLon), wx1 = lonToWx(b.maxLon);
-        const wy0 = latToWy(b.maxLat), wy1 = latToWy(b.minLat);
-        targetCam.wx = (wx0 + wx1) / 2;
-        targetCam.wy = (wy0 + wy1) / 2;
-        const spanWx = Math.max(0.0012, (wx1 - wx0) * padFactor);
-        const spanWy = Math.max(0.0012, (wy1 - wy0) * padFactor);
-        const desiredZ = Math.min(Math.log2(W / (spanWx * 256)), Math.log2(H / (spanWy * 256)));
-        targetCam.z = Math.max(3.4, Math.min(13.2, desiredZ));
+        focusBbox(b.minLon, b.minLat, b.maxLon, b.maxLat, padFactor);
       }
 
       function getFilteredWatersheds() {
@@ -1342,6 +1642,48 @@
           }
         }
         return inside;
+      }
+
+      function traceLine(coords) {
+        if (!coords || coords.length < 2) return;
+        const [x0, y0] = project(coords[0][0], coords[0][1]);
+        ctx.moveTo(x0, y0);
+        for (let i = 1; i < coords.length; i++) {
+          const [x, y] = project(coords[i][0], coords[i][1]);
+          ctx.lineTo(x, y);
+        }
+      }
+
+      function traceLineGeom(geom) {
+        if (!geom) return;
+        if (geom.type === 'LineString') {
+          traceLine(geom.coordinates);
+        } else if (geom.type === 'MultiLineString') {
+          for (const line of geom.coordinates) traceLine(line);
+        }
+      }
+
+      function showingIndividualPins() {
+        return Boolean(IMPL_PINS) && state.mode !== 'planned' && (cam.z >= 8.6 || state.yearFilter != null);
+      }
+
+      function hitTestPin(mx, my) {
+        if (!showingIndividualPins()) return null;
+        let best = null;
+        let bestD2 = 121; // 11px hit radius
+        for (const p of IMPL_PINS) {
+          if (!isPinVisibleByFilter(p)) continue;
+          const [x, y] = project(p.lon, p.lat);
+          if (x < -12 || x > W + 12 || y < -12 || y > H + 12) continue;
+          const dx = x - mx;
+          const dy = y - my;
+          const d2 = dx * dx + dy * dy;
+          if (d2 < bestD2) {
+            bestD2 = d2;
+            best = p;
+          }
+        }
+        return best;
       }
 
       function hitTestWatershed(lon, lat, list) {
@@ -1449,6 +1791,11 @@
           ctx.stroke();
         }
 
+        // Auto lazy-load 4,924 individual GPS pins once user zooms close enough
+        if (targetCam.z >= 8.2 && !IMPL_PINS && !pinsLoading) {
+          ensureImplPins();
+        }
+
         // 2. Draw all 234 watershed polygons
         const filtered = getFilteredWatersheds();
         const matchSet = new Set(filtered.map((w) => w.id));
@@ -1465,6 +1812,83 @@
           ctx.strokeStyle = sty.stroke;
           ctx.lineWidth = sty.lw;
           ctx.stroke();
+        }
+
+        // 2b. Real India-WRIS river polylines clipped inside VVKI's 234 watersheds (988 web channels)
+        if (state.showRivers && COMPANION && COMPANION.river_channels) {
+          const isSat = satAlpha > 0.4;
+          const lwActive = Math.min(2.4, Math.max(0.95, 0.85 + (cam.z - 4) * 0.22));
+          const lwOther = Math.min(1.65, Math.max(0.65, 0.6 + (cam.z - 4) * 0.14));
+
+          ctx.save();
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+
+          ctx.beginPath();
+          for (const rc of COMPANION.river_channels) {
+            if (rc.impl) continue;
+            if (state.stateFilter !== 'all' && rc.state !== state.stateFilter) continue;
+            traceLineGeom(rc.g);
+          }
+          ctx.strokeStyle = isSat ? 'rgba(125, 211, 252, 0.48)' : 'rgba(56, 189, 248, 0.30)';
+          ctx.lineWidth = lwOther;
+          ctx.stroke();
+
+          ctx.beginPath();
+          for (const rc of COMPANION.river_channels) {
+            if (!rc.impl) continue;
+            if (state.stateFilter !== 'all' && rc.state !== state.stateFilter) continue;
+            traceLineGeom(rc.g);
+          }
+          ctx.strokeStyle = isSat ? 'rgba(125, 211, 252, 0.88)' : 'rgba(56, 189, 248, 0.72)';
+          ctx.lineWidth = lwActive;
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        // 2c. Tawaraj Kheda (Dharashiv, Maharashtra) micro-drainage streams & village boundary
+        if (COMPANION && COMPANION.tawaraj_kheda && (state.tawarajActive || cam.z >= 8.2)) {
+          const tk = COMPANION.tawaraj_kheda;
+          ctx.save();
+          // 3 micro-watershed borders
+          ctx.setLineDash([5, 3]);
+          ctx.fillStyle = 'rgba(56, 189, 248, 0.08)';
+          ctx.strokeStyle = 'rgba(125, 211, 252, 0.78)';
+          ctx.lineWidth = 1.25;
+          for (const b of (tk.borders || [])) {
+            ctx.beginPath();
+            traceGeom({ type: b.t, coordinates: b.c });
+            ctx.fill();
+            ctx.stroke();
+          }
+          ctx.setLineDash([]);
+
+          // 10.31 sq km village boundary polygon
+          ctx.fillStyle = 'rgba(71, 204, 94, 0.16)';
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 2.0;
+          for (const vp of (tk.village_polys || [])) {
+            ctx.beginPath();
+            traceGeom({ type: 'Polygon', coordinates: vp });
+            ctx.fill();
+            ctx.stroke();
+          }
+
+          // 285 micro-drainage stream polylines
+          const sLw = Math.min(2.2, Math.max(0.95, 0.9 + Math.max(0, cam.z - 9) * 0.28));
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.beginPath();
+          for (const line of (tk.streams || [])) traceLine(line);
+          if (cam.z >= 10) {
+            ctx.strokeStyle = 'rgba(56, 189, 248, 0.34)';
+            ctx.lineWidth = sLw + 2.0;
+            ctx.stroke();
+          }
+          ctx.strokeStyle = '#83d9bd';
+          ctx.lineWidth = sLw;
+          ctx.stroke();
+          ctx.restore();
         }
 
         // 3. Animated hydrological flow particles (domain-native river current)
@@ -1492,37 +1916,72 @@
           }
         }
 
-        // 4. Geotagged structure clusters with serene hydrological recharge rings
-        for (const c of DATA.clusters) {
-          if (state.stateFilter !== 'all' && c.state !== state.stateFilter) continue;
-          if (state.selectedProject && c.proj !== state.selectedProject) continue;
-          const val = state.mode === 'implemented' ? c.impl : state.mode === 'planned' ? c.plan : c.n;
-          if (!val) continue;
-          const [x, y] = project(c.lon, c.lat);
-          if (x < -20 || x > W + 20 || y < -20 || y > H + 20) continue;
-          const r = Math.max(2.5, Math.min(13, 1.8 + Math.log10(val + 1) * 2.8));
-          const color = state.mode === 'planned' ? '#ffb703' : (c.impl > 0 ? '#47cc5e' : '#38bdf8');
-
-          // Ambient calm aquifer ring on major implemented clusters
-          if (state.flowActive && !REDUCED_MOTION && c.impl >= 60 && state.mode !== 'planned') {
-            const phase = ((animTick * 0.012) + (c.lon * 3.1 + c.lat * 2.7)) % 1;
-            const ringR = r + phase * 16;
+        // 4. Individual clickable 4,924 GPS pins (high zoom / timeline active) OR 94 aggregated clusters
+        if (showingIndividualPins()) {
+          const baseR = cam.z >= 11.2 ? 4.4 : cam.z >= 9.4 ? 3.5 : 2.6;
+          let inView = 0;
+          for (const p of IMPL_PINS) {
+            if (!isPinVisibleByFilter(p)) continue;
+            const [x, y] = project(p.lon, p.lat);
+            if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue;
+            inView += 1;
             ctx.beginPath();
-            ctx.arc(x, y, ringR, 0, Math.PI * 2);
-            ctx.strokeStyle = `rgba(71, 204, 94, ${(0.42 * (1 - phase)).toFixed(2)})`;
-            ctx.lineWidth = 1.2;
+            ctx.arc(x, y, baseR, 0, Math.PI * 2);
+            ctx.fillStyle = PIN_COLORS[p.type] || '#ffb703';
+            ctx.fill();
+            ctx.strokeStyle = '#050029';
+            ctx.lineWidth = 0.9;
             ctx.stroke();
           }
+          // Highlight hovered / selected pin crisply on top
+          for (const hi of [state.hoveredPin, state.selectedPin]) {
+            if (!hi || !isPinVisibleByFilter(hi)) continue;
+            const [hx, hy] = project(hi.lon, hi.lat);
+            if (hx < -20 || hx > W + 20 || hy < -20 || hy > H + 20) continue;
+            ctx.beginPath();
+            ctx.arc(hx, hy, baseR + 2.6, 0, Math.PI * 2);
+            ctx.fillStyle = PIN_COLORS[hi.type] || '#47cc5e';
+            ctx.fill();
+            ctx.strokeStyle = '#ffffff';
+            ctx.lineWidth = 2.1;
+            ctx.stroke();
+          }
+          setPinHint(`Showing ${fmt(inView)} individual GPS pins in view (click any pin to inspect)`);
+        } else {
+          for (const c of DATA.clusters) {
+            if (state.stateFilter !== 'all' && c.state !== state.stateFilter) continue;
+            if (state.selectedProject && c.proj !== state.selectedProject) continue;
+            const val = state.mode === 'implemented' ? c.impl : state.mode === 'planned' ? c.plan : c.n;
+            if (!val) continue;
+            const [x, y] = project(c.lon, c.lat);
+            if (x < -20 || x > W + 20 || y < -20 || y > H + 20) continue;
+            const r = Math.max(2.5, Math.min(13, 1.8 + Math.log10(val + 1) * 2.8));
+            const color = state.mode === 'planned' ? '#ffb703' : (c.impl > 0 ? '#47cc5e' : '#38bdf8');
 
-          ctx.beginPath();
-          ctx.arc(x, y, r, 0, Math.PI * 2);
-          ctx.fillStyle = color;
-          ctx.globalAlpha = 0.82;
-          ctx.fill();
-          ctx.globalAlpha = 1;
-          ctx.strokeStyle = '#050029';
-          ctx.lineWidth = 1.1;
-          ctx.stroke();
+            // Ambient calm aquifer ring on major implemented clusters
+            if (state.flowActive && !REDUCED_MOTION && c.impl >= 60 && state.mode !== 'planned') {
+              const phase = ((animTick * 0.012) + (c.lon * 3.1 + c.lat * 2.7)) % 1;
+              const ringR = r + phase * 16;
+              ctx.beginPath();
+              ctx.arc(x, y, ringR, 0, Math.PI * 2);
+              ctx.strokeStyle = `rgba(71, 204, 94, ${(0.42 * (1 - phase)).toFixed(2)})`;
+              ctx.lineWidth = 1.2;
+              ctx.stroke();
+            }
+
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fillStyle = color;
+            ctx.globalAlpha = 0.82;
+            ctx.fill();
+            ctx.globalAlpha = 1;
+            ctx.strokeStyle = '#050029';
+            ctx.lineWidth = 1.1;
+            ctx.stroke();
+          }
+          if (!pinsLoading) {
+            setPinHint('Zoom in (z >= 8.6), scrub timeline, or click a project to inspect individual GPS pins');
+          }
         }
 
         // 5. Click sonar ripples
@@ -1544,26 +2003,48 @@
           ctx.globalAlpha = 1;
         }
 
-        // 6. Selected watershed callout label
-        if (state.selectedWsId != null) {
+        // 6. Selected callout label (GPS pin, Tawaraj Kheda, or Watershed)
+        let callout = null;
+        if (state.selectedPin && state.hoveredPin !== state.selectedPin) {
+          callout = {
+            lon: state.selectedPin.lon,
+            lat: state.selectedPin.lat,
+            label: `${state.selectedPin.type} (${state.selectedPin.id})`,
+            border: PIN_COLORS[state.selectedPin.type] || '#47cc5e',
+          };
+        } else if (state.tawarajActive) {
+          callout = {
+            lon: 76.274,
+            lat: 18.389,
+            label: 'Tawaraj Kheda Village & 288 Micro-Drainage Streams (MH)',
+            border: '#83d9bd',
+          };
+        } else if (state.selectedWsId != null) {
           const sel = DATA.watersheds.find((w) => w.id === state.selectedWsId);
           if (sel) {
-            const [sx, sy] = project(sel.lon, sel.lat);
-            ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
-            const label = `${sel.river} (${sel.ws})`;
-            const tw = ctx.measureText(label).width;
-            const bx = Math.max(10, Math.min(W - tw - 22, sx - tw / 2 - 8));
-            const by = Math.max(10, sy - 28);
-            ctx.fillStyle = 'rgba(5, 0, 41, 0.92)';
-            ctx.strokeStyle = '#38bdf8';
-            ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.roundRect(bx, by, tw + 16, 22, 6);
-            ctx.fill();
-            ctx.stroke();
-            ctx.fillStyle = '#ffffff';
-            ctx.fillText(label, bx + 8, by + 15);
+            callout = {
+              lon: sel.lon,
+              lat: sel.lat,
+              label: `${sel.river} (${sel.ws})`,
+              border: '#38bdf8',
+            };
           }
+        }
+        if (callout) {
+          const [sx, sy] = project(callout.lon, callout.lat);
+          ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
+          const tw = ctx.measureText(callout.label).width;
+          const bx = Math.max(10, Math.min(W - tw - 22, sx - tw / 2 - 8));
+          const by = Math.max(10, sy - 28);
+          ctx.fillStyle = 'rgba(5, 0, 41, 0.92)';
+          ctx.strokeStyle = callout.border;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.roundRect(bx, by, tw + 16, 22, 6);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#ffffff';
+          ctx.fillText(callout.label, bx + 8, by + 15);
         }
 
         requestAnimationFrame(renderFrame);
@@ -1591,6 +2072,108 @@
         const tagsTitleEl = document.getElementById('inspTagsTitle');
         const tagsEl = document.getElementById('inspTags');
         const actionsEl = document.getElementById('inspActions');
+
+        // Case 1: Individual GPS structure pin selected
+        if (state.selectedPin) {
+          const pin = state.selectedPin;
+          titleEl.textContent = pin.type;
+          subEl.textContent = `${pin.id} / ${pin.village ? pin.village + ', ' : ''}${pin.district ? pin.district + ', ' : ''}${pin.state}`;
+          clearBtn.hidden = false;
+
+          metricsEl.innerHTML = `
+            <div class="mini-stat"><strong>${pin.year ? esc(pin.year) : 'Undated'}</strong><span>Construction year</span></div>
+            <div class="mini-stat"><strong>${esc(pin.status)}</strong><span>Field status</span></div>
+            <div class="mini-stat"><strong>${pin.pop ? fmt(pin.pop) : 'N/A'}</strong><span>Village population</span></div>
+            <div class="mini-stat"><strong>${esc(pin.ws || 'N/A')}</strong><span>Watershed code</span></div>
+          `;
+
+          barTitleEl.textContent = 'Geotagged structure dossier';
+          barsEl.innerHTML = `
+            <div class="bar-row"><div class="bar-head"><span>River &amp; basin</span><span class="val">${esc(pin.river || 'N/A')} (${esc(pin.basin || 'India')})</span></div></div>
+            <div class="bar-row"><div class="bar-head"><span>Project code</span><span class="val">${esc(pin.project || 'VVKI')}</span></div></div>
+            <div class="bar-row"><div class="bar-head"><span>Taluk / block</span><span class="val">${esc(pin.taluk || 'N/A')}</span></div></div>
+            <div class="bar-row"><div class="bar-head"><span>WGS84 coordinates</span><span class="val">${pin.lat.toFixed(5)}N, ${pin.lon.toFixed(5)}E</span></div></div>
+          `;
+
+          tagsTitleEl.textContent = 'Funding & registry metadata';
+          const pTags = [
+            `<span class="tag-chip impl">${esc(pin.type)}</span>`,
+            pin.csr ? `<span class="tag-chip">${esc(pin.csr)}</span>` : '',
+            pin.sub ? `<span class="tag-chip">${esc(pin.sub)}</span>` : '',
+            `<span class="tag-chip">ID ${esc(pin.id)}</span>`,
+          ].filter(Boolean);
+          tagsEl.innerHTML = pTags.join('');
+
+          const parentWs = DATA.watersheds.find((w) => w.ws === pin.ws);
+          const isSat = state.basemap === 'satellite';
+          actionsEl.innerHTML = `
+            ${parentWs ? `<button class="btn-primary" id="pinParentWsBtn" type="button">Inspect ${esc(parentWs.river)} Watershed</button>` : '<a class="btn-primary" href="#upload-packs">Download GPS Pack</a>'}
+            <button class="btn-secondary" id="toggleSatPinBtn" type="button">${isSat ? 'Cosmic Map' : 'Satellite View'}</button>
+          `;
+          if (parentWs) {
+            document.getElementById('pinParentWsBtn').addEventListener('click', () => {
+              state.selectedPin = null;
+              state.selectedWsId = parentWs.id;
+              focusWatersheds([parentWs], 1.8);
+              triggerRipple(parentWs.lon, parentWs.lat, '#47cc5e');
+              renderInspector();
+            });
+          }
+          document.getElementById('toggleSatPinBtn').addEventListener('click', () => {
+            setBasemap(state.basemap === 'satellite' ? 'cosmic' : 'satellite');
+            renderInspector();
+          });
+          return;
+        }
+
+        // Case 2: Tawaraj Kheda (Dharashiv, Maharashtra) micro-drainage focus
+        if (state.tawarajActive) {
+          titleEl.textContent = 'Tawaraj Kheda (Maharashtra)';
+          subEl.textContent = 'Dharashiv (Osmanabad) micro-drainage & village watershed';
+          clearBtn.hidden = false;
+
+          metricsEl.innerHTML = `
+            <div class="mini-stat"><strong>10.31 km²</strong><span>1,031 ha village boundary</span></div>
+            <div class="mini-stat"><strong>288</strong><span>Micro-drainage streams</span></div>
+            <div class="mini-stat"><strong>3</strong><span>Micro-watershed borders</span></div>
+            <div class="mini-stat"><strong>Dharashiv</strong><span>Maharashtra district</span></div>
+          `;
+
+          barTitleEl.textContent = 'Companion GIS layers merged';
+          barsEl.innerHTML = `
+            <div class="bar-row">
+              <div class="bar-head"><span>Micro-drainage stream polylines</span><span class="val">288</span></div>
+              <div class="bar-track"><div class="bar-fill" style="transform:scaleX(1); background:var(--mint);"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head"><span>Micro-watershed borders</span><span class="val">3</span></div>
+              <div class="bar-track"><div class="bar-fill" style="transform:scaleX(0.14); background:var(--sky);"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head"><span>Village boundary polygon</span><span class="val">1</span></div>
+              <div class="bar-track"><div class="bar-fill" style="transform:scaleX(0.08); background:var(--emerald);"></div></div>
+            </div>
+          `;
+
+          tagsTitleEl.textContent = 'Source & alignment';
+          tagsEl.innerHTML = `
+            <span class="tag-chip impl">Maharashtra micro-watershed</span>
+            <span class="tag-chip">VVKI ArcGIS (Tawaraj_Kheda)</span>
+            <span class="tag-chip">WGS84 RFC 7946</span>
+            <span class="tag-chip">18.36N, 76.27E</span>
+          `;
+
+          const isSat = state.basemap === 'satellite';
+          actionsEl.innerHTML = `
+            <a class="btn-primary" href="../../docs/water/upload-packs/06-tawaraj-kheda-maharashtra.geojson" download>Download Tawaraj GeoJSON</a>
+            <button class="btn-secondary" id="toggleSatTkBtn" type="button">${isSat ? 'Cosmic Map' : 'Satellite View'}</button>
+          `;
+          document.getElementById('toggleSatTkBtn').addEventListener('click', () => {
+            setBasemap(state.basemap === 'satellite' ? 'cosmic' : 'satellite');
+            renderInspector();
+          });
+          return;
+        }
 
         const sel = state.selectedWsId != null ? DATA.watersheds.find((w) => w.id === state.selectedWsId) : null;
 
@@ -1744,9 +2327,26 @@
       }
 
       function renderTables() {
-        // 1. Upload packs
+        // 1. Upload packs (6 core + 2 companion GIS overlays = 8 bundles)
         const packsBody = document.getElementById('packsBody');
-        packsBody.innerHTML = DATA.upload_packs.map((pk) => {
+        const allPacks = [
+          ...DATA.upload_packs,
+          {
+            id: 'tawaraj-kheda',
+            title: 'Tawaraj Kheda Village & Micro-Drainage (Maharashtra)',
+            scope: '10.31 km² village boundary, 3 micro-borders, 288 micro-drainage streams',
+            target: 'Restor / Local Maharashtra Watershed GIS',
+            geojson: '../../docs/water/upload-packs/06-tawaraj-kheda-maharashtra.geojson',
+          },
+          {
+            id: 'india-wris-rivers',
+            title: 'India-WRIS River Channels Inside VVKI Watersheds',
+            scope: '1,074 river polylines clipped to all 234 VVKI watersheds',
+            target: 'QGIS / FERM / Hydrological Overlay',
+            geojson: '../../docs/water/upload-packs/07-vvki-watershed-river-channels.geojson',
+          },
+        ];
+        packsBody.innerHTML = allPacks.map((pk) => {
           const links = [];
           if (pk.geojson) links.push(`<a class="dl-link" href="${esc(pk.geojson)}" download>GeoJSON</a>`);
           if (pk.kml) links.push(`<a class="dl-link" href="${esc(pk.kml)}" download>KML</a>`);
@@ -1782,8 +2382,13 @@
             const code = btn.getAttribute('data-proj');
             state.selectedProject = code;
             state.selectedWsId = null;
+            state.selectedPin = null;
+            state.tawarajActive = false;
             state.stateFilter = 'all';
             stateFilterEl.value = 'all';
+            syncCompanionControls();
+            ensureImplPins();
+            updateTimelineReadout();
             writeUrlState();
             const matched = getFilteredWatersheds();
             focusWatersheds(matched, 1.8);
@@ -1824,6 +2429,10 @@
           state.stateFilter = stateFilterEl.value;
           state.selectedProject = null;
           state.selectedWsId = null;
+          state.selectedPin = null;
+          state.tawarajActive = false;
+          syncCompanionControls();
+          updateTimelineReadout();
           writeUrlState();
           focusWatersheds(getFilteredWatersheds(), 1.45);
           renderInspector();
@@ -1832,6 +2441,9 @@
         searchInputEl.addEventListener('input', () => {
           state.query = searchInputEl.value;
           state.selectedProject = null;
+          state.selectedPin = null;
+          state.tawarajActive = false;
+          syncCompanionControls();
           writeUrlState();
           const matches = getFilteredWatersheds();
           if (state.query.trim().length >= 2 && matches.length) {
@@ -1846,17 +2458,55 @@
         basemapSwitch.querySelectorAll('.bm-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
             setBasemap(btn.getAttribute('data-basemap'));
-            if (state.selectedWsId != null) renderInspector();
+            if (state.selectedWsId != null || state.selectedPin || state.tawarajActive) renderInspector();
           });
         });
 
+        // Companion GIS overlay toggles: India-WRIS Rivers & Tawaraj Kheda (Maharashtra)
+        riversToggleBtn.addEventListener('click', () => {
+          state.showRivers = !state.showRivers;
+          syncCompanionControls();
+          writeUrlState();
+        });
+
+        tawarajJumpBtn.addEventListener('click', () => {
+          if (state.tawarajActive) {
+            state.tawarajActive = false;
+            syncCompanionControls();
+            targetCam.wx = INDIA_CENTER.wx;
+            targetCam.wy = INDIA_CENTER.wy;
+            targetCam.z = indiaZoom();
+            writeUrlState();
+            renderInspector();
+          } else {
+            focusTawarajKheda();
+          }
+        });
+
+        // Construction Timeline Scrubber (2013-2026)
+        tlPlayBtn.addEventListener('click', toggleTimelinePlay);
+        tlAllBtn.addEventListener('click', () => {
+          stopTimeline();
+          setYearFilter(null);
+        });
+        yearSlider.addEventListener('input', () => {
+          stopTimeline();
+          setYearFilter(parseInt(yearSlider.value, 10));
+        });
+
         document.getElementById('clearSelBtn').addEventListener('click', () => {
+          stopTimeline();
           state.selectedWsId = null;
           state.selectedProject = null;
+          state.selectedPin = null;
+          state.tawarajActive = false;
           state.stateFilter = 'all';
           state.query = '';
+          state.yearFilter = null;
           stateFilterEl.value = 'all';
           searchInputEl.value = '';
+          syncCompanionControls();
+          updateTimelineReadout();
           targetCam.wx = INDIA_CENTER.wx;
           targetCam.wy = INDIA_CENTER.wy;
           targetCam.z = indiaZoom();
@@ -1881,13 +2531,17 @@
           flowToggleBtn.textContent = state.flowActive ? '~' : '||';
         });
 
-        // Keyboard shortcut `/` for search
+        // Keyboard shortcut `/` for search and Escape to clear active selection
         window.addEventListener('keydown', (e) => {
           if (e.key === '/' && document.activeElement !== searchInputEl && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
             e.preventDefault();
             searchInputEl.focus();
-          } else if (e.key === 'Escape' && state.selectedWsId != null) {
+          } else if (e.key === 'Escape' && (state.selectedPin || state.selectedWsId != null || state.tawarajActive)) {
+            state.selectedPin = null;
             state.selectedWsId = null;
+            state.tawarajActive = false;
+            syncCompanionControls();
+            writeUrlState();
             renderInspector();
           }
         });
@@ -1918,6 +2572,24 @@
           }
 
           if (!DATA) return;
+          const pinHit = hitTestPin(mx, my);
+          if (pinHit) {
+            state.hoveredPin = pinHit;
+            state.hoveredWsId = null;
+            canvas.style.cursor = 'pointer';
+            tooltip.innerHTML = `
+              <div class="tt-title">${esc(pinHit.type)} (${esc(pinHit.id)})</div>
+              <div class="tt-meta">${esc(pinHit.village ? pinHit.village + ', ' : '')}${esc(pinHit.district ? pinHit.district + ', ' : '')}${esc(pinHit.state)}</div>
+              <div class="tt-stats">Year: ${pinHit.year ? esc(pinHit.year) : 'Undated'} / Partner: ${esc(pinHit.csr || 'VVKI')}</div>
+            `;
+            const tx = Math.max(12, Math.min(W - 260, mx + 14));
+            const ty = Math.max(12, Math.min(H - 90, my - 18));
+            tooltip.style.transform = `translate(${tx}px, ${ty}px)`;
+            tooltip.classList.add('show');
+            return;
+          }
+
+          state.hoveredPin = null;
           const [lon, lat] = unproject(mx, my);
           const hit = hitTestWatershed(lon, lat, getFilteredWatersheds());
           state.hoveredWsId = hit ? hit.id : null;
@@ -1926,7 +2598,7 @@
           if (hit) {
             tooltip.innerHTML = `
               <div class="tt-title">${esc(hit.river)} (${esc(hit.ws)})</div>
-              <div class="tt-meta">${esc(hit.dist ? hit.dist + ', ' : '')}${esc(hit.state)} — ${fmt(hit.area)} km²</div>
+              <div class="tt-meta">${esc(hit.dist ? hit.dist + ', ' : '')}${esc(hit.state)} (${fmt(hit.area)} km²)</div>
               <div class="tt-stats">Implemented: ${fmt(hit.impl)} / Planned: ${fmt(hit.plan)}</div>
             `;
             const tx = Math.max(12, Math.min(W - 260, mx + 14));
@@ -1944,10 +2616,26 @@
           canvas.classList.remove('dragging');
           if (!didDrag && DATA) {
             const rect = canvas.getBoundingClientRect();
-            const [lon, lat] = unproject(e.clientX - rect.left, e.clientY - rect.top);
+            const mx = e.clientX - rect.left;
+            const my = e.clientY - rect.top;
+            const pinHit = hitTestPin(mx, my);
+            if (pinHit) {
+              state.selectedPin = pinHit;
+              state.tawarajActive = false;
+              tooltip.classList.remove('show');
+              syncCompanionControls();
+              triggerRipple(pinHit.lon, pinHit.lat, PIN_COLORS[pinHit.type] || '#47cc5e');
+              renderInspector();
+              return;
+            }
+            const [lon, lat] = unproject(mx, my);
             const hit = hitTestWatershed(lon, lat, getFilteredWatersheds());
             if (hit) {
+              state.selectedPin = null;
+              state.tawarajActive = false;
               state.selectedWsId = hit.id;
+              syncCompanionControls();
+              if (hit.impl > 0) ensureImplPins();
               focusWatersheds([hit], 2.5);
               triggerRipple(hit.lon, hit.lat, hit.impl > 0 ? '#47cc5e' : '#38bdf8');
               renderInspector();
@@ -1957,6 +2645,7 @@
 
         canvas.addEventListener('pointerleave', () => {
           state.hoveredWsId = null;
+          state.hoveredPin = null;
           tooltip.classList.remove('show');
         });
 
@@ -1975,9 +2664,17 @@
         wireEvents();
 
         try {
-          const res = await fetch('../../docs/water/vvki-water-atlas-web.json');
+          const [res, compRes] = await Promise.all([
+            fetch('../../docs/water/vvki-water-atlas-web.json'),
+            fetch('../../docs/water/vvki-companion-gis-web.json').catch((err) => ({ ok: false, status: err.message })),
+          ]);
           if (!res.ok) throw new Error(`HTTP ${res.status} loading watershed dataset`);
           DATA = await res.json();
+          if (compRes && compRes.ok) {
+            COMPANION = await compRes.json();
+          } else {
+            setPinHint('Companion river & micro-drainage overlays unavailable right now');
+          }
         } catch (err) {
           const eb = document.getElementById('errorBanner');
           eb.textContent = `Could not load the VVKI watershed dataset (${err.message}). Refresh the page or open the source ArcGIS dashboard directly.`;
@@ -2013,22 +2710,28 @@
         });
         moveSegPill();
 
-        // Sync initial basemap toggle
+        // Sync initial basemap, companion overlays & timeline controls
         setBasemap(state.basemap);
         satAlpha = state.basemap === 'satellite' ? 1 : 0;
+        syncCompanionControls();
+        updateTimelineReadout();
 
         // Sync reduced-motion initial button state
         flowToggleBtn.setAttribute('aria-pressed', state.flowActive ? 'true' : 'false');
         flowToggleBtn.textContent = state.flowActive ? '~' : '||';
 
-        // Focus initial view on full India if no filter active, else fit matched watersheds
-        if (state.stateFilter === 'all' && !state.selectedProject && !state.query) {
+        // Focus initial view (Tawaraj Kheda, filtered project/state, or full India)
+        if (state.tawarajActive && COMPANION && COMPANION.tawaraj_kheda) {
+          focusTawarajKheda();
+        } else if (state.stateFilter === 'all' && !state.selectedProject && !state.query) {
           targetCam.wx = INDIA_CENTER.wx;
           targetCam.wy = INDIA_CENTER.wy;
           targetCam.z = indiaZoom();
         } else {
           focusWatersheds(getFilteredWatersheds(), 1.35);
+          if (state.selectedProject) ensureImplPins();
         }
+        if (state.yearFilter != null) ensureImplPins();
         cam.wx = targetCam.wx;
         cam.wy = targetCam.wy;
         cam.z = targetCam.z;

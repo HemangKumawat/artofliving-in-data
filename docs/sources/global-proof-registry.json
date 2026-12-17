@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0-global-proof",
   "summary": {
-    "generated_utc": "2026-12-17T12:14:19Z",
-    "total_sources": 121,
+    "generated_utc": "2026-12-17T13:35:33Z",
+    "total_sources": 120,
     "country_count": 29,
     "language_count": 24,
     "by_type": {
@@ -11,10 +11,10 @@
       "press_media": 5,
       "filings_registries": 14,
       "wikipedia_multilang": 47,
-      "official_regional": 37
+      "official_regional": 36
     },
     "countries": {
-      "India": 51,
+      "India": 50,
       "United States": 17,
       "Global": 11,
       "Global / Europe": 4,
@@ -45,7 +45,7 @@
       "Japan": 1
     },
     "languages": {
-      "English": 77,
+      "English": 76,
       "Multilingual": 4,
       "German": 3,
       "Spanish": 3,
@@ -382,18 +382,6 @@
     },
     {
       "id": "src-024",
-      "title": "ArcGIS StoryMap — Art of Living River Rejuvenation Projects (India GIS)",
-      "url": "https://storymaps.arcgis.com/stories/e0838ab9b8ef477fb7b408baad4c6237",
-      "publisher": "VVKI River Rejuvenation GIS Team (ArcGIS StoryMaps)",
-      "proof_type": "official_regional",
-      "country": "India",
-      "language": "English",
-      "pillar": "River Rejuvenation & Watershed GIS",
-      "year": "2026",
-      "summary": "Interactive geospatial narrative documenting river rejuvenation basins, field action plans, and watershed hydrology across Indian states."
-    },
-    {
-      "id": "src-025",
       "title": "Wikimedia Commons — 1,894 Open-License Art of Living & Gurudev Media Files",
       "url": "https://commons.wikimedia.org/w/index.php?search=%22Art+of+Living%22",
       "publisher": "Wikimedia Commons",
@@ -405,7 +393,7 @@
       "summary": "Public repository of 1,894 Creative Commons photos and media usable across Wikipedia and Wikidata."
     },
     {
-      "id": "src-026",
+      "id": "src-025",
       "title": "Inside Sri Sri Ravi Shankar's Art of Living Ashram (Indian Express Sunday Eye)",
       "url": "https://indianexpress.com/article/express-sunday-eye/inside-sri-sri-ravi-shankars-art-of-living-ashram-why-gen-z-is-seeking-purpose-and-peace-here-10681810",
       "publisher": "The Indian Express",
@@ -417,7 +405,7 @@
       "summary": "Independent national newspaper feature covering the Bengaluru International Center and Gen Z youth participation."
     },
     {
-      "id": "src-027",
+      "id": "src-026",
       "title": "World Culture Festival Comes to National Mall — The Eagle (Washington D.C.)",
       "url": "https://www.theeagleonline.com/article/2023/10/world-culture-festival-comes-to-national-mall-for-three-day-celebration-of-diversity-and-unity",
       "publisher": "The Eagle (American University, DC)",
@@ -429,7 +417,7 @@
       "summary": "Independent Washington D.C. reporting on the 4th World Culture Festival on the National Mall."
     },
     {
-      "id": "src-028",
+      "id": "src-027",
       "title": "VVKI — Vyakti Vikas Kendra India Official Social Projects Portal",
       "url": "https://vvki.artofliving.org/",
       "publisher": "VVKI Trust (Bengaluru)",
@@ -441,7 +429,7 @@
       "summary": "Primary Indian trust hub documenting 75 rivers, 70,365+ JalTara structures, 91.2M+ trees, 2.33M+ farmers, 120K+ students, and 420K+ skilled youth."
     },
     {
-      "id": "src-029",
+      "id": "src-028",
       "title": "45 Years of Impact — Official 158-Page Global Report (May 2026)",
       "url": "https://impact.artofliving.org/45years/",
       "publisher": "The Art of Living Global",
@@ -453,7 +441,7 @@
       "summary": "Comprehensive May 2026 global milestone report covering 182 countries across health, ecology, education, prisons, and peacebuilding."
     },
     {
-      "id": "src-030",
+      "id": "src-029",
       "title": "SSIAR — Official Research Repository, Evidence Finder & Resource Library",
       "url": "https://research.artofliving.org/research-repository/dashboard",
       "publisher": "Sri Sri Institute for Advanced Research",
@@ -465,7 +453,7 @@
       "summary": "Official scientific repository indexing 258+ studies, 23 partner institutions, 6 laboratories, and Timeless Compass resources."
     },
     {
-      "id": "src-031",
+      "id": "src-030",
       "title": "Art of Living Deutschland — Offizielles Portal (Deutsch)",
       "url": "https://www.artofliving.org/de-de",
       "publisher": "Art of Living Deutschland e.V.",
@@ -477,7 +465,7 @@
       "summary": "Official German-language portal for SKY Atem- & Meditationskurse, Präventionskurse, and Bad Antogast Ashram."
     },
     {
-      "id": "src-032",
+      "id": "src-031",
       "title": "El Arte de Vivir — Portal Oficial en Español (América Latina y España)",
       "url": "https://www.elartedevivir.org/",
       "publisher": "Fundación El Arte de Vivir",
@@ -489,7 +477,7 @@
       "summary": "Official Spanish-language portal across Argentina, Colombia, Mexico, Peru, Chile, and Spain."
     },
     {
-      "id": "src-033",
+      "id": "src-032",
       "title": "El Arte de Vivir Colombia — Resumen de Proyectos Sociales",
       "url": "https://www.artofliving.org/co-es/service-projects-overview",
       "publisher": "El Arte de Vivir Colombia",
@@ -501,7 +489,7 @@
       "summary": "Spanish-language documentation of Art of Living social, prison, and peace initiatives in Colombia."
     },
     {
-      "id": "src-034",
+      "id": "src-033",
       "title": "Arte de Viver Brasil — Portal Oficial (Português)",
       "url": "https://www.artofliving.org/br-pt/sobre-arte-de-viver",
       "publisher": "Arte de Viver Brasil",
@@ -513,7 +501,7 @@
       "summary": "Official Portuguese-language overview of Art of Living programs and social impact across Brazil."
     },
     {
-      "id": "src-035",
+      "id": "src-034",
       "title": "Sri Sri School of Yoga — European Portal",
       "url": "https://srisrischoolofyoga.org/eu/",
       "publisher": "Sri Sri School of Yoga",
@@ -525,7 +513,7 @@
       "summary": "Official European portal for Yoga Alliance certified teacher training and authentic Sri Sri Yoga lineages."
     },
     {
-      "id": "src-036",
+      "id": "src-035",
       "title": "Wisdom by Gurudev Sri Sri Ravi Shankar — Official Discourse Archive",
       "url": "https://wisdom.srisriravishankar.org/",
       "publisher": "Office of Gurudev Sri Sri Ravi Shankar",
@@ -537,7 +525,7 @@
       "summary": "Canonical public archive of talks, Q&A, and global peace addresses."
     },
     {
-      "id": "src-037",
+      "id": "src-036",
       "title": "VVKI Water Conservation & JalTara Official Portal",
       "url": "https://vvki.artofliving.org/water-conservation.php",
       "publisher": "vvki.artofliving.org",
@@ -549,7 +537,7 @@
       "summary": "Community-driven managed aquifer recharge, boulder check dams, JalTara recharge pits, and GIS-guided watershed restoration across drought-prone Indian river basins."
     },
     {
-      "id": "src-038",
+      "id": "src-037",
       "title": "VVKI River Rejuvenation Core Team & ISRO Advisory Council",
       "url": "https://vvki.artofliving.org/our-people/river-rejuvenation-team.php",
       "publisher": "vvki.artofliving.org",
@@ -561,7 +549,7 @@
       "summary": "Community-driven managed aquifer recharge, boulder check dams, JalTara recharge pits, and GIS-guided watershed restoration across drought-prone Indian river basins."
     },
     {
-      "id": "src-039",
+      "id": "src-038",
       "title": "Water Conservation Portal",
       "url": "https://www.waterconservation.artofliving.org/",
       "publisher": "waterconservation.artofliving.org",
@@ -573,7 +561,7 @@
       "summary": "Community-driven managed aquifer recharge, boulder check dams, JalTara recharge pits, and GIS-guided watershed restoration across drought-prone Indian river basins."
     },
     {
-      "id": "src-040",
+      "id": "src-039",
       "title": "Sri Sri University SDG 6.5.5 Water Security Report (2025)",
       "url": "https://srisriuniversity.edu.in/wp-content/uploads/2025/11/SDG-6.5.5.pdf",
       "publisher": "srisriuniversity.edu.in",
@@ -585,7 +573,7 @@
       "summary": "Community-driven managed aquifer recharge, boulder check dams, JalTara recharge pits, and GIS-guided watershed restoration across drought-prone Indian river basins."
     },
     {
-      "id": "src-041",
+      "id": "src-040",
       "title": "Mission Green Earth Portal",
       "url": "https://missiongreenearth.artofliving.org/aboutUs",
       "publisher": "missiongreenearth.artofliving.org",
@@ -597,7 +585,7 @@
       "summary": "Large-scale volunteer tree-plantation and native-ecosystem restoration campaign launched in association with the UN Millennium Campaign (UNMC) and UNEP."
     },
     {
-      "id": "src-042",
+      "id": "src-041",
       "title": "Wikipedia — Art of Living Foundation (Mission Green Earth section)",
       "url": "https://en.wikipedia.org/wiki/Art_of_Living_Foundation",
       "publisher": "en.wikipedia.org",
@@ -609,7 +597,7 @@
       "summary": "Large-scale volunteer tree-plantation and native-ecosystem restoration campaign launched in association with the UN Millennium Campaign (UNMC) and UNEP."
     },
     {
-      "id": "src-043",
+      "id": "src-042",
       "title": "NewsVoir — Art of Living & Kotak Mahindra Bank 100-Village Natural Farming (Anand)",
       "url": "https://www.newsvoir.com/release/the-art-of-living-and-kotak-mahindra-lead-natural-farming-movement-across-anand-gujarat-34830.html",
       "publisher": "newsvoir.com",
@@ -621,7 +609,7 @@
       "summary": "Low-cost, zero-chemical regenerative farming training helping smallholders reduce input debt, rebuild soil organic carbon, and transition to sustainable yields."
     },
     {
-      "id": "src-044",
+      "id": "src-043",
       "title": "Art of Living Social Projects (@artofliving_sp)",
       "url": "https://x.com/artofliving_sp/status/1819250627790135796",
       "publisher": "x.com",
@@ -633,7 +621,7 @@
       "summary": "Low-cost, zero-chemical regenerative farming training helping smallholders reduce input debt, rebuild soil organic carbon, and transition to sustainable yields."
     },
     {
-      "id": "src-045",
+      "id": "src-044",
       "title": "IAHV SDG Program Overview (Light a Home)",
       "url": "http://www.iahv.lu/en/iahv-sdg-en",
       "publisher": "iahv.lu",
@@ -645,7 +633,7 @@
       "summary": "Micro-grid and home solar electrification bringing clean lighting and evening study/livelihood hours to off-grid rural villages, paired with local youth technician training."
     },
     {
-      "id": "src-046",
+      "id": "src-045",
       "title": "IAHV Global Portal",
       "url": "https://www.iahv.org/",
       "publisher": "iahv.org",
@@ -657,7 +645,7 @@
       "summary": "Micro-grid and home solar electrification bringing clean lighting and evening study/livelihood hours to off-grid rural villages, paired with local youth technician training."
     },
     {
-      "id": "src-047",
+      "id": "src-046",
       "title": "Gift a Smile Overview (Art of Living)",
       "url": "https://www.artofliving.org/au-en/gift-smile-0",
       "publisher": "artofliving.org",
@@ -669,7 +657,7 @@
       "summary": "Tuition-free holistic primary and secondary schools providing classrooms, nutritious midday meals, uniforms, textbooks, transport, and medical care to underserved rural and tribal "
     },
     {
-      "id": "src-048",
+      "id": "src-047",
       "title": "SSRVM Educational Trust",
       "url": "https://www.ssrvm.org/",
       "publisher": "ssrvm.org",
@@ -681,7 +669,7 @@
       "summary": "Tuition-free holistic primary and secondary schools providing classrooms, nutritious midday meals, uniforms, textbooks, transport, and medical care to underserved rural and tribal "
     },
     {
-      "id": "src-049",
+      "id": "src-048",
       "title": "Sri Sri University",
       "url": "https://www.srisriuniversity.edu.in/",
       "publisher": "srisriuniversity.edu.in",
@@ -693,7 +681,7 @@
       "summary": "Accredited multidisciplinary university in Odisha (agriculture, osteopathy, architecture, management, contemplative studies) anchored alongside the pan-India SSRVM school network."
     },
     {
-      "id": "src-050",
+      "id": "src-049",
       "title": "SSRVM Educational Trust (1,300+ schools)",
       "url": "https://ssrvm.org/",
       "publisher": "ssrvm.org",
@@ -705,7 +693,7 @@
       "summary": "Accredited multidisciplinary university in Odisha (agriculture, osteopathy, architecture, management, contemplative studies) anchored alongside the pan-India SSRVM school network."
     },
     {
-      "id": "src-051",
+      "id": "src-050",
       "title": "ROR Registry (03qpz0718)",
       "url": "https://ror.org/03qpz0718",
       "publisher": "ror.org",
@@ -717,7 +705,7 @@
       "summary": "Accredited multidisciplinary university in Odisha (agriculture, osteopathy, architecture, management, contemplative studies) anchored alongside the pan-India SSRVM school network."
     },
     {
-      "id": "src-052",
+      "id": "src-051",
       "title": "Wikidata Entity Q7586288",
       "url": "https://www.wikidata.org/wiki/Q7586288",
       "publisher": "wikidata.org",
@@ -729,7 +717,7 @@
       "summary": "Accredited multidisciplinary university in Odisha (agriculture, osteopathy, architecture, management, contemplative studies) anchored alongside the pan-India SSRVM school network."
     },
     {
-      "id": "src-053",
+      "id": "src-052",
       "title": "IAHV USA — SKY Schools",
       "url": "https://us.iahv.org/iahv-programs",
       "publisher": "us.iahv.org",
@@ -741,7 +729,7 @@
       "summary": "Evidence-informed breathwork, emotional regulation, and stress-resilience curriculum for K-12 students, teachers, and school administrators (especially Title I / underserved school"
     },
     {
-      "id": "src-054",
+      "id": "src-053",
       "title": "Benevity Verified Cause (IAHV USA)",
       "url": "https://causes.benevity.org/causes/840-522178069",
       "publisher": "causes.benevity.org",
@@ -753,7 +741,7 @@
       "summary": "Evidence-informed breathwork, emotional regulation, and stress-resilience curriculum for K-12 students, teachers, and school administrators (especially Title I / underserved school"
     },
     {
-      "id": "src-055",
+      "id": "src-054",
       "title": "ClinicalTrials.gov NCT07415460 (University of Alabama)",
       "url": "https://clinicaltrials.gov/study/NCT07415460",
       "publisher": "clinicaltrials.gov",
@@ -765,7 +753,7 @@
       "summary": "Peer-led university mental health, breathwork, and leadership program with published randomized controlled trials at Yale, Harvard, Univ. of Arizona, and active clinical trials (e."
     },
     {
-      "id": "src-056",
+      "id": "src-055",
       "title": "Art of Living India — YLTP Karma Yoga",
       "url": "https://www.artofliving.org/in-en/karma-yoga/programs",
       "publisher": "artofliving.org",
@@ -777,7 +765,7 @@
       "summary": "Intensive 7-8 day grassroots leadership program equipping rural young adults (ages 18-35) to initiate village sanitation, de-addiction, water-harvesting, and education projects."
     },
     {
-      "id": "src-057",
+      "id": "src-056",
       "title": "Empowerment Model Overview",
       "url": "https://www.artofliving.org/in-ta/our-empowerment-model",
       "publisher": "artofliving.org",
@@ -789,7 +777,7 @@
       "summary": "Intensive 7-8 day grassroots leadership program equipping rural young adults (ages 18-35) to initiate village sanitation, de-addiction, water-harvesting, and education projects."
     },
     {
-      "id": "src-058",
+      "id": "src-057",
       "title": "Art of Living Prison Program (ACA Member)",
       "url": "https://www.prisonprogram.org/about-us",
       "publisher": "prisonprogram.org",
@@ -801,7 +789,7 @@
       "summary": "Breath-based trauma healing, anger reduction, and rehabilitation curriculum for incarcerated individuals, juvenile offenders, and correctional officers. Member of the American Corr"
     },
     {
-      "id": "src-059",
+      "id": "src-058",
       "title": "IAHV USA — Prison Program",
       "url": "https://us.iahv.org/portfolio/prison-program",
       "publisher": "us.iahv.org",
@@ -813,7 +801,7 @@
       "summary": "Breath-based trauma healing, anger reduction, and rehabilitation curriculum for incarcerated individuals, juvenile offenders, and correctional officers. Member of the American Corr"
     },
     {
-      "id": "src-060",
+      "id": "src-059",
       "title": "IAHV India — Freedom From Within",
       "url": "https://www.iahv.org/in-en/prison-smart-program",
       "publisher": "iahv.org",
@@ -825,7 +813,7 @@
       "summary": "Breath-based trauma healing, anger reduction, and rehabilitation curriculum for incarcerated individuals, juvenile offenders, and correctional officers. Member of the American Corr"
     },
     {
-      "id": "src-061",
+      "id": "src-060",
       "title": "Project Welcome Home Troops",
       "url": "https://projectwelcomehometroops.org/about-us",
       "publisher": "projectwelcomehometroops.org",
@@ -837,7 +825,7 @@
       "summary": "Evidence-backed SKY Breath Meditation workshops for military veterans, active-duty personnel, and families recovering from combat PTSD and operational trauma."
     },
     {
-      "id": "src-062",
+      "id": "src-061",
       "title": "VA Palo Alto Non-Inferiority RCT (PMID 36008059)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36008059/",
       "publisher": "pubmed.ncbi.nlm.nih.gov",
@@ -849,7 +837,7 @@
       "summary": "Evidence-backed SKY Breath Meditation workshops for military veterans, active-duty personnel, and families recovering from combat PTSD and operational trauma."
     },
     {
-      "id": "src-063",
+      "id": "src-062",
       "title": "Veteran HRV & Emotion Dysregulation RCT (PMID 35428258)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35428258/",
       "publisher": "pubmed.ncbi.nlm.nih.gov",
@@ -861,7 +849,7 @@
       "summary": "Evidence-backed SKY Breath Meditation workshops for military veterans, active-duty personnel, and families recovering from combat PTSD and operational trauma."
     },
     {
-      "id": "src-064",
+      "id": "src-063",
       "title": "Frontline Hospital Staff BREATH Trial Protocol (PMID 32665041)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32665041/",
       "publisher": "pubmed.ncbi.nlm.nih.gov",
@@ -873,7 +861,7 @@
       "summary": "Trauma-resilience, nervous-system decompression, and decision-making breathwork training for police officers, firefighters, paramedics, and frontline healthcare workers."
     },
     {
-      "id": "src-065",
+      "id": "src-064",
       "title": "Art of Living Germany Press — Ukraine Relief Efforts",
       "url": "https://www.artofliving.org/de-en/press/art-of-living-relief-efforts-for-Ukraine",
       "publisher": "artofliving.org",
@@ -885,7 +873,7 @@
       "summary": "Rapid volunteer-mobilized humanitarian relief combining food, shelter, and medical logistics with breath-based acute trauma-relief workshops for refugees, survivors, and aid worker"
     },
     {
-      "id": "src-066",
+      "id": "src-065",
       "title": "IAHV Middle East Trauma Relief",
       "url": "https://www.iahv-me.org/",
       "publisher": "iahv-me.org",
@@ -897,7 +885,7 @@
       "summary": "Rapid volunteer-mobilized humanitarian relief combining food, shelter, and medical logistics with breath-based acute trauma-relief workshops for refugees, survivors, and aid worker"
     },
     {
-      "id": "src-067",
+      "id": "src-066",
       "title": "Sri Sri Ravi Shankar Official Portal",
       "url": "https://www.srisri.org/",
       "publisher": "srisri.org",
@@ -909,7 +897,7 @@
       "summary": "Citizen diplomacy, dialogue facilitation, and non-violence advocacy supporting formal and informal reconciliation processes across armed and sectarian conflicts."
     },
     {
-      "id": "src-068",
+      "id": "src-067",
       "title": "Wikidata Entity Q468374",
       "url": "https://www.wikidata.org/wiki/Q468374",
       "publisher": "wikidata.org",
@@ -921,7 +909,7 @@
       "summary": "Citizen diplomacy, dialogue facilitation, and non-violence advocacy supporting formal and informal reconciliation processes across armed and sectarian conflicts."
     },
     {
-      "id": "src-069",
+      "id": "src-068",
       "title": "SSIAR Research Portal",
       "url": "https://research.artofliving.org/",
       "publisher": "research.artofliving.org",
@@ -933,7 +921,7 @@
       "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, now expanding into a transparent open-science commons le"
     },
     {
-      "id": "src-070",
+      "id": "src-069",
       "title": "OpenAlex — SSIAR (85 works)",
       "url": "https://openalex.org/I4405262849",
       "publisher": "openalex.org",
@@ -945,7 +933,7 @@
       "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, now expanding into a transparent open-science commons le"
     },
     {
-      "id": "src-071",
+      "id": "src-070",
       "title": "Art of Living Social Projects (@artofliving_sp)",
       "url": "https://x.com/artofliving_sp",
       "publisher": "x.com",
@@ -957,7 +945,7 @@
       "summary": "Vocational skill training (tailoring, solar repair, carpentry, organic processing, entrepreneurship) and women's self-help collectives raising rural household livelihoods."
     },
     {
-      "id": "src-072",
+      "id": "src-071",
       "title": "SSRDP Projects Portal",
       "url": "https://projects.ssrdp.org/",
       "publisher": "projects.ssrdp.org",
@@ -969,7 +957,7 @@
       "summary": "Vocational skill training (tailoring, solar repair, carpentry, organic processing, entrepreneurship) and women's self-help collectives raising rural household livelihoods."
     },
     {
-      "id": "src-073",
+      "id": "src-072",
       "title": "2023 World Culture Festival Recap",
       "url": "https://www.artofliving.org/us-en/2023-world-culture-festival-recap",
       "publisher": "artofliving.org",
@@ -981,7 +969,7 @@
       "summary": "Landmark international peace and cultural unity festivals bringing together artists, world leaders, musicians, and citizens across 180+ countries to celebrate diversity."
     },
     {
-      "id": "src-074",
+      "id": "src-073",
       "title": "Wikipedia — World Cultural Festival",
       "url": "https://en.wikipedia.org/wiki/World_Cultural_Festival",
       "publisher": "en.wikipedia.org",
@@ -993,7 +981,7 @@
       "summary": "Landmark international peace and cultural unity festivals bringing together artists, world leaders, musicians, and citizens across 180+ countries to celebrate diversity."
     },
     {
-      "id": "src-075",
+      "id": "src-074",
       "title": "ETV Bharat — Global Leaders at WCF 2023",
       "url": "https://www.etvbharat.com/english/national/international/top-news/world-culture-festival-sri-sri-ravi-shankar-discusses-mental-health-calls-for-peace-as-thousands-attend-event-in-us/na20230930214347315315325",
       "publisher": "etvbharat.com",
@@ -1005,7 +993,7 @@
       "summary": "Landmark international peace and cultural unity festivals bringing together artists, world leaders, musicians, and citizens across 180+ countries to celebrate diversity."
     },
     {
-      "id": "src-076",
+      "id": "src-075",
       "title": "World Forum for Ethics in Business",
       "url": "https://wfeb.org/",
       "publisher": "wfeb.org",
@@ -1017,7 +1005,7 @@
       "summary": "Public-interest dialogue forum convened regularly at the European Parliament and UN side-events connecting business executives, policymakers, and civil society around ethics, gover"
     },
     {
-      "id": "src-077",
+      "id": "src-076",
       "title": "Art of Living Water & Environment Portal",
       "url": "https://waterconservation.artofliving.org/",
       "publisher": "waterconservation.artofliving.org",
@@ -1029,7 +1017,7 @@
       "summary": "Decentralized solid-waste processing plants converting municipal and temple organic waste into compost, biogas, and zero-landfill village sanitation models."
     },
     {
-      "id": "src-078",
+      "id": "src-077",
       "title": "Art of Living Corporate Programs",
       "url": "https://corporateprograms.artofliving.org/",
       "publisher": "corporateprograms.artofliving.org",
@@ -1041,7 +1029,7 @@
       "summary": "Evidence-backed breathwork and autonomic stress-recovery programs tailored for physicians, nurses, and high-stress corporate teams, evaluated in hospital RCTs and CTRI trials."
     },
     {
-      "id": "src-079",
+      "id": "src-078",
       "title": "Himalay Unnati Mission (SSRDP)",
       "url": "https://himalayunnatimission.ssrdp.org/",
       "publisher": "himalayunnatimission.ssrdp.org",
@@ -1053,7 +1041,7 @@
       "summary": "Biennial global women's leadership and social-impact conference paired with Himalay Unnati Mission ecological livelihood and cultural-heritage preservation programs."
     },
     {
-      "id": "src-080",
+      "id": "src-079",
       "title": "Wikidata Knowledge Graph Entity: Art of Living Foundation (Q1666330)",
       "url": "https://www.wikidata.org/wiki/Q1666330",
       "publisher": "Wikidata",
@@ -1065,7 +1053,7 @@
       "summary": "Structured multilingual knowledge-graph record (17 linked editions) feeding search engines and AI systems."
     },
     {
-      "id": "src-081",
+      "id": "src-080",
       "title": "Wikipedia (Arabic): مؤسسة فن الحياه",
       "url": "https://arz.wikipedia.org/wiki/%D9%85%D8%A4%D8%B3%D8%B3%D8%A9_%D9%81%D9%86_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D9%87",
       "publisher": "Wikipedia (Arabic)",
@@ -1077,7 +1065,7 @@
       "summary": "Public encyclopedia entry in Arabic referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-082",
+      "id": "src-081",
       "title": "Wikipedia (Bulgarian): Изкуството да живееш (фондация)",
       "url": "https://bg.wikipedia.org/wiki/%D0%98%D0%B7%D0%BA%D1%83%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE_%D0%B4%D0%B0_%D0%B6%D0%B8%D0%B2%D0%B5%D0%B5%D1%88_(%D1%84%D0%BE%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D1%8F)",
       "publisher": "Wikipedia (Bulgarian)",
@@ -1089,7 +1077,7 @@
       "summary": "Public encyclopedia entry in Bulgarian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-083",
+      "id": "src-082",
       "title": "Wikipedia (German): International Art of Living Foundation",
       "url": "https://de.wikipedia.org/wiki/International_Art_of_Living_Foundation",
       "publisher": "Wikipedia (German)",
@@ -1101,7 +1089,7 @@
       "summary": "Public encyclopedia entry in German referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-084",
+      "id": "src-083",
       "title": "Wikipedia (Estonian): Art of Living",
       "url": "https://et.wikipedia.org/wiki/Art_of_Living",
       "publisher": "Wikipedia (Estonian)",
@@ -1113,7 +1101,7 @@
       "summary": "Public encyclopedia entry in Estonian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-085",
+      "id": "src-084",
       "title": "Wikipedia (Hindi): आर्ट ऑफ लिविंग फाउण्डेशन",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%9F_%E0%A4%91%E0%A4%AB_%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%97_%E0%A4%AB%E0%A4%BE%E0%A4%89%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%B6%E0%A4%A8",
       "publisher": "Wikipedia (Hindi)",
@@ -1125,7 +1113,7 @@
       "summary": "Public encyclopedia entry in Hindi referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-086",
+      "id": "src-085",
       "title": "Wikipedia (Korean): 생활의 예술 재단",
       "url": "https://ko.wikipedia.org/wiki/%EC%83%9D%ED%99%9C%EC%9D%98_%EC%98%88%EC%88%A0_%EC%9E%AC%EB%8B%A8",
       "publisher": "Wikipedia (Korean)",
@@ -1137,7 +1125,7 @@
       "summary": "Public encyclopedia entry in Korean referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-087",
+      "id": "src-086",
       "title": "Wikipedia (Malayalam): ആർട്ട് ഓഫ് ലിവിങ് ഫൗണ്ടേഷൻ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%86%E0%B5%BC%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D_%E0%B4%93%E0%B4%AB%E0%B5%8D_%E0%B4%B2%E0%B4%BF%E0%B4%B5%E0%B4%BF%E0%B4%99%E0%B5%8D_%E0%B4%AB%E0%B5%97%E0%B4%A3%E0%B5%8D%E0%B4%9F%E0%B5%87%E0%B4%B7%E0%B5%BB",
       "publisher": "Wikipedia (Malayalam)",
@@ -1149,7 +1137,7 @@
       "summary": "Public encyclopedia entry in Malayalam referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-088",
+      "id": "src-087",
       "title": "Wikipedia (Mongolian): Амьдрах урлаг сан",
       "url": "https://mn.wikipedia.org/wiki/%D0%90%D0%BC%D1%8C%D0%B4%D1%80%D0%B0%D1%85_%D1%83%D1%80%D0%BB%D0%B0%D0%B3_%D1%81%D0%B0%D0%BD",
       "publisher": "Wikipedia (Mongolian)",
@@ -1161,7 +1149,7 @@
       "summary": "Public encyclopedia entry in Mongolian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-089",
+      "id": "src-088",
       "title": "Wikipedia (Nepali): आर्ट अफ लिभिङ फाउण्डेशन",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%9F_%E0%A4%85%E0%A4%AB_%E0%A4%B2%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%99_%E0%A4%AB%E0%A4%BE%E0%A4%89%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%B6%E0%A4%A8",
       "publisher": "Wikipedia (Nepali)",
@@ -1173,7 +1161,7 @@
       "summary": "Public encyclopedia entry in Nepali referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-090",
+      "id": "src-089",
       "title": "Wikipedia (Dutch): Art of Living",
       "url": "https://nl.wikipedia.org/wiki/Art_of_Living",
       "publisher": "Wikipedia (Dutch)",
@@ -1185,7 +1173,7 @@
       "summary": "Public encyclopedia entry in Dutch referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-091",
+      "id": "src-090",
       "title": "Wikipedia (Odia): ଆର୍ଟ ଅଫ ଲିଭିଂ ଫାଉଣ୍ଡେସନ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%86%E0%AC%B0%E0%AD%8D%E0%AC%9F_%E0%AC%85%E0%AC%AB_%E0%AC%B2%E0%AC%BF%E0%AC%AD%E0%AC%BF%E0%AC%82_%E0%AC%AB%E0%AC%BE%E0%AC%89%E0%AC%A3%E0%AD%8D%E0%AC%A1%E0%AD%87%E0%AC%B8%E0%AC%A8",
       "publisher": "Wikipedia (Odia)",
@@ -1197,7 +1185,7 @@
       "summary": "Public encyclopedia entry in Odia referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-092",
+      "id": "src-091",
       "title": "Wikipedia (Russian): Искусство жизни",
       "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8",
       "publisher": "Wikipedia (Russian)",
@@ -1209,7 +1197,7 @@
       "summary": "Public encyclopedia entry in Russian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-093",
+      "id": "src-092",
       "title": "Wikipedia (Tamil): வாழும் கலை அறக்கட்டளை",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%88_%E0%AE%85%E0%AE%B1%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B3%E0%AF%88",
       "publisher": "Wikipedia (Tamil)",
@@ -1221,7 +1209,7 @@
       "summary": "Public encyclopedia entry in Tamil referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-094",
+      "id": "src-093",
       "title": "Wikipedia (Telugu): ఆర్ట్ ఆఫ్ లివింగ్ ఫౌండేషన్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%B0%E0%B1%8D%E0%B0%9F%E0%B1%8D_%E0%B0%86%E0%B0%AB%E0%B1%8D_%E0%B0%B2%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%82%E0%B0%97%E0%B1%8D_%E0%B0%AB%E0%B1%8C%E0%B0%82%E0%B0%A1%E0%B1%87%E0%B0%B7%E0%B0%A8%E0%B1%8D",
       "publisher": "Wikipedia (Telugu)",
@@ -1233,7 +1221,7 @@
       "summary": "Public encyclopedia entry in Telugu referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-095",
+      "id": "src-094",
       "title": "Wikipedia (Ukrainian): Мистецтво життя",
       "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B8%D1%81%D1%82%D0%B5%D1%86%D1%82%D0%B2%D0%BE_%D0%B6%D0%B8%D1%82%D1%82%D1%8F",
       "publisher": "Wikipedia (Ukrainian)",
@@ -1245,7 +1233,7 @@
       "summary": "Public encyclopedia entry in Ukrainian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-096",
+      "id": "src-095",
       "title": "Wikipedia (Chinese): 生活的藝術基金會",
       "url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E6%B4%BB%E7%9A%84%E8%97%9D%E8%A1%93%E5%9F%BA%E9%87%91%E6%9C%83",
       "publisher": "Wikipedia (Chinese)",
@@ -1257,7 +1245,7 @@
       "summary": "Public encyclopedia entry in Chinese referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-097",
+      "id": "src-096",
       "title": "Wikipedia (Arabic): رافى شانكار (جورو من الهند)",
       "url": "https://arz.wikipedia.org/wiki/%D8%B1%D8%A7%D9%81%D9%89_%D8%B4%D8%A7%D9%86%D9%83%D8%A7%D8%B1_(%D8%AC%D9%88%D8%B1%D9%88_%D9%85%D9%86_%D8%A7%D9%84%D9%87%D9%86%D8%AF)",
       "publisher": "Wikipedia (Arabic)",
@@ -1269,7 +1257,7 @@
       "summary": "Public encyclopedia entry in Arabic referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-098",
+      "id": "src-097",
       "title": "Wikipedia (Bengali): রবি শঙ্কর (আধ্যাত্মিক নেতা)",
       "url": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%AC%E0%A6%BF_%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%B0_(%E0%A6%86%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE)",
       "publisher": "Wikipedia (Bengali)",
@@ -1281,7 +1269,7 @@
       "summary": "Public encyclopedia entry in Bengali referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-099",
+      "id": "src-098",
       "title": "Wikipedia (German): Sri Sri Ravi Shankar",
       "url": "https://de.wikipedia.org/wiki/Sri_Sri_Ravi_Shankar",
       "publisher": "Wikipedia (German)",
@@ -1293,7 +1281,7 @@
       "summary": "Public encyclopedia entry in German referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-100",
+      "id": "src-099",
       "title": "Wikipedia (English): Ravi Shankar (spiritual leader)",
       "url": "https://en.wikipedia.org/wiki/Ravi_Shankar_(spiritual_leader)",
       "publisher": "Wikipedia (English)",
@@ -1305,7 +1293,7 @@
       "summary": "Public encyclopedia entry in English referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-101",
+      "id": "src-100",
       "title": "Wikipedia (Spanish): Ravi Shankar (gurú)",
       "url": "https://es.wikipedia.org/wiki/Ravi_Shankar_(gur%C3%BA)",
       "publisher": "Wikipedia (Spanish)",
@@ -1317,7 +1305,7 @@
       "summary": "Public encyclopedia entry in Spanish referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-102",
+      "id": "src-101",
       "title": "Wikipedia (French): Ravi Shankar (guru)",
       "url": "https://fr.wikipedia.org/wiki/Ravi_Shankar_(guru)",
       "publisher": "Wikipedia (French)",
@@ -1329,7 +1317,7 @@
       "summary": "Public encyclopedia entry in French referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-103",
+      "id": "src-102",
       "title": "Wikipedia (Hindi): रवि शंकर (आध्यात्मिक गुरू)",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A4%B5%E0%A4%BF_%E0%A4%B6%E0%A4%82%E0%A4%95%E0%A4%B0_(%E0%A4%86%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%95_%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%82)",
       "publisher": "Wikipedia (Hindi)",
@@ -1341,7 +1329,7 @@
       "summary": "Public encyclopedia entry in Hindi referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-104",
+      "id": "src-103",
       "title": "Wikipedia (Japanese): シュリ・シュリ・ラビ・シャンカール",
       "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AA%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%AA%E3%83%BB%E3%83%A9%E3%83%93%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%AB",
       "publisher": "Wikipedia (Japanese)",
@@ -1353,7 +1341,7 @@
       "summary": "Public encyclopedia entry in Japanese referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-105",
+      "id": "src-104",
       "title": "Wikipedia (Kannada): ಶ್ರೀ ಶ್ರೀ ರವಿ ಶಂಕರ್",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80_%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80_%E0%B2%B0%E0%B2%B5%E0%B2%BF_%E0%B2%B6%E0%B2%82%E0%B2%95%E0%B2%B0%E0%B3%8D",
       "publisher": "Wikipedia (Kannada)",
@@ -1365,7 +1353,7 @@
       "summary": "Public encyclopedia entry in Kannada referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-106",
+      "id": "src-105",
       "title": "Wikipedia (Malayalam): ശ്രീ ശ്രീ രവിശങ്കർ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%B6%E0%B5%8D%E0%B4%B0%E0%B5%80_%E0%B4%B6%E0%B5%8D%E0%B4%B0%E0%B5%80_%E0%B4%B0%E0%B4%B5%E0%B4%BF%E0%B4%B6%E0%B4%99%E0%B5%8D%E0%B4%95%E0%B5%BC",
       "publisher": "Wikipedia (Malayalam)",
@@ -1377,7 +1365,7 @@
       "summary": "Public encyclopedia entry in Malayalam referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-107",
+      "id": "src-106",
       "title": "Wikipedia (Dutch): Ravi Shankar (spiritueel leider)",
       "url": "https://nl.wikipedia.org/wiki/Ravi_Shankar_(spiritueel_leider)",
       "publisher": "Wikipedia (Dutch)",
@@ -1389,7 +1377,7 @@
       "summary": "Public encyclopedia entry in Dutch referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-108",
+      "id": "src-107",
       "title": "Wikipedia (Portuguese): Ravi Shankar (lider espiritual)",
       "url": "https://pt.wikipedia.org/wiki/Ravi_Shankar_(lider_espiritual)",
       "publisher": "Wikipedia (Portuguese)",
@@ -1401,7 +1389,7 @@
       "summary": "Public encyclopedia entry in Portuguese referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-109",
+      "id": "src-108",
       "title": "Wikipedia (Russian): Шри Шри Рави Шанкар",
       "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%80%D0%B8_%D0%A8%D1%80%D0%B8_%D0%A0%D0%B0%D0%B2%D0%B8_%D0%A8%D0%B0%D0%BD%D0%BA%D0%B0%D1%80",
       "publisher": "Wikipedia (Russian)",
@@ -1413,7 +1401,7 @@
       "summary": "Public encyclopedia entry in Russian referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-110",
+      "id": "src-109",
       "title": "Wikipedia (Tamil): சிரீ சிரீ இரவிசங்கர்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AF%80_%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AF%80_%E0%AE%87%E0%AE%B0%E0%AE%B5%E0%AE%BF%E0%AE%9A%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%8D",
       "publisher": "Wikipedia (Tamil)",
@@ -1425,7 +1413,7 @@
       "summary": "Public encyclopedia entry in Tamil referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-111",
+      "id": "src-110",
       "title": "Wikipedia (Telugu): శ్రీ శ్రీ రవి శంకర్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B0%E0%B0%B5%E0%B0%BF_%E0%B0%B6%E0%B0%82%E0%B0%95%E0%B0%B0%E0%B1%8D",
       "publisher": "Wikipedia (Telugu)",
@@ -1437,7 +1425,7 @@
       "summary": "Public encyclopedia entry in Telugu referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-112",
+      "id": "src-111",
       "title": "Wikipedia (Ukrainian): Раві Шанкар (духовний лідер)",
       "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B2%D1%96_%D0%A8%D0%B0%D0%BD%D0%BA%D0%B0%D1%80_(%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BB%D1%96%D0%B4%D0%B5%D1%80)",
       "publisher": "Wikipedia (Ukrainian)",
@@ -1449,7 +1437,7 @@
       "summary": "Public encyclopedia entry in Ukrainian referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-113",
+      "id": "src-112",
       "title": "Wikipedia (Chinese): 詩麗·詩麗·若威·香卡",
       "url": "https://zh.wikipedia.org/wiki/%E8%A9%A9%E9%BA%97%C2%B7%E8%A9%A9%E9%BA%97%C2%B7%E8%8B%A5%E5%A8%81%C2%B7%E9%A6%99%E5%8D%A1",
       "publisher": "Wikipedia (Chinese)",
@@ -1461,7 +1449,7 @@
       "summary": "Public encyclopedia entry in Chinese referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-114",
+      "id": "src-113",
       "title": "Wikidata Knowledge Graph Entity: Sudarshan Kriya (SKY) (Q140421074)",
       "url": "https://www.wikidata.org/wiki/Q140421074",
       "publisher": "Wikidata",
@@ -1473,7 +1461,7 @@
       "summary": "Structured multilingual knowledge-graph record (1 linked editions) feeding search engines and AI systems."
     },
     {
-      "id": "src-115",
+      "id": "src-114",
       "title": "Wikipedia (English): Sudarshan Kriya",
       "url": "https://en.wikipedia.org/wiki/Sudarshan_Kriya",
       "publisher": "Wikipedia (English)",
@@ -1485,7 +1473,7 @@
       "summary": "Public encyclopedia entry in English referencing Sudarshan Kriya (SKY) and linked primary citations."
     },
     {
-      "id": "src-116",
+      "id": "src-115",
       "title": "Wikipedia (English): Sri Sri University",
       "url": "https://en.wikipedia.org/wiki/Sri_Sri_University",
       "publisher": "Wikipedia (English)",
@@ -1497,7 +1485,7 @@
       "summary": "Public encyclopedia entry in English referencing Sri Sri University and linked primary citations."
     },
     {
-      "id": "src-117",
+      "id": "src-116",
       "title": "Wikipedia (Odia): ଶ୍ରୀ ଶ୍ରୀ ବିଶ୍ୱବିଦ୍ୟାଳୟ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%B6%E0%AD%8D%E0%AC%B0%E0%AD%80_%E0%AC%B6%E0%AD%8D%E0%AC%B0%E0%AD%80_%E0%AC%AC%E0%AC%BF%E0%AC%B6%E0%AD%8D%E0%AD%B1%E0%AC%AC%E0%AC%BF%E0%AC%A6%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%B3%E0%AD%9F",
       "publisher": "Wikipedia (Odia)",
@@ -1509,7 +1497,7 @@
       "summary": "Public encyclopedia entry in Odia referencing Sri Sri University and linked primary citations."
     },
     {
-      "id": "src-118",
+      "id": "src-117",
       "title": "Wikipedia (Telugu): శ్రీ శ్రీ విశ్వవిద్యాలయం",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B5%E0%B0%BF%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%B5%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B0%AF%E0%B0%82",
       "publisher": "Wikipedia (Telugu)",
@@ -1521,7 +1509,7 @@
       "summary": "Public encyclopedia entry in Telugu referencing Sri Sri University and linked primary citations."
     },
     {
-      "id": "src-119",
+      "id": "src-118",
       "title": "Wikidata Knowledge Graph Entity: International Association for Human Values (IAHV) (Q2498013)",
       "url": "https://www.wikidata.org/wiki/Q2498013",
       "publisher": "Wikidata",
@@ -1533,7 +1521,7 @@
       "summary": "Structured multilingual knowledge-graph record (2 linked editions) feeding search engines and AI systems."
     },
     {
-      "id": "src-120",
+      "id": "src-119",
       "title": "Wikipedia (Mongolian): Олон улсын хүний үнэт зүйлсийн ассоциаци",
       "url": "https://mn.wikipedia.org/wiki/%D0%9E%D0%BB%D0%BE%D0%BD_%D1%83%D0%BB%D1%81%D1%8B%D0%BD_%D1%85%D2%AF%D0%BD%D0%B8%D0%B9_%D2%AF%D0%BD%D1%8D%D1%82_%D0%B7%D2%AF%D0%B9%D0%BB%D1%81%D0%B8%D0%B9%D0%BD_%D0%B0%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D1%86%D0%B8",
       "publisher": "Wikipedia (Mongolian)",
@@ -1545,7 +1533,7 @@
       "summary": "Public encyclopedia entry in Mongolian referencing International Association for Human Values (IAHV) and linked primary citations."
     },
     {
-      "id": "src-121",
+      "id": "src-120",
       "title": "Wikipedia (Dutch): International Association for Human Values",
       "url": "https://nl.wikipedia.org/wiki/International_Association_for_Human_Values",
       "publisher": "Wikipedia (Dutch)",
