@@ -357,7 +357,7 @@
           <value>Vellore</value>
         </Data>
         <Data name="taluk">
-          <value>K.V. Kuppam</value>
+          <value>K.v. Kuppam</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.95088</value>
@@ -430,10 +430,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="taluk">
-          <value>K.G.F</value>
+          <value>K.g.f</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.03669</value>
@@ -506,10 +506,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="taluk">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.20996</value>

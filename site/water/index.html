@@ -353,6 +353,54 @@
     .map-btn:hover { background-color: var(--bg-panel-hi); border-color: var(--line-strong); }
     .map-btn:active { transform: scale(0.96); }
 
+    .basemap-toggle {
+      position: absolute;
+      left: 14px;
+      top: 14px;
+      z-index: 8;
+      display: inline-flex;
+      gap: 2px;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(5, 0, 41, 0.88);
+      border: 1px solid var(--line-subtle);
+    }
+    .bm-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      min-height: 30px;
+      transition: color 150ms var(--ease-out), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+    .bm-btn:hover { color: #ffffff; }
+    .bm-btn.active {
+      color: #ffffff;
+      background-color: var(--cobalt);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .sat-attrib {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      z-index: 8;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(5, 0, 41, 0.84);
+      border: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      display: none;
+    }
+    .sat-attrib.show { display: block; }
+
     .map-legend {
       position: absolute;
       left: 14px;
@@ -828,6 +876,10 @@
       <div class="stage-grid">
         <div class="map-pane">
           <canvas id="waterCanvas" aria-label="Interactive hydrological map of 234 Art of Living VVKI river rejuvenation watershed polygons and recharge structure clusters across India"></canvas>
+          <div class="basemap-toggle" id="basemapSwitch" role="group" aria-label="Map basemap style">
+            <button class="bm-btn active" type="button" data-basemap="cosmic" aria-pressed="true">Cosmic Map</button>
+            <button class="bm-btn" type="button" data-basemap="satellite" aria-pressed="false">Satellite</button>
+          </div>
           <div class="map-controls" role="group" aria-label="Map zoom and flow controls">
             <button class="map-btn" id="zoomInBtn" type="button" aria-label="Zoom in" title="Zoom in">+</button>
             <button class="map-btn" id="zoomOutBtn" type="button" aria-label="Zoom out" title="Zoom out">−</button>
@@ -839,6 +891,7 @@
             <span class="leg-item"><span class="leg-swatch" style="background: rgba(56, 189, 248, 0.24); border-color: #38bdf8;"></span>Delineated watershed</span>
             <span class="leg-item"><span class="leg-swatch ring"></span>Recharge ripple cluster</span>
           </div>
+          <div class="sat-attrib" id="satAttrib">Imagery: Esri World Imagery</div>
           <div class="map-tooltip" id="mapTooltip" role="status" aria-live="polite"></div>
         </div>
 
@@ -1012,6 +1065,7 @@
       let DATA = null;
       let state = {
         mode: 'implemented',
+        basemap: 'cosmic',
         stateFilter: 'all',
         query: '',
         selectedWsId: null,
@@ -1020,21 +1074,39 @@
         flowActive: !REDUCED_MOTION,
       };
 
-      // Camera in geographic lon/lat space with damped spring interpolation
-      const INDIA_VIEW = { cx: 80.2, cy: 20.6, scale: 0.94 };
-      const cam = { cx: INDIA_VIEW.cx, cy: INDIA_VIEW.cy, scale: INDIA_VIEW.scale };
-      const targetCam = { cx: INDIA_VIEW.cx, cy: INDIA_VIEW.cy, scale: INDIA_VIEW.scale };
+      // Exact Web Mercator (EPSG:3857) normalized world coordinates [0..1] for sub-pixel satellite alignment
+      const lonToWx = (lon) => (lon + 180) / 360;
+      const latToWy = (lat) => {
+        const rad = Math.max(-85, Math.min(85, lat)) * Math.PI / 180;
+        return (1 - Math.log(Math.tan(rad) + 1 / Math.cos(rad)) / Math.PI) / 2;
+      };
+      const wxToLon = (wx) => wx * 360 - 180;
+      const wyToLat = (wy) => Math.atan(Math.sinh(Math.PI * (1 - 2 * wy))) * 180 / Math.PI;
+
+      const INDIA_CENTER = { wx: lonToWx(80.6), wy: latToWy(21.2) };
+      function indiaZoom() {
+        const zLon = Math.log2((W / 0.092) / 256);
+        const zLat = Math.log2((H / 0.098) / 256);
+        return Math.max(3.4, Math.min(5.2, Math.min(zLon, zLat)));
+      }
+      const cam = { wx: INDIA_CENTER.wx, wy: INDIA_CENTER.wy, z: 4.35 };
+      const targetCam = { wx: INDIA_CENTER.wx, wy: INDIA_CENTER.wy, z: 4.35 };
 
       let W = 820, H = 540, DPR = 1;
       let isDragging = false, dragStart = null, didDrag = false;
       let flowParticles = [];
       let ripples = [];
       let animTick = 0;
+      let satAlpha = 0;
+      const tileCache = new Map();
+      const TILE_URL = (z, y, x) => `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`;
 
       const canvas = document.getElementById('waterCanvas');
       const ctx = canvas.getContext('2d');
       const tooltip = document.getElementById('mapTooltip');
       const modeSwitch = document.getElementById('modeSwitch');
+      const basemapSwitch = document.getElementById('basemapSwitch');
+      const satAttribEl = document.getElementById('satAttrib');
       const stateFilterEl = document.getElementById('stateFilter');
       const searchInputEl = document.getElementById('searchInput');
       const flowToggleBtn = document.getElementById('flowToggleBtn');
@@ -1043,6 +1115,8 @@
         const p = new URLSearchParams(window.location.search);
         const m = p.get('mode');
         if (['implemented', 'all', 'planned', 'basins'].includes(m)) state.mode = m;
+        const bm = p.get('basemap');
+        if (['cosmic', 'satellite'].includes(bm)) state.basemap = bm;
         if (p.get('state')) state.stateFilter = p.get('state');
         if (p.get('q')) state.query = p.get('q');
         if (p.get('proj')) state.selectedProject = p.get('proj');
@@ -1051,6 +1125,7 @@
       function writeUrlState() {
         const p = new URLSearchParams();
         if (state.mode !== 'implemented') p.set('mode', state.mode);
+        if (state.basemap !== 'cosmic') p.set('basemap', state.basemap);
         if (state.stateFilter !== 'all') p.set('state', state.stateFilter);
         if (state.query) p.set('q', state.query);
         if (state.selectedProject) p.set('proj', state.selectedProject);
@@ -1059,23 +1134,96 @@
         window.history.replaceState(null, '', nextUrl);
       }
 
+      function setBasemap(next) {
+        state.basemap = next === 'satellite' ? 'satellite' : 'cosmic';
+        basemapSwitch.querySelectorAll('.bm-btn').forEach((b) => {
+          const on = b.getAttribute('data-basemap') === state.basemap;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        satAttribEl.classList.toggle('show', state.basemap === 'satellite');
+        writeUrlState();
+      }
+
       function moveSegPill() {}
 
       function project(lon, lat) {
-        // Fit India bbox (lon 68..97.5, lat 7..36) cleanly with aspect-preserving equirectangular + cos(18deg)
-        const baseScale = Math.min(W / 27.5, H / 28.5) * cam.scale;
-        const cosLat = 0.945;
-        const x = W * 0.5 + (lon - cam.cx) * cosLat * baseScale;
-        const y = H * 0.52 - (lat - cam.cy) * baseScale;
-        return [x, y];
+        const wp = 256 * Math.pow(2, cam.z);
+        return [
+          W * 0.5 + (lonToWx(lon) - cam.wx) * wp,
+          H * 0.5 + (latToWy(lat) - cam.wy) * wp,
+        ];
       }
 
       function unproject(x, y) {
-        const baseScale = Math.min(W / 27.5, H / 28.5) * cam.scale;
-        const cosLat = 0.945;
-        const lon = cam.cx + (x - W * 0.5) / (cosLat * baseScale);
-        const lat = cam.cy - (y - H * 0.52) / baseScale;
-        return [lon, lat];
+        const wp = 256 * Math.pow(2, cam.z);
+        return [
+          wxToLon(cam.wx + (x - W * 0.5) / wp),
+          wyToLat(cam.wy + (y - H * 0.5) / wp),
+        ];
+      }
+
+      function getTile(z, y, x) {
+        const key = `${z}/${y}/${x}`;
+        if (tileCache.has(key)) return tileCache.get(key);
+        const entry = { img: new Image(), status: 'loading' };
+        entry.img.crossOrigin = 'anonymous';
+        entry.img.onload = () => { entry.status = 'ok'; };
+        entry.img.onerror = () => { entry.status = 'err'; };
+        entry.img.src = TILE_URL(z, y, x);
+        tileCache.set(key, entry);
+        if (tileCache.size > 260) {
+          const oldest = tileCache.keys().next().value;
+          tileCache.delete(oldest);
+        }
+        return entry;
+      }
+
+      function drawSatelliteLayer(alpha) {
+        const tz = Math.max(3, Math.min(15, Math.round(cam.z)));
+        const nTiles = 1 << tz;
+        const wp = 256 * Math.pow(2, cam.z);
+        const tilePx = wp / nTiles;
+
+        const wxMin = cam.wx - (W * 0.5) / wp;
+        const wxMax = cam.wx + (W * 0.5) / wp;
+        const wyMin = cam.wy - (H * 0.5) / wp;
+        const wyMax = cam.wy + (H * 0.5) / wp;
+
+        const tx0 = Math.max(0, Math.floor(wxMin * nTiles));
+        const tx1 = Math.min(nTiles - 1, Math.floor(wxMax * nTiles));
+        const ty0 = Math.max(0, Math.floor(wyMin * nTiles));
+        const ty1 = Math.min(nTiles - 1, Math.floor(wyMax * nTiles));
+
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        for (let tx = tx0; tx <= tx1; tx++) {
+          for (let ty = ty0; ty <= ty1; ty++) {
+            const sx = W * 0.5 + (tx / nTiles - cam.wx) * wp;
+            const sy = H * 0.5 + (ty / nTiles - cam.wy) * wp;
+            const dw = tilePx + 0.6;
+            const dh = tilePx + 0.6;
+            const t = getTile(tz, ty, tx);
+            if (t.status === 'ok') {
+              ctx.drawImage(t.img, sx, sy, dw, dh);
+            } else if (tz > 3) {
+              // Seamless parent-tile fallback while child tile streams in
+              const pz = tz - 1;
+              const ptx = tx >> 1;
+              const pty = ty >> 1;
+              const pt = tileCache.get(`${pz}/${pty}/${ptx}`);
+              if (pt && pt.status === 'ok') {
+                const subX = (tx & 1) * 128;
+                const subY = (ty & 1) * 128;
+                ctx.drawImage(pt.img, subX, subY, 128, 128, sx, sy, dw, dh);
+              }
+            }
+          }
+        }
+        // Subtle cosmic-navy atmospheric grade so hydrological vectors stay luminous over satellite terrain
+        ctx.fillStyle = `rgba(5, 0, 41, ${(0.24 * alpha).toFixed(3)})`;
+        ctx.fillRect(0, 0, W, H);
+        ctx.restore();
       }
 
       function computeBounds(watersheds) {
@@ -1099,17 +1247,21 @@
 
       function focusWatersheds(list, padFactor = 1.45) {
         if (!list.length) {
-          Object.assign(targetCam, INDIA_VIEW);
+          targetCam.wx = INDIA_CENTER.wx;
+          targetCam.wy = INDIA_CENTER.wy;
+          targetCam.z = indiaZoom();
           return;
         }
         const b = computeBounds(list);
         if (!b) return;
-        targetCam.cx = (b.minLon + b.maxLon) / 2;
-        targetCam.cy = (b.minLat + b.maxLat) / 2;
-        const spanLon = Math.max(0.8, (b.maxLon - b.minLon) * padFactor);
-        const spanLat = Math.max(0.8, (b.maxLat - b.minLat) * padFactor);
-        const desiredScale = Math.min(27.5 / spanLon, 28.5 / spanLat);
-        targetCam.scale = Math.max(0.9, Math.min(11, desiredScale));
+        const wx0 = lonToWx(b.minLon), wx1 = lonToWx(b.maxLon);
+        const wy0 = latToWy(b.maxLat), wy1 = latToWy(b.minLat);
+        targetCam.wx = (wx0 + wx1) / 2;
+        targetCam.wy = (wy0 + wy1) / 2;
+        const spanWx = Math.max(0.0012, (wx1 - wx0) * padFactor);
+        const spanWy = Math.max(0.0012, (wy1 - wy0) * padFactor);
+        const desiredZ = Math.min(Math.log2(W / (spanWx * 256)), Math.log2(H / (spanWy * 256)));
+        targetCam.z = Math.max(3.4, Math.min(13.2, desiredZ));
       }
 
       function getFilteredWatersheds() {
@@ -1211,7 +1363,11 @@
           return { fill: 'rgba(14, 22, 66, 0.25)', stroke: 'rgba(131, 217, 189, 0.08)', lw: 0.6 };
         }
         if (isSelected) {
-          return { fill: 'rgba(56, 189, 248, 0.48)', stroke: '#ffffff', lw: 2.2 };
+          return {
+            fill: satAlpha > 0.4 ? 'rgba(56, 189, 248, 0.20)' : 'rgba(56, 189, 248, 0.48)',
+            stroke: '#ffffff',
+            lw: satAlpha > 0.4 ? 2.5 : 2.2,
+          };
         }
         if (state.mode === 'basins') {
           const c = BASIN_COLORS[w.basin] || '#38bdf8';
@@ -1245,40 +1401,51 @@
         if (!DATA) return;
         animTick += 1;
 
-        // Smooth camera spring
+        // Smooth camera spring + satellite cross-fade
         const lerp = REDUCED_MOTION ? 1 : 0.14;
-        cam.cx += (targetCam.cx - cam.cx) * lerp;
-        cam.cy += (targetCam.cy - cam.cy) * lerp;
-        cam.scale += (targetCam.scale - cam.scale) * lerp;
+        cam.wx += (targetCam.wx - cam.wx) * lerp;
+        cam.wy += (targetCam.wy - cam.wy) * lerp;
+        cam.z += (targetCam.z - cam.z) * lerp;
+        const targetSat = state.basemap === 'satellite' ? 1 : 0;
+        satAlpha += (targetSat - satAlpha) * (REDUCED_MOTION ? 1 : 0.16);
+        if (Math.abs(targetSat - satAlpha) < 0.005) satAlpha = targetSat;
 
         ctx.clearRect(0, 0, W, H);
 
-        // Subtle hydrological lat/lon graticule
-        ctx.strokeStyle = 'rgba(131, 217, 189, 0.05)';
-        ctx.lineWidth = 1;
-        ctx.beginPath();
-        for (let lon = 68; lon <= 98; lon += 4) {
-          const [x1, y1] = project(lon, 6);
-          const [x2, y2] = project(lon, 36);
-          ctx.moveTo(x1, y1);
-          ctx.lineTo(x2, y2);
+        // 0. Optional live Esri World Imagery satellite layer (sub-pixel aligned in Web Mercator)
+        if (satAlpha > 0.01) {
+          drawSatelliteLayer(satAlpha);
         }
-        for (let lat = 8; lat <= 36; lat += 4) {
-          const [x1, y1] = project(66, lat);
-          const [x2, y2] = project(98, lat);
-          ctx.moveTo(x1, y1);
-          ctx.lineTo(x2, y2);
-        }
-        ctx.stroke();
 
-        // 1. Draw India state silhouettes
-        ctx.fillStyle = 'rgba(14, 22, 66, 0.62)';
-        ctx.strokeStyle = 'rgba(56, 189, 248, 0.17)';
+        // Subtle hydrological lat/lon graticule (fades cleanly under satellite imagery)
+        if (satAlpha < 0.95) {
+          ctx.strokeStyle = `rgba(131, 217, 189, ${(0.05 * (1 - satAlpha)).toFixed(3)})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          for (let lon = 68; lon <= 98; lon += 4) {
+            const [x1, y1] = project(lon, 6);
+            const [x2, y2] = project(lon, 36);
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+          }
+          for (let lat = 8; lat <= 36; lat += 4) {
+            const [x1, y1] = project(66, lat);
+            const [x2, y2] = project(98, lat);
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+          }
+          ctx.stroke();
+        }
+
+        // 1. Draw India state silhouettes (solid navy in cosmic mode, crisp border lines in satellite mode)
+        const fillOp = 0.62 * (1 - satAlpha);
+        ctx.fillStyle = `rgba(14, 22, 66, ${fillOp.toFixed(3)})`;
+        ctx.strokeStyle = satAlpha > 0.4 ? 'rgba(255, 255, 255, 0.28)' : 'rgba(56, 189, 248, 0.17)';
         ctx.lineWidth = 0.9;
         for (const st of DATA.states_backdrop) {
           ctx.beginPath();
           traceGeom(st.g);
-          ctx.fill();
+          if (fillOp > 0.02) ctx.fill();
           ctx.stroke();
         }
 
@@ -1530,10 +1697,20 @@
         ].filter(Boolean);
         tagsEl.innerHTML = metaTags.join('');
 
+        const isSat = state.basemap === 'satellite';
         actionsEl.innerHTML = `
           <button class="btn-primary" id="dlSingleWsBtn" type="button">Download Watershed GeoJSON</button>
-          <a class="btn-secondary" href="https://www.google.com/maps?q=${sel.lat},${sel.lon}" target="_blank" rel="noopener">Satellite View</a>
+          <button class="btn-secondary" id="toggleSatInspBtn" type="button">${isSat ? 'Cosmic Map' : 'Satellite View'}</button>
         `;
+        document.getElementById('toggleSatInspBtn').addEventListener('click', () => {
+          const next = state.basemap === 'satellite' ? 'cosmic' : 'satellite';
+          setBasemap(next);
+          if (next === 'satellite') {
+            focusWatersheds([sel], 1.55);
+            triggerRipple(sel.lon, sel.lat, '#47cc5e');
+          }
+          renderInspector();
+        });
         document.getElementById('dlSingleWsBtn').addEventListener('click', () => {
           const fc = {
             type: 'FeatureCollection',
@@ -1665,6 +1842,14 @@
           renderInspector();
         });
 
+        // Basemap toggle (Cosmic Map / Satellite)
+        basemapSwitch.querySelectorAll('.bm-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            setBasemap(btn.getAttribute('data-basemap'));
+            if (state.selectedWsId != null) renderInspector();
+          });
+        });
+
         document.getElementById('clearSelBtn').addEventListener('click', () => {
           state.selectedWsId = null;
           state.selectedProject = null;
@@ -1672,19 +1857,23 @@
           state.query = '';
           stateFilterEl.value = 'all';
           searchInputEl.value = '';
-          Object.assign(targetCam, INDIA_VIEW);
+          targetCam.wx = INDIA_CENTER.wx;
+          targetCam.wy = INDIA_CENTER.wy;
+          targetCam.z = indiaZoom();
           writeUrlState();
           renderInspector();
         });
 
         document.getElementById('zoomInBtn').addEventListener('click', () => {
-          targetCam.scale = Math.min(12, targetCam.scale * 1.45);
+          targetCam.z = Math.min(15, targetCam.z + 0.85);
         });
         document.getElementById('zoomOutBtn').addEventListener('click', () => {
-          targetCam.scale = Math.max(0.85, targetCam.scale / 1.45);
+          targetCam.z = Math.max(3.2, targetCam.z - 0.85);
         });
         document.getElementById('resetViewBtn').addEventListener('click', () => {
-          Object.assign(targetCam, INDIA_VIEW);
+          targetCam.wx = INDIA_CENTER.wx;
+          targetCam.wy = INDIA_CENTER.wy;
+          targetCam.z = indiaZoom();
         });
         flowToggleBtn.addEventListener('click', () => {
           state.flowActive = !state.flowActive;
@@ -1707,7 +1896,7 @@
         canvas.addEventListener('pointerdown', (e) => {
           isDragging = true;
           didDrag = false;
-          dragStart = { x: e.clientX, y: e.clientY, cx: targetCam.cx, cy: targetCam.cy };
+          dragStart = { x: e.clientX, y: e.clientY, wx: targetCam.wx, wy: targetCam.wy };
           canvas.classList.add('dragging');
           canvas.setPointerCapture(e.pointerId);
         });
@@ -1721,9 +1910,9 @@
             const dx = e.clientX - dragStart.x;
             const dy = e.clientY - dragStart.y;
             if (Math.hypot(dx, dy) > 4) didDrag = true;
-            const baseScale = Math.min(W / 27.5, H / 28.5) * cam.scale;
-            targetCam.cx = dragStart.cx - dx / (0.945 * baseScale);
-            targetCam.cy = dragStart.cy + dy / baseScale;
+            const wp = 256 * Math.pow(2, cam.z);
+            targetCam.wx = dragStart.wx - dx / wp;
+            targetCam.wy = dragStart.wy - dy / wp;
             tooltip.classList.remove('show');
             return;
           }
@@ -1773,8 +1962,8 @@
 
         canvas.addEventListener('wheel', (e) => {
           e.preventDefault();
-          const factor = e.deltaY < 0 ? 1.22 : 0.82;
-          targetCam.scale = Math.max(0.85, Math.min(12, targetCam.scale * factor));
+          const delta = e.deltaY < 0 ? 0.45 : -0.45;
+          targetCam.z = Math.max(3.2, Math.min(15, targetCam.z + delta));
         }, { passive: false });
 
         window.addEventListener('resize', resizeCanvas);
@@ -1824,19 +2013,25 @@
         });
         moveSegPill();
 
+        // Sync initial basemap toggle
+        setBasemap(state.basemap);
+        satAlpha = state.basemap === 'satellite' ? 1 : 0;
+
         // Sync reduced-motion initial button state
         flowToggleBtn.setAttribute('aria-pressed', state.flowActive ? 'true' : 'false');
         flowToggleBtn.textContent = state.flowActive ? '~' : '||';
 
         // Focus initial view on full India if no filter active, else fit matched watersheds
         if (state.stateFilter === 'all' && !state.selectedProject && !state.query) {
-          Object.assign(targetCam, INDIA_VIEW);
+          targetCam.wx = INDIA_CENTER.wx;
+          targetCam.wy = INDIA_CENTER.wy;
+          targetCam.z = indiaZoom();
         } else {
           focusWatersheds(getFilteredWatersheds(), 1.35);
         }
-        cam.cx = targetCam.cx;
-        cam.cy = targetCam.cy;
-        cam.scale = targetCam.scale;
+        cam.wx = targetCam.wx;
+        cam.wy = targetCam.wy;
+        cam.z = targetCam.z;
 
         seedFlowParticles();
         renderInspector();

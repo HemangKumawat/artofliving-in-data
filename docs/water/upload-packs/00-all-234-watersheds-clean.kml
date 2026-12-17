@@ -1190,7 +1190,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
           <value>Heggadadevanakote</value>
@@ -1266,10 +1266,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
-          <value>Sarag#Ru</value>
+          <value>Saraguru</value>
         </Data>
         <Data name="centroid_lat">
           <value>11.8994</value>
@@ -1418,10 +1418,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
-          <value>Nanjang#D</value>
+          <value>Nanjangud</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.05319</value>
@@ -1494,7 +1494,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
           <value>Heggadadevanakote</value>
@@ -1570,7 +1570,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
           <value>Heggadadevanakote</value>
@@ -1722,10 +1722,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.21329</value>
@@ -1874,10 +1874,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
-          <value>Piriy&lt;Patna</value>
+          <value>Piriyapatna</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.29208</value>
@@ -1950,10 +1950,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
-          <value>K.R.Nagar</value>
+          <value>K.r.nagar</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.40253</value>
@@ -2333,7 +2333,7 @@
           <value>Kodagu</value>
         </Data>
         <Data name="taluk">
-          <value>Kush&lt;Lanagara</value>
+          <value>Kushalanagara</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.4639</value>
@@ -2406,10 +2406,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
-          <value>K.R.Nagar</value>
+          <value>K.r.nagar</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.53401</value>
@@ -2482,10 +2482,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>H&lt;Ssan</value>
+          <value>Hassan</value>
         </Data>
         <Data name="taluk">
-          <value>Arkalg#D</value>
+          <value>Arkalgud</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.60837</value>
@@ -2558,10 +2558,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Mys#Ru</value>
+          <value>Mysuru</value>
         </Data>
         <Data name="taluk">
-          <value>S&lt;Ligr&lt;Ma</value>
+          <value>Saligrama</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.57182</value>
@@ -2637,7 +2637,7 @@
           <value>Mandya</value>
         </Data>
         <Data name="taluk">
-          <value>P&lt;Ndavapura</value>
+          <value>Pandavapura</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.53642</value>
@@ -2789,7 +2789,7 @@
           <value>Mandya</value>
         </Data>
         <Data name="taluk">
-          <value>Madd#R</value>
+          <value>Maddur</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.67445</value>
@@ -3245,7 +3245,7 @@
           <value>Mandya</value>
         </Data>
         <Data name="taluk">
-          <value>N&lt;Gamangala</value>
+          <value>Nagamangala</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.83099</value>
@@ -3318,7 +3318,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>R&lt;Managara</value>
+          <value>Ramanagara</value>
         </Data>
         <Data name="taluk">
           <value>Channapatna</value>
@@ -3397,7 +3397,7 @@
           <value>Vellore</value>
         </Data>
         <Data name="taluk">
-          <value>K.V. Kuppam</value>
+          <value>K.v. Kuppam</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.95088</value>
@@ -3549,7 +3549,7 @@
           <value>Mandya</value>
         </Data>
         <Data name="taluk">
-          <value>N&lt;Gamangala</value>
+          <value>Nagamangala</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.95293</value>
@@ -3698,7 +3698,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
           <value>Kunigal</value>
@@ -3850,7 +3850,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
           <value>Gubbi</value>
@@ -4306,10 +4306,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
-          <value>Chikn&lt;Yakanahalli</value>
+          <value>Chiknayakanahalli</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.46695</value>
@@ -4382,10 +4382,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkamagal#Ru</value>
+          <value>Chikkamagaluru</value>
         </Data>
         <Data name="taluk">
-          <value>Chikkmagal#Ru</value>
+          <value>Chikkmagaluru</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.52739</value>
@@ -4461,7 +4461,7 @@
           <value>Udupi</value>
         </Data>
         <Data name="taluk">
-          <value>Kund&lt;Pura</value>
+          <value>Kundapura</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.63977</value>
@@ -4534,7 +4534,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkamagal#Ru</value>
+          <value>Chikkamagaluru</value>
         </Data>
         <Data name="taluk">
           <value>Tarikere</value>
@@ -4613,7 +4613,7 @@
           <value>Shivamogga</value>
         </Data>
         <Data name="taluk">
-          <value>Th\Rthahalli</value>
+          <value>Thirthahalli</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.60936</value>
@@ -4686,7 +4686,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkamagal#Ru</value>
+          <value>Chikkamagaluru</value>
         </Data>
         <Data name="taluk">
           <value>Ajjampura</value>
@@ -4765,7 +4765,7 @@
           <value>Udupi</value>
         </Data>
         <Data name="taluk">
-          <value>Kund&lt;Pura</value>
+          <value>Kundapura</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.74854</value>
@@ -4841,7 +4841,7 @@
           <value>Shivamogga</value>
         </Data>
         <Data name="taluk">
-          <value>Th\Rthahalli</value>
+          <value>Thirthahalli</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.68916</value>
@@ -4993,7 +4993,7 @@
           <value>Udupi</value>
         </Data>
         <Data name="taluk">
-          <value>Baind#Ru</value>
+          <value>Bainduru</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.81875</value>
@@ -5145,7 +5145,7 @@
           <value>Shivamogga</value>
         </Data>
         <Data name="taluk">
-          <value>Bhadr&lt;Vathi</value>
+          <value>Bhadravathi</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.87871</value>
@@ -5525,7 +5525,7 @@
           <value>Chitradurga</value>
         </Data>
         <Data name="taluk">
-          <value>Hiriy#R</value>
+          <value>Hiriyur</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.91572</value>
@@ -5674,7 +5674,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
           <value>Sira</value>
@@ -5750,7 +5750,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>D&lt;Vanagere</value>
+          <value>Davanagere</value>
         </Data>
         <Data name="taluk">
           <value>Channagiri</value>
@@ -6054,10 +6054,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
-          <value>P&lt;Vagada</value>
+          <value>Pavagada</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.12313</value>
@@ -6206,10 +6206,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>D&lt;Vanagere</value>
+          <value>Davanagere</value>
         </Data>
         <Data name="taluk">
-          <value>Ny&lt;Mati</value>
+          <value>Nyamati</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.08649</value>
@@ -6285,7 +6285,7 @@
           <value>Shivamogga</value>
         </Data>
         <Data name="taluk">
-          <value>S&lt;Gara</value>
+          <value>Sagara</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.04063</value>
@@ -6437,7 +6437,7 @@
           <value>Shivamogga</value>
         </Data>
         <Data name="taluk">
-          <value>Shik&lt;Ripura</value>
+          <value>Shikaripura</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.18105</value>
@@ -6814,10 +6814,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>D&lt;Vanagere</value>
+          <value>Davanagere</value>
         </Data>
         <Data name="taluk">
-          <value>D&lt;Vanagere</value>
+          <value>Davanagere</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.28994</value>
@@ -6893,7 +6893,7 @@
           <value>Shivamogga</value>
         </Data>
         <Data name="taluk">
-          <value>S&lt;Gara</value>
+          <value>Sagara</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.26577</value>
@@ -7273,7 +7273,7 @@
           <value>Shivamogga</value>
         </Data>
         <Data name="taluk">
-          <value>Shik&lt;Ripura</value>
+          <value>Shikaripura</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.35472</value>
@@ -7425,7 +7425,7 @@
           <value>Uttara Kannada</value>
         </Data>
         <Data name="taluk">
-          <value>Sidd&lt;Pur</value>
+          <value>Siddapur</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.51581</value>
@@ -7729,7 +7729,7 @@
           <value>Vijayanagara</value>
         </Data>
         <Data name="taluk">
-          <value>K#Dligi</value>
+          <value>Kudligi</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.59114</value>
@@ -7802,10 +7802,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>H&lt;Veri</value>
+          <value>Haveri</value>
         </Data>
         <Data name="taluk">
-          <value>By&lt;Dagi</value>
+          <value>Byadagi</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.64428</value>
@@ -7881,7 +7881,7 @@
           <value>Vijayanagara</value>
         </Data>
         <Data name="taluk">
-          <value>K#Dligi</value>
+          <value>Kudligi</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.78885</value>
@@ -7957,7 +7957,7 @@
           <value>Chitradurga</value>
         </Data>
         <Data name="taluk">
-          <value>Molak&lt;Lm#Ru</value>
+          <value>Molakalmuru</value>
         </Data>
         <Data name="centroid_lat">
           <value>14.90545</value>
@@ -8030,10 +8030,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Ball&lt;Ri</value>
+          <value>Ballari</value>
         </Data>
         <Data name="taluk">
-          <value>Sand#Ru</value>
+          <value>Sanduru</value>
         </Data>
         <Data name="centroid_lat">
           <value>15.12647</value>
@@ -8106,7 +8106,7 @@
           <value>MAHARASHTRA</value>
         </Data>
         <Data name="district">
-          <value>S&gt;T&gt;Ra</value>
+          <value>Satara</value>
         </Data>
         <Data name="taluk">
           <value>Man</value>
@@ -8182,7 +8182,7 @@
           <value>MAHARASHTRA</value>
         </Data>
         <Data name="district">
-          <value>S&gt;T&gt;Ra</value>
+          <value>Satara</value>
         </Data>
         <Data name="taluk">
           <value>Man</value>
@@ -8258,10 +8258,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>B\Dar</value>
+          <value>Bidar</value>
         </Data>
         <Data name="taluk">
-          <value>Bh&lt;Lki</value>
+          <value>Bhalki</value>
         </Data>
         <Data name="centroid_lat">
           <value>18.11506</value>
@@ -8334,7 +8334,7 @@
           <value>MAHARASHTRA</value>
         </Data>
         <Data name="district">
-          <value>L&gt;T@R</value>
+          <value>Latur</value>
         </Data>
         <Data name="taluk">
           <value>Ausa</value>
@@ -8410,7 +8410,7 @@
           <value>MAHARASHTRA</value>
         </Data>
         <Data name="district">
-          <value>L&gt;T@R</value>
+          <value>Latur</value>
         </Data>
         <Data name="taluk">
           <value>Nilanga</value>
@@ -8486,7 +8486,7 @@
           <value>MAHARASHTRA</value>
         </Data>
         <Data name="district">
-          <value>L&gt;T@R</value>
+          <value>Latur</value>
         </Data>
         <Data name="taluk">
           <value>Shirur Anantpal</value>
@@ -8638,7 +8638,7 @@
           <value>MAHARASHTRA</value>
         </Data>
         <Data name="district">
-          <value>L&gt;T@R</value>
+          <value>Latur</value>
         </Data>
         <Data name="taluk">
           <value>Latur</value>
@@ -8714,7 +8714,7 @@
           <value>MAHARASHTRA</value>
         </Data>
         <Data name="district">
-          <value>B|D</value>
+          <value>Beed</value>
         </Data>
         <Data name="taluk">
           <value>Patoda</value>
@@ -9474,10 +9474,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="taluk">
-          <value>Bang&lt;Rapete</value>
+          <value>Bangarapete</value>
         </Data>
         <Data name="centroid_lat">
           <value>12.84648</value>
@@ -9550,10 +9550,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="taluk">
-          <value>K.G.F</value>
+          <value>K.g.f</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.03669</value>
@@ -9626,7 +9626,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Bengal#Ru (Rural)</value>
+          <value>Bengaluru (Rural)</value>
         </Data>
         <Data name="taluk">
           <value>Nelamangala</value>
@@ -9702,10 +9702,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="taluk">
-          <value>Mulab&lt;Gilu</value>
+          <value>Mulabagilu</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.24882</value>
@@ -9854,10 +9854,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="taluk">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.20996</value>
@@ -10614,10 +10614,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Kol&lt;Ra</value>
+          <value>Kolara</value>
         </Data>
         <Data name="taluk">
-          <value>Sr\Niv&lt;Sapura</value>
+          <value>Srinivasapura</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.55777</value>
@@ -10766,7 +10766,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
           <value>Sira</value>
@@ -10918,7 +10918,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkaball&lt;Pura</value>
+          <value>Chikkaballapura</value>
         </Data>
         <Data name="taluk">
           <value>Manchenahalli</value>
@@ -10997,7 +10997,7 @@
           <value>Tirupati</value>
         </Data>
         <Data name="taluk">
-          <value>K.V.V.B. Puram</value>
+          <value>K.v.v.b. Puram</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.67638</value>
@@ -11070,10 +11070,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkaball&lt;Pura</value>
+          <value>Chikkaballapura</value>
         </Data>
         <Data name="taluk">
-          <value>Gauribidan#R</value>
+          <value>Gauribidanur</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.56578</value>
@@ -11146,10 +11146,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkaball&lt;Pura</value>
+          <value>Chikkaballapura</value>
         </Data>
         <Data name="taluk">
-          <value>Chel#R</value>
+          <value>Chelur</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.63923</value>
@@ -11298,7 +11298,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
           <value>Madhugiri</value>
@@ -11374,10 +11374,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkaball&lt;Pura</value>
+          <value>Chikkaballapura</value>
         </Data>
         <Data name="taluk">
-          <value>Gauribidan#R</value>
+          <value>Gauribidanur</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.74179</value>
@@ -11526,7 +11526,7 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Tumak#Ru</value>
+          <value>Tumakuru</value>
         </Data>
         <Data name="taluk">
           <value>Madhugiri</value>
@@ -11602,10 +11602,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkaball&lt;Pura</value>
+          <value>Chikkaballapura</value>
         </Data>
         <Data name="taluk">
-          <value>B&lt;Gepalli</value>
+          <value>Bagepalli</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.77359</value>
@@ -11678,10 +11678,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Chikkaball&lt;Pura</value>
+          <value>Chikkaballapura</value>
         </Data>
         <Data name="taluk">
-          <value>B&lt;Gepalli</value>
+          <value>Bagepalli</value>
         </Data>
         <Data name="centroid_lat">
           <value>13.82983</value>
@@ -15554,10 +15554,10 @@
           <value>Karn&lt;taka</value>
         </Data>
         <Data name="district">
-          <value>Ball&lt;Ri</value>
+          <value>Ballari</value>
         </Data>
         <Data name="taluk">
-          <value>Ball&lt;Ri</value>
+          <value>Ballari</value>
         </Data>
         <Data name="centroid_lat">
           <value>15.02421</value>
