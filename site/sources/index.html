@@ -151,9 +151,9 @@
     .search-box {
       flex: 1 1 260px; background: rgba(14, 22, 66, 0.9); border: 1px solid var(--line-subtle);
       color: var(--ink); font-family: var(--font-sans); font-size: 13.5px;
-      padding: 10px 14px; border-radius: 10px; outline: none;
+      padding: 10px 14px; border-radius: 10px;
     }
-    .search-box:focus { border-color: var(--sky); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16); }
+    .search-box:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; border-color: var(--sky); }
     .action-btn {
       background: rgba(14, 22, 66, 0.92); border: 1px solid var(--line-subtle);
       color: var(--ink); font-family: var(--font-mono); font-size: 12px;
@@ -235,6 +235,7 @@
         <a href="../../index.html">Home</a>
         <a href="../research/index.html">SKY Science</a>
         <a href="../projects/index.html">Global Projects</a>
+        <a href="../water/index.html">Water &amp; Rivers</a>
         <a class="here" href="index.html">Proof &amp; Sources</a>
         <a href="../channels/index.html">YouTube Reach</a>
         <a href="../../registry/index.html">Open Source</a>
@@ -375,7 +376,7 @@
         const cx = ((i + 0.5) / types.length) * W;
         const dim = state.type !== 'all' && state.type !== tp.key;
         ctx.fillStyle = dim ? 'rgba(158,176,209,0.28)' : tp.color;
-        ctx.fillText(tp.label.split(' ')[0], cx, 22);
+        ctx.fillText(tp.label.split(' ')[0].replace(/,$/, ''), cx, 22);
       });
 
       // Soft constellation links within same type

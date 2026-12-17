@@ -1,0 +1,1851 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>India Rivers &amp; Watersheds GIS Atlas — Art of Living in Data</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
+  <meta name="description" content="Interactive hydrological map and open WGS84 GeoJSON/KML export bench consolidating VVKI's 234 Indian watershed polygons (167,601 km²) and 32,085 geotagged groundwater recharge structures for UN FAO FERM and Restor.eco." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-void: #050029;
+      --bg-deep: #090e33;
+      --bg-panel: #0e1642;
+      --bg-panel-hi: #142057;
+      --line-subtle: rgba(131, 217, 189, 0.16);
+      --line-strong: rgba(56, 189, 248, 0.46);
+      --ink: #f8fafc;
+      --ink-muted: #a6b7d6;
+      --ink-dim: #7b8fb8;
+      --cobalt: #216cf5;
+      --sky: #38bdf8;
+      --mint: #83d9bd;
+      --emerald: #47cc5e;
+      --amber: #ffb703;
+      --coral: #ff4d79;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(1100px 620px at 82% -10%, rgba(33, 108, 245, 0.24), transparent 62%),
+        radial-gradient(880px 540px at 12% 14%, rgba(56, 189, 248, 0.13), transparent 58%),
+        var(--bg-void);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      accent-color: var(--sky);
+    }
+
+    ::selection { background: rgba(56, 189, 248, 0.28); color: #ffffff; }
+
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { color: #ffffff; text-decoration: underline; }
+
+    :where(a, button, input, select, summary, [tabindex]):focus-visible {
+      outline: 2px solid var(--sky);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--cobalt);
+      color: #ffffff;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      z-index: 100;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .skip-link:focus { left: 16px; }
+
+    /* Shared Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(5, 0, 41, 0.86);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .topbar-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: -0.015em;
+    }
+    .brand:hover { text-decoration: none; color: #ffffff; }
+    .brand-mark {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
+      padding: 2px;
+      display: grid;
+      place-items: center;
+      transition: transform 500ms var(--ease-out);
+    }
+    .brand:hover .brand-mark { transform: rotate(90deg); }
+    .brand-mark span {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--bg-void);
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color 160ms var(--ease-out), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+    .nav-links a:hover {
+      color: #ffffff;
+      background-color: rgba(33, 108, 245, 0.16);
+      border-color: rgba(56, 189, 248, 0.28);
+      text-decoration: none;
+    }
+    .nav-links a.here {
+      color: #ffffff;
+      background-color: rgba(33, 108, 245, 0.26);
+      border-color: var(--line-strong);
+    }
+
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 22px 24px 64px;
+    }
+
+    /* Compact Header + Telemetry Strip so Interactive Map sits above fold at 1280x800 */
+    .atlas-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 20px;
+      align-items: end;
+      margin-bottom: 18px;
+    }
+    .atlas-header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.65rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+    }
+    .atlas-lead {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      max-width: 66ch;
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .kpi {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      border-top: 2px solid var(--accent, var(--sky));
+      border-radius: var(--radius-md);
+      padding: 11px 13px;
+    }
+    .kpi-num {
+      font-family: var(--font-mono);
+      font-size: 21px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+    .kpi-sub {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-dim);
+      margin-top: 2px;
+    }
+
+    .skel {
+      display: inline-block;
+      width: 64px;
+      height: 20px;
+      border-radius: 5px;
+      background: rgba(131, 217, 189, 0.14);
+      animation: skelPulse 1.4s ease-in-out infinite;
+    }
+    @keyframes skelPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.9; }
+    }
+
+    .error-banner {
+      display: none;
+      margin-bottom: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 77, 121, 0.12);
+      border: 1px solid rgba(255, 77, 121, 0.45);
+      color: #ffd6e0;
+      font-size: 14px;
+    }
+    .error-banner.show { display: block; }
+
+    /* Interactive Hydrological Stage */
+    .stage-shell {
+      background: var(--bg-deep);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 22px 54px rgba(2, 0, 24, 0.58);
+    }
+    .stage-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      background: rgba(5, 0, 41, 0.72);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .segmented {
+      position: relative;
+      display: inline-flex;
+      background: var(--bg-void);
+      border: 1px solid var(--line-subtle);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+      flex-wrap: wrap;
+    }
+    .seg-btn {
+      border: 1px solid transparent;
+      background-color: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      min-height: 34px;
+      transition: color 150ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+    .seg-btn:hover { color: #ffffff; background-color: rgba(33, 108, 245, 0.18); }
+    .seg-btn.active {
+      color: #ffffff;
+      background-color: var(--cobalt);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .toolbar-filters {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-select, .filter-input {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      min-height: 36px;
+      transition: border-color 150ms var(--ease-out);
+    }
+    .filter-input { width: 210px; }
+    .filter-select:hover, .filter-input:hover { border-color: var(--line-strong); }
+
+    .stage-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(310px, 0.95fr);
+    }
+
+    .map-pane {
+      position: relative;
+      height: clamp(460px, 60vh, 620px);
+      background: radial-gradient(circle at 46% 52%, rgba(20, 32, 87, 0.56), #040121 78%);
+      border-right: 1px solid var(--line-subtle);
+      overflow: hidden;
+    }
+    #waterCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+    }
+    #waterCanvas.dragging { cursor: grabbing; }
+
+    .map-controls {
+      position: absolute;
+      right: 14px;
+      top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 8;
+    }
+    .map-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-subtle);
+      background: rgba(5, 0, 41, 0.88);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+    }
+    .map-btn:hover { background-color: var(--bg-panel-hi); border-color: var(--line-strong); }
+    .map-btn:active { transform: scale(0.96); }
+
+    .map-legend {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      z-index: 8;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 0, 41, 0.88);
+      border: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+    .leg-item { display: inline-flex; align-items: center; gap: 6px; }
+    .leg-swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .leg-swatch.ring {
+      border-radius: 50%;
+      background: transparent;
+      border: 2px solid var(--emerald);
+    }
+
+    .map-tooltip {
+      position: absolute;
+      left: 0;
+      top: 0;
+      pointer-events: none;
+      z-index: 12;
+      max-width: 290px;
+      background: rgba(5, 0, 41, 0.96);
+      border: 1px solid var(--line-strong);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      color: #ffffff;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.62);
+      opacity: 0;
+      transition: opacity 120ms var(--ease-out);
+    }
+    .map-tooltip.show { opacity: 1; }
+    .tt-title { font-weight: 600; color: #ffffff; margin-bottom: 2px; }
+    .tt-meta { font-family: var(--font-mono); font-size: 11px; color: var(--mint); margin-bottom: 4px; }
+    .tt-stats { font-size: 12px; color: var(--ink-muted); }
+
+    /* Right Inspector Panel */
+    .inspector {
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--bg-deep);
+      max-height: clamp(480px, 60vh, 620px);
+      overflow-y: auto;
+    }
+    .insp-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .insp-head h2 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: #ffffff;
+    }
+    .insp-sub {
+      margin: 3px 0 0;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--mint);
+    }
+    .clear-btn {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+    }
+    .clear-btn:hover { color: #ffffff; border-color: var(--line-strong); }
+
+    .stat-pair-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .mini-stat {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-sm);
+      padding: 9px 11px;
+    }
+    .mini-stat strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+    }
+    .mini-stat span { font-size: 11.5px; color: var(--ink-muted); }
+
+    .bar-list { display: flex; flex-direction: column; gap: 8px; }
+    .bar-row { display: flex; flex-direction: column; gap: 4px; }
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--ink);
+    }
+    .bar-head .val {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-muted);
+    }
+    .bar-track {
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(131, 217, 189, 0.12);
+      overflow: hidden;
+    }
+    .bar-fill {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px;
+      background: var(--cobalt);
+      transform-origin: left center;
+      transition: transform 320ms var(--ease-out);
+    }
+
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag-chip {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .tag-chip.impl { color: #b7f5c4; border-color: rgba(71, 204, 94, 0.45); background: rgba(71, 204, 94, 0.12); }
+    .tag-chip.plan { color: #ffe5a3; border-color: rgba(255, 183, 3, 0.42); background: rgba(255, 183, 3, 0.12); }
+
+    .insp-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line-subtle);
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--cobalt);
+      color: #ffffff;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      min-height: 38px;
+      text-decoration: none;
+      transition: background-color 150ms var(--ease-out);
+    }
+    .btn-primary:hover { background-color: #2c78ff; color: #ffffff; text-decoration: none; }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-panel);
+      color: var(--ink);
+      border: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      min-height: 38px;
+      text-decoration: none;
+      transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+    }
+    .btn-secondary:hover {
+      border-color: var(--line-strong);
+      background-color: var(--bg-panel-hi);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    /* Sections */
+    .section-block { margin-top: 40px; }
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .sec-head h2 {
+      margin: 0 0 4px;
+      font-size: 1.4rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .sec-head p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      max-width: 74ch;
+    }
+
+    /* Clean Data Tables (preferred over repetitive card grids for tabular packs & projects) */
+    .table-panel {
+      background: var(--bg-deep);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .table-scroll { overflow-x: auto; }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    table.data-table th {
+      text-align: left;
+      padding: 11px 14px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background: rgba(5, 0, 41, 0.72);
+      border-bottom: 1px solid var(--line-subtle);
+      white-space: nowrap;
+    }
+    table.data-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid rgba(131, 217, 189, 0.1);
+      vertical-align: middle;
+    }
+    table.data-table tbody tr:last-child td { border-bottom: 0; }
+    table.data-table tbody tr:hover { background-color: rgba(33, 108, 245, 0.08); }
+    .num-cell {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .row-link-btn {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      margin: 0;
+      color: var(--sky);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+    }
+    .row-link-btn:hover { color: #ffffff; text-decoration: underline; }
+    .dl-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    .dl-link {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: #ffffff;
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      padding: 5px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+    }
+    .dl-link:hover {
+      border-color: var(--line-strong);
+      background-color: rgba(33, 108, 245, 0.24);
+      text-decoration: none;
+    }
+
+    /* Native Disclosure for FERM & Restor Steps */
+    details.guide-box {
+      margin-top: 14px;
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+    }
+    details.guide-box summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14.5px;
+      color: #ffffff;
+    }
+    .guide-grid {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .guide-grid h3 { margin: 0 0 8px; font-size: 14.5px; color: var(--mint); }
+    .guide-grid ol { margin: 0; padding-left: 18px; }
+    .guide-grid li { margin-bottom: 6px; }
+
+    /* QA Audit Two-Column Split */
+    .qa-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .qa-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+    .qa-panel h3 {
+      margin: 0 0 10px;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    .qa-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .qa-list li { margin-bottom: 8px; }
+    .qa-list strong { color: var(--ink); }
+
+    footer {
+      max-width: 1380px;
+      margin: 40px auto 28px;
+      padding: 20px 24px 0;
+      border-top: 1px solid var(--line-subtle);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      color: var(--ink-dim);
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .footer-links a { color: var(--mint); }
+
+    @media (max-width: 1080px) {
+      .atlas-header { grid-template-columns: 1fr; }
+      .stage-grid { grid-template-columns: 1fr; }
+      .map-pane { border-right: 0; border-bottom: 1px solid var(--line-subtle); height: 460px; }
+      .inspector { max-height: none; }
+      .guide-grid, .qa-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .topbar-inner { padding: 10px 14px; }
+      .container { padding: 16px 14px 48px; }
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .segmented { border-radius: 14px; width: 100%; }
+      .seg-btn { flex: 1 1 auto; text-align: center; }
+      .filter-select, .filter-input { font-size: 16px; width: 100%; }
+      .toolbar-filters { width: 100%; }
+      .map-pane { height: 390px; }
+      .map-legend { font-size: 10.5px; padding: 6px 9px; gap: 7px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-atlas">Skip to watershed map</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Art of Living in Data</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../index.html">Home</a>
+        <a href="../research/index.html">SKY Science</a>
+        <a href="../projects/index.html">Global Projects</a>
+        <a class="here" href="index.html" aria-current="page">Water &amp; Rivers</a>
+        <a href="../sources/index.html">Proof &amp; Sources</a>
+        <a href="../channels/index.html">YouTube Reach</a>
+        <a href="../../registry/index.html">Open Source</a>
+        <a href="../start-here/index.html">Start Here</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-atlas" class="container">
+    <section class="atlas-header">
+      <div>
+        <h1>India River Rejuvenation &amp; Watershed GIS Atlas</h1>
+        <p class="atlas-lead">
+          Cleaned live harvest of VVKI's public ArcGIS Online geospatial layers, pairing 234 Indian watershed polygons with 32,085 geotagged groundwater recharge and plantation points, formatted for direct upload to UN FAO FERM and Restor.eco.
+        </p>
+      </div>
+      <div class="kpi-strip" aria-label="Watershed headline metrics">
+        <div class="kpi" style="--accent: var(--sky);">
+          <div class="kpi-num" id="kpiWs"><span class="skel" aria-hidden="true"></span></div>
+          <div class="kpi-label">Watershed polygons</div>
+          <div class="kpi-sub" id="kpiArea">Loading area</div>
+        </div>
+        <div class="kpi" style="--accent: var(--emerald);">
+          <div class="kpi-num" id="kpiImpl"><span class="skel" aria-hidden="true"></span></div>
+          <div class="kpi-label">Implemented structures</div>
+          <div class="kpi-sub" id="kpiImplWs">Ground-verified points</div>
+        </div>
+        <div class="kpi" style="--accent: var(--amber);">
+          <div class="kpi-num" id="kpiPlan"><span class="skel" aria-hidden="true"></span></div>
+          <div class="kpi-label">Planned structures</div>
+          <div class="kpi-sub">Separated for registries</div>
+        </div>
+        <div class="kpi" style="--accent: var(--mint);">
+          <div class="kpi-num" id="kpiPop"><span class="skel" aria-hidden="true"></span></div>
+          <div class="kpi-label">Village population</div>
+          <div class="kpi-sub" id="kpiVillages">Deduplicated villages</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="error-banner" id="errorBanner" role="alert"></div>
+
+    <section class="stage-shell" aria-label="Interactive watershed map and inspector">
+      <div class="stage-toolbar">
+        <div class="segmented" role="tablist" aria-label="Map layer view" id="modeSwitch">
+          <button class="seg-btn active" role="tab" aria-selected="true" data-mode="implemented" type="button">Implemented (4,924)</button>
+          <button class="seg-btn" role="tab" aria-selected="false" data-mode="all" type="button">All Footprints (32,085)</button>
+          <button class="seg-btn" role="tab" aria-selected="false" data-mode="planned" type="button">Planned (27,161)</button>
+          <button class="seg-btn" role="tab" aria-selected="false" data-mode="basins" type="button">11 River Basins</button>
+        </div>
+
+        <div class="toolbar-filters">
+          <label for="stateFilter" class="skip-link">Filter by Indian state</label>
+          <select class="filter-select" id="stateFilter" aria-label="Filter by Indian state">
+            <option value="all">All 7 Indian states</option>
+          </select>
+          <label for="searchInput" class="skip-link">Search river, district, or watershed code</label>
+          <input class="filter-input" id="searchInput" type="search" placeholder="Search river, district, code..." aria-label="Search river, district, or watershed code" />
+        </div>
+      </div>
+
+      <div class="stage-grid">
+        <div class="map-pane">
+          <canvas id="waterCanvas" aria-label="Interactive hydrological map of 234 Art of Living VVKI river rejuvenation watershed polygons and recharge structure clusters across India"></canvas>
+          <div class="map-controls" role="group" aria-label="Map zoom and flow controls">
+            <button class="map-btn" id="zoomInBtn" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+            <button class="map-btn" id="zoomOutBtn" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+            <button class="map-btn" id="resetViewBtn" type="button" aria-label="Reset India view" title="Reset view">R</button>
+            <button class="map-btn" id="flowToggleBtn" type="button" aria-label="Pause or resume hydrological flow animation" aria-pressed="true" title="Toggle flow animation">~</button>
+          </div>
+          <div class="map-legend" id="mapLegend">
+            <span class="leg-item"><span class="leg-swatch" style="background: rgba(71, 204, 94, 0.42); border-color: #47cc5e;"></span>Implemented watershed</span>
+            <span class="leg-item"><span class="leg-swatch" style="background: rgba(56, 189, 248, 0.24); border-color: #38bdf8;"></span>Delineated watershed</span>
+            <span class="leg-item"><span class="leg-swatch ring"></span>Recharge ripple cluster</span>
+          </div>
+          <div class="map-tooltip" id="mapTooltip" role="status" aria-live="polite"></div>
+        </div>
+
+        <aside class="inspector" id="inspectorPanel" aria-label="Selected watershed or national summary">
+          <div>
+            <div class="insp-head">
+              <div>
+                <h2 id="inspTitle">National Hydrological Summary</h2>
+                <p class="insp-sub" id="inspSub">Select any watershed on the map to inspect or export</p>
+              </div>
+              <button class="clear-btn" id="clearSelBtn" type="button" hidden>All India</button>
+            </div>
+
+            <div class="stat-pair-grid" id="inspMetrics" style="margin-top: 10px;"></div>
+
+            <div style="margin-top: 12px;">
+              <h3 style="margin: 0 0 8px; font-size: 12.5px; color: var(--ink-muted); font-weight: 600;" id="inspBarTitle">Structure mix</h3>
+              <div class="bar-list" id="inspBars"></div>
+            </div>
+
+            <div style="margin-top: 12px;">
+              <h3 style="margin: 0 0 7px; font-size: 12.5px; color: var(--ink-muted); font-weight: 600;" id="inspTagsTitle">CSR &amp; government partners</h3>
+              <div class="chip-wrap" id="inspTags"></div>
+            </div>
+          </div>
+
+          <div class="insp-actions" id="inspActions">
+            <a class="btn-primary" href="#upload-packs">Download FERM &amp; Restor Packs</a>
+            <a class="btn-secondary" href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">Source ArcGIS Dashboard</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-block" id="upload-packs">
+      <div class="sec-head">
+        <div>
+          <h2>Turnkey UN FAO FERM &amp; Restor.eco Upload Packs</h2>
+          <p>Full-precision RFC 7946 WGS84 GeoJSON, KML, and CSV bundles exported directly from VVKI's public FeatureServer with state typos fixed, blank states spatially backfilled, and Implemented sites separated from Planned proposals.</p>
+        </div>
+        <a class="btn-secondary" href="../../docs/water/upload-packs/ferm-restor-metadata-sheet.json" download>Download FERM Metadata Sheet (JSON)</a>
+      </div>
+
+      <div class="table-panel">
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Submission Bundle</th>
+                <th>Coverage</th>
+                <th>Recommended Target Registry</th>
+                <th>Direct Downloads</th>
+              </tr>
+            </thead>
+            <tbody id="packsBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <details class="guide-box">
+        <summary>Step-by-step upload guide for VVKI GIS team (UN FAO FERM &amp; Restor.eco)</summary>
+        <div class="guide-grid">
+          <div>
+            <h3>1. UN FAO FERM (ferm.fao.org)</h3>
+            <ol>
+              <li>Sign in at <a href="https://ferm.fao.org/" target="_blank" rel="noopener">ferm.fao.org</a> and choose <strong>Add a new initiative to the Registry</strong>.</li>
+              <li>Paste the initiative title, SDG contributions (SDG 6, 13, 15), and restoration types from <code>ferm-restor-metadata-sheet.json</code>.</li>
+              <li>Open the <strong>Area and Ecosystems</strong> tab and click <strong>Upload KML/KMZ/GeoJSON</strong>. Start with <code>02-pilot-kumudvathi-karnataka.geojson</code> (2,295 implemented structures) or <code>01-pilot-implemented-watersheds.geojson</code> (38 active watersheds).</li>
+              <li>Confirm the auto-detected IUCN Global Ecosystem Typology (GET 2.1) biomes and publish as <strong>Ongoing / Implemented</strong>.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>2. Restor (ETH Zurich, restor.eco)</h3>
+            <ol>
+              <li>Decide whether to attach sites to Art of Living affiliate <a href="https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a" target="_blank" rel="noopener">SSIAST's existing Restor organization</a> (currently 0 polygons) or open a dedicated VVKI River Rejuvenation organization.</li>
+              <li>Upload <strong>only Implemented polygons first</strong> (Kumudvathi, Palar, Noyyal) via Restor's site GeoJSON/KML uploader so ETH Zurich's satellite time-series evaluates built hydrological impact rather than unbuilt planned sites.</li>
+              <li>For bulk ingestion of all 234 watershed polygons without uploading one by one, send <code>00-all-234-watersheds-clean.geojson</code> and <code>01-pilot-implemented-watersheds.geojson</code> to Restor's partnerships team.</li>
+            </ol>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="section-block" id="projects-table">
+      <div class="sec-head">
+        <div>
+          <h2>Mapped River &amp; Groundwater Projects (20 ArcGIS Project Codes)</h2>
+          <p>Select any project to highlight and frame its watersheds on the hydrological map above.</p>
+        </div>
+        <div style="font-family: var(--font-mono); font-size: 12px; color: var(--ink-muted);" id="projCountLabel"></div>
+      </div>
+
+      <div class="table-panel">
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Project</th>
+                <th>State</th>
+                <th>Rivers</th>
+                <th>Partners</th>
+                <th class="num-cell">Implemented</th>
+                <th class="num-cell">Planned</th>
+                <th class="num-cell">Villages</th>
+                <th class="num-cell">Dedup Pop.</th>
+              </tr>
+            </thead>
+            <tbody id="projectsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="qa-audit">
+      <div class="sec-head">
+        <div>
+          <h2>Non-Destructive GIS Quality Audit &amp; Next Layers to Unify</h2>
+          <p>Every cleanup below is applied in our export pipeline without touching VVKI's source ArcGIS service, shared transparently so both teams stay in sync.</p>
+        </div>
+        <a class="btn-secondary" href="../../docs/water/vvki-qa-audit.json" download>Download Full QA Audit (JSON)</a>
+      </div>
+
+      <div class="qa-grid">
+        <div class="qa-panel">
+          <h3>4 data cleanups applied in these exports</h3>
+          <ul class="qa-list" id="qaFixesList"></ul>
+        </div>
+        <div class="qa-panel">
+          <h3>Companion GIS assets &amp; remaining layers to connect</h3>
+          <ul class="qa-list">
+            <li><strong>Official source dashboard:</strong> <a href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">VVKI ArcGIS River Rejuvenation Footprints</a> (234 watersheds and 32,085 points).</li>
+            <li><strong>Field StoryMap &amp; basin narratives:</strong> <a href="https://storymaps.arcgis.com/stories/e0838ab9b8ef477fb7b408baad4c6237" target="_blank" rel="noopener">Art of Living River Rejuvenation StoryMap</a>.</li>
+            <li><strong>Next layers needed from VVKI GIS:</strong> 96.0% of currently exposed structure points are in Karnataka (30,808 of 32,085). Exposing Maharashtra <strong>JalTara (70,365+ structures)</strong> and multi-state <strong>Tree Plantation (91.2M+ trees)</strong> layers will unlock full national coverage on FERM, Restor, and WEF 1t.org.</li>
+            <li><strong>Existing Restor.eco anchor:</strong> <a href="https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a" target="_blank" rel="noopener">SSIAST Restor Organization Profile</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>Source: VVKI Public ArcGIS Online FeatureServer (V5_Footprints_WFL1), cleaned WGS84 open export</div>
+    <div class="footer-links">
+      <a href="../../docs/water/vvki-water-atlas-web.json">Atlas JSON</a>
+      <a href="../../llms.txt">llms.txt</a>
+      <a href="../projects/index.html">Global Projects</a>
+      <a href="../sources/index.html">Proof &amp; Sources</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+      const fmt = (n) => Number(n || 0).toLocaleString('en-US');
+
+      const BASIN_COLORS = {
+        'Cauvery': '#38bdf8',
+        'Pennar': '#216cf5',
+        'Krishna': '#47cc5e',
+        'Godavari': '#83d9bd',
+        'East flowing rivers between Pennar and Cauvery': '#60a5fa',
+        'East flowing rivers South of Cauvery': '#2dd4bf',
+        'West flowing rivers from Tadri to Kanyakumari': '#818cf8',
+        'Ganga': '#ffb703',
+        'East flowing rivers between Mahanadi and Pennar': '#fb7185',
+        'West flowing rivers from Tapi to Tadri': '#a78bfa',
+        'Tapi': '#f59e0b',
+      };
+
+      let DATA = null;
+      let state = {
+        mode: 'implemented',
+        stateFilter: 'all',
+        query: '',
+        selectedWsId: null,
+        selectedProject: null,
+        hoveredWsId: null,
+        flowActive: !REDUCED_MOTION,
+      };
+
+      // Camera in geographic lon/lat space with damped spring interpolation
+      const INDIA_VIEW = { cx: 80.2, cy: 20.6, scale: 0.94 };
+      const cam = { cx: INDIA_VIEW.cx, cy: INDIA_VIEW.cy, scale: INDIA_VIEW.scale };
+      const targetCam = { cx: INDIA_VIEW.cx, cy: INDIA_VIEW.cy, scale: INDIA_VIEW.scale };
+
+      let W = 820, H = 540, DPR = 1;
+      let isDragging = false, dragStart = null, didDrag = false;
+      let flowParticles = [];
+      let ripples = [];
+      let animTick = 0;
+
+      const canvas = document.getElementById('waterCanvas');
+      const ctx = canvas.getContext('2d');
+      const tooltip = document.getElementById('mapTooltip');
+      const modeSwitch = document.getElementById('modeSwitch');
+      const stateFilterEl = document.getElementById('stateFilter');
+      const searchInputEl = document.getElementById('searchInput');
+      const flowToggleBtn = document.getElementById('flowToggleBtn');
+
+      function readUrlState() {
+        const p = new URLSearchParams(window.location.search);
+        const m = p.get('mode');
+        if (['implemented', 'all', 'planned', 'basins'].includes(m)) state.mode = m;
+        if (p.get('state')) state.stateFilter = p.get('state');
+        if (p.get('q')) state.query = p.get('q');
+        if (p.get('proj')) state.selectedProject = p.get('proj');
+      }
+
+      function writeUrlState() {
+        const p = new URLSearchParams();
+        if (state.mode !== 'implemented') p.set('mode', state.mode);
+        if (state.stateFilter !== 'all') p.set('state', state.stateFilter);
+        if (state.query) p.set('q', state.query);
+        if (state.selectedProject) p.set('proj', state.selectedProject);
+        const qs = p.toString();
+        const nextUrl = window.location.pathname + (qs ? '?' + qs : '') + window.location.hash;
+        window.history.replaceState(null, '', nextUrl);
+      }
+
+      function moveSegPill() {}
+
+      function project(lon, lat) {
+        // Fit India bbox (lon 68..97.5, lat 7..36) cleanly with aspect-preserving equirectangular + cos(18deg)
+        const baseScale = Math.min(W / 27.5, H / 28.5) * cam.scale;
+        const cosLat = 0.945;
+        const x = W * 0.5 + (lon - cam.cx) * cosLat * baseScale;
+        const y = H * 0.52 - (lat - cam.cy) * baseScale;
+        return [x, y];
+      }
+
+      function unproject(x, y) {
+        const baseScale = Math.min(W / 27.5, H / 28.5) * cam.scale;
+        const cosLat = 0.945;
+        const lon = cam.cx + (x - W * 0.5) / (cosLat * baseScale);
+        const lat = cam.cy - (y - H * 0.52) / baseScale;
+        return [lon, lat];
+      }
+
+      function computeBounds(watersheds) {
+        let minLon = 999, maxLon = -999, minLat = 999, maxLat = -999;
+        for (const w of watersheds) {
+          const walk = (c) => {
+            if (Array.isArray(c) && typeof c[0] === 'number') {
+              if (c[0] < minLon) minLon = c[0];
+              if (c[0] > maxLon) maxLon = c[0];
+              if (c[1] < minLat) minLat = c[1];
+              if (c[1] > maxLat) maxLat = c[1];
+            } else if (Array.isArray(c)) {
+              for (const sub of c) walk(sub);
+            }
+          };
+          walk(w.g.coordinates);
+        }
+        if (minLon > maxLon) return null;
+        return { minLon, maxLon, minLat, maxLat };
+      }
+
+      function focusWatersheds(list, padFactor = 1.45) {
+        if (!list.length) {
+          Object.assign(targetCam, INDIA_VIEW);
+          return;
+        }
+        const b = computeBounds(list);
+        if (!b) return;
+        targetCam.cx = (b.minLon + b.maxLon) / 2;
+        targetCam.cy = (b.minLat + b.maxLat) / 2;
+        const spanLon = Math.max(0.8, (b.maxLon - b.minLon) * padFactor);
+        const spanLat = Math.max(0.8, (b.maxLat - b.minLat) * padFactor);
+        const desiredScale = Math.min(27.5 / spanLon, 28.5 / spanLat);
+        targetCam.scale = Math.max(0.9, Math.min(11, desiredScale));
+      }
+
+      function getFilteredWatersheds() {
+        if (!DATA) return [];
+        const q = state.query.trim().toLowerCase();
+        return DATA.watersheds.filter((w) => {
+          if (state.stateFilter !== 'all' && w.state !== state.stateFilter) return false;
+          if (state.selectedProject) {
+            const pObj = DATA.projects.find((p) => p.project === state.selectedProject);
+            if (pObj && pObj.watersheds.length && !pObj.watersheds.includes(w.ws)) return false;
+          }
+          if (q) {
+            const hay = `${w.river} ${w.ws} ${w.basin} ${w.sub} ${w.dist} ${w.state} ${w.proj}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      }
+
+      function seedFlowParticles() {
+        flowParticles = [];
+        if (!DATA) return;
+        const active = DATA.watersheds.filter((w) => w.impl > 0 || w.tot > 0);
+        const pool = active.length ? active : DATA.watersheds;
+        for (let i = 0; i < 110; i++) {
+          const w = pool[i % pool.length];
+          const jitterLon = (Math.random() - 0.5) * 0.45;
+          const jitterLat = (Math.random() - 0.5) * 0.45;
+          flowParticles.push({
+            wsId: w.id,
+            state: w.state,
+            impl: w.impl > 0,
+            startLon: w.lon + jitterLon,
+            startLat: w.lat + jitterLat,
+            endLon: w.lon + (w.lon < 77.5 ? -0.18 : 0.28),
+            endLat: w.lat - 0.14,
+            t: Math.random(),
+            speed: 0.0028 + Math.random() * 0.0038,
+            size: w.impl > 0 ? 2.1 : 1.35,
+          });
+        }
+      }
+
+      function triggerRipple(lon, lat, color) {
+        if (REDUCED_MOTION) return;
+        ripples.push({ lon, lat, r: 4, maxR: 54, alpha: 0.9, color: color || '#47cc5e' });
+        ripples.push({ lon, lat, r: 1, maxR: 34, alpha: 0.75, color: '#38bdf8' });
+      }
+
+      function traceGeom(geom) {
+        if (!geom) return;
+        const drawRing = (ring) => {
+          if (!ring || ring.length < 3) return;
+          const [x0, y0] = project(ring[0][0], ring[0][1]);
+          ctx.moveTo(x0, y0);
+          for (let i = 1; i < ring.length; i++) {
+            const [x, y] = project(ring[i][0], ring[i][1]);
+            ctx.lineTo(x, y);
+          }
+          ctx.closePath();
+        };
+        if (geom.type === 'Polygon') {
+          for (const r of geom.coordinates) drawRing(r);
+        } else if (geom.type === 'MultiPolygon') {
+          for (const poly of geom.coordinates) {
+            if (poly[0]) drawRing(poly[0]);
+          }
+        }
+      }
+
+      function pointInRing(lon, lat, ring) {
+        let inside = false;
+        for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+          const xi = ring[i][0], yi = ring[i][1];
+          const xj = ring[j][0], yj = ring[j][1];
+          if (((yi > lat) !== (yj > lat)) && (lon < (xj - xi) * (lat - yi) / ((yj - yi) || 1e-12) + xi)) {
+            inside = !inside;
+          }
+        }
+        return inside;
+      }
+
+      function hitTestWatershed(lon, lat, list) {
+        for (let i = list.length - 1; i >= 0; i--) {
+          const w = list[i];
+          const g = w.g;
+          if (g.type === 'Polygon' && g.coordinates[0] && pointInRing(lon, lat, g.coordinates[0])) return w;
+          if (g.type === 'MultiPolygon') {
+            for (const poly of g.coordinates) {
+              if (poly[0] && pointInRing(lon, lat, poly[0])) return w;
+            }
+          }
+        }
+        return null;
+      }
+
+      function watershedFillStroke(w, isMatch, isHover, isSelected) {
+        if (!isMatch) {
+          return { fill: 'rgba(14, 22, 66, 0.25)', stroke: 'rgba(131, 217, 189, 0.08)', lw: 0.6 };
+        }
+        if (isSelected) {
+          return { fill: 'rgba(56, 189, 248, 0.48)', stroke: '#ffffff', lw: 2.2 };
+        }
+        if (state.mode === 'basins') {
+          const c = BASIN_COLORS[w.basin] || '#38bdf8';
+          return { fill: c + (isHover ? '77' : '44'), stroke: isHover ? '#ffffff' : c, lw: isHover ? 1.8 : 1.0 };
+        }
+        if (state.mode === 'implemented') {
+          if (w.impl > 0) {
+            const alpha = Math.min(0.62, 0.28 + Math.log10(w.impl + 1) * 0.14);
+            return { fill: `rgba(71, 204, 94, ${isHover ? 0.68 : alpha.toFixed(2)})`, stroke: isHover ? '#ffffff' : '#47cc5e', lw: isHover ? 1.8 : 1.1 };
+          }
+          return { fill: 'rgba(33, 108, 245, 0.16)', stroke: isHover ? '#38bdf8' : 'rgba(56, 189, 248, 0.34)', lw: isHover ? 1.4 : 0.75 };
+        }
+        if (state.mode === 'planned') {
+          if (w.plan > 0) {
+            const alpha = Math.min(0.62, 0.24 + Math.log10(w.plan + 1) * 0.11);
+            return { fill: `rgba(255, 183, 3, ${isHover ? 0.66 : alpha.toFixed(2)})`, stroke: isHover ? '#ffffff' : '#ffb703', lw: isHover ? 1.8 : 1.0 };
+          }
+          return { fill: 'rgba(33, 108, 245, 0.12)', stroke: isHover ? '#38bdf8' : 'rgba(131, 217, 189, 0.22)', lw: 0.7 };
+        }
+        // All footprints mode
+        if (w.impl > 0) {
+          return { fill: isHover ? 'rgba(71, 204, 94, 0.62)' : 'rgba(71, 204, 94, 0.38)', stroke: isHover ? '#ffffff' : '#47cc5e', lw: isHover ? 1.8 : 1.05 };
+        }
+        if (w.plan > 0) {
+          return { fill: isHover ? 'rgba(255, 183, 3, 0.54)' : 'rgba(255, 183, 3, 0.28)', stroke: isHover ? '#ffffff' : 'rgba(255, 183, 3, 0.72)', lw: isHover ? 1.6 : 0.9 };
+        }
+        return { fill: isHover ? 'rgba(56, 189, 248, 0.36)' : 'rgba(33, 108, 245, 0.22)', stroke: isHover ? '#ffffff' : 'rgba(56, 189, 248, 0.44)', lw: isHover ? 1.5 : 0.85 };
+      }
+
+      function renderFrame() {
+        if (!DATA) return;
+        animTick += 1;
+
+        // Smooth camera spring
+        const lerp = REDUCED_MOTION ? 1 : 0.14;
+        cam.cx += (targetCam.cx - cam.cx) * lerp;
+        cam.cy += (targetCam.cy - cam.cy) * lerp;
+        cam.scale += (targetCam.scale - cam.scale) * lerp;
+
+        ctx.clearRect(0, 0, W, H);
+
+        // Subtle hydrological lat/lon graticule
+        ctx.strokeStyle = 'rgba(131, 217, 189, 0.05)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        for (let lon = 68; lon <= 98; lon += 4) {
+          const [x1, y1] = project(lon, 6);
+          const [x2, y2] = project(lon, 36);
+          ctx.moveTo(x1, y1);
+          ctx.lineTo(x2, y2);
+        }
+        for (let lat = 8; lat <= 36; lat += 4) {
+          const [x1, y1] = project(66, lat);
+          const [x2, y2] = project(98, lat);
+          ctx.moveTo(x1, y1);
+          ctx.lineTo(x2, y2);
+        }
+        ctx.stroke();
+
+        // 1. Draw India state silhouettes
+        ctx.fillStyle = 'rgba(14, 22, 66, 0.62)';
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.17)';
+        ctx.lineWidth = 0.9;
+        for (const st of DATA.states_backdrop) {
+          ctx.beginPath();
+          traceGeom(st.g);
+          ctx.fill();
+          ctx.stroke();
+        }
+
+        // 2. Draw all 234 watershed polygons
+        const filtered = getFilteredWatersheds();
+        const matchSet = new Set(filtered.map((w) => w.id));
+
+        for (const w of DATA.watersheds) {
+          const isMatch = matchSet.has(w.id);
+          const isHover = w.id === state.hoveredWsId;
+          const isSelected = w.id === state.selectedWsId || (state.selectedProject != null && isMatch);
+          const sty = watershedFillStroke(w, isMatch, isHover, isSelected);
+          ctx.beginPath();
+          traceGeom(w.g);
+          ctx.fillStyle = sty.fill;
+          ctx.fill();
+          ctx.strokeStyle = sty.stroke;
+          ctx.lineWidth = sty.lw;
+          ctx.stroke();
+        }
+
+        // 3. Animated hydrological flow particles (domain-native river current)
+        if (state.flowActive && !REDUCED_MOTION) {
+          for (const p of flowParticles) {
+            if (state.stateFilter !== 'all' && p.state !== state.stateFilter) continue;
+            if (state.mode === 'implemented' && !p.impl) continue;
+            p.t += p.speed;
+            if (p.t > 1) p.t -= 1;
+            const lon = p.startLon + (p.endLon - p.startLon) * p.t;
+            const lat = p.startLat + (p.endLat - p.startLat) * p.t;
+            const prevT = Math.max(0, p.t - 0.08);
+            const plon = p.startLon + (p.endLon - p.startLon) * prevT;
+            const plat = p.startLat + (p.endLat - p.startLat) * prevT;
+            const [x, y] = project(lon, lat);
+            const [px, py] = project(plon, plat);
+            const fade = Math.sin(p.t * Math.PI);
+            ctx.strokeStyle = p.impl ? `rgba(131, 217, 189, ${(0.58 * fade).toFixed(2)})` : `rgba(56, 189, 248, ${(0.42 * fade).toFixed(2)})`;
+            ctx.lineWidth = p.size;
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(px, py);
+            ctx.lineTo(x, y);
+            ctx.stroke();
+          }
+        }
+
+        // 4. Geotagged structure clusters with serene hydrological recharge rings
+        for (const c of DATA.clusters) {
+          if (state.stateFilter !== 'all' && c.state !== state.stateFilter) continue;
+          if (state.selectedProject && c.proj !== state.selectedProject) continue;
+          const val = state.mode === 'implemented' ? c.impl : state.mode === 'planned' ? c.plan : c.n;
+          if (!val) continue;
+          const [x, y] = project(c.lon, c.lat);
+          if (x < -20 || x > W + 20 || y < -20 || y > H + 20) continue;
+          const r = Math.max(2.5, Math.min(13, 1.8 + Math.log10(val + 1) * 2.8));
+          const color = state.mode === 'planned' ? '#ffb703' : (c.impl > 0 ? '#47cc5e' : '#38bdf8');
+
+          // Ambient calm aquifer ring on major implemented clusters
+          if (state.flowActive && !REDUCED_MOTION && c.impl >= 60 && state.mode !== 'planned') {
+            const phase = ((animTick * 0.012) + (c.lon * 3.1 + c.lat * 2.7)) % 1;
+            const ringR = r + phase * 16;
+            ctx.beginPath();
+            ctx.arc(x, y, ringR, 0, Math.PI * 2);
+            ctx.strokeStyle = `rgba(71, 204, 94, ${(0.42 * (1 - phase)).toFixed(2)})`;
+            ctx.lineWidth = 1.2;
+            ctx.stroke();
+          }
+
+          ctx.beginPath();
+          ctx.arc(x, y, r, 0, Math.PI * 2);
+          ctx.fillStyle = color;
+          ctx.globalAlpha = 0.82;
+          ctx.fill();
+          ctx.globalAlpha = 1;
+          ctx.strokeStyle = '#050029';
+          ctx.lineWidth = 1.1;
+          ctx.stroke();
+        }
+
+        // 5. Click sonar ripples
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          const rp = ripples[i];
+          rp.r += 1.8;
+          rp.alpha *= 0.94;
+          if (rp.r >= rp.maxR || rp.alpha < 0.03) {
+            ripples.splice(i, 1);
+            continue;
+          }
+          const [x, y] = project(rp.lon, rp.lat);
+          ctx.beginPath();
+          ctx.arc(x, y, rp.r, 0, Math.PI * 2);
+          ctx.strokeStyle = rp.color;
+          ctx.globalAlpha = rp.alpha;
+          ctx.lineWidth = 1.8;
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+        }
+
+        // 6. Selected watershed callout label
+        if (state.selectedWsId != null) {
+          const sel = DATA.watersheds.find((w) => w.id === state.selectedWsId);
+          if (sel) {
+            const [sx, sy] = project(sel.lon, sel.lat);
+            ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
+            const label = `${sel.river} (${sel.ws})`;
+            const tw = ctx.measureText(label).width;
+            const bx = Math.max(10, Math.min(W - tw - 22, sx - tw / 2 - 8));
+            const by = Math.max(10, sy - 28);
+            ctx.fillStyle = 'rgba(5, 0, 41, 0.92)';
+            ctx.strokeStyle = '#38bdf8';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.roundRect(bx, by, tw + 16, 22, 6);
+            ctx.fill();
+            ctx.stroke();
+            ctx.fillStyle = '#ffffff';
+            ctx.fillText(label, bx + 8, by + 15);
+          }
+        }
+
+        requestAnimationFrame(renderFrame);
+      }
+
+      function resizeCanvas() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        DPR = Math.min(window.devicePixelRatio || 1, 2);
+        W = Math.max(300, Math.round(rect.width));
+        H = Math.max(300, Math.round(rect.height));
+        canvas.width = W * DPR;
+        canvas.height = H * DPR;
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        moveSegPill();
+      }
+
+      function renderInspector() {
+        if (!DATA) return;
+        const titleEl = document.getElementById('inspTitle');
+        const subEl = document.getElementById('inspSub');
+        const clearBtn = document.getElementById('clearSelBtn');
+        const metricsEl = document.getElementById('inspMetrics');
+        const barTitleEl = document.getElementById('inspBarTitle');
+        const barsEl = document.getElementById('inspBars');
+        const tagsTitleEl = document.getElementById('inspTagsTitle');
+        const tagsEl = document.getElementById('inspTags');
+        const actionsEl = document.getElementById('inspActions');
+
+        const sel = state.selectedWsId != null ? DATA.watersheds.find((w) => w.id === state.selectedWsId) : null;
+
+        if (!sel) {
+          const filtered = getFilteredWatersheds();
+          const areaSum = filtered.reduce((s, w) => s + (w.area || 0), 0);
+          const implSum = filtered.reduce((s, w) => s + (w.impl || 0), 0);
+          const planSum = filtered.reduce((s, w) => s + (w.plan || 0), 0);
+          const pObj = state.selectedProject ? DATA.projects.find((p) => p.project === state.selectedProject) : null;
+          const scopeName = pObj
+            ? pObj.project
+            : state.stateFilter !== 'all'
+              ? state.stateFilter
+              : 'National Hydrological Summary';
+
+          titleEl.textContent = scopeName;
+          subEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'watershed' : 'watersheds'} shown, click any polygon to inspect`;
+          clearBtn.hidden = !(state.selectedProject || state.stateFilter !== 'all' || state.query);
+
+          const shownImpl = pObj
+            ? pObj.implemented
+            : (state.stateFilter === 'all' && !state.query ? DATA.kpis.structures_implemented : implSum);
+          const shownPlan = pObj
+            ? pObj.planned
+            : (state.stateFilter === 'all' && !state.query ? DATA.kpis.structures_planned : planSum);
+
+          metricsEl.innerHTML = `
+            <div class="mini-stat"><strong>${fmt(Math.round(areaSum))} km²</strong><span>Watershed area</span></div>
+            <div class="mini-stat"><strong>${fmt(filtered.length)}</strong><span>Delineated basins</span></div>
+            <div class="mini-stat"><strong>${fmt(shownImpl)}</strong><span>Implemented works</span></div>
+            <div class="mini-stat"><strong>${fmt(shownPlan)}</strong><span>Planned works</span></div>
+          `;
+
+          const typeSource = pObj
+            ? pObj.types
+            : (state.mode === 'implemented' ? DATA.breakdowns.types_implemented : DATA.breakdowns.types_all);
+          const entries = Object.entries(typeSource).slice(0, 5);
+          const maxVal = Math.max(1, ...entries.map((e) => e[1]));
+          barTitleEl.textContent = pObj
+            ? `${pObj.project} structure mix`
+            : (state.mode === 'implemented' ? 'Implemented structure breakdown' : 'All mapped structure types');
+          barsEl.innerHTML = entries.map(([name, count]) => `
+            <div class="bar-row">
+              <div class="bar-head"><span>${esc(name)}</span><span class="val">${fmt(count)}</span></div>
+              <div class="bar-track"><div class="bar-fill" style="transform:scaleX(${Math.max(0.04, count / maxVal).toFixed(3)}); background:${state.mode === 'implemented' ? 'var(--emerald)' : 'var(--cobalt)'};"></div></div>
+            </div>
+          `).join('');
+
+          tagsTitleEl.textContent = pObj ? 'Project rivers & partners' : 'CSR & government funding tags';
+          if (pObj) {
+            const pChips = [
+              ...(pObj.rivers || []).map((r) => `<span class="tag-chip">${esc(r)}</span>`),
+              ...(pObj.csr || []).map((c) => `<span class="tag-chip impl">${esc(c)}</span>`),
+              pObj.villages ? `<span class="tag-chip">${fmt(pObj.villages)} villages</span>` : '',
+            ].filter(Boolean);
+            tagsEl.innerHTML = pChips.join('') || '<span class="tag-chip">VVKI</span>';
+          } else {
+            const partners = Object.entries(DATA.breakdowns.csr_partners).slice(0, 8);
+            tagsEl.innerHTML = partners.map(([k, v]) => `<span class="tag-chip">${esc(k)} (${fmt(v)})</span>`).join('');
+          }
+
+          actionsEl.innerHTML = `
+            <a class="btn-primary" href="#upload-packs">Download FERM &amp; Restor Packs</a>
+            <a class="btn-secondary" href="${esc(DATA.source.dashboard_url)}" target="_blank" rel="noopener">Source ArcGIS</a>
+          `;
+          return;
+        }
+
+        // Specific watershed selected
+        titleEl.textContent = `${sel.river} Watershed`;
+        subEl.textContent = `${sel.ws} — ${sel.dist ? sel.dist + ', ' : ''}${sel.state}`;
+        clearBtn.hidden = false;
+
+        metricsEl.innerHTML = `
+          <div class="mini-stat"><strong>${fmt(sel.area)} km²</strong><span>${fmt(Math.round(sel.area * 100))} hectares</span></div>
+          <div class="mini-stat"><strong>${esc(sel.ord || 'N/A')}</strong><span>Stream order</span></div>
+          <div class="mini-stat"><strong>${fmt(sel.impl)}</strong><span>Implemented works</span></div>
+          <div class="mini-stat"><strong>${fmt(sel.plan)}</strong><span>Planned works</span></div>
+        `;
+
+        barTitleEl.textContent = 'Basin & structure details';
+        const types = Object.entries(sel.types || {});
+        if (types.length) {
+          const maxV = Math.max(1, ...types.map((t) => t[1]));
+          barsEl.innerHTML = types.map(([name, cnt]) => `
+            <div class="bar-row">
+              <div class="bar-head"><span>${esc(name)}</span><span class="val">${fmt(cnt)}</span></div>
+              <div class="bar-track"><div class="bar-fill" style="transform:scaleX(${Math.max(0.06, cnt / maxV).toFixed(3)}); background:var(--sky);"></div></div>
+            </div>
+          `).join('');
+        } else {
+          barsEl.innerHTML = `<p style="margin:0;font-size:13px;color:var(--ink-muted);">Delineated watershed polygon in ${esc(sel.basin || 'India')} (${esc(sel.sub || 'sub-basin')}). No individual structure points published in V9_RRP_Footprints yet.</p>`;
+        }
+
+        tagsTitleEl.textContent = 'Metadata & status';
+        const statusCls = sel.impl > 0 ? 'impl' : sel.plan > 0 ? 'plan' : '';
+        const metaTags = [
+          `<span class="tag-chip ${statusCls}">${esc(sel.status)}</span>`,
+          sel.basin ? `<span class="tag-chip">${esc(sel.basin)}</span>` : '',
+          sel.proj ? `<span class="tag-chip">${esc(sel.proj)}</span>` : '',
+          sel.vil ? `<span class="tag-chip">${fmt(sel.vil)} villages</span>` : '',
+          `<span class="tag-chip">${sel.lat.toFixed(3)}N, ${sel.lon.toFixed(3)}E</span>`,
+          ...(sel.csr || []).map((c) => `<span class="tag-chip">${esc(c)}</span>`),
+        ].filter(Boolean);
+        tagsEl.innerHTML = metaTags.join('');
+
+        actionsEl.innerHTML = `
+          <button class="btn-primary" id="dlSingleWsBtn" type="button">Download Watershed GeoJSON</button>
+          <a class="btn-secondary" href="https://www.google.com/maps?q=${sel.lat},${sel.lon}" target="_blank" rel="noopener">Satellite View</a>
+        `;
+        document.getElementById('dlSingleWsBtn').addEventListener('click', () => {
+          const fc = {
+            type: 'FeatureCollection',
+            name: `VVKI_${sel.ws}_${sel.river.replace(/\W+/g, '_')}`,
+            features: [{
+              type: 'Feature',
+              geometry: sel.g,
+              properties: {
+                ws_code: sel.ws,
+                river_name: sel.river,
+                basin: sel.basin,
+                sub_basin: sel.sub,
+                area_sqkm: sel.area,
+                state: sel.state,
+                district: sel.dist,
+                structures_implemented: sel.impl,
+                structures_planned: sel.plan,
+                restoration_status: sel.status,
+                source_dashboard: DATA.source.dashboard_url,
+              },
+            }],
+          };
+          const blob = new Blob([JSON.stringify(fc, null, 2)], { type: 'application/geo+json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `vvki-${sel.ws.toLowerCase()}-${sel.river.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.geojson`;
+          a.click();
+          URL.revokeObjectURL(url);
+        });
+      }
+
+      function renderTables() {
+        // 1. Upload packs
+        const packsBody = document.getElementById('packsBody');
+        packsBody.innerHTML = DATA.upload_packs.map((pk) => {
+          const links = [];
+          if (pk.geojson) links.push(`<a class="dl-link" href="${esc(pk.geojson)}" download>GeoJSON</a>`);
+          if (pk.kml) links.push(`<a class="dl-link" href="${esc(pk.kml)}" download>KML</a>`);
+          if (pk.csv) links.push(`<a class="dl-link" href="${esc(pk.csv)}" download>CSV</a>`);
+          return `
+            <tr>
+              <td><strong>${esc(pk.title)}</strong></td>
+              <td style="color:var(--ink-muted);">${esc(pk.scope)}</td>
+              <td style="color:var(--mint);font-family:var(--font-mono);font-size:12px;">${esc(pk.target)}</td>
+              <td><div class="dl-group">${links.join('')}</div></td>
+            </tr>
+          `;
+        }).join('');
+
+        // 2. Projects directory
+        const projectsBody = document.getElementById('projectsBody');
+        document.getElementById('projCountLabel').textContent = `${DATA.projects.length} ArcGIS project codes (${DATA.kpis.implemented_projects_count} with implemented works)`;
+        projectsBody.innerHTML = DATA.projects.map((p) => `
+          <tr>
+            <td><button class="row-link-btn" type="button" data-proj="${esc(p.project)}">${esc(p.project)}</button></td>
+            <td>${esc(p.state)}</td>
+            <td style="color:var(--ink-muted);">${esc(p.rivers.slice(0, 3).join(', ') || 'Mapped by code')}</td>
+            <td style="font-family:var(--font-mono);font-size:11.5px;color:var(--ink-muted);">${esc(p.csr.slice(0, 3).join(', ') || 'VVKI')}</td>
+            <td class="num-cell" style="color:${p.implemented > 0 ? '#b7f5c4' : 'var(--ink-dim)'};">${fmt(p.implemented)}</td>
+            <td class="num-cell" style="color:${p.planned > 0 ? '#ffe5a3' : 'var(--ink-dim)'};">${fmt(p.planned)}</td>
+            <td class="num-cell">${fmt(p.villages)}</td>
+            <td class="num-cell">${fmt(p.population_dedup)}</td>
+          </tr>
+        `).join('');
+
+        projectsBody.querySelectorAll('.row-link-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const code = btn.getAttribute('data-proj');
+            state.selectedProject = code;
+            state.selectedWsId = null;
+            state.stateFilter = 'all';
+            stateFilterEl.value = 'all';
+            writeUrlState();
+            const matched = getFilteredWatersheds();
+            focusWatersheds(matched, 1.8);
+            if (matched.length) triggerRipple(matched[0].lon, matched[0].lat, '#47cc5e');
+            renderInspector();
+            document.querySelector('.stage-shell').scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'start' });
+          });
+        });
+
+        // 3. QA Audit fixes list
+        const qaList = document.getElementById('qaFixesList');
+        const qa = DATA.qa;
+        qaList.innerHTML = `
+          <li><strong>80 state typos normalized:</strong> fixed <code>Karn&lt;taka</code> to <code>Karnataka</code>, <code>UTTARPRADESH</code> to <code>Uttar Pradesh</code>, and standardized title case across all 234 polygons.</li>
+          <li><strong>${qa.blank_states_spatially_backfilled} blank-state polygons spatially backfilled:</strong> matched each polygon centroid against India's state boundary layer (8 Karnataka, 3 Tamil Nadu, 2 Andhra Pradesh, 2 Maharashtra, 1 Uttar Pradesh — zero blank states remaining).</li>
+          <li><strong>Village population deduplicated:</strong> ${esc(qa.population_dedup_note)}</li>
+          <li><strong>Implemented vs. Planned cleanly split:</strong> ${esc(qa.status_split_note)}</li>
+        `;
+      }
+
+      function wireEvents() {
+        // Mode tabs
+        modeSwitch.querySelectorAll('.seg-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.mode = btn.getAttribute('data-mode');
+            modeSwitch.querySelectorAll('.seg-btn').forEach((b) => {
+              const on = b === btn;
+              b.classList.toggle('active', on);
+              b.setAttribute('aria-selected', on ? 'true' : 'false');
+            });
+            moveSegPill();
+            writeUrlState();
+            renderInspector();
+          });
+        });
+
+        stateFilterEl.addEventListener('change', () => {
+          state.stateFilter = stateFilterEl.value;
+          state.selectedProject = null;
+          state.selectedWsId = null;
+          writeUrlState();
+          focusWatersheds(getFilteredWatersheds(), 1.45);
+          renderInspector();
+        });
+
+        searchInputEl.addEventListener('input', () => {
+          state.query = searchInputEl.value;
+          state.selectedProject = null;
+          writeUrlState();
+          const matches = getFilteredWatersheds();
+          if (state.query.trim().length >= 2 && matches.length) {
+            focusWatersheds(matches, 1.65);
+          } else if (!state.query.trim()) {
+            focusWatersheds(matches, 1.35);
+          }
+          renderInspector();
+        });
+
+        document.getElementById('clearSelBtn').addEventListener('click', () => {
+          state.selectedWsId = null;
+          state.selectedProject = null;
+          state.stateFilter = 'all';
+          state.query = '';
+          stateFilterEl.value = 'all';
+          searchInputEl.value = '';
+          Object.assign(targetCam, INDIA_VIEW);
+          writeUrlState();
+          renderInspector();
+        });
+
+        document.getElementById('zoomInBtn').addEventListener('click', () => {
+          targetCam.scale = Math.min(12, targetCam.scale * 1.45);
+        });
+        document.getElementById('zoomOutBtn').addEventListener('click', () => {
+          targetCam.scale = Math.max(0.85, targetCam.scale / 1.45);
+        });
+        document.getElementById('resetViewBtn').addEventListener('click', () => {
+          Object.assign(targetCam, INDIA_VIEW);
+        });
+        flowToggleBtn.addEventListener('click', () => {
+          state.flowActive = !state.flowActive;
+          flowToggleBtn.setAttribute('aria-pressed', state.flowActive ? 'true' : 'false');
+          flowToggleBtn.textContent = state.flowActive ? '~' : '||';
+        });
+
+        // Keyboard shortcut `/` for search
+        window.addEventListener('keydown', (e) => {
+          if (e.key === '/' && document.activeElement !== searchInputEl && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
+            e.preventDefault();
+            searchInputEl.focus();
+          } else if (e.key === 'Escape' && state.selectedWsId != null) {
+            state.selectedWsId = null;
+            renderInspector();
+          }
+        });
+
+        // Canvas hover, click, pan, wheel zoom
+        canvas.addEventListener('pointerdown', (e) => {
+          isDragging = true;
+          didDrag = false;
+          dragStart = { x: e.clientX, y: e.clientY, cx: targetCam.cx, cy: targetCam.cy };
+          canvas.classList.add('dragging');
+          canvas.setPointerCapture(e.pointerId);
+        });
+
+        canvas.addEventListener('pointermove', (e) => {
+          const rect = canvas.getBoundingClientRect();
+          const mx = e.clientX - rect.left;
+          const my = e.clientY - rect.top;
+
+          if (isDragging && dragStart) {
+            const dx = e.clientX - dragStart.x;
+            const dy = e.clientY - dragStart.y;
+            if (Math.hypot(dx, dy) > 4) didDrag = true;
+            const baseScale = Math.min(W / 27.5, H / 28.5) * cam.scale;
+            targetCam.cx = dragStart.cx - dx / (0.945 * baseScale);
+            targetCam.cy = dragStart.cy + dy / baseScale;
+            tooltip.classList.remove('show');
+            return;
+          }
+
+          if (!DATA) return;
+          const [lon, lat] = unproject(mx, my);
+          const hit = hitTestWatershed(lon, lat, getFilteredWatersheds());
+          state.hoveredWsId = hit ? hit.id : null;
+          canvas.style.cursor = hit ? 'pointer' : 'grab';
+
+          if (hit) {
+            tooltip.innerHTML = `
+              <div class="tt-title">${esc(hit.river)} (${esc(hit.ws)})</div>
+              <div class="tt-meta">${esc(hit.dist ? hit.dist + ', ' : '')}${esc(hit.state)} — ${fmt(hit.area)} km²</div>
+              <div class="tt-stats">Implemented: ${fmt(hit.impl)} / Planned: ${fmt(hit.plan)}</div>
+            `;
+            const tx = Math.max(12, Math.min(W - 260, mx + 14));
+            const ty = Math.max(12, Math.min(H - 90, my - 18));
+            tooltip.style.transform = `translate(${tx}px, ${ty}px)`;
+            tooltip.classList.add('show');
+          } else {
+            tooltip.classList.remove('show');
+          }
+        });
+
+        canvas.addEventListener('pointerup', (e) => {
+          if (!isDragging) return;
+          isDragging = false;
+          canvas.classList.remove('dragging');
+          if (!didDrag && DATA) {
+            const rect = canvas.getBoundingClientRect();
+            const [lon, lat] = unproject(e.clientX - rect.left, e.clientY - rect.top);
+            const hit = hitTestWatershed(lon, lat, getFilteredWatersheds());
+            if (hit) {
+              state.selectedWsId = hit.id;
+              focusWatersheds([hit], 2.5);
+              triggerRipple(hit.lon, hit.lat, hit.impl > 0 ? '#47cc5e' : '#38bdf8');
+              renderInspector();
+            }
+          }
+        });
+
+        canvas.addEventListener('pointerleave', () => {
+          state.hoveredWsId = null;
+          tooltip.classList.remove('show');
+        });
+
+        canvas.addEventListener('wheel', (e) => {
+          e.preventDefault();
+          const factor = e.deltaY < 0 ? 1.22 : 0.82;
+          targetCam.scale = Math.max(0.85, Math.min(12, targetCam.scale * factor));
+        }, { passive: false });
+
+        window.addEventListener('resize', resizeCanvas);
+      }
+
+      async function init() {
+        readUrlState();
+        resizeCanvas();
+        wireEvents();
+
+        try {
+          const res = await fetch('../../docs/water/vvki-water-atlas-web.json');
+          if (!res.ok) throw new Error(`HTTP ${res.status} loading watershed dataset`);
+          DATA = await res.json();
+        } catch (err) {
+          const eb = document.getElementById('errorBanner');
+          eb.textContent = `Could not load the VVKI watershed dataset (${err.message}). Refresh the page or open the source ArcGIS dashboard directly.`;
+          eb.classList.add('show');
+          return;
+        }
+
+        // Populate KPIs
+        const k = DATA.kpis;
+        document.getElementById('kpiWs').textContent = fmt(k.watershed_polygons);
+        document.getElementById('kpiArea').textContent = `${fmt(Math.round(k.watershed_area_sqkm))} km² across 7 states`;
+        document.getElementById('kpiImpl').textContent = fmt(k.structures_implemented);
+        document.getElementById('kpiImplWs').textContent = `${k.watersheds_with_implemented_points} active watersheds`;
+        document.getElementById('kpiPlan').textContent = fmt(k.structures_planned);
+        document.getElementById('kpiPop').textContent = (k.population_deduplicated_villages / 1e6).toFixed(1) + 'M';
+        document.getElementById('kpiVillages').textContent = `${fmt(k.distinct_villages)} unique villages`;
+
+        // Populate state filter
+        Object.entries(DATA.breakdowns.states_watersheds).forEach(([st, cnt]) => {
+          const opt = document.createElement('option');
+          opt.value = st;
+          opt.textContent = `${st} (${cnt} watersheds)`;
+          stateFilterEl.appendChild(opt);
+        });
+        if (state.stateFilter !== 'all') stateFilterEl.value = state.stateFilter;
+        if (state.query) searchInputEl.value = state.query;
+
+        // Sync active mode button
+        modeSwitch.querySelectorAll('.seg-btn').forEach((b) => {
+          const on = b.getAttribute('data-mode') === state.mode;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        moveSegPill();
+
+        // Sync reduced-motion initial button state
+        flowToggleBtn.setAttribute('aria-pressed', state.flowActive ? 'true' : 'false');
+        flowToggleBtn.textContent = state.flowActive ? '~' : '||';
+
+        // Focus initial view on full India if no filter active, else fit matched watersheds
+        if (state.stateFilter === 'all' && !state.selectedProject && !state.query) {
+          Object.assign(targetCam, INDIA_VIEW);
+        } else {
+          focusWatersheds(getFilteredWatersheds(), 1.35);
+        }
+        cam.cx = targetCam.cx;
+        cam.cy = targetCam.cy;
+        cam.scale = targetCam.scale;
+
+        seedFlowParticles();
+        renderInspector();
+        renderTables();
+        requestAnimationFrame(renderFrame);
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>

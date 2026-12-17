@@ -1,0 +1,61 @@
+{
+  "generated_utc": "2026-12-17T12:14:07Z",
+  "source_dashboard": "https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7",
+  "summary": {
+    "watershed_polygons": 234,
+    "watershed_area_sqkm": 167601.3,
+    "unique_rivers_cleaned": 125,
+    "unique_basins": 11,
+    "unique_districts": 54,
+    "states_covered_watersheds": {
+      "Andhra Pradesh": 93,
+      "Karnataka": 88,
+      "Tamil Nadu": 32,
+      "Maharashtra": 12,
+      "Uttar Pradesh": 6,
+      "Kerala": 2,
+      "Uttarakhand": 1
+    },
+    "structures_total": 32085,
+    "structures_implemented": 4924,
+    "structures_planned": 27161,
+    "watersheds_with_implemented_points": 38,
+    "distinct_villages": 1376,
+    "population_raw_dashboard_sum": 157296651,
+    "population_deduplicated_villages": 18601586,
+    "implemented_projects_count": 17,
+    "total_projects_count": 20
+  },
+  "qa_fixes_applied_non_destructively": {
+    "state_normalizations": {
+      "normalized 'ANDHRA PRADESH' -> 'Andhra Pradesh'": 91,
+      "normalized 'Karn<taka' -> 'Karnataka'": 80,
+      "normalized 'TAMIL NADU' -> 'Tamil Nadu'": 29,
+      "normalized 'MAHARASHTRA' -> 'Maharashtra'": 10,
+      "spatially backfilled blank state -> 'Karnataka'": 8,
+      "normalized 'UTTARPRADESH' -> 'Uttar Pradesh'": 5,
+      "spatially backfilled blank state -> 'Tamil Nadu'": 3,
+      "normalized 'KERALA' -> 'Kerala'": 2,
+      "spatially backfilled blank state -> 'Andhra Pradesh'": 2,
+      "spatially backfilled blank state -> 'Maharashtra'": 2,
+      "normalized 'UTTARAKHAND' -> 'Uttarakhand'": 1,
+      "spatially backfilled blank state -> 'Uttar Pradesh'": 1
+    },
+    "blank_states_spatially_backfilled": 16,
+    "river_name_normalizations": {
+      "normalized 'Hagari Or Vedavati' -> 'Vedavati (Hagari)'": 5,
+      "normalized 'Noyil' -> 'Noyyal'": 3,
+      "normalized 'Chinna Hagari OrJanaga' -> 'Chinna Hagari / Janaga'": 2,
+      "normalized 'Chitavati' -> 'Chitravati'": 2,
+      "normalized 'Chinna Hagari Or Janaga' -> 'Chinna Hagari / Janaga'": 1,
+      "normalized 'Aghnashini Or Tadri' -> 'Aghnashini (Tadri)'": 1,
+      "normalized 'Kumudvati' -> 'Kumudvathi'": 1,
+      "normalized 'Arani R' -> 'Arani'": 1,
+      "normalized 'Chitravati /Vangaperu' -> 'Chitravati / Vangaperu'": 1,
+      "normalized 'Honnu Hole Or Suvaranavati R' -> 'Suvarnavathi (Honnu Hole)'": 1
+    },
+    "population_dedup_note": "ArcGIS dashboard indicator sums Population across all 32,085 structure rows (157,296,651); deduplicating by (State, District, Taluk, Village) across 1,376 unique villages gives 18,601,586.",
+    "status_split_note": "Separated 4,924 Implemented structures from 27,161 Planned structures for clean UN FAO FERM & Restor.eco submission.",
+    "coverage_gap_note": "96.0% of currently published structure points (30,808/32,085) are in Karnataka; Maharashtra JalTara (70,365+ structures on vvki.artofliving.org) and multi-state Tree Plantations (91.2M+) are not yet exposed in V5_Footprints_WFL1."
+  }
+}

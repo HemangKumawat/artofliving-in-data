@@ -1,0 +1,62 @@
+{
+  "generated_utc": "2026-12-17T12:14:07Z",
+  "organization": "Vyakti Vikas Kendra India (VVKI) — The Art of Living River Rejuvenation Projects",
+  "official_dashboard": "https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7",
+  "storymap": "https://storymaps.arcgis.com/stories/e0838ab9b8ef477fb7b408baad4c6237",
+  "existing_restor_org_affiliate": "https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a",
+  "un_fao_ferm_registration": {
+    "portal": "https://ferm.fao.org/",
+    "initiative_title": "Art of Living — India River Rejuvenation & Groundwater Recharge Programme (VVKI)",
+    "restoration_types": [
+      "Watershed & Riparian Restoration",
+      "Groundwater Recharge Infrastructure",
+      "Assisted Natural Regeneration & Native Afforestation"
+    ],
+    "sdg_contributions": [
+      "SDG 6 (Clean Water & Sanitation)",
+      "SDG 13 (Climate Action)",
+      "SDG 15 (Life on Land)",
+      "SDG 1 (No Poverty)",
+      "SDG 2 (Zero Hunger)"
+    ],
+    "iucn_get_expected_biomes": [
+      "F1 Rivers and streams",
+      "T4 Savannas and grasslands",
+      "T1.2 Tropical-subtropical dry forests",
+      "T7.1 Annual croplands"
+    ],
+    "recommended_pilot_uploads": [
+      {
+        "file": "02-pilot-kumudvathi-karnataka.geojson",
+        "status": "Ongoing / Implemented",
+        "structures_implemented": 2295
+      },
+      {
+        "file": "03-pilot-palar-karnataka.geojson",
+        "status": "Ongoing / Implemented",
+        "structures_implemented": 1398
+      },
+      {
+        "file": "04-pilot-noyyal-tamilnadu.geojson",
+        "status": "Ongoing / Implemented",
+        "structures_implemented": 108
+      },
+      {
+        "file": "01-pilot-implemented-watersheds.geojson",
+        "status": "Ongoing / Implemented",
+        "watersheds_with_implemented_work": 38
+      },
+      {
+        "file": "00-all-234-watersheds-clean.geojson",
+        "status": "Mixed (split Implemented vs Planned before Restor)",
+        "total_watersheds": 234,
+        "total_area_sqkm": 167601.3
+      }
+    ]
+  },
+  "restor_onboarding_notes": [
+    "Upload ONLY Implemented polygons/sites as active restoration on Restor.eco so ETH Zurich satellite monitoring tracks real vegetation & hydrology gains.",
+    "Art of Living affiliate SSIAST already has a live organization page on Restor (0 sites uploaded): https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a. Decide whether to publish under SSIAST or open a dedicated VVKI River Rejuvenation organization.",
+    "For bulk ingestion of all 234 watershed polygons without clicking site-by-site in the UI, email Restor's partnerships team with 00-all-234-watersheds-clean.geojson + 01-pilot-implemented-watersheds.geojson."
+  ]
+}
