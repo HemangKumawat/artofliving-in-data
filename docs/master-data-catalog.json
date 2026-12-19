@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T14:13:22Z",
+  "generated_utc": "2026-12-19T19:54:00Z",
   "portal_url": "https://data.atemabend.de/",
   "repo_url": "https://github.com/HemangKumawat/artofliving-in-data",
   "purpose": "Open, structured collection of publicly verifiable Art of Living, IAHV, VVKI, SSRDP, SSU, and sister-entity datasets, metrics, filings, studies, and GIS layers gathered in one place for global distribution and easy reference.",
@@ -16,7 +16,12 @@
     "sri_sri_university_citations": 11280,
     "vvki_watershed_polygons": 234,
     "vvki_geotagged_structures": 32085,
-    "vvki_clipped_river_channels": 1074,
+    "vvki_clipped_river_channels": 1073,
+    "karnataka_reconciled_structures": 42294,
+    "karnataka_districts": 17,
+    "karnataka_official_lgd_villages": 2516,
+    "karnataka_valid_gps_pins": 2025,
+    "combined_india_built_gps_sites": 6567,
     "official_portals_probed": 48,
     "live_extracted_portal_claims": 135,
     "discovered_official_pdfs": 23,
@@ -24,7 +29,7 @@
     "official_podcasts_episodes": 748,
     "wikipedia_12m_human_views": 435299,
     "proof_sources_29_countries": 120,
-    "youtube_channels": 61,
+    "youtube_channels": 60,
     "github_open_source_repos": 43
   },
   "datasets": [
@@ -70,13 +75,17 @@
     },
     {
       "id": "vvki-water-gis",
-      "category": "Geospatial & Ecology",
-      "title": "VVKI India River Rejuvenation & Watershed GIS Atlas (Cleaned WGS84)",
-      "records": 32085,
-      "sub_records": "234 watersheds (167,601 km²), 1,074 India-WRIS river channels, 288 Tawaraj Kheda micro-streams",
-      "headline": "4,924 implemented + 27,161 planned structures across 1,376 deduplicated villages (18.6M population); 8 turnkey FERM/Restor GeoJSON/KML/CSV packs",
+      "category": "Water & Rivers (Unified India + Karnataka)",
+      "title": "India River Projects & Karnataka Reconciled Village Water Atlas",
+      "records": 74379,
+      "sub_records": "234 river areas (167,601 km²), 42,294 cleaned Karnataka village structures across 17 districts (2,516 LGD villages, 110 historic merged sub-villages), 6,567 combined built GPS sites, 1,073 India-WRIS rivers (986 web-mapped), 285 Tawaraj Kheda streams, and Lean 4 formal spec + runtime verifier",
+      "headline": "4,924 ArcGIS + 1,643 Karnataka built GPS sites (6,567 combined built, 0 overlap within 500 m); 27,510 planned/approved sites; 1,376 deduplicated villages (18.6M population); turnkey FERM/Restor packs",
       "files": {
         "json_atlas": "docs/water/vvki-water-atlas-web.json",
+        "json_karnataka": "docs/water/karnataka-reconciled-web.json",
+        "geojson_ka_districts": "docs/water/karnataka-districts-17.geojson",
+        "json_verification": "docs/water/lean-verification-receipt.json",
+        "lean_spec": "proof/WaterReconciler.lean",
         "json_companion": "docs/water/vvki-companion-gis-web.json",
         "geojson_all234": "docs/water/upload-packs/00-all-234-watersheds-clean.geojson",
         "geojson_pins": "docs/water/upload-packs/05-pilot-implemented-structures-4924.geojson",
@@ -116,7 +125,7 @@
       "category": "Humanitarian & Global Programs",
       "title": "Art of Living & IAHV Global Projects Atlas & External Registry Matrix",
       "records": 23,
-      "sub_records": "23 flagship global initiatives across 6 domains mapped against 14 external public registries",
+      "sub_records": "23 flagship global initiatives across 6 domains mapped against 7 external public registries",
       "headline": "Dated metrics, drift notes, official entity ownership, and registry coverage gaps",
       "files": {
         "json": "docs/projects/aol-global-projects-atlas.json",
@@ -138,10 +147,10 @@
     {
       "id": "open-source-and-youtube",
       "category": "Open Source & Global Video Reach",
-      "title": "Official Multilingual YouTube Channels (61) & Open-Source GitHub Ecosystem",
-      "records": 104,
-      "sub_records": "61 verified YouTube channels + 43 open-source repositories",
-      "headline": "Live YouTube channel reach telemetry & consolidated GitHub open-source project directory",
+      "title": "Official Multilingual YouTube Channels (60) & Open-Source GitHub Ecosystem",
+      "records": 103,
+      "sub_records": "60 verified YouTube channels + 43 open-source repositories",
+      "headline": "Live YouTube channel reach census & consolidated GitHub open-source project directory",
       "files": {
         "json_repos": "registry/projects.json",
         "page_channels": "site/channels/index.html"

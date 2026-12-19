@@ -352,9 +352,17 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
     }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--cobalt); color: #ffffff;
+      padding: 8px 14px; border-radius: 8px;
+      z-index: 100; font-size: 14px; font-weight: 600; text-decoration: none;
+    }
+    .skip-link:focus { left: 16px; }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../../index.html">
@@ -370,12 +378,12 @@
         <a href="../sources/index.html">Proof &amp; Sources</a>
         <a href="../channels/index.html">YouTube Reach</a>
         <a href="../../registry/index.html">Open Source</a>
-        <a class="here" href="index.html">Start Here</a>
+        <a class="here" aria-current="page" href="index.html">Start Here</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <header class="hero">
       <canvas id="breathCanvas" aria-hidden="true"></canvas>
       <div class="hero-inner">
@@ -386,7 +394,7 @@
           peer-reviewed SKY Breath science, and honest practice safety guidance.
         </p>
         <nav class="jump" aria-label="Page sections">
-          <a href="#pillars">5 Official Pillars</a>
+          <a href="#pillars">6 Official Pillars</a>
           <a href="#apps">Which App to Install</a>
           <a href="#channels">Official Languages &amp; YouTube</a>
           <a href="#safety">Practice Safety &amp; Follow-Up</a>
@@ -395,7 +403,7 @@
     </header>
 
     <section id="pillars">
-      <h2>1. The 5 Official Pillars (How Everything Connects)</h2>
+      <h2>1. The 6 Official Pillars (How Everything Connects)</h2>
       <p class="lead">Different initiatives serve different needs; here is the exact official front door for each.</p>
       <div class="grid">
         <article class="card" style="--c-bar: var(--cobalt);">

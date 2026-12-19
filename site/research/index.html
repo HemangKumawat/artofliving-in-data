@@ -26,7 +26,7 @@
   </script>
   <style>
     :root {
-      /* precision-vector Cosmic Vector Biology × precision-vector Surgical Precision */
+      /* Cosmic-blue shared palette */
       --bg-void: #050029;
       --bg-deep: #090e33;
       --bg-panel: #0e1642;
@@ -38,17 +38,15 @@
       --ink-muted: #9eb0d1;
       --ink-dim: #6478a1;
 
-      /* Extracted precision-vector + precision-vector chromatic system */
-      --nl-cobalt: #216cf5;
-      --nl-spectrum: linear-gradient(90deg, #ff4d79 0%, #5b6ee1 28%, #216cf5 58%, #47cc5e 100%);
-      --kg-emerald: #47cc5e;
-      --kg-mint: #83d9bd;
-      --kg-violet: #5b6ee1;
-      --kg-coral: #ff4d79;
-      --kg-amber: #ffb703;
-      --kg-sky: #38bdf8;
+      --cobalt: #216cf5;
+      --spectrum: linear-gradient(90deg, #ff4d79 0%, #5b6ee1 28%, #216cf5 58%, #47cc5e 100%);
+      --emerald: #47cc5e;
+      --mint: #83d9bd;
+      --violet: #5b6ee1;
+      --coral: #ff4d79;
+      --amber: #ffb703;
+      --sky: #38bdf8;
 
-      /* precision-vector extracted motion & type tokens */
       --ease-std: cubic-bezier(.2, 0, 0, 1);
       --ease-out: cubic-bezier(.22, 1, .36, 1);
       --dur-fast: 140ms;
@@ -108,7 +106,7 @@
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: conic-gradient(from 160deg, var(--kg-sky), var(--nl-cobalt), var(--kg-mint), var(--kg-emerald), var(--kg-sky));
+      background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
       padding: 2px;
       display: grid;
       place-items: center;
@@ -150,7 +148,7 @@
     .coi-pill {
       font-family: var(--font-mono);
       font-size: 11.5px;
-      color: var(--kg-mint);
+      color: var(--mint);
       background: rgba(131, 217, 189, 0.09);
       border: 1px solid rgba(131, 217, 189, 0.28);
       padding: 5px 11px;
@@ -198,7 +196,7 @@
       color: var(--ink-dim);
       max-width: 70ch;
     }
-    .coi-line strong { color: var(--kg-mint); font-weight: 500; }
+    .coi-line strong { color: var(--mint); font-weight: 500; }
 
     /* Telemetry readout strip (precision-vector instrument numerals) */
     .telemetry-strip {
@@ -219,7 +217,7 @@
       position: absolute;
       inset: 0 0 auto 0;
       height: 2px;
-      background: var(--m-accent, var(--nl-cobalt));
+      background: var(--m-accent, var(--cobalt));
       opacity: 0.85;
     }
     .metric .num {
@@ -265,7 +263,7 @@
       padding: 3px;
       gap: 2px;
     }
-    :where(a, button, input, select):focus-visible { outline: 2px solid var(--kg-sky); outline-offset: 2px; }
+    :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
     .seg-pill { display: none; }
     .seg-btn {
       position: relative;
@@ -281,8 +279,8 @@
       cursor: pointer;
       transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
-    .seg-btn.active { color: #ffffff; background: var(--nl-cobalt); border-color: rgba(56, 189, 248, 0.45); }
-    .seg-btn:focus-visible { outline: 2px solid var(--kg-mint); outline-offset: 2px; }
+    .seg-btn.active { color: #ffffff; background: var(--cobalt); border-color: rgba(56, 189, 248, 0.45); }
+    .seg-btn:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
 
     .stage-hint {
       font-family: var(--font-mono);
@@ -350,7 +348,7 @@
       gap: 8px;
       font-family: var(--font-mono);
       font-size: 11px;
-      color: var(--kg-mint);
+      color: var(--mint);
       margin-bottom: 6px;
     }
     .orb-tooltip .tt-title {
@@ -395,7 +393,7 @@
     .domain-pill.active {
       color: #ffffff;
       background: rgba(33, 108, 245, 0.24);
-      border-color: var(--pill-c, var(--nl-cobalt));
+      border-color: var(--pill-c, var(--cobalt));
     }
     .domain-pill .dot {
       width: 10px;
@@ -486,7 +484,7 @@
       transition: border-color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std), transform var(--dur-fast) var(--ease-out);
     }
     .organ-btn:hover { border-color: var(--line-strong); background: rgba(21, 33, 89, 0.68); }
-    .organ-btn.active { border-color: var(--org-c, var(--kg-mint)); background: rgba(21, 33, 89, 0.88); }
+    .organ-btn.active { border-color: var(--org-c, var(--mint)); background: rgba(21, 33, 89, 0.88); }
     .organ-btn .otop {
       display: flex;
       justify-content: space-between;
@@ -499,7 +497,7 @@
     .organ-btn .ocnt {
       font-family: var(--font-mono);
       font-size: 11px;
-      color: var(--org-c, var(--kg-mint));
+      color: var(--org-c, var(--mint));
       white-space: nowrap;
       flex-shrink: 0;
     }
@@ -550,7 +548,7 @@
     .preset-btn:hover { color: #fff; border-color: var(--line-strong); }
     .preset-btn.active {
       background: rgba(131, 217, 189, 0.16);
-      border-color: var(--kg-mint);
+      border-color: var(--mint);
       color: #ffffff;
     }
     .osc-canvas-wrap {
@@ -579,7 +577,7 @@
     }
     .slider-wrap input[type="range"] {
       flex: 1;
-      accent-color: var(--kg-mint);
+      accent-color: var(--mint);
       cursor: pointer;
     }
     .confound-badge {
@@ -615,7 +613,7 @@
     .bar-col:hover { opacity: 1 !important; }
     .cum-path {
       fill: none;
-      stroke: var(--kg-mint);
+      stroke: var(--mint);
       stroke-width: 2.2;
       stroke-linecap: round;
       stroke-dasharray: 1200;
@@ -700,7 +698,7 @@
       padding: 10px 14px;
       border-radius: var(--radius-sm);
     }
-    .search-box:focus { outline: 2px solid var(--nl-cobalt); outline-offset: 1px; border-color: transparent; }
+    .search-box:focus { outline: 2px solid var(--cobalt); outline-offset: 1px; border-color: transparent; }
     .action-btn {
       border: 1px solid var(--line-strong);
       background: rgba(14, 22, 66, 0.85);
@@ -776,7 +774,7 @@
       margin: 0 0 6px;
       font-size: 14.5px;
       font-weight: 600;
-      color: var(--kg-mint);
+      color: var(--mint);
     }
     .gov-card p {
       margin: 0;
@@ -804,7 +802,7 @@
       display: inline-block;
       font-family: var(--font-mono);
       font-size: 10px;
-      color: var(--kg-sky);
+      color: var(--sky);
       background: rgba(33, 108, 245, 0.14);
       border: 1px solid rgba(56, 189, 248, 0.24);
       padding: 1px 6px;
@@ -892,7 +890,7 @@
       gap: 6px;
       padding: 9px 14px;
       border-radius: var(--radius-sm);
-      background: var(--nl-cobalt);
+      background: var(--cobalt);
       color: #fff;
       text-decoration: none;
       font-size: 13px;
@@ -920,7 +918,7 @@
       font-size: 12.5px;
       color: var(--ink-dim);
     }
-    footer a { color: var(--kg-mint); text-decoration: none; }
+    footer a { color: var(--mint); text-decoration: none; }
 
     @media (max-width: 980px) {
       .hero-head, .mech-grid, .split-grid, .anatomy-stage { grid-template-columns: 1fr; }
@@ -942,9 +940,17 @@
       }
       .cum-path { stroke-dashoffset: 0 !important; }
     }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--cobalt); color: #ffffff;
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      z-index: 100; font-size: 14px; font-weight: 600; text-decoration: none;
+    }
+    .skip-link:focus { left: 16px; }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../../index.html">
@@ -953,7 +959,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="../../index.html">Home</a>
-        <a class="here" href="index.html">SKY Science</a>
+        <a class="here" aria-current="page" href="index.html">SKY Science</a>
         <a href="../projects/index.html">Global Projects</a>
         <a href="../water/index.html">Water &amp; Rivers</a>
         <a href="../reconcile/index.html">Data Reconciler</a>
@@ -972,7 +978,7 @@
         <div>
           <h1>Sudarshan Kriya research, mapped as a living instrument.</h1>
           <p class="hero-sub">
-            Every verified PubMed publication and ClinicalTrials.gov registration on Sudarshan Kriya Yoga (SKY),
+            Every verified published study (PubMed, Crossref/OpenAlex DOI, and SSIAR archive) and global clinical trial registration (ClinicalTrials.gov, CTRI, ANZCTR) on Sudarshan Kriya Yoga (SKY),
             mapped interactively alongside terminated trials, active-control requirements, and human curation status.
           </p>
           <p class="coi-line">
@@ -981,9 +987,9 @@
           </p>
         </div>
         <div class="telemetry-strip" id="telemetryStrip">
-          <div class="metric" style="--m-accent: var(--nl-cobalt);"><div class="num" id="mPubmed">--</div><div class="cap" id="mPubmedCap">Published studies indexed</div></div>
-          <div class="metric" style="--m-accent: var(--kg-emerald);"><div class="num" id="mRct">--</div><div class="cap">RCTs &amp; controlled trials</div></div>
-          <div class="metric" style="--m-accent: var(--kg-coral);"><div class="num" id="mStopped">--</div><div class="cap">Terminated / withdrawn trials</div></div>
+          <div class="metric" style="--m-accent: var(--cobalt);"><div class="num" id="mPubmed">--</div><div class="cap" id="mPubmedCap">Published studies indexed</div></div>
+          <div class="metric" style="--m-accent: var(--emerald);"><div class="num" id="mRct">--</div><div class="cap">RCTs &amp; controlled trials</div></div>
+          <div class="metric" style="--m-accent: var(--coral);"><div class="num" id="mStopped">--</div><div class="cap">Terminated / withdrawn trials</div></div>
         </div>
       </div>
 
@@ -996,9 +1002,9 @@
             <button class="seg-btn" role="tab" aria-selected="false" data-mode="rigor" type="button">Evidence Rigor Rings</button>
           </div>
           <div class="stage-hint">
-            <span class="legend-dot"><i style="background: var(--nl-cobalt); box-shadow: 0 0 0 2px rgba(33,108,245,.45);"></i>RCT (ringed)</span>
-            <span class="legend-dot"><i style="background: var(--kg-emerald);"></i>Recruiting trial</span>
-            <span class="legend-dot"><i style="background: transparent; border: 2px solid var(--kg-coral);"></i>Terminated / withdrawn</span>
+            <span class="legend-dot"><i style="background: var(--cobalt); box-shadow: 0 0 0 2px rgba(33,108,245,.45);"></i>RCT (ringed)</span>
+            <span class="legend-dot"><i style="background: var(--emerald);"></i>Recruiting trial</span>
+            <span class="legend-dot"><i style="background: transparent; border: 2px solid var(--coral);"></i>Terminated / withdrawn</span>
             <span>Drag any orb · Click to inspect</span>
           </div>
         </div>
@@ -1142,9 +1148,9 @@
         <div class="panel">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
             <strong style="font-weight:500;font-size:15px;">Publications by year (1997–2026)</strong>
-            <span id="yearFilterChip" style="font-family:var(--font-mono);font-size:11.5px;color:var(--kg-mint);">All years · Click bar to filter</span>
+            <span id="yearFilterChip" style="font-family:var(--font-mono);font-size:11.5px;color:var(--mint);">All years · Click bar to filter</span>
           </div>
-          <svg class="chart-svg" id="velocityChart" viewBox="0 0 640 250" role="img" aria-label="PubMed SKY publication count by year"></svg>
+          <svg class="chart-svg" id="velocityChart" viewBox="0 0 640 250" role="img" aria-label="Published SKY study count by year"></svg>
         </div>
 
         <div class="panel">
@@ -1234,7 +1240,7 @@
   </aside>
 
   <footer>
-    <div>Open SKY Living Evidence Explorer · Live NCBI PubMed + ClinicalTrials.gov data · Zero tracking, zero fabricated effect sizes.</div>
+    <div>Open SKY Living Evidence Explorer · PubMed, DOI, SSIAR &amp; global clinical trial registries (CT.gov, CTRI, ANZCTR) · Zero tracking, zero fabricated effect sizes.</div>
     <div>
       <a href="https://www.zotero.org/groups/6792468/sky_breath_research" target="_blank" rel="noopener">Live Zotero Library</a> /
       <a href="../../docs/research/sky-living-evidence.json">Raw Dataset (JSON)</a> ·
@@ -1914,7 +1920,7 @@
             <rect x="${x}" y="${yBase - hObs}" width="${bw}" height="${hObs}" rx="2" fill="#83d9bd" fill-opacity="0.72" />
             <rect x="${x}" y="${yBase - hObs - hRev}" width="${bw}" height="${hRev}" rx="2" fill="#5b6ee1" />
             <rect x="${x}" y="${yBase - hObs - hRev - hRct}" width="${bw}" height="${hRct}" rx="2" fill="#216cf5" />
-            <title>${yr}: ${d.total} PubMed papers (${d.rct} RCTs, ${d.rev} reviews)</title>
+            <title>${yr}: ${d.total} published studies (${d.rct} RCTs, ${d.rev} reviews)</title>
             ${yrLabel}
           </g>`;
       }).join('');
@@ -2027,7 +2033,7 @@
         return `
           <tr data-id="${esc(n.id)}">
             <td style="font-family:var(--font-mono);color:var(--ink-muted);">${n.year || '—'}</td>
-            <td style="font-family:var(--font-mono);font-size:11.5px;white-space:nowrap;color:var(--kg-mint);">${esc(n.id.length > 22 ? n.id.slice(0, 20) + '...' : n.id)}</td>
+            <td style="font-family:var(--font-mono);font-size:11.5px;white-space:nowrap;color:var(--mint);">${esc(n.id.length > 22 ? n.id.slice(0, 20) + '...' : n.id)}</td>
             <td>${rigorHtml}</td>
             <td><div style="font-weight:500;color:#fff;margin-bottom:2px;">${esc(n.title)}</div><div style="font-size:12px;color:var(--ink-muted);">${esc(src)}</div><div>${progsHtml}</div></td>
             <td>${domTags}</td>
@@ -2090,7 +2096,7 @@
             ? `<dt>Enrollment</dt><dd>${n.enrollment ? `N = ${n.enrollment}` : 'Not listed'}</dd>
                <dt>Conditions</dt><dd>${esc((n.conditions || []).join(', ') || 'n/a')}</dd>`
             : `<dt>Authors</dt><dd>${esc((n.authors || []).join(', ') || 'n/a')}</dd>
-               <dt>DOI</dt><dd>${n.doi ? `<a href="${esc(n.doi_url)}" target="_blank" rel="noopener" style="color:var(--kg-mint);">${esc(n.doi)}</a>` : 'No DOI registered'}</dd>
+               <dt>DOI</dt><dd>${n.doi ? `<a href="${esc(n.doi_url)}" target="_blank" rel="noopener" style="color:var(--mint);">${esc(n.doi)}</a>` : 'No DOI registered'}</dd>
                <dt>Sources</dt><dd>${esc(srcStr)}</dd>`}
           <dt>Mechanisms</dt><dd>${(n.domains || []).map(k => esc(DOMAIN_SHORT[k])).join(' · ')}</dd>
         </dl>
@@ -2249,7 +2255,7 @@
         document.getElementById('mRct').textContent = d.summary.pubmed_rct_count;
         document.getElementById('mStopped').textContent = d.summary.trials_terminated_or_withdrawn;
         const th = document.getElementById('trialsPanelHeading');
-        if (th) th.textContent = `ClinicalTrials.gov registry (${d.trials.length} verified protocols)`;
+        if (th) th.textContent = `Global clinical trial registries (${d.trials.length} verified protocols across CT.gov, CTRI, ANZCTR)`;
 
         const progSel = document.getElementById('programSelect');
         if (progSel && d.summary.programs) {

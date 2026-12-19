@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Art of Living in Data · Open Evidence, Global Impact &amp; Telemetry</title>
+  <title>Art of Living in Data · Open Evidence &amp; Global Impact</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
   <meta name="description" content="Open, source-linked data on Sudarshan Kriya Yoga (SKY) clinical studies, Art of Living and IAHV humanitarian projects, official YouTube reach, and open-source volunteer tools." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -61,6 +61,13 @@
     a { color: var(--sky); text-decoration: none; }
     a:hover, a:focus-visible { color: #ffffff; }
     :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--cobalt); color: #ffffff;
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      z-index: 100; font-size: 14px; font-weight: 600;
+    }
+    .skip-link:focus { left: 16px; }
 
     /* Shared sticky top navigation bar */
     .topbar {
@@ -647,6 +654,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
@@ -654,7 +662,7 @@
         <span class="brand-name">Art of Living in Data</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a class="here" href="index.html">Home</a>
+        <a class="here" aria-current="page" href="index.html">Home</a>
         <a href="site/research/index.html">SKY Science</a>
         <a href="site/projects/index.html">Global Projects</a>
         <a href="site/water/index.html">Water &amp; Rivers</a>
@@ -667,14 +675,14 @@
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <section class="hero">
       <div class="hero-head">
         <div>
           <div class="eyebrow">Open Data (CC-BY-4.0, Source-Linked)</div>
           <h1>Verified open data across <strong>Art of Living</strong> science, global projects, media, and code.</h1>
           <p class="hero-lead">
-            Every figure on this portal links straight to primary records (PubMed PMIDs, OpenAlex/Crossref DOIs, ClinicalTrials.gov NCT IDs, YouTube Data API v3 telemetry, and dated NGO reports) with open, downloadable CSV/JSON bundles.
+            Every figure on this portal links straight to primary records (PubMed PMIDs, OpenAlex/Crossref DOIs, ClinicalTrials.gov NCT IDs, YouTube Data API v3 channel counts, and dated NGO reports) with open, downloadable CSV/JSON bundles.
           </p>
         </div>
 
@@ -705,7 +713,7 @@
       <div class="stage-shell">
         <div class="stage-toolbar">
           <div class="stage-pills" role="group" aria-label="Highlight pillar">
-            <button class="stage-btn active" type="button" data-pillar="all">All 4 Live Pillars</button>
+            <button class="stage-btn active" type="button" data-pillar="all">All 4 Constellation Pillars</button>
             <button class="stage-btn" type="button" data-pillar="science">SKY Science</button>
             <button class="stage-btn" type="button" data-pillar="projects">Global Projects</button>
             <button class="stage-btn" type="button" data-pillar="youtube">YouTube Reach</button>
@@ -729,7 +737,7 @@
     <section class="sec" id="explorers">
       <div class="sec-head">
         <h2>Interactive Data Explorers</h2>
-        <span class="sec-note">Hydrated live from static open JSON datasets</span>
+        <span class="sec-note">Updated directly from open JSON datasets</span>
       </div>
 
       <div class="hub-grid">
@@ -737,7 +745,7 @@
           <div>
             <div class="card-top">
               <span class="badge badge-t1">Primary Literature</span>
-              <span class="card-stat" id="card-sci-years">1997–2026</span>
+              <span class="card-stat" id="card-sci-years">1997-2026</span>
             </div>
             <h3>SKY &amp; Sahaj Samadhi Living Evidence Explorer</h3>
             <p>
@@ -782,23 +790,23 @@
         <article class="card" style="--card-accent: var(--mint);">
           <div>
             <div class="card-top">
-              <span class="badge badge-t1">Live ArcGIS GIS Harvest</span>
-              <span class="card-stat">234 Watersheds, 167,601 km²</span>
+              <span class="badge badge-t1">Unified India Water Atlas</span>
+              <span class="card-stat">234 River Areas, 167,601 km²</span>
             </div>
-            <h3>India Rivers &amp; Watersheds GIS Atlas</h3>
+            <h3>India Water &amp; Rivers Atlas</h3>
             <p>
-              Cleaned live harvest of VVKI's public ArcGIS Online FeatureServer mapping 234 Indian watershed polygons and 32,085 geotagged recharge structures (4,924 Implemented, 27,161 Planned) with turnkey UN FAO FERM and Restor.eco GeoJSON/KML downloads.
+              Unified interactive map combining 234 Indian river project areas (167,601 km²) with 42,294 cleaned Karnataka village structures across 17 districts, 6,567 built GPS locations, 110 historic merged sub-villages, and open map downloads.
             </p>
             <div class="card-metrics">
-              <span class="chip">234 WGS84 Polygons</span>
-              <span class="chip">4,924 Implemented GPS</span>
-              <span class="chip">FERM &amp; Restor Packs</span>
+              <span class="chip">234 River Areas</span>
+              <span class="chip">42,294 Village Records</span>
+              <span class="chip">6,567 Built GPS Sites</span>
             </div>
           </div>
           <div class="card-actions">
             <a class="btn-primary" href="site/water/index.html">Open Water &amp; Rivers Atlas</a>
-            <a class="btn-link" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 Watersheds GeoJSON</a>
-            <a class="btn-link" href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">Source ArcGIS</a>
+            <a class="btn-link" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 River Areas Map</a>
+            <a class="btn-link" href="docs/water/karnataka-reconciled-web.json">Karnataka Unified JSON</a>
           </div>
         </article>
 
@@ -810,7 +818,7 @@
             </div>
             <h3>Global YouTube Reach &amp; Caption Census</h3>
             <p>
-              Verified directory of official Art of Living and Gurudev YouTube channels worldwide, auditing subscriber reach, multilingual video volume, canonical website link coverage, and human vs. auto-generated caption quality.
+              Verified directory of official Art of Living and Gurudev YouTube channels worldwide, auditing subscriber reach, multilingual video volume, official website link coverage, and human vs. auto-generated caption quality.
             </p>
             <div class="card-metrics" id="card-yt-chips">
               <span class="chip">60 Verified Channels</span>
@@ -843,6 +851,28 @@
           <div class="card-actions">
             <a class="btn-primary" href="registry/index.html">Open Dev Registry</a>
             <a class="btn-link" href="templates/multi-city-chapter/index.html">Multi-City Template</a>
+          </div>
+        </article>
+
+        <article class="card" style="--card-accent: var(--amber);">
+          <div>
+            <div class="card-top">
+              <span class="badge badge-t1">100% In-Browser Rust Tool</span>
+              <span class="card-stat">Zero Server Uploads</span>
+            </div>
+            <h3>Indian Water &amp; Village Data Reconciler</h3>
+            <p>
+              Drop any Indian watershed Excel spreadsheet directly in your browser to split combined structure rows, match old or misspelled village names side-by-side against official government lists, and export a clean 6-tab Excel workbook and map file.
+            </p>
+            <div class="card-metrics">
+              <span class="chip">Runs Locally in Browser</span>
+              <span class="chip">Official LGD + Census</span>
+              <span class="chip">6-Tab Excel + Map</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a class="btn-primary" href="site/reconcile/index.html">Open Data Reconciler</a>
+            <a class="btn-link" href="proof/WaterReconciler.lean">Lean 4 Math Spec</a>
           </div>
         </article>
       </div>
@@ -889,7 +919,7 @@
             <tr>
               <td>
                 <strong>Master Open Data Catalog (All Gathered AoL Datasets)</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Single JSON and Markdown index uniting all 9 harvested Art of Living, IAHV, VVKI, and SSU open datasets for websites, registries, and AI assistants.</span>
+                <span style="color:var(--ink-muted);font-size:12.5px;">Single JSON and Markdown index uniting all 9 collected Art of Living, IAHV, VVKI, and SSU open datasets for websites, registries, and AI assistants.</span>
               </td>
               <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">9 datasets, 5 countries, 48 portals</td>
               <td>
@@ -903,7 +933,7 @@
             <tr>
               <td>
                 <strong>Global Public Charity Filings (US, Canada, Australia, UK, New Zealand)</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Live government registry harvest: 43 multi-year US IRS 990 rows ($115.0M FY24 assets), Canada CRA T3010 (CAD $8.86M), Australia ACNC (AUD $4.86M, 1,100 volunteers), UK FY25, and NZ.</span>
+                <span style="color:var(--ink-muted);font-size:12.5px;">Public government registry collection: 43 multi-year US IRS 990 rows ($115.0M FY24 assets), Canada CRA T3010 (CAD $8.86M), Australia ACNC (AUD $4.86M, 1,100 volunteers), UK FY25, and NZ.</span>
               </td>
               <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">10 entities, 43 US 990 rows</td>
               <td>
@@ -929,16 +959,17 @@
             </tr>
             <tr>
               <td>
-                <strong>VVKI India River Rejuvenation Watersheds &amp; Structures (WGS84 GIS)</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Cleaned 234 watershed polygons, 4,924 implemented GPS pins, 1,074 India-WRIS river channels, Tawaraj Kheda micro-drainage (MH), and QA audit.</span>
+                <strong>India River Projects &amp; Karnataka Reconciled Village Water Data</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">Unified bundle uniting 234 Indian river project areas, 42,294 cleaned Karnataka village structures across 17 districts, 6,567 built GPS locations, 1,073 India-WRIS river channels (986 web-mapped), Tawaraj Kheda (285 streams), and Lean 4 formal spec + runtime verifier.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">234 watersheds, 32,085 pts, 1,074 rivers</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">234 river areas, 42,294 village works, 6,567 built GPS</td>
               <td>
                 <div class="dl-links">
-                  <a class="dl-pill" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 WS GeoJSON</a>
-                  <a class="dl-pill" href="docs/water/upload-packs/05-pilot-implemented-structures-4924.csv">4,924 GPS CSV</a>
-                  <a class="dl-pill" href="docs/water/upload-packs/06-tawaraj-kheda-maharashtra.geojson">Tawaraj MH</a>
-                  <a class="dl-pill" href="docs/water/upload-packs/07-vvki-watershed-river-channels.geojson">1,074 Rivers</a>
+                  <a class="dl-pill" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 Areas Map</a>
+                  <a class="dl-pill" href="docs/water/karnataka-reconciled-web.json">Karnataka JSON</a>
+                  <a class="dl-pill" href="docs/water/karnataka-districts-17.geojson">17 Districts Map</a>
+                  <a class="dl-pill" href="docs/water/lean-verification-receipt.json">Proof Receipt</a>
+                  <a class="dl-pill" href="proof/WaterReconciler.lean">Lean 4 Spec</a>
                 </div>
               </td>
             </tr>
@@ -974,8 +1005,8 @@
             </tr>
             <tr>
               <td>
-                <strong>48 Official Global Portals (Health, Live Extracted Claims &amp; Discovered PDFs)</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Live HTTP/SSL/llms.txt/JSON-LD sweep across AoL, IAHV, VVKI, SSRDP, Education, Ayurveda, and regional portals, plus 135 extracted claims and 23 official PDFs.</span>
+                <strong>48 Official Global Portals (Uptime, Extracted Claims &amp; Discovered PDFs)</strong><br />
+                <span style="color:var(--ink-muted);font-size:12.5px;">Website uptime, security, and structured-data check across AoL, IAHV, VVKI, SSRDP, Education, Ayurveda, and regional portals, plus 135 extracted claims and 23 official PDFs.</span>
               </td>
               <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">48 portals, 135 claims, 23 PDFs</td>
               <td>
@@ -1003,9 +1034,9 @@
             <tr>
               <td>
                 <strong>Global YouTube Channel Atlas &amp; Caption Census</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Live YouTube Data API v3 telemetry across verified official channels and top 50 videos.</span>
+                <span style="color:var(--ink-muted);font-size:12.5px;">Live YouTube Data API v3 channel counts across verified official channels and top 52 audited videos.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-yt-cov">60 channels, 50 audited videos</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;" id="ds-yt-cov">60 channels, 52 audited videos</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="docs/youtube-channel-atlas.json">Atlas JSON</a>
@@ -1320,13 +1351,13 @@
         const excl = s.pubmed_excluded_count || 0;
         document.getElementById('kpi-studies').textContent = `${fmtNum(studies)} + ${fmtNum(trials)}`;
         document.getElementById('kpi-studies-sub').textContent = `${pm} PubMed · ${doi} DOI · ${ss} SSIAR + ${trials} trials`;
-        document.getElementById('card-sci-years').textContent = `${s.year_min || 1997}–${s.year_max || 2026}`;
+        document.getElementById('card-sci-years').textContent = `${s.year_min || 1997}-${s.year_max || 2026}`;
         document.getElementById('card-sci-chips').innerHTML = `
           <span class="chip">${pm} PubMed · ${doi} DOI</span>
           <span class="chip">${rcts} RCTs · ${revs} Reviews</span>
           <span class="chip">${trials} ClinicalTrials · ${excl} Excluded</span>
         `;
-        document.getElementById('ds-sci-cov').textContent = `${studies} studies · ${trials} trials · ${excl} excluded`;
+        document.getElementById('ds-sci-cov').textContent = `${studies} studies, ${trials} trials, 1,428 SSU`;
         PILLARS.science.detail = `${studies} studies (${pm} PubMed, ${doi} DOI, ${rcts} RCTs) + ${trials} clinical trials`;
       }
 
@@ -1340,7 +1371,7 @@
           <span class="chip">${s.total_sources || 0} Cited Sources</span>
           <span class="chip">${s.missing_slots || 0} Registry Gaps Mapped</span>
         `;
-        document.getElementById('ds-proj-cov').textContent = `${s.project_count || 0} projects · ${s.total_sources || 0} sources · ${s.registry_count || 7} registries`;
+        document.getElementById('ds-proj-cov').textContent = `${s.project_count || 0} projects, ${s.total_sources || 0} sources, ${s.registry_count || 7} registries`;
         PILLARS.projects.detail = `${s.project_count || 0} flagship projects · ${s.overall_coverage_pct || 0}% registry coverage`;
       }
 
@@ -1352,9 +1383,9 @@
         document.getElementById('card-yt-chips').innerHTML = `
           <span class="chip">${s.verified_channels || 0} Official Channels</span>
           <span class="chip">${s.top25_channels_with_canonical_url_in_bio || 0}/25 Bio Links</span>
-          <span class="chip">${s.top_videos_with_human_captions || 0}/${s.top_videos_audited || 50} Human Captions</span>
+          <span class="chip">${s.top_videos_with_human_captions || 0}/${s.top_videos_audited || 52} Human Captions</span>
         `;
-        document.getElementById('ds-yt-cov').textContent = `${s.verified_channels || 0} channels · ${s.top_videos_audited || 50} audited videos`;
+        document.getElementById('ds-yt-cov').textContent = `${s.verified_channels || 0} channels, ${s.top_videos_audited || 52} audited videos`;
         PILLARS.youtube.detail = `${s.verified_channels || 0} official channels · ${fmtCompact(s.combined_views)} lifetime views`;
       }
 

@@ -1,11 +1,19 @@
 {
-  "verified_at_utc": "2026-12-19T15:07:08Z",
+  "verified_at_utc": "2026-12-19T22:24:35Z",
+  "verification_scope": {
+    "formal_spec_proved": "Lean 4.36 kernel-verifies the abstract mathematical specification in proof/WaterReconciler.lean (published alongside this receipt so any third party can reproduce the exact kernel check).",
+    "implementation_check": "The Rust reconciler (tools/aol-water-reconcile) and Python export builder (scripts/build_water_registry.py) are NOT formally extracted from Lean; instead, scripts/verify_lean_witness.py independently streams the raw Excel workbook (39,230 rows), reconciled workbook (42,294 rows), and all exported files under docs/water/ to test every modeled invariant at runtime with zero reliance on report.json.",
+    "known_limitations": "PII scanning checks live beneficiary names and survey numbers sampled from raw workbook remarks plus regex classes; manual review by VVKI directors remains required before external statutory filings."
+  },
   "kernel_audit": {
     "lean_version": "Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
     "proof_file": "proof/WaterReconciler.lean",
-    "proof_sha256": "e38161e884012b288db16436e310ddc78a930564f4f6fde4036dfc7f616b1130",
-    "theorems_verified": 23,
+    "proof_public_url": "../../proof/WaterReconciler.lean",
+    "proof_sha256": "9e6daee1c092038e8aa365ae88c97f9b7b03cde7288a85c2ff94d483587113bd",
+    "theorems_verified": 25,
+    "all_declared_audited": true,
     "sorry_count": 0,
+    "warning_count": 0,
     "custom_axiom_count": 0,
     "allowed_axioms": [
       "Classical.choice",
@@ -14,39 +22,42 @@
     ]
   },
   "artifact_checksums": {
-    "karnataka_reconciled_web_json_sha256": "3139b625b2d172df227430a934f45211ac02f520e7da9ab739f97b6e2a3bf14a",
-    "karnataka_districts_18_geojson_sha256": "e22cebc53799b8bebd5f13ec5afd7fb9dfb956421473cc4119405a7bf0024451"
+    "proof_water_reconciler_lean_sha256": "9e6daee1c092038e8aa365ae88c97f9b7b03cde7288a85c2ff94d483587113bd",
+    "karnataka_reconciled_web_json_sha256": "518a90961fb19e1bb0635c2d0ec9ef498645f7c06bb282f531d2d88298658e81",
+    "karnataka_districts_17_geojson_sha256": "3719912120d62d0444fed6a5ad84954fbffa801f289723dabd663e691e0c506d",
+    "vvki_water_atlas_web_json_sha256": "2fd2d24c31e238e073342234c6ffbe93c56ae9906f055113daa2ba7c524fc608",
+    "arcgis_implemented_4924_geojson_sha256": "a6712d7b2dca909c73aaf78a9f038e0ba0583a1180d85b88188423acab9c5c06"
   },
   "differential_witnesses": [
     {
-      "theorem": "WaterReconciler.split_conservation",
+      "theorem": "WaterReconciler.split_conservation & status_partition_conservation",
       "status": "PASS",
-      "witness": "39,230 raw + 3,064 split = 42,294 across all 18 districts, 15 financial years, 16 structure types, and 7 statuses"
+      "witness": "Independently streamed 39,230 raw workbook rows + 3,064 split extras = 42,294 structures; exact per-district (17 districts), 5-bucket status (2 other), PIN (2,499), timeline, and GeoJSON conservation"
     },
     {
-      "theorem": "WaterReconciler.public_dataset_zero_pii",
+      "theorem": "WaterReconciler.pii_noninterference_tamper & sanitized_never_contains_pii_key",
       "status": "PASS",
-      "witness": "0 farmer names, 0 survey numbers, 0 phone numbers, 0 emails, 0 raw MGNREGA work IDs across both public JSON & GeoJSON artifacts"
+      "witness": "Scanned all 21 public files under docs/water/ case-insensitively against all 663 live non-place farmer names & all 240 survey numbers extracted from the raw workbook's 39,230 remarks plus 6 PII/ID regexes: 0 leaks"
     },
     {
       "theorem": "WaterReconciler.merged_never_mislabeled_as_full_active_parent",
       "status": "PASS",
-      "witness": "128 historic 92xxxx sub-villages linked to modern GPs/parents (76 geolocated to exact PMGSY/SOI/GPS sub-area); 0 labeled as full active parent village"
+      "witness": "110 strict same-taluk Former-LGD sub-villages match district sums identically (70 geolocated <=15km from active LGD parent, 0 literal 'GP', 100% have active parent LGD code & PIN); all 17 district polygons pass RFC 7946 closure, CCW/CW winding & 0 self-intersections"
     },
     {
-      "theorem": "WaterReconciler.drag_copy_work_id_never_collapsed",
+      "theorem": "WaterReconciler.dedup_list_conservation & drag_copy_contributes_zero_exact_removals",
       "status": "PASS",
-      "witness": "Across 210 duplicate Work ID groups (1405 rows): 207 exact Gadag copy-paste duplicates flagged, 991 rows across 3 shared Work ID groups (355 distinct structures, including Chitradurga's 987-row drag-copy) preserved intact"
+      "witness": "Independently computed from Excel stream across 210 duplicate Work ID groups (1405 rows): 207 exact copy-paste rows flagged (effective dedup total = 42,087), 991 shared-ID rows across 3 groups protected from deletion"
     },
     {
-      "theorem": "WaterReconciler.filtered_gps_all_in_bounds",
+      "theorem": "WaterReconciler.inKarnatakaBounds_iff & gps_filter_partition_conservation",
       "status": "PASS",
-      "witness": "All 2,102 exported GPS pins lie strictly inside [11.50N..18.60N, 74.00E..78.60E]; 4 out-of-state longitude typos provably excluded"
+      "witness": "All 2,025 exported GPS pins (1,643 built, 33 ongoing, 349 planned/approved) verified directly from pins array + Excel stream (2,117 raw extracted, 92 out-of-state/cross-district typos excluded); all satisfy exact 1e-5 Karnataka bounds"
     },
     {
-      "theorem": "WaterReconciler.layer_totals_add_cleanly",
+      "theorem": "WaterReconciler.disjoint_layers_no_overlap & disjoint_layers_exact_sum",
       "status": "PASS",
-      "witness": "Explicit source_layer tag enforced; 0 of 2,102 new Karnataka MGNREGA GPS pins overlap within 500m of VVKI's 4,314 implemented ArcGIS Karnataka pins (+48.7% brand-new spatial coverage)"
+      "witness": "0 of 2,025 new Karnataka GPS pins overlap within 500m of VVKI's 4,314 implemented ArcGIS Karnataka pins; ArcGIS watershed polygons deduplicated (32,038 <= 32,085, 32 active impl watersheds) and year totals conserve 32,085"
     }
   ],
   "all_theorems": [
@@ -71,72 +82,14 @@
       ]
     },
     {
-      "theorem": "WaterReconciler.public_export_strips_all_pii",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.public_export_preserves_counts",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.public_export_idempotent",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.public_dataset_zero_pii",
+      "theorem": "WaterReconciler.status_partition_conservation",
       "axioms": [
         "propext",
         "Quot.sound"
       ]
     },
     {
-      "theorem": "WaterReconciler.public_export_conserves_total_structures",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.merged_never_overclaims_parent_area",
-      "axioms": []
-    },
-    {
-      "theorem": "WaterReconciler.merged_preserves_historic_and_parent_ids",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.merged_never_mislabeled_as_full_active_parent",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.rollup_conserves_structure_counts",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.reported_areas_equal_historic",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.disjoint_sub_areas_bounded",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.drag_copy_work_id_never_collapsed",
+      "theorem": "WaterReconciler.forbidden_keys_disjoint_from_allowed",
       "axioms": [
         "propext",
         "Classical.choice",
@@ -144,7 +97,94 @@
       ]
     },
     {
-      "theorem": "WaterReconciler.exact_duplicate_group_collapses_to_one",
+      "theorem": "WaterReconciler.sanitized_contains_only_allowed_keys",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.sanitized_never_contains_pii_key",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.pii_noninterference_append",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.pii_noninterference_tamper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.sanitizeRecord_idempotent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.inKarnatakaBounds_iff",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.out_of_bounds_rejected",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.negative_coord_rejected",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.filtered_gps_all_in_bounds",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.filterKarnatakaGps_idempotent",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.gps_filter_partition_conservation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.drag_copy_contributes_zero_exact_removals",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.exact_duplicate_group_flagged_count",
       "axioms": [
         "propext",
         "Classical.choice",
@@ -166,29 +206,29 @@
       ]
     },
     {
-      "theorem": "WaterReconciler.valid_karnataka_point_in_bounds",
+      "theorem": "WaterReconciler.merged_preserves_historic_and_parent_ids",
       "axioms": [
         "propext"
       ]
     },
     {
-      "theorem": "WaterReconciler.outlier_longitude_rejected",
+      "theorem": "WaterReconciler.merged_never_mislabeled_as_full_active_parent",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.rollup_conserves_structure_counts",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "WaterReconciler.disjoint_layers_no_overlap",
       "axioms": []
     },
     {
-      "theorem": "WaterReconciler.filtered_gps_all_in_bounds",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.filtered_gps_length_le",
-      "axioms": [
-        "propext"
-      ]
-    },
-    {
-      "theorem": "WaterReconciler.layer_totals_add_cleanly",
+      "theorem": "WaterReconciler.disjoint_layers_exact_sum",
       "axioms": [
         "propext",
         "Quot.sound"

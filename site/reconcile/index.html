@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Water &amp; Village Data Reconciler · Art of Living in Data</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
-  <meta name="description" content="Zero-server Rust WebAssembly workbook reconciler: splits clubbed MGNREGA water-structure rows, aligns Indian village spellings side-by-side against official LGD (Dec 2026) and Census 2011/2001 tables, flags cross-tab gaps, and extracts embedded GPS points locally in your browser." />
+  <meta name="description" content="Zero-server Rust WebAssembly workbook reconciler: splits combined MGNREGA water-structure rows, aligns Indian village spellings side-by-side against official LGD (Dec 2026) and Census 2011/2001 tables, flags cross-tab gaps, and extracts embedded GPS points locally in your browser." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -777,31 +777,31 @@
       <div>
         <h1>Indian Water &amp; Village Data Reconciler</h1>
         <p class="page-lead">
-          Deterministic Rust WebAssembly bench for field MGNREGA and watershed spreadsheets: splits clubbed structure rows cleanly, reconciles village spellings side-by-side against official LGD (Dec 2026) and Census 2011/2001 tables, flags missing cross-tab rows and duplicate work codes, and extracts embedded GPS coordinates.
+          Clean messy water-project spreadsheets right inside your browser: splits combined structure entries into single rows, checks village spellings side-by-side against India's official directory (Dec 2026) and Census 2011/2001, flags missing district-tab rows and duplicate work codes, and extracts GPS coordinates.
         </p>
       </div>
       <div class="privacy-card" role="note" aria-label="Zero-server privacy guarantee">
-        <div class="privacy-title">100% Client-Side WebAssembly: Zero Server Upload</div>
+        <div class="privacy-title">Runs Privately in Your Browser: Zero Server Upload</div>
         <p class="privacy-note">
-          Every Excel workbook is parsed, reconciled, and exported strictly inside your browser's local memory. Nothing is sent to any server, cloud API, or external endpoint.
+          Every Excel workbook is cleaned and exported strictly inside your own device's memory. Nothing is ever sent to any server, cloud service, or external website.
         </p>
         <div class="engine-meta" id="engineMeta">
-          <span id="wasmState">Engine: loading Rust WASM...</span>
-          <span id="gazState">Reference: Karnataka LGD Dec 2026 + Former/Merged + India Post PIN (34,979 rows)</span>
+          <span id="wasmState">Local engine: starting up...</span>
+          <span id="gazState">Reference: Karnataka Official Directory Dec 2026 + Merged Villages + India Post PIN (34,979 rows)</span>
         </div>
       </div>
     </section>
 
     <section class="intake-grid" aria-label="Workbook upload and local workspace controls">
-      <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Drop an Excel .xlsx workbook here or click to choose a file">
-        <h2 class="drop-title">Drop an .xlsx workbook here to reconcile locally</h2>
+      <div class="dropzone" id="dropzone">
+        <h2 class="drop-title">Drop an .xlsx workbook here to clean it locally</h2>
         <p class="drop-sub">
-          Supports multi-sheet MGNREGA / VVKI water workbooks (up to 100k+ rows). Splits paired entries like "Boulder check and Recharge well", removes invisible zero-width spaces, matches villages inside their Gram Panchayat, and generates a 5-tab Excel workbook with clickable jump links.
+          Supports multi-sheet water workbooks (100k+ rows). Splits paired entries like "Boulder check and Recharge well", removes hidden spaces, matches villages inside their Gram Panchayat, and builds a 6-tab Excel workbook with clickable jump links.
         </p>
         <div class="drop-actions">
           <button type="button" class="btn-primary" id="chooseXlsxBtn">Choose .xlsx Workbook</button>
-          <button type="button" class="btn-secondary" id="loadAllIndiaBtn">Load All-India LGD (36 States, 695k rows)</button>
-          <button type="button" class="btn-secondary" id="chooseGazBtn">Custom Gazetteer (.tsv.gz)</button>
+          <button type="button" class="btn-secondary" id="loadAllIndiaBtn">Load All-India Directory (35 States &amp; UTs, 695k rows)</button>
+          <button type="button" class="btn-secondary" id="chooseGazBtn">Custom Reference File (.tsv.gz)</button>
           <input type="file" id="xlsxFileInput" class="file-input-hidden" accept=".xlsx,.xlsm" />
           <input type="file" id="gazFileInput" class="file-input-hidden" accept=".gz,.tsv.gz" />
         </div>
@@ -810,13 +810,13 @@
       <aside class="session-panel" aria-label="Browser local session persistence">
         <div class="session-head">
           <h2 class="session-title">Browser Workspace</h2>
-          <span class="mode-tag" id="storageBadge">Private / Ephemeral</span>
+          <span class="mode-tag" id="storageBadge">Private (Clears on Close)</span>
         </div>
         <label class="toggle-row" for="persistToggle">
           <input type="checkbox" id="persistToggle" />
           <span>
-            <strong>Remember workspace in this browser</strong>
-            <span class="toggle-help">Opt-in IndexedDB storage. Keeps reconciled reports and manual village overrides across browser restarts on this device only. Uncheck to wipe on tab close.</span>
+            <strong>Remember workspace on this device</strong>
+            <span class="toggle-help">Optional local browser storage. Keeps cleaned reports and manual village edits across restarts on this computer only. Uncheck to wipe when closing the tab.</span>
           </span>
         </label>
         <div class="session-select-row" id="savedSessionRow" style="display:none;">
@@ -886,10 +886,10 @@
       </div>
 
       <div class="tab-bar" role="tablist" aria-label="Reconciliation views">
-        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="names">Name Reconciliation (LGD Primary)</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="structures">Structures &amp; Districts</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="audit">Audit Flags</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="method">Sources &amp; Rules</button>
+        <button type="button" class="tab-btn active" role="tab" id="tab-names" aria-controls="panel-names" aria-selected="true" tabindex="0" data-tab="names">Name Reconciliation (LGD Primary)</button>
+        <button type="button" class="tab-btn" role="tab" id="tab-structures" aria-controls="panel-structures" aria-selected="false" tabindex="-1" data-tab="structures">Structures &amp; Districts</button>
+        <button type="button" class="tab-btn" role="tab" id="tab-audit" aria-controls="panel-audit" aria-selected="false" tabindex="-1" data-tab="audit">Audit Flags</button>
+        <button type="button" class="tab-btn" role="tab" id="tab-method" aria-controls="panel-method" aria-selected="false" tabindex="-1" data-tab="method">Sources &amp; Rules</button>
       </div>
 
       <!-- TAB 1: NAME RECONCILIATION -->
@@ -960,8 +960,8 @@
                   <th>Source Row</th>
                   <th>Source Cell</th>
                   <th>Split #</th>
-                  <th>Canonical Structure</th>
-                  <th>Raw Col K</th>
+                  <th>Standard Structure</th>
+                  <th>Original Structure Column</th>
                   <th class="lgd-col">LGD District</th>
                   <th class="lgd-col">LGD Taluk</th>
                   <th class="lgd-col">LGD GP</th>
@@ -980,11 +980,11 @@
       <div class="tab-panel" id="panel-structures" role="tabpanel">
         <div class="split-grid">
           <div>
-            <h3 class="panel-title">Canonical Structure Types (Post-Split)</h3>
+            <h3 class="panel-title">Standard Structure Types (Post-Split)</h3>
             <div class="table-panel">
               <div class="table-scroll">
                 <table class="data-table">
-                  <thead><tr><th>Canonical Structure</th><th class="num-cell">Split Count</th><th class="num-cell">Share</th></tr></thead>
+                  <thead><tr><th>Standard Structure</th><th class="num-cell">Split Count</th><th class="num-cell">Share</th></tr></thead>
                   <tbody id="structTableBody"></tbody>
                 </table>
               </div>
@@ -1004,7 +1004,7 @@
         </div>
         <div class="split-grid">
           <div>
-            <h3 class="panel-title">Work Status (Normalized)</h3>
+            <h3 class="panel-title">Work Status (Standardized)</h3>
             <div class="table-panel">
               <div class="table-scroll">
                 <table class="data-table">
@@ -1059,8 +1059,8 @@
                   <th>Classification</th>
                   <th>First Cell</th>
                   <th>Sample Cells</th>
-                  <th>LGD District</th>
-                  <th>Raw Col K</th>
+                  <th>Official District</th>
+                  <th>Original Structure Column</th>
                 </tr>
               </thead>
               <tbody id="dupWorkBody"></tbody>
@@ -1092,7 +1092,7 @@
           </div>
         </div>
 
-        <h3 class="panel-title">5. Invisible Unicode Characters Cleaned (Sample)</h3>
+        <h3 class="panel-title">5. Hidden Spacing Characters Cleaned (Sample)</h3>
         <div class="table-panel">
           <div class="table-scroll">
             <table class="data-table">
@@ -1123,7 +1123,7 @@
                   <td><span class="status-chip ok">1. Primary</span></td>
                   <td><strong>Local Government Directory (LGD)</strong>, Ministry of Panchayati Raj</td>
                   <td class="mono-sm">Dec 2026 live snapshot</td>
-                  <td>Statutory ground truth for all Indian states, districts, subdistricts (taluks), Gram Panchayats, and 677,843 revenue villages. Reflects May 2025 Ramanagara to Bengaluru South rename and Oct 2021 Vijayanagara split.</td>
+                  <td>Statutory ground truth for 35 Indian states &amp; UTs (all rural Gram Panchayat jurisdictions), districts, subdistricts (taluks), Gram Panchayats, and 677,845 unique revenue villages (694,995 GP-village rows). Reflects May 2025 Ramanagara to Bengaluru South rename and Oct 2021 Vijayanagara split.</td>
                 </tr>
                 <tr>
                   <td><span class="status-chip rename">2. Historical</span></td>
@@ -1138,10 +1138,10 @@
                   <td>Explicitly distinguishes official government renames and taluk/district splits from data-entry typos (e.g. Mysore to Mysuru, Ramanagara to Bengaluru South, Arakera taluk split from Devadurga).</td>
                 </tr>
                 <tr>
-                  <td><span class="status-chip">4. Invariant</span></td>
-                  <td><strong>Structure Conservation Law</strong></td>
-                  <td class="mono-sm">Deterministic Rust check</td>
-                  <td><code>total_split_structures == raw_master_rows + extra_structures_from_splits</code>. Splits paired entries (e.g. "Boulder check &amp; Recharge well") into atomic single-structure rows without dropping a single parent record.</td>
+                  <td><span class="status-chip">4. Exact Count Rule</span></td>
+                  <td><strong>No Lost or Double-Counted Structures</strong></td>
+                  <td class="mono-sm">Automated balance check</td>
+                  <td>Every combined entry (like "Boulder check &amp; Recharge well") splits into one row per structure so the final count always equals original rows plus extra split parts.</td>
                 </tr>
               </tbody>
             </table>
@@ -1150,16 +1150,16 @@
       </div>
     </section>
 
-    <section class="ref-section" aria-label="Offline Desktop Binaries and Ground-Truth Architecture">
+    <section class="ref-section" aria-label="Offline Desktop Apps and Workbook Guide">
       <div class="ref-card">
-        <h2>Offline Desktop Binaries (Windows &amp; Omarchy / Linux)</h2>
+        <h2>Offline Desktop Tools (Windows &amp; Linux)</h2>
         <p>
-          Need to batch-process dozens of district workbooks offline on a field laptop with zero browser memory limits? Download the standalone Rust CLI compiled from the exact same codebase: zero runtime dependencies, embedded Karnataka LGD + Census 2011/2001 gazetteer, and optional <code>--gazetteer</code> flag for All-India (694,995 GP-village rows).
+          Need to clean many large workbooks offline on a field laptop with zero browser memory limits? Download the standalone desktop tool compiled from the same open source code: no install required, built-in Karnataka directory, plus an optional All-India file (694,995 GP-village rows covering 677,845 unique villages across 35 states &amp; UTs).
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
-          <a class="btn-primary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/tag/reconciler-v0.1.0" target="_blank" rel="noopener">Download Windows .exe &amp; Linux CLI (v0.1.0)</a>
+          <a class="btn-primary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/tag/reconciler-v0.1.0" target="_blank" rel="noopener">Download Windows .exe &amp; Linux Tool (v0.1.0)</a>
           <a class="btn-secondary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/download/reconciler-v0.1.0/aol-water-reconcile-windows-x86_64.exe" target="_blank" rel="noopener">Windows x64 (.exe)</a>
-          <a class="btn-secondary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/download/reconciler-v0.1.0/aol-water-reconcile-linux-x86_64" target="_blank" rel="noopener">Omarchy / Linux x64 (static)</a>
+          <a class="btn-secondary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/download/reconciler-v0.1.0/aol-water-reconcile-linux-x86_64" target="_blank" rel="noopener">Linux x64 (standalone)</a>
         </div>
         <code class="code-line">./aol-water-reconcile-linux-x86_64 "Karnataka-Water-Data.xlsx" --out-dir ./reconciled</code>
       </div>
@@ -1167,25 +1167,25 @@
       <div class="ref-card">
         <h2>What the Reconciled 6-Tab Excel Workbook Contains</h2>
         <p>
-          Every export is self-contained and ready for Excel, LibreOffice, or Google Sheets import:
+          Every export opens cleanly in Excel, LibreOffice, or Google Sheets:
         </p>
         <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--ink-muted);display:flex;flex-direction:column;gap:5px;">
-          <li><strong>Reconciled_Summary:</strong> KPI counts, structure breakdown, LGD district totals, status and year tables.</li>
-          <li><strong>Name_Reconciliation:</strong> Raw name, clickable jump links to original and split rows, grouped spelling variants, side-by-side LGD [Primary], India Post PIN, Census 2011/2001, and Gazette/Merge notes.</li>
-          <li><strong>Split_Structures_Clean:</strong> Atomic 1-structure-per-row table with canonical types, LGD codes, duplicate flags, and WGS84 lat/lon.</li>
-          <li><strong>Audit_Flags:</strong> Cross-tab gaps, exact-vs-distinct duplicate Work ID classification, and GPS coordinate outliers.</li>
-          <li><strong>Missing_Tab_Rows:</strong> Exact rows present in district tabs (e.g. Shivamogga) but absent from the master sheet, ready to review and append.</li>
-          <li><strong>Source_Master_Original:</strong> Exact untouched copy of the master sheet preserving original cell coordinates.</li>
+          <li><strong>Reconciled_Summary:</strong> Overall counts, structure types, official district totals, work status, and yearly totals.</li>
+          <li><strong>Name_Reconciliation:</strong> Original spelling, clickable jump links to source and split rows, grouped spelling variants, side-by-side official LGD name, India Post PIN, Census 2011/2001, and official rename/merge notes.</li>
+          <li><strong>Split_Structures_Clean:</strong> Clean one-structure-per-row table with standard names, official village codes, duplicate flags, and GPS coordinates.</li>
+          <li><strong>Audit_Flags:</strong> District-tab gaps, exact-copy vs shared-ID duplicate checks, and out-of-state GPS typos.</li>
+          <li><strong>Missing_Tab_Rows:</strong> Exact rows found in district tabs (such as Shivamogga) that are missing from the master sheet.</li>
+          <li><strong>Source_Master_Original:</strong> Exact untouched copy of your original master sheet preserving every original cell address.</li>
         </ul>
       </div>
     </section>
   </main>
 
   <footer>
-    <span>Art of Living in Data · Pure Rust WebAssembly Reconciler (LGD Dec 2026 + Census 2011/2001)</span>
+    <span>Art of Living in Data · Private In-Browser Data Reconciler (Official India Directory Dec 2026 + Census 2011/2001)</span>
     <div class="foot-links">
       <a href="../../index.html">Home</a>
-      <a href="../water/index.html">Water &amp; Rivers GIS Atlas</a>
+      <a href="../water/index.html">Water &amp; Rivers</a>
       <a href="../../llms.txt">llms.txt</a>
       <a href="../sources/index.html">Proof &amp; Sources</a>
     </div>
@@ -1305,11 +1305,11 @@
 
     function updateStorageBadge() {
       const on = persistToggle.checked;
-      storageBadge.textContent = on ? 'Saved Locally (IndexedDB)' : 'Private / Ephemeral';
+      storageBadge.textContent = on ? 'Saved on This Device' : 'Private (Clears on Close)';
       storageBadge.classList.toggle('persisted', on);
     }
 
-    async function refreshSavedDropdown() {
+    async function refreshSavedDropdown(rethrow = false) {
       if (!persistToggle.checked) {
         savedSessionRow.style.display = 'none';
         return;
@@ -1327,18 +1327,21 @@
         if (activeSession) {
           savedSessionSelect.value = activeSession.id;
         }
-      } catch (_) {
+      } catch (err) {
         savedSessionRow.style.display = 'none';
+        if (rethrow) throw err;
       }
     }
 
     async function persistIfEnabled() {
-      if (!persistToggle.checked || !activeSession) return;
+      if (!persistToggle.checked || !activeSession) return true;
       try {
         await dbPutSession(activeSession);
-        await refreshSavedDropdown();
+        await refreshSavedDropdown(true);
+        return true;
       } catch (err) {
-        setStatus(`Could not save to IndexedDB: ${err}`, { isError: true });
+        setStatus(`Could not save locally in this browser: ${err}`, { isError: true });
+        return false;
       }
     }
 
@@ -1353,6 +1356,26 @@
       setTimeout(() => URL.revokeObjectURL(url), 1500);
     }
 
+    function refreshVillageKpi() {
+      if (!activeSession) return;
+      const rep = activeSession.report;
+      const s = rep.summary;
+      const ovs = activeSession.overrides || {};
+      let extraMatched = 0;
+      for (const r of (rep.name_reconciliation || [])) {
+        if (r.level === 'Village' && !r.lgd_code) {
+          const ov = ovs[rowOverrideKey(r)];
+          if (ov && ov.lgdName) extraMatched += 1;
+        }
+      }
+      const vMatched = Number(s.village_entries_matched_lgd || 0) + extraMatched;
+      const vUnmatched = Math.max(0, Number(s.village_entries_unmatched || 0) - extraMatched);
+      const vTot = vMatched + vUnmatched;
+      const vPct = vTot > 0 ? ((100 * vMatched) / vTot).toFixed(1) : '-';
+      el('kpiLgdPct').textContent = vTot > 0 ? `${vPct}%` : '-';
+      el('kpiLgdCount').textContent = `${fmt(vMatched)} matched / ${fmt(vUnmatched)} review${extraMatched ? ` (+${extraMatched} manual)` : ''}`;
+    }
+
     function renderSession(session) {
       activeSession = session;
       const rep = session.report;
@@ -1363,14 +1386,9 @@
       el('kpiRaw').textContent = fmt(s.raw_master_rows);
       el('kpiSheet').textContent = `Sheet: ${s.master_sheet}`;
       el('kpiTotal').textContent = fmt(s.total_split_structures);
-      el('kpiClubbed').textContent = `+${fmt(s.extra_structures_from_splits)} from ${fmt(s.clubbed_rows)} clubbed`;
+      el('kpiClubbed').textContent = `+${fmt(s.extra_structures_from_splits)} from ${fmt(s.clubbed_rows)} combined`;
 
-      const vMatched = Number(s.village_entries_matched_lgd || 0);
-      const vUnmatched = Number(s.village_entries_unmatched || 0);
-      const vTot = vMatched + vUnmatched;
-      const vPct = vTot > 0 ? ((100 * vMatched) / vTot).toFixed(1) : '0.0';
-      el('kpiLgdPct').textContent = `${vPct}%`;
-      el('kpiLgdCount').textContent = `${fmt(vMatched)} matched / ${fmt(vUnmatched)} review`;
+      refreshVillageKpi();
 
       el('kpiMissing').textContent = fmt(s.missing_rows_from_district_tabs);
       el('kpiDups').textContent = fmt(s.duplicate_work_id_groups);
@@ -1396,37 +1414,39 @@
       const tot = Math.max(1, Number(s.total_split_structures || 1));
       const sortedEntries = (obj) => Object.entries(obj || {}).sort((a, b) => b[1] - a[1]);
 
-      el('structTableBody').innerHTML = sortedEntries(s.structures_by_type).map(([k, v]) => `
+      const stEntries = sortedEntries(s.structures_by_type);
+      el('structTableBody').innerHTML = stEntries.length ? stEntries.map(([k, v]) => `
         <tr>
           <td><strong>${esc(k)}</strong></td>
           <td class="num-cell">${fmt(v)}</td>
           <td class="num-cell mono-sm">${((100 * v) / tot).toFixed(1)}%</td>
         </tr>
-      `).join('');
+      `).join('') : '<tr><td colspan="3" class="mono-sm">No structure types found.</td></tr>';
 
-      el('distTableBody').innerHTML = sortedEntries(s.structures_by_district).map(([k, v]) => `
+      const dtEntries = sortedEntries(s.structures_by_district);
+      el('distTableBody').innerHTML = dtEntries.length ? dtEntries.map(([k, v]) => `
         <tr>
           <td class="lgd-col"><strong>${esc(k)}</strong></td>
           <td class="num-cell">${fmt(v)}</td>
           <td class="num-cell mono-sm">${((100 * v) / tot).toFixed(1)}%</td>
         </tr>
-      `).join('');
+      `).join('') : '<tr><td colspan="3" class="mono-sm">No district rows found.</td></tr>';
 
-      el('statusTableBody').innerHTML = sortedEntries(s.structures_by_status).map(([k, v]) => `
+      const statusEntries = sortedEntries(s.structures_by_status);
+      el('statusTableBody').innerHTML = statusEntries.length ? statusEntries.map(([k, v]) => `
         <tr>
           <td>${esc(k)}</td>
           <td class="num-cell">${fmt(v)}</td>
         </tr>
-      `).join('');
+      `).join('') : '<tr><td colspan="2" class="mono-sm">No work status values found.</td></tr>';
 
-      el('yearTableBody').innerHTML = Object.entries(s.structures_by_year || {})
-        .sort((a, b) => a[0].localeCompare(b[0]))
-        .map(([k, v]) => `
+      const yrEntries = Object.entries(s.structures_by_year || {}).sort((a, b) => a[0].localeCompare(b[0]));
+      el('yearTableBody').innerHTML = yrEntries.length ? yrEntries.map(([k, v]) => `
           <tr>
             <td class="mono-sm">${esc(k)}</td>
             <td class="num-cell">${fmt(v)}</td>
           </tr>
-        `).join('');
+        `).join('') : '<tr><td colspan="2" class="mono-sm">No financial year values found.</td></tr>';
     }
 
     function renderAuditTables(audit) {
@@ -1443,7 +1463,11 @@
           `).join('')
         : '<tr><td colspan="5" class="mono-sm">Zero cross-tab discrepancies detected.</td></tr>';
 
-      const dups = (audit?.duplicate_work_ids || []).slice(0, 100);
+      const allDups = audit?.duplicate_work_ids || [];
+      const dups = allDups.slice(0, 100);
+      const dupTruncNote = allDups.length > dups.length
+        ? `<tr><td colspan="7" class="mono-sm">Showing first ${fmt(dups.length)} of ${fmt(allDups.length)} duplicate Work ID groups (download the 6-tab Excel or Report JSON for all ${fmt(allDups.length)}).</td></tr>`
+        : '';
       el('dupWorkBody').innerHTML = dups.length
         ? dups.map((d) => `
             <tr>
@@ -1455,7 +1479,7 @@
               <td>${esc(d.district)}</td>
               <td>${esc(d.structure_raw)}</td>
             </tr>
-          `).join('')
+          `).join('') + dupTruncNote
         : '<tr><td colspan="7" class="mono-sm">No duplicate MGNREGA Work IDs found.</td></tr>';
 
       const gpsOut = audit?.gps_outliers || [];
@@ -1473,7 +1497,11 @@
           `).join('')
         : '<tr><td colspan="7" class="mono-sm">All extracted GPS points fall cleanly inside state bounds.</td></tr>';
 
-      const missRows = (audit?.missing_tab_rows || []).slice(0, 40);
+      const allMissRows = audit?.missing_tab_rows || [];
+      const missRows = allMissRows.slice(0, 40);
+      const missTruncNote = allMissRows.length > missRows.length
+        ? `<tr><td colspan="8" class="mono-sm">Showing first ${fmt(missRows.length)} of ${fmt(allMissRows.length)} missing rows (all ${fmt(allMissRows.length)} are included in the Missing_Tab_Rows sheet of the Excel download).</td></tr>`
+        : '';
       el('missingRowsBody').innerHTML = missRows.length
         ? missRows.map((m) => `
             <tr>
@@ -1486,7 +1514,7 @@
               <td class="mono-sm">${esc(m.mgnrega_work_id)}</td>
               <td class="mono-sm">${esc(m.year)}</td>
             </tr>
-          `).join('')
+          `).join('') + missTruncNote
         : '<tr><td colspan="8" class="mono-sm">No missing district-tab rows found.</td></tr>';
 
       const inv = audit?.invisible_char_samples || [];
@@ -1498,7 +1526,7 @@
               <td class="mono-sm">Stripped invisible zero-width / non-breaking whitespace</td>
             </tr>
           `).join('')
-        : '<tr><td colspan="3" class="mono-sm">No invisible Unicode characters found.</td></tr>';
+        : '<tr><td colspan="3" class="mono-sm">No hidden spacing characters found.</td></tr>';
     }
 
     function rowOverrideKey(nr) {
@@ -1558,7 +1586,9 @@
                 : nr.rename_or_gazette_note
                   ? 'rename'
                   : 'ok';
-            const statusLabel = ov ? 'Manual Override (Saved)' : `${nr.match_status} (${nr.confidence}%)`;
+            const statusLabel = ov
+              ? (persistToggle.checked ? 'Manual Override (Saved)' : 'Manual Override (Session)')
+              : `${nr.match_status} (${nr.confidence}%)`;
             return `
               <tr>
                 <td class="mono-sm">${esc(nr.level)}</td>
@@ -1590,6 +1620,8 @@
         : '<tr><td colspan="13" class="mono-sm">No entries match the current filter.</td></tr>';
     }
 
+    const REDUCED_MOTION_REC = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     function openJumpInspector(splitRow1Based, cellLabel) {
       const drawer = el('jumpDrawer');
       const body = el('jumpDrawerBody');
@@ -1598,7 +1630,7 @@
 
       if (!hasLiveWasmBuffers) {
         body.innerHTML = '<tr><td colspan="11" class="mono-sm">Re-drop the .xlsx file in this tab to inspect live split rows (saved browser sessions store summary &amp; reconciliation tables to keep local storage light).</td></tr>';
-        drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        drawer.scrollIntoView({ behavior: REDUCED_MOTION_REC ? 'auto' : 'smooth', block: 'nearest' });
         return;
       }
 
@@ -1622,13 +1654,13 @@
       } catch (err) {
         body.innerHTML = `<tr><td colspan="11" class="mono-sm">Inspector error: ${esc(err)}</td></tr>`;
       }
-      drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      drawer.scrollIntoView({ behavior: REDUCED_MOTION_REC ? 'auto' : 'smooth', block: 'nearest' });
     }
 
     async function handleXlsxFile(file) {
       if (!file) return;
       if (!wasmReady) {
-        setStatus('Rust WebAssembly engine is still initializing. Wait one moment and retry.', { isError: true });
+        setStatus('Local engine is still starting up. Wait one moment and retry.', { isError: true });
         return;
       }
       setStatus(`Reconciling "${file.name}" (${(file.size / (1024 * 1024)).toFixed(2)} MB) entirely inside browser memory...`, { progress: 0.4 });
@@ -1637,7 +1669,7 @@
       try {
         const t0 = performance.now();
         const bytes = new Uint8Array(await file.arrayBuffer());
-        setStatus(`Splitting clubbed structures & matching against LGD Dec 2026...`, { progress: 0.72 });
+        setStatus(`Splitting combined structures & matching against LGD Dec 2026...`, { progress: 0.72 });
         await new Promise((r) => setTimeout(r, 20));
         const reportJson = reconcile_xlsx(bytes);
         const report = JSON.parse(reportJson);
@@ -1653,24 +1685,32 @@
           overrides: {},
         };
         renderSession(session);
-        await persistIfEnabled();
-        setStatus(`Done in ${(durationMs / 1000).toFixed(2)}s: ${fmt(report.summary.raw_master_rows)} rows reconciled into ${fmt(report.summary.total_split_structures)} structures. Zero bytes left your device.`, { progress: 1 });
+        const savedOk = await persistIfEnabled();
+        if (savedOk) {
+          setStatus(`Done in ${(durationMs / 1000).toFixed(2)}s: ${fmt(report.summary.raw_master_rows)} rows reconciled into ${fmt(report.summary.total_split_structures)} structures. Zero bytes left your device.`, { progress: 1 });
+        } else {
+          setStatus(`Done in ${(durationMs / 1000).toFixed(2)}s (${fmt(report.summary.total_split_structures)} structures), but local browser storage is blocked - report stays in memory for this tab only.`, { isError: true, progress: 1 });
+        }
       } catch (err) {
         setStatus(`Reconciliation failed: ${err}`, { isError: true });
       }
     }
 
     async function handleCustomGazetteer(file) {
-      if (!file || !wasmReady) return;
-      setStatus(`Loading custom LGD gazetteer "${file.name}" into browser memory...`, { progress: 0.5 });
+      if (!file) return;
+      if (!wasmReady) {
+        setStatus('Local engine is still starting up. Wait one moment and retry.', { isError: true });
+        return;
+      }
+      setStatus(`Loading custom reference file "${file.name}" into browser memory...`, { progress: 0.5 });
       await new Promise((r) => setTimeout(r, 20));
       try {
         const bytes = new Uint8Array(await file.arrayBuffer());
         const count = load_custom_gazetteer_gz(bytes);
-        gazState.textContent = `Reference: ${file.name} (${fmt(count)} GP-village rows)`;
-        setStatus(`Loaded ${fmt(count)} official LGD GP-village rows locally. Drop an .xlsx workbook to reconcile against it.`, { progress: 1 });
+        gazState.textContent = `Reference: ${file.name} (${fmt(count)} village rows)`;
+        setStatus(`Loaded ${fmt(count)} official village rows locally. Drop an .xlsx workbook to clean against it.`, { progress: 1 });
       } catch (err) {
-        setStatus(`Could not load gazetteer: ${err}`, { isError: true });
+        setStatus(`Could not load reference file: ${err}`, { isError: true });
       }
     }
 
@@ -1679,27 +1719,29 @@
     el('chooseGazBtn').addEventListener('click', (e) => { e.stopPropagation(); gazInput.click(); });
     el('loadAllIndiaBtn').addEventListener('click', async (e) => {
       e.stopPropagation();
-      if (!wasmReady) return;
+      if (!wasmReady) {
+        setStatus('Local engine is still starting up. Wait one moment and click again.', { isError: true });
+        return;
+      }
       const btn = el('loadAllIndiaBtn');
       btn.disabled = true;
-      setStatus('Downloading official All-India LGD Dec 2026 reference (8.2 MB gzipped, 694,995 GP-villages) into browser memory...', { progress: 0.45 });
+      setStatus('Downloading official All-India Directory Dec 2026 (8.2 MB compressed, 694,995 GP-village rows / 677,845 unique villages) into browser memory...', { progress: 0.45 });
       try {
         const resp = await fetch('./data/india_all_lgd_gp_villages.tsv.gz');
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const bytes = new Uint8Array(await resp.arrayBuffer());
-        setStatus('Indexing 694,995 All-India villages inside local Rust WebAssembly...', { progress: 0.8 });
+        setStatus('Indexing 694,995 GP-village rows (677,845 unique villages) locally...', { progress: 0.8 });
         await new Promise((r) => setTimeout(r, 20));
         const count = load_custom_gazetteer_gz(bytes);
-        gazState.textContent = `Reference: All-India LGD Dec 2026 (${fmt(count)} GP-village rows, 36 states)`;
-        btn.textContent = `All-India LGD Loaded (${fmt(count)} rows)`;
-        setStatus(`Loaded ${fmt(count)} official All-India LGD villages locally. Drop any state workbook to reconcile.`, { progress: 1 });
+        gazState.textContent = `Reference: All-India Official Directory Dec 2026 (${fmt(count)} GP-village rows, 35 states & UTs)`;
+        btn.textContent = `All-India Directory Loaded (${fmt(count)} rows)`;
+        setStatus(`Loaded ${fmt(count)} official All-India GP-village rows (677,845 unique villages) locally. Drop any state workbook to clean.`, { progress: 1 });
       } catch (err) {
         btn.disabled = false;
-        setStatus(`Could not fetch All-India LGD gazetteer: ${err}`, { isError: true });
+        setStatus(`Could not download All-India directory: ${err}`, { isError: true });
       }
     });
-    dropzone.addEventListener('click', () => xlsxInput.click());
-    dropzone.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); xlsxInput.click(); } });
+    dropzone.addEventListener('click', (e) => { if (!e.target.closest('button')) xlsxInput.click(); });
     dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
     dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
     dropzone.addEventListener('drop', (e) => {
@@ -1719,17 +1761,27 @@
       e.target.value = '';
     });
 
-    // Tabs
-    document.querySelectorAll('.tab-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach((b) => {
-          b.classList.remove('active');
-          b.setAttribute('aria-selected', 'false');
-        });
-        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-        el(`panel-${btn.dataset.tab}`).classList.add('active');
+    // Tabs (click + WAI-ARIA arrow-key roving focus)
+    const tabBtns = Array.from(document.querySelectorAll('.tab-btn'));
+    function activateTab(btn) {
+      tabBtns.forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.setAttribute('tabindex', on ? '0' : '-1');
+      });
+      document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+      el(`panel-${btn.dataset.tab}`).classList.add('active');
+    }
+    tabBtns.forEach((btn, idx) => {
+      btn.addEventListener('click', () => activateTab(btn));
+      btn.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft' || e.key === 'Home' || e.key === 'End') {
+          e.preventDefault();
+          const nextIdx = e.key === 'Home' ? 0 : e.key === 'End' ? tabBtns.length - 1 : (idx + (e.key === 'ArrowRight' ? 1 : -1) + tabBtns.length) % tabBtns.length;
+          tabBtns[nextIdx].focus();
+          activateTab(tabBtns[nextIdx]);
+        }
       });
     });
 
@@ -1740,6 +1792,11 @@
     el('prevPageBtn').addEventListener('click', () => { currentPage -= 1; renderNamePage(); });
     el('nextPageBtn').addEventListener('click', () => { currentPage += 1; renderNamePage(); });
     el('closeDrawerBtn').addEventListener('click', () => el('jumpDrawer').classList.remove('open'));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && el('jumpDrawer').classList.contains('open')) {
+        el('jumpDrawer').classList.remove('open');
+      }
+    });
 
     // Delegated table click (Jump button & Manual Override button)
     el('nameTableBody').addEventListener('click', async (e) => {
@@ -1754,17 +1811,22 @@
         const nr = filteredNames[idx];
         if (!nr) return;
         const key = rowOverrideKey(nr);
+        const prevCode = activeSession.overrides?.[key]?.lgdCode || nr.lgd_code || '';
         const cur = activeSession.overrides?.[key]?.lgdName || nr.lgd_name || '';
-        const nextName = window.prompt(`Enter approved official LGD name for "${nr.raw_name}" (leave blank to clear override):`, cur);
+        const nextName = window.prompt(`Enter approved official village name for "${nr.raw_name}" (leave blank to clear override):`, cur);
         if (nextName === null) return;
         activeSession.overrides = activeSession.overrides || {};
         if (nextName.trim() === '') {
           delete activeSession.overrides[key];
         } else {
-          const nextCode = window.prompt('Optional LGD numeric code (or leave blank):', activeSession.overrides?.[key]?.lgdCode || nr.lgd_code || '');
-          activeSession.overrides[key] = { lgdName: nextName.trim(), lgdCode: (nextCode || '').trim() };
+          const nextCode = window.prompt('Optional official LGD numeric code (Cancel keeps current code):', prevCode);
+          activeSession.overrides[key] = {
+            lgdName: nextName.trim(),
+            lgdCode: nextCode === null ? prevCode : nextCode.trim(),
+          };
         }
         await persistIfEnabled();
+        refreshVillageKpi();
         applyNameFilters(false);
       }
     });
@@ -1773,49 +1835,81 @@
     el('dlXlsxBtn').addEventListener('click', () => {
       if (!hasLiveWasmBuffers || !activeSession) return;
       const bytes = get_reconciled_xlsx();
-      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
+      const stem = String(activeSession.fileName || 'workbook').replace(/\.xls[xm]$/i, '');
       downloadBlob(new Blob([bytes], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }), `${stem}-RECONCILED.xlsx`);
+      const ovCount = Object.keys(activeSession.overrides || {}).length;
+      if (ovCount > 0) {
+        setStatus(`Downloaded base 6-tab .xlsx. Your ${ovCount} manual browser override(s) are included in Report .json and Session .json.`, { progress: 1 });
+      }
     });
     el('dlGeojsonBtn').addEventListener('click', () => {
       if (!activeSession) return;
       const gj = hasLiveWasmBuffers ? get_extracted_geojson() : (activeSession.report.gps_geojson || '{}');
-      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
+      const stem = String(activeSession.fileName || 'workbook').replace(/\.xls[xm]$/i, '');
       downloadBlob(new Blob([gj], { type: 'application/geo+json' }), `${stem}-extracted-gps.geojson`);
     });
     el('dlJsonBtn').addEventListener('click', () => {
       if (!activeSession) return;
-      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
-      downloadBlob(new Blob([JSON.stringify(activeSession.report, null, 2)], { type: 'application/json' }), `${stem}-report.json`);
+      const stem = String(activeSession.fileName || 'workbook').replace(/\.xls[xm]$/i, '');
+      const payload = { ...activeSession.report, manual_overrides: activeSession.overrides || {} };
+      downloadBlob(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), `${stem}-report.json`);
     });
 
     // Local Workspace Persistence controls
     persistToggle.addEventListener('change', async () => {
       const on = persistToggle.checked;
-      localStorage.setItem(PREF_KEY, on ? '1' : '0');
-      updateStorageBadge();
       if (on) {
-        await persistIfEnabled();
-        await refreshSavedDropdown();
-        setStatus('Local browser workspace enabled (IndexedDB). Your session & overrides will persist on this device.', { progress: 1 });
+        try {
+          localStorage.setItem(PREF_KEY, '1');
+        } catch (_) {
+          persistToggle.checked = false;
+          updateStorageBadge();
+          setStatus('Browser storage is blocked in this tab; staying in Private (Clears on Close) mode.', { isError: true });
+          return;
+        }
+        updateStorageBadge();
+        const savedOk = await persistIfEnabled();
+        if (!savedOk) {
+          try { localStorage.setItem(PREF_KEY, '0'); } catch (_) {}
+          persistToggle.checked = false;
+          updateStorageBadge();
+          return;
+        }
+        try {
+          await refreshSavedDropdown(true);
+        } catch (err) {
+          try { localStorage.setItem(PREF_KEY, '0'); } catch (_) {}
+          persistToggle.checked = false;
+          updateStorageBadge();
+          setStatus(`Could not access local browser storage (IndexedDB blocked): ${err}. Staying in Private (Clears on Close) mode.`, { isError: true });
+          return;
+        }
+        setStatus('Local browser storage enabled. Your reports and manual village edits will stay on this device.', { progress: 1 });
       } else {
+        try { localStorage.setItem(PREF_KEY, '0'); } catch (_) {}
+        updateStorageBadge();
         await dbClearAll().catch(() => {});
         savedSessionRow.style.display = 'none';
-        setStatus('Switched to Private / Ephemeral mode and cleared browser IndexedDB.', { progress: 1 });
+        setStatus('Switched to Private mode and cleared local browser storage.', { progress: 1 });
       }
     });
 
     savedSessionSelect.addEventListener('change', async () => {
-      const list = await dbListSessions();
-      const found = list.find((s) => s.id === savedSessionSelect.value);
-      if (found) {
-        hasLiveWasmBuffers = false;
-        renderSession(found);
+      try {
+        const list = await dbListSessions();
+        const found = list.find((s) => s.id === savedSessionSelect.value);
+        if (found) {
+          hasLiveWasmBuffers = false;
+          renderSession(found);
+        }
+      } catch (err) {
+        setStatus(`Could not read saved session from browser storage: ${err}`, { isError: true });
       }
     });
 
     exportSessionBtn.addEventListener('click', () => {
       if (!activeSession) return;
-      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
+      const stem = String(activeSession.fileName || 'workbook').replace(/\.xls[xm]$/i, '');
       downloadBlob(new Blob([JSON.stringify(activeSession, null, 2)], { type: 'application/json' }), `${stem}-workspace-session.json`);
     });
 
@@ -1825,11 +1919,25 @@
       if (!f) return;
       try {
         const parsed = JSON.parse(await f.text());
-        if (!parsed.report || !parsed.report.summary) throw new Error('Invalid session JSON format');
+        if (!parsed || typeof parsed !== 'object' || !parsed.report || !parsed.report.summary) {
+          throw new Error('Invalid session JSON format');
+        }
+        const normalized = {
+          id: typeof parsed.id === 'string' && parsed.id.trim() ? parsed.id : `imported::${Date.now()}`,
+          fileName: typeof parsed.fileName === 'string' && parsed.fileName.trim() ? parsed.fileName : f.name,
+          savedAt: typeof parsed.savedAt === 'string' ? parsed.savedAt : new Date().toISOString(),
+          durationMs: Number(parsed.durationMs || 0),
+          report: parsed.report,
+          overrides: parsed.overrides && typeof parsed.overrides === 'object' ? parsed.overrides : {},
+        };
         hasLiveWasmBuffers = false;
-        renderSession(parsed);
-        await persistIfEnabled();
-        setStatus(`Imported saved session "${parsed.fileName}" locally.`, { progress: 1 });
+        renderSession(normalized);
+        const savedOk = await persistIfEnabled();
+        if (savedOk) {
+          setStatus(`Imported saved session "${normalized.fileName}" locally.`, { progress: 1 });
+        } else {
+          setStatus(`Imported session "${normalized.fileName}" into memory for this tab only (browser storage is blocked).`, { isError: true, progress: 1 });
+        }
       } catch (err) {
         setStatus(`Could not import session JSON: ${err}`, { isError: true });
       }
@@ -1838,7 +1946,7 @@
 
     wipeStorageBtn.addEventListener('click', async () => {
       await dbClearAll().catch(() => {});
-      localStorage.removeItem(PREF_KEY);
+      try { localStorage.removeItem(PREF_KEY); } catch (_) {}
       persistToggle.checked = false;
       updateStorageBadge();
       savedSessionRow.style.display = 'none';
@@ -1847,34 +1955,40 @@
       activeSession = null;
       resultsRoot.classList.remove('visible');
       exportSessionBtn.disabled = true;
-      setStatus('Cleared browser IndexedDB and wiped WASM memory.', { progress: 1 });
+      setStatus('Cleared local browser storage and wiped active workbook memory.', { progress: 1 });
     });
 
-    // Boot Rust WASM + restore saved session if opt-in persistence is active
+    // Boot local engine + restore saved session if opt-in persistence is active
     (async function boot() {
-      const savedPref = localStorage.getItem(PREF_KEY) === '1';
+      let savedPref = false;
+      try { savedPref = localStorage.getItem(PREF_KEY) === '1'; } catch (_) {}
       persistToggle.checked = savedPref;
       updateStorageBadge();
 
       try {
         await initWasm();
         wasmReady = true;
-        wasmState.textContent = 'Engine: Rust WASM ready (offline capable)';
+        wasmState.textContent = 'Local engine: ready (works offline)';
       } catch (err) {
-        wasmState.textContent = 'Engine: failed to load WASM';
-        setStatus(`Could not load WebAssembly module: ${err}`, { isError: true });
+        wasmState.textContent = 'Local engine: failed to start';
+        setStatus(`Could not start local engine: ${err}`, { isError: true });
       }
 
       if (savedPref) {
         try {
           const sessions = await dbListSessions();
           if (sessions.length) {
-            await refreshSavedDropdown();
+            await refreshSavedDropdown(true);
             hasLiveWasmBuffers = false;
             renderSession(sessions[0]);
             hideStatus();
           }
-        } catch (_) {}
+        } catch (_) {
+          try { localStorage.setItem(PREF_KEY, '0'); } catch (_) {}
+          persistToggle.checked = false;
+          updateStorageBadge();
+          setStatus('Saved browser storage is blocked in this tab; switched back to Private (Clears on Close) mode.', { isError: true });
+        }
       }
     })();
   </script>
