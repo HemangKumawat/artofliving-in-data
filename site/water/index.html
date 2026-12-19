@@ -1263,24 +1263,24 @@
           <button class="lens-tab" role="tab" id="tabTimeline" aria-controls="lensTimeline" aria-selected="false" tabindex="-1" data-lens="timeline" type="button">Over Time <span class="lens-badge">2010-2025</span></button>
           <button class="lens-tab" role="tab" id="tabCompare" aria-controls="lensCompare" aria-selected="false" tabindex="-1" data-lens="compare" type="button">Compare Places</button>
           <button class="lens-tab" role="tab" id="tabScale" aria-controls="lensScale" aria-selected="false" tabindex="-1" data-lens="scale" type="button">In Perspective</button>
-          <button class="lens-tab" role="tab" id="tabPlaces" aria-controls="lensPlaces" aria-selected="false" tabindex="-1" data-lens="places" type="button">Villages &amp; Proof <span class="lens-badge" id="lensPlacesCount">2,516</span></button>
+          <button class="lens-tab" role="tab" id="tabPlaces" aria-controls="lensPlaces" aria-selected="false" tabindex="-1" data-lens="places" type="button">Villages &amp; Proof <span class="lens-badge" id="lensPlacesCount">2,527</span></button>
         </div>
         <div class="lens-note" id="lensNote">One unified water atlas across India - every record keeps its exact source tag</div>
       </div>
 
-      <div class="lens-panel active" id="lensMap" role="tabpanel">
+      <div class="lens-panel active" id="lensMap" role="tabpanel" aria-labelledby="tabMap">
       <div class="stage-toolbar">
         <div class="segmented" role="group" aria-label="Map layer view" id="modeSwitch">
-          <button class="seg-btn active" aria-pressed="true" data-mode="implemented" type="button" id="modeBtnBuilt">Built Works (6,567 GPS)</button>
-          <button class="seg-btn" aria-pressed="false" data-mode="all" type="button" id="modeBtnAll">All Mapped (34,110)</button>
-          <button class="seg-btn" aria-pressed="false" data-mode="planned" type="button" id="modeBtnPlan">Planned (27,510)</button>
+          <button class="seg-btn active" aria-pressed="true" data-mode="implemented" type="button" id="modeBtnBuilt">Built Works (6,572 GPS)</button>
+          <button class="seg-btn" aria-pressed="false" data-mode="all" type="button" id="modeBtnAll">All Mapped (34,125)</button>
+          <button class="seg-btn" aria-pressed="false" data-mode="planned" type="button" id="modeBtnPlan">Planned (27,519)</button>
           <button class="seg-btn" aria-pressed="false" data-mode="basins" type="button">11 River Basins</button>
         </div>
 
         <div class="toolbar-filters">
           <label for="stateFilter" class="skip-link">Filter by Indian state</label>
           <select class="filter-select" id="stateFilter" aria-label="Filter by Indian state">
-            <option value="all">All 7 Indian states</option>
+            <option value="all">All Indian states (10)</option>
           </select>
           <label for="searchInput" class="skip-link">Search river, district, or watershed code</label>
           <input class="filter-input" id="searchInput" type="search" placeholder="Search river, district, code..." aria-label="Search river, district, or watershed code" />
@@ -1296,8 +1296,8 @@
               <button class="bm-btn" type="button" data-basemap="satellite" aria-pressed="false">Satellite</button>
             </div>
             <button class="layer-chip active" id="riversToggleBtn" type="button" aria-pressed="true">Rivers (986)</button>
-            <button class="layer-chip active" id="kaPinsToggleBtn" type="button" aria-pressed="true">Village GPS (+2,025)</button>
-            <button class="layer-chip amber" id="mergedToggleBtn" type="button" aria-pressed="false">Historic Sub-Areas (70)</button>
+            <button class="layer-chip active" id="kaPinsToggleBtn" type="button" aria-pressed="true">Village GPS (+2,040)</button>
+            <button class="layer-chip amber" id="mergedToggleBtn" type="button" aria-pressed="false">Historic Sub-Areas (90)</button>
             <button class="layer-chip" id="tawarajJumpBtn" type="button" aria-pressed="false">Tawaraj Kheda (MH)</button>
           </div>
           <div class="map-controls" role="group" aria-label="Map zoom and flow controls">
@@ -1352,14 +1352,14 @@
           <button class="tl-btn active" id="tlAllBtn" type="button" aria-pressed="true">All Years</button>
           <label for="yearSlider" class="skip-link">Filter implemented structures up to construction year</label>
           <input class="tl-slider" id="yearSlider" type="range" min="2013" max="2026" step="1" value="2026" aria-label="Implemented structures up to year" />
-          <span class="tl-readout" id="tlReadout">All years (6,567 built GPS)</span>
+          <span class="tl-readout" id="tlReadout">All years (6,572 built GPS)</span>
         </div>
         <div class="tl-hint" id="gpsPinHint">Zoom in closer, scrub the timeline, or click any river area to inspect individual GPS pins</div>
       </div>
       </div>
 
       <!-- OWID Lens 2: Over Time -->
-      <div class="lens-panel" id="lensTimeline" role="tabpanel">
+      <div class="lens-panel" id="lensTimeline" role="tabpanel" aria-labelledby="tabTimeline">
         <div class="owid-view">
           <div class="owid-head">
             <div>
@@ -1385,7 +1385,7 @@
       </div>
 
       <!-- OWID Lens 3: Compare Places -->
-      <div class="lens-panel" id="lensCompare" role="tabpanel">
+      <div class="lens-panel" id="lensCompare" role="tabpanel" aria-labelledby="tabCompare">
         <div class="owid-view">
           <div class="owid-head">
             <div>
@@ -1395,7 +1395,7 @@
             <div class="owid-controls">
               <div class="segmented" role="group" aria-label="Comparison view" id="compareModeSwitch">
                 <button class="seg-btn active" aria-pressed="true" type="button" data-cmp="districts">Districts (17 KA)</button>
-                <button class="seg-btn" aria-pressed="false" type="button" data-cmp="states">All 7 States</button>
+                <button class="seg-btn" aria-pressed="false" type="button" data-cmp="states">All States (10)</button>
                 <button class="seg-btn" aria-pressed="false" type="button" data-cmp="types">What Was Built</button>
                 <button class="seg-btn" aria-pressed="false" type="button" data-cmp="basins">River Basins (11)</button>
                 <button class="seg-btn" aria-pressed="false" type="button" data-cmp="status">Work Progress</button>
@@ -1408,7 +1408,7 @@
       </div>
 
       <!-- OWID Lens 4: In Perspective -->
-      <div class="lens-panel" id="lensScale" role="tabpanel">
+      <div class="lens-panel" id="lensScale" role="tabpanel" aria-labelledby="tabScale">
         <div class="owid-view">
           <div class="owid-head">
             <div>
@@ -1422,12 +1422,12 @@
       </div>
 
       <!-- OWID Lens 5: Villages & Verification -->
-      <div class="lens-panel" id="lensPlaces" role="tabpanel">
+      <div class="lens-panel" id="lensPlaces" role="tabpanel" aria-labelledby="tabPlaces">
         <div class="owid-view">
           <div class="owid-head">
             <div>
               <h2>Unified Village &amp; Historic Sub-Area Directory</h2>
-              <p id="placesIntroText">Single growing directory matching field water records to India's official village directory and India Post PIN codes (currently covering Karnataka's 2,516 official villages; built to absorb other states in the same table). Older merged villages keep their own sub-area pin and link to their current parent.</p>
+              <p id="placesIntroText">Single growing directory matching field water records to India's official village directory and India Post PIN codes (currently covering Karnataka's 2,527 official villages; built to absorb other states in the same table). Older merged villages keep their own sub-area pin and show their current parent village boundary on the map.</p>
             </div>
             <div class="owid-controls">
               <a class="btn-secondary" href="../reconcile/index.html">Open Browser Reconciler</a>
@@ -1435,9 +1435,9 @@
           </div>
           <div class="places-controls">
             <div class="segmented" role="group" aria-label="Filter place category" id="placesFilterSwitch">
-              <button class="seg-btn active" aria-pressed="true" type="button" data-pfilter="all" id="pfAllBtn">All Villages (2,516)</button>
-              <button class="seg-btn" aria-pressed="false" type="button" data-pfilter="merged" id="pfMergedBtn">Historic Merged Sub-Villages (110)</button>
-              <button class="seg-btn" aria-pressed="false" type="button" data-pfilter="hamlets" id="pfHamletsBtn">Located Rural Hamlets (123)</button>
+              <button class="seg-btn active" aria-pressed="true" type="button" data-pfilter="all" id="pfAllBtn">All Villages (2,527)</button>
+              <button class="seg-btn" aria-pressed="false" type="button" data-pfilter="merged" id="pfMergedBtn">Historic Merged Sub-Villages (140)</button>
+              <button class="seg-btn" aria-pressed="false" type="button" data-pfilter="hamlets" id="pfHamletsBtn">Located Rural Hamlets (137)</button>
             </div>
             <label for="placesSearchInput" class="skip-link">Search village, district, taluk, or postal PIN</label>
             <input class="filter-input" id="placesSearchInput" type="search" placeholder="Search village, district, PIN..." aria-label="Search village, district, taluk, or postal PIN" />
@@ -1562,7 +1562,7 @@
           <h3>Connected map layers &amp; next regions to add</h3>
           <ul class="qa-list">
             <li><strong>Official source dashboard:</strong> <a href="https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7" target="_blank" rel="noopener">VVKI River Rejuvenation Dashboard</a> (234 mapped river areas and 32,085 site points).</li>
-            <li><strong>Connected river &amp; village layers:</strong> 986 India-WRIS river channels rendered on the map (1,073 in full download) plus 285 micro-drainage streams and village boundaries for <strong>Tawaraj Kheda (Dharashiv, Maharashtra)</strong>, alongside Karnataka's 42,294 reconciled village records.</li>
+            <li><strong>Connected river &amp; village layers:</strong> 986 India-WRIS river channels rendered on the map (1,073 in full download) plus 288 micro-drainage streams and village boundaries for <strong>Tawaraj Kheda (Dharashiv, Maharashtra)</strong>, 224 official parent village boundaries for merged Karnataka sub-villages, Karnataka's 42,294 reconciled village records, and verified multi-state program impact across all 8 active states.</li>
             <li><strong>Preservation finding on older portal:</strong> 49 older files on an archived VVKI portal currently return an expired-subscription error, showing why open mirrors on GitHub, Zenodo, FERM, and Restor protect long-term access.</li>
             <li><strong>Next regions to unify here:</strong> Maharashtra <strong>JalTara (70,365+ structures)</strong> and multi-state <strong>Tree Plantation (91.2M+ trees)</strong> will plug straight into this same map, timeline, and village directory as those files are shared.</li>
             <li><strong>Existing Restor.eco profile:</strong> <a href="https://restor.eco/organizations/8c3f54fa-b164-48f1-9e81-3aad94cacf6a" target="_blank" rel="noopener">SSIAST Restor Organization Profile</a>.</li>
@@ -1656,6 +1656,8 @@
       let KA = null;
       let KA_DIST_GEO = null;
       let PROOF = null;
+      let STATES_VERIFIED = null;
+      let MERGED_PARENT_POLYS = new Map();
       let KA_PINS = [];
       let MERGED_PTS = [];
       let IMPL_PINS = null;
@@ -1921,7 +1923,11 @@
       }
 
       function matchesKaPinQuery(kp) {
-        return !state.query || matchesMapQuery(`${kp.village} ${kp.district} Karnataka ${kp.type}`);
+        return !state.query || matchesMapQuery(`${kp.village} ${kp.district} Karnataka ${kp.type} ${kp.basin || ''} ${kp.ws || ''} ${kp.river || ''}`);
+      }
+
+      function matchesMergedQuery(mp) {
+        return !state.query || matchesMapQuery(`${mp.name} ${mp.district} ${mp.taluk} ${mp.gp} ${mp.parentVillage} ${mp.historicCode} ${mp.soiName} Karnataka`);
       }
 
       function updateTimelineReadout() {
@@ -2204,6 +2210,25 @@
         focusBbox(b.minLon, b.minLat, b.maxLon, b.maxLat, padFactor);
       }
 
+      function focusStateOrWatersheds(list, padFactor = 1.45) {
+        if (list && list.length) {
+          focusWatersheds(list, padFactor);
+          return;
+        }
+        if (state.stateFilter !== 'all' && STATES_VERIFIED && STATES_VERIFIED.states) {
+          const sv = STATES_VERIFIED.states.find((s) => s.state === state.stateFilter);
+          if (sv && sv.centroid && sv.centroid.length === 2) {
+            targetCam.wx = lonToWx(sv.centroid[0]);
+            targetCam.wy = latToWy(sv.centroid[1]);
+            targetCam.z = 6.6;
+            return;
+          }
+        }
+        targetCam.wx = INDIA_CENTER.wx;
+        targetCam.wy = INDIA_CENTER.wy;
+        targetCam.z = indiaZoom();
+      }
+
       function getFilteredWatersheds() {
         if (!DATA) return [];
         const q = state.query.trim().toLowerCase();
@@ -2333,6 +2358,7 @@
         let bestD2 = 144;
         for (const mp of MERGED_PTS) {
           if (mp.isHamlet && cam.z < 7.0) continue;
+          if (!matchesMergedQuery(mp)) continue;
           const [x, y] = project(mp.lon, mp.lat);
           if (x < -16 || x > W + 16 || y < -16 || y > H + 16) continue;
           const d2 = (x - mx) * (x - mx) + (y - my) * (y - my);
@@ -2594,7 +2620,7 @@
             ctx.stroke();
           }
 
-          // 285 micro-drainage stream polylines
+          // 288 micro-drainage stream polylines
           const sLw = Math.min(2.2, Math.max(0.95, 0.9 + Math.max(0, cam.z - 9) * 0.28));
           ctx.lineCap = 'round';
           ctx.lineJoin = 'round';
@@ -2705,7 +2731,7 @@
           }
         }
 
-        // 4b. Unified Village-Register GPS Sites (2,025 verified Karnataka sites filtered cleanly by Built/Planned/All & search!)
+        // 4b. Unified Village-Register GPS Sites (2,040 verified Karnataka sites filtered cleanly by Built/Planned/All & search!)
         if (state.showKaPins && KA_PINS.length && (state.stateFilter === 'all' || state.stateFilter === 'Karnataka') && !state.selectedProject) {
           const rKa = cam.z >= 10.5 ? 4.2 : cam.z >= 7.8 ? 3.1 : 2.1;
           for (const kp of KA_PINS) {
@@ -2739,11 +2765,40 @@
           }
         }
 
-        // 4c. Historic Merged Sub-Villages & Located Rural Hamlets (exact sub-area footprints - never overclaims parent town!)
+        // 4c. Historic Merged Sub-Villages & Located Rural Hamlets (exact sub-area footprints + real modern parent village boundary!)
         if (state.showMergedSubs && MERGED_PTS.length && (state.stateFilter === 'all' || state.stateFilter === 'Karnataka')) {
+          const activeMerged = state.selectedMerged || state.hoveredMerged;
+          if (activeMerged && matchesMergedQuery(activeMerged) && activeMerged.parentCode && MERGED_PARENT_POLYS.has(activeMerged.parentCode)) {
+            const pFeat = MERGED_PARENT_POLYS.get(activeMerged.parentCode);
+            const pGeom = pFeat && pFeat.geometry;
+            if (pGeom) {
+              ctx.save();
+              ctx.fillStyle = 'rgba(131, 217, 189, 0.16)';
+              ctx.strokeStyle = 'rgba(131, 217, 189, 0.92)';
+              ctx.lineWidth = 1.8;
+              ctx.setLineDash([6, 4]);
+              const polys = pGeom.type === 'Polygon' ? [pGeom.coordinates] : pGeom.coordinates;
+              for (const poly of polys) {
+                ctx.beginPath();
+                for (const ring of poly) {
+                  if (!ring || ring.length < 3) continue;
+                  for (let i = 0; i < ring.length; i++) {
+                    const [rx, ry] = project(ring[i][0], ring[i][1]);
+                    if (i === 0) ctx.moveTo(rx, ry);
+                    else ctx.lineTo(rx, ry);
+                  }
+                  ctx.closePath();
+                }
+                ctx.fill('evenodd');
+                ctx.stroke();
+              }
+              ctx.restore();
+            }
+          }
           const rSub = cam.z >= 9.5 ? 6.2 : cam.z >= 6.8 ? 4.8 : 3.6;
           for (const mp of MERGED_PTS) {
             if (mp.isHamlet && cam.z < 7.0) continue;
+            if (!matchesMergedQuery(mp)) continue;
             const [x, y] = project(mp.lon, mp.lat);
             if (x < -14 || x > W + 14 || y < -14 || y > H + 14) continue;
             const isSel = state.selectedMerged === mp || state.hoveredMerged === mp;
@@ -2826,7 +2881,7 @@
           callout = {
             lon: 76.274,
             lat: 18.389,
-            label: 'Tawaraj Kheda Village & 285 Micro-Drainage Streams (MH)',
+            label: 'Tawaraj Kheda Village & 288 Micro-Drainage Streams (MH)',
             border: '#83d9bd',
           };
         } else if (state.selectedWsId != null) {
@@ -2900,13 +2955,16 @@
             <div class="mini-stat"><strong>${mp.pop ? fmt(mp.pop) : 'Rural'}</strong><span>Sub-area population</span></div>
           `;
 
-          barTitleEl.textContent = 'Exact sub-area boundary link';
+          barTitleEl.textContent = 'Exact sub-area & parent boundary';
+          const pFeat = mp.parentCode ? MERGED_PARENT_POLYS.get(mp.parentCode) : null;
+          const pArea = pFeat && pFeat.properties && pFeat.properties.area_sqkm ? `${pFeat.properties.area_sqkm} km² (outlined in dashed mint on map)` : (mp.parentArea ? `${mp.parentArea} km²` : 'Linked in official directory');
           barsEl.innerHTML = `
             <div class="bar-row"><div class="bar-head"><span>Current official parent</span><span class="val">${esc(mp.parentVillage || mp.gp)}${mp.parentCode ? ' (' + esc(mp.parentCode) + ')' : ''}</span></div></div>
+            <div class="bar-row"><div class="bar-head"><span>Modern parent boundary</span><span class="val">${esc(pArea)}</span></div></div>
             <div class="bar-row"><div class="bar-head"><span>Gram Panchayat &amp; taluk</span><span class="val">${esc(mp.gp || 'N/A')} / ${esc(mp.taluk || 'N/A')}</span></div></div>
             <div class="bar-row"><div class="bar-head"><span>Location verified via</span><span class="val">${esc(mp.coordSource)}</span></div></div>
             <div class="bar-row"><div class="bar-head"><span>Coordinates</span><span class="val">${mp.lat.toFixed(5)}N, ${mp.lon.toFixed(5)}E</span></div></div>
-            <p style="margin:6px 0 0;font-size:12.5px;color:var(--ink-muted);">Pinned to this exact older sub-area rather than coloring the entire modern parent village, while keeping both names linked.</p>
+            <p style="margin:6px 0 0;font-size:12.5px;color:var(--ink-muted);">Pinned to this exact older sub-area inside or beside the dashed modern parent village boundary, so we never exaggerate the work as covering the whole modern parent.</p>
           `;
 
           tagsTitleEl.textContent = 'Official history & source';
@@ -3100,7 +3158,7 @@
 
           metricsEl.innerHTML = `
             <div class="mini-stat"><strong>10.31 km²</strong><span>1,031 ha village boundary</span></div>
-            <div class="mini-stat"><strong>285</strong><span>Micro-drainage streams</span></div>
+            <div class="mini-stat"><strong>288</strong><span>Micro-drainage streams</span></div>
             <div class="mini-stat"><strong>3</strong><span>Micro-watershed borders</span></div>
             <div class="mini-stat"><strong>Dharashiv</strong><span>Maharashtra district</span></div>
           `;
@@ -3108,7 +3166,7 @@
           barTitleEl.textContent = 'Connected map layers';
           barsEl.innerHTML = `
             <div class="bar-row">
-              <div class="bar-head"><span>Micro-drainage streams</span><span class="val">285</span></div>
+              <div class="bar-head"><span>Micro-drainage streams</span><span class="val">288</span></div>
               <div class="bar-track"><div class="bar-fill" style="transform:scaleX(1); background:var(--mint);"></div></div>
             </div>
             <div class="bar-row">
@@ -3251,7 +3309,35 @@
               </div>
             `).join('');
           } else {
-            barsEl.innerHTML = `<p style="margin:0;font-size:13px;color:var(--ink-muted);">No ${state.mode === 'planned' ? 'planned' : 'individual'} structure pins published in ${esc(scopeName)} for this view yet - river area boundaries are mapped and ready for local records.</p>`;
+            barsEl.innerHTML = `<p style="margin:0;font-size:13px;color:var(--ink-muted);">No ${state.mode === 'planned' ? 'planned' : 'individual'} structure GPS pins published in ${esc(scopeName)} for this view yet.</p>`;
+          }
+
+          // Append verified official multi-state program scope (clearly separated from GPS-mapped counts above)
+          if (STATES_VERIFIED && !pObj && !state.query) {
+            const sv = state.stateFilter !== 'all'
+              ? (STATES_VERIFIED.states || []).find((s) => s.state === state.stateFilter)
+              : null;
+            if (sv) {
+              const rpt = sv.official_program_report || {};
+              barsEl.innerHTML += `
+                <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line-subtle);">
+                  <div style="font-size:12px;font-weight:700;color:var(--mint);margin-bottom:6px;">Official state program report (separate from map GPS)</div>
+                  <p style="margin:0 0 6px;font-size:12.5px;color:var(--ink-muted);line-height:1.45;">${esc(sv.plain_summary)}</p>
+                  ${rpt.rivers_streams_label ? `<div class="bar-row"><div class="bar-head"><span>Rivers / scope</span><span class="val">${esc(rpt.rivers_streams_label)}</span></div></div>` : ''}
+                  ${rpt.structures_label ? `<div class="bar-row"><div class="bar-head"><span>Reported structures</span><span class="val">${esc(rpt.structures_label)}</span></div></div>` : ''}
+                  ${rpt.desilted_cbm_label ? `<div class="bar-row"><div class="bar-head"><span>Desilted volume</span><span class="val">${esc(rpt.desilted_cbm_label)}</span></div></div>` : ''}
+                  ${rpt.source_url ? `<div style="margin-top:6px;"><a class="dl-link" href="${esc(rpt.source_url)}" target="_blank" rel="noopener">Open Official State Source</a></div>` : ''}
+                </div>
+              `;
+            } else if (state.stateFilter === 'all' && STATES_VERIFIED.national_overview) {
+              const nat = STATES_VERIFIED.national_overview;
+              barsEl.innerHTML += `
+                <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line-subtle);">
+                  <div style="font-size:12px;font-weight:700;color:var(--mint);margin-bottom:4px;">All-India program totals (8 active states)</div>
+                  <p style="margin:0;font-size:12.5px;color:var(--ink-muted);line-height:1.45;">Beyond the GPS-mapped river areas above, Art of Living reports <strong>${esc(nat.rivers_streams_rejuvenated)} rivers</strong>, <strong>${esc(nat.recharge_structures_built)} recharge structures</strong>, and <strong>${esc(nat.people_benefitted)} people</strong> across 8 states (see Compare Places &amp; In Perspective for state reports and third-party audits).</p>
+                </div>
+              `;
+            }
           }
 
           tagsTitleEl.textContent = pObj ? 'Project rivers & partners' : (state.stateFilter !== 'all' || state.query) ? 'Partners in selected view' : 'Funding & government partners';
@@ -3568,7 +3654,8 @@
 
         if (state.compareMode === 'states') {
           legendEl.innerHTML = `
-            <span class="leg-item"><span class="leg-swatch" style="background:var(--sky);"></span>Mapped river area (km²) across all 7 Indian states (per-state built counts from authoritative state table)</span>
+            <span class="leg-item"><span class="leg-swatch" style="background:var(--sky);"></span>Mapped river area (km²) across India</span>
+            <span class="leg-item"><span class="leg-swatch" style="background:var(--mint);"></span>Official 8-state program reports &amp; third-party audits (separate from GPS map)</span>
           `;
           const byState = {};
           for (const w of DATA.watersheds) {
@@ -3577,23 +3664,52 @@
             byState[w.state].ws += 1;
           }
           const stLookup = DATA.breakdowns.states_structures || {};
-          const rows = Object.values(byState).map((r) => {
-            const ss = stLookup[r.state] || { implemented: 0, planned: 0 };
-            return { ...r, impl: ss.implemented || 0, plan: ss.planned || 0 };
-          }).sort((a, b) => b.area - a.area);
+          const svList = (STATES_VERIFIED && STATES_VERIFIED.states) ? STATES_VERIFIED.states : [];
+          const allNames = new Set([...Object.keys(byState), ...svList.map((s) => s.state)]);
+          const rows = Array.from(allNames).map((stName) => {
+            const gis = byState[stName] || { state: stName, area: 0, ws: 0 };
+            const ss = stLookup[stName] || { implemented: 0, planned: 0 };
+            const sv = svList.find((s) => s.state === stName) || null;
+            return {
+              state: stName,
+              area: gis.area,
+              ws: gis.ws,
+              impl: ss.implemented || 0,
+              plan: ss.planned || 0,
+              sv,
+            };
+          }).sort((a, b) => (b.area - a.area) || ((b.sv ? b.sv.official_program_report.structures_reported_floor : 0) - (a.sv ? a.sv.official_program_report.structures_reported_floor : 0)));
           const maxA = Math.max(1, ...rows.map((r) => r.area));
+          const mhSv = svList.find((s) => s.state === 'Maharashtra');
+          const mhDesilt = (mhSv && mhSv.desilting_districts) ? mhSv.desilting_districts : [];
           listEl.innerHTML = rows.map((r) => {
-            const pct = (r.area / maxA) * 100;
-            const extraNote = r.state === 'Karnataka' ? ` + ${fmt(KA.summary.total_split_structures)} village records` : '';
+            const pct = r.area > 0 ? Math.max(2.5, (r.area / maxA) * 100) : 2.5;
             const builtVal = r.state === 'Karnataka' ? r.impl + KA.summary.valid_gps_built : r.impl;
+            const rpt = r.sv && r.sv.official_program_report ? r.sv.official_program_report : null;
+            const gisLine = r.ws > 0
+              ? `${fmt(r.ws)} mapped river areas${r.state === 'Karnataka' ? ' + ' + fmt(KA.summary.total_split_structures) + ' village records' : ''}`
+              : (r.sv ? r.sv.status_stage : 'Active state program');
+            const progLine = rpt && rpt.structures_label ? `Official report: ${rpt.structures_label}` : '';
             return `
               <div class="cmp-row" tabindex="0" role="button" data-jump-state="${esc(r.state)}" style="cursor:pointer;">
-                <div class="cmp-name">${esc(r.state)}<span class="cmp-sub">${fmt(r.ws)} mapped river areas${extraNote}</span></div>
-                <div class="cmp-track"><div class="cmp-seg-live" style="width:${pct.toFixed(2)}%;"></div></div>
-                <div class="cmp-val">${fmt(Math.round(r.area))} km²<small>${fmt(builtVal)} built GPS</small></div>
+                <div class="cmp-name">${esc(r.state)}<span class="cmp-sub">${esc(gisLine)}${progLine ? ' / ' + esc(progLine) : ''}</span></div>
+                <div class="cmp-track"><div class="${r.area > 0 ? 'cmp-seg-live' : 'cmp-seg-done'}" style="width:${pct.toFixed(2)}%;"></div></div>
+                <div class="cmp-val">${r.area > 0 ? fmt(Math.round(r.area)) + ' km²' : esc(r.sv ? (rpt.rivers_streams_label || 'Approved') : 'Active')}<small>${r.area > 0 ? fmt(builtVal) + ' built GPS' : 'State program'}</small></div>
               </div>
             `;
-          }).join('');
+          }).join('') + (mhDesilt.length ? `
+            <details class="guide-box" style="margin-top:14px;">
+              <summary>Maharashtra 19-district stream desilting ledger (1,383 km / 2,90,64,668 CBM (cubic metres) - Official Water Booklet pp. 53-54)</summary>
+              <div style="overflow-x:auto;margin-top:10px;">
+                <table class="data-table" style="width:100%;">
+                  <thead><tr><th>District</th><th class="num-cell">Stream Length (km)</th><th class="num-cell">Volume Desilted (CBM / m³)</th></tr></thead>
+                  <tbody>
+                    ${mhDesilt.map((d) => `<tr><td><strong>${esc(d.district)}</strong></td><td class="num-cell">${fmt(d.km_desilted)}</td><td class="num-cell">${fmt(d.cbm_desilted)}</td></tr>`).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          ` : '');
           listEl.querySelectorAll('[data-jump-state]').forEach((row) => {
             const go = () => {
               clearAllSelections();
@@ -3605,7 +3721,7 @@
               syncCompanionControls();
               updateTimelineReadout();
               writeUrlState();
-              focusWatersheds(getFilteredWatersheds(), 1.45);
+              focusStateOrWatersheds(getFilteredWatersheds(), 1.45);
               renderInspector();
               scheduleRender();
             };
@@ -3747,14 +3863,36 @@
               <button class="btn-secondary" id="scaleSeeGpsBtn" type="button">Explore Karnataka GPS Sites on Map</button>
             </div>
           </article>
+          ${STATES_VERIFIED && STATES_VERIFIED.third_party_impact_studies ? STATES_VERIFIED.third_party_impact_studies.map((st, idx) => `
+            <article class="scale-card" style="--accent: ${idx === 0 ? 'var(--emerald)' : idx === 1 ? 'var(--sky)' : 'var(--mint)'};">
+              <h3>${esc(st.evaluator)}: ${esc(st.location)}</h3>
+              <div class="scale-big">${esc(st.sroi_headline)}</div>
+              <p class="scale-copy">${esc(st.program)} (${esc(st.date)}). ${esc(st.scale)}.</p>
+              <div class="scale-bars">
+                ${st.metrics.map((m) => `<div class="scale-bar-row"><span>${esc(m.label)}</span><div class="scale-bar-track"><div class="scale-bar-fill" style="width:100%;background:${idx === 0 ? '#47cc5e' : idx === 1 ? '#38bdf8' : '#83d9bd'};"></div></div><span style="font-family:var(--font-mono);text-align:right;">${esc(m.value)}</span></div>`).join('')}
+              </div>
+              <div style="margin-top:6px;"><a class="dl-link" href="${esc(st.source_url)}" target="_blank" rel="noopener">Open Primary Source</a></div>
+            </article>
+          `).join('') : ''}
+          ${STATES_VERIFIED && STATES_VERIFIED.kpmg_isae3000_2018_2020 ? `
+            <article class="scale-card" style="--accent: var(--amber);">
+              <h3>KPMG Independent Assurance &amp; National Water Awards</h3>
+              <div class="scale-big">2,753.5M litres assured (2018-20)</div>
+              <p class="scale-copy">KPMG Assurance &amp; Consulting Services LLP issued an ISAE 3000 (Revised) limited assurance statement covering 2018-20 water outcomes (${fmt(STATES_VERIFIED.kpmg_isae3000_2018_2020.people_reached)} people across ${fmt(STATES_VERIFIED.kpmg_isae3000_2018_2020.villages_covered)} villages and ${fmt(STATES_VERIFIED.kpmg_isae3000_2018_2020.desilting_cbm)} CBM desilted). On 18 Nov 2025, the Ministry of Jal Shakti presented dual honours (Best NGO &amp; Best Civil Society) at the 6th National Water Awards in Vigyan Bhawan.</p>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+                <a class="dl-link" href="${esc(STATES_VERIFIED.kpmg_isae3000_2018_2020.source_url)}" target="_blank" rel="noopener">KPMG 2018-20 Report (PDF)</a>
+                <a class="dl-link" href="https://waterconservation.artofliving.org/news-water-award.php" target="_blank" rel="noopener">6th National Water Awards (2025)</a>
+              </div>
+            </article>
+          ` : ''}
         `;
 
         const avin = KA.merged_sub_villages.find((m) => m.historic_lgd_code === '927714') || KA.merged_sub_villages.find((m) => m.lat != null);
         story.innerHTML = `
           <h3>Why Merged Villages Keep Their Exact Old Sub-Area (Instead of Coloring a Whole Town)</h3>
           <p>In India's official village records, ${KA.summary.merged_sub_villages_count} older Karnataka villages in this dataset were later merged into neighboring villages or towns (most on 2021-03-02). If we simply labeled the work with the new larger town, the map would exaggerate how much land was treated.</p>
-          <p>Instead, we pinpoint ${KA.summary.merged_sub_villages_geolocated} of those historic sub-villages and ${KA.summary.hamlets_newly_geolocated} smaller rural hamlets using official Survey of India and rural habitation maps. For example, <strong>${esc(avin ? avin.historic_name : 'Avinahatti')}</strong> (old code ${esc(avin ? avin.historic_lgd_code : '927714')}, ${fmt(avin ? avin.structures : 146)} structures) stays pinned to its exact historic spot ${avin && avin.distance_to_parent_km != null ? avin.distance_to_parent_km + ' km' : ''} from modern parent <strong>${esc(avin ? avin.modern_parent_village : 'Dodderikatti')}</strong> (${esc(avin ? avin.modern_gp : 'Viswanathanahalli')} GP), so both local history and modern government records stay exact.</p>
-          ${avin && avin.lat != null ? `<button class="btn-secondary" id="seeAvinBtn" type="button">See ${esc(avin.historic_name)} Sub-Area on Map</button>` : ''}
+          <p>Instead, we pinpoint ${KA.summary.merged_sub_villages_geolocated} of those historic sub-villages and ${KA.summary.hamlets_newly_geolocated} smaller rural hamlets using official Survey of India, LGD polygon, and rural habitation maps, and pair them with ${fmt(KA.summary.merged_parent_polygons_count || 0)} official modern parent revenue village boundaries. Click any historic sub-area on the map to see its dashed modern parent boundary alongside the exact older sub-area pin - for example, <strong>${esc(avin ? avin.historic_name : 'Avinahatti')}</strong> (old code ${esc(avin ? avin.historic_lgd_code : '927714')}, ${fmt(avin ? avin.structures : 146)} structures) stays pinned ${avin && avin.distance_to_parent_km != null ? avin.distance_to_parent_km + ' km' : ''} from modern parent <strong>${esc(avin ? avin.modern_parent_village : 'Dodderikatti')}</strong> (${esc(avin ? avin.modern_gp : 'Viswanathanahalli')} GP).</p>
+          ${avin && avin.lat != null ? `<button class="btn-secondary" id="seeAvinBtn" type="button">See ${esc(avin.historic_name)} Sub-Area &amp; Parent Boundary on Map</button>` : ''}
         `;
 
         const gpsBtn = document.getElementById('scaleSeeGpsBtn');
@@ -3891,7 +4029,17 @@
           btn.addEventListener('click', () => {
             const r = shown[parseInt(btn.getAttribute('data-pidx'), 10)];
             if (!r || r.lat == null) return;
-            const mp = r.kind !== 'active' ? MERGED_PTS.find((x) => x.name === r.name && x.district === r.dist) : null;
+            const wantHamlet = r.kind === 'hamlet';
+            const mp = r.kind !== 'active'
+              ? MERGED_PTS.find((x) =>
+                  x.isHamlet === wantHamlet &&
+                  x.name === r.name &&
+                  x.district === r.dist &&
+                  x.taluk === r.taluk &&
+                  Math.abs(x.lat - r.lat) < 1e-4 &&
+                  Math.abs(x.lon - r.lon) < 1e-4
+                )
+              : null;
             jumpToMapPoint(r.lon, r.lat, {
               zoom: 12.0,
               enableKaPins: true,
@@ -3903,7 +4051,7 @@
           });
         });
 
-        // Plain-English Data Checks & Privacy Box (with honest formal spec + runtime audit scope)
+        // Plain-English Data Checks & Privacy Box (with formal Lean 4 spec + executable Lean 4 data auditor)
         const s = KA.summary;
         const thCount = PROOF ? PROOF.kernel_audit.theorems_verified : 25;
         const leanVer = PROOF ? PROOF.kernel_audit.lean_version.split(',')[0] : 'Lean 4.36';
@@ -3916,13 +4064,15 @@
             <div><strong>Clean coordinates:</strong> ${fmt(s.valid_new_gps_pins)} valid Karnataka GPS sites added (${fmt(s.valid_gps_built)} built, ${fmt(s.valid_gps_ongoing)} ongoing, ${fmt(s.valid_gps_planned_or_approved)} planned); ${s.rejected_gps_outliers} out-of-state or cross-district typos excluded.</div>
           </div>
           <details class="guide-box" style="margin-top:8px;">
-            <summary>Technical verification: ${thCount} Lean 4 math-model proofs + runtime workbook checks (${esc(leanVer)})</summary>
-            <p style="margin:10px 0 8px;font-size:13px;color:var(--ink-muted);">The abstract mathematical rules for splitting, allowlist PII non-interference, exact 5-decimal coordinate bounds, flag-only duplicate conservation, and disjoint map layers are proved in Lean 4 (zero unproved steps, zero custom axioms). The Rust and Python data pipelines are not formally extracted from Lean; instead, an independent runtime verifier streams all ${fmt(s.raw_master_rows)} raw and ${fmt(s.total_split_structures)} split Excel rows plus all live remark probes to check every exported water file.</p>
+            <summary>Technical verification: ${thCount} Lean 4 math proofs + executable Lean 4 data auditor (${esc(leanVer)})</summary>
+            <p style="margin:10px 0 8px;font-size:13px;color:var(--ink-muted);">All conservation, allowlist privacy, exact 5-decimal coordinate bounds, flag-only deduplication, and disjoint layer rules are formally proved in Lean 4 (zero unproved steps, zero custom axioms). The Rust and Python pipelines are not extracted from Lean; instead, an executable Lean 4 auditor (<code>proof/WaterAuditMain.lean</code>) parses and checks all 6 real exported public JSON and GeoJSON files directly inside Lean 4 alongside an independent Excel row-streaming witness across all ${fmt(s.raw_master_rows)} raw and ${fmt(s.total_split_structures)} split rows.</p>
             <div class="dl-group">
-              <a class="dl-link" href="../../proof/WaterReconciler.lean" download>Download Lean 4 Spec (.lean)</a>
+              <a class="dl-link" href="../../proof/WaterReconciler.lean" download>Download Lean 4 Proofs (.lean)</a>
+              <a class="dl-link" href="../../proof/WaterAuditMain.lean" download>Download Lean 4 Data Auditor (.lean)</a>
               <a class="dl-link" href="../../docs/water/lean-verification-receipt.json" download>Download Verification Receipt (JSON)</a>
               <a class="dl-link" href="../../docs/water/karnataka-reconciled-web.json" download>Download Cleaned Karnataka Register (JSON)</a>
-              <a class="dl-link" href="../../docs/water/karnataka-districts-17.geojson" download>Download 17 District Boundaries (GeoJSON)</a>
+              <a class="dl-link" href="../../docs/water/karnataka-merged-subvillage-polygons.geojson" download>Download Parent Village Boundaries (GeoJSON)</a>
+              <a class="dl-link" href="../../docs/water/india-water-states-verified.json" download>Download 8-State Verified Water Data (JSON)</a>
             </div>
           </details>
         `;
@@ -3936,7 +4086,7 @@
           {
             id: 'tawaraj-kheda',
             title: 'Tawaraj Kheda Village & Micro-Drainage (Maharashtra)',
-            scope: '10.31 km² village boundary, 3 micro-borders, 285 micro-drainage streams',
+            scope: '10.31 km² village boundary, 3 micro-borders, 288 micro-drainage streams',
             target: 'Restor / Local Maharashtra Watersheds',
             geojson: '../../docs/water/upload-packs/06-tawaraj-kheda-maharashtra.geojson',
           },
@@ -3950,10 +4100,24 @@
           {
             id: 'karnataka-17-districts',
             title: 'Karnataka 17 Worked Districts & Reconciled Register (Privacy-Cleaned)',
-            scope: KA ? `${fmt(KA.summary.total_split_structures)} structures, ${fmt(KA.summary.villages_matched_lgd)} official villages, ${fmt(KA.summary.valid_new_gps_pins)} new GPS pins, ${KA.summary.merged_sub_villages_geolocated} located historic sub-villages` : '42,294 structures, 2,516 official villages',
+            scope: KA ? `${fmt(KA.summary.total_split_structures)} structures, ${fmt(KA.summary.villages_matched_lgd)} official villages, ${fmt(KA.summary.valid_new_gps_pins)} new GPS pins, ${KA.summary.merged_sub_villages_geolocated} located historic sub-villages` : '42,294 structures, 2,527 official villages',
             target: 'Open Data / Official Village Directory / FERM',
             geojson: '../../docs/water/karnataka-districts-17.geojson',
             json: '../../docs/water/karnataka-reconciled-web.json',
+          },
+          {
+            id: 'karnataka-merged-parent-polygons',
+            title: 'Karnataka Official Parent Village Boundaries (Merged Sub-Villages & Hamlets)',
+            scope: KA ? `${fmt(KA.summary.merged_parent_polygons_count || 224)} RFC 7946 LGD revenue village polygons paired with ${KA.summary.merged_sub_villages_geolocated} historic sub-villages and ${KA.summary.hamlets_newly_geolocated} rural hamlets` : '224 official LGD parent village boundaries',
+            target: 'QGIS / Sub-Village Boundary Attribution',
+            geojson: '../../docs/water/karnataka-merged-subvillage-polygons.geojson',
+          },
+          {
+            id: 'india-water-states-verified',
+            title: 'All-India 8-State Verified Water Conservation Dataset (Booklet, GIST Impact, CGWB, KPMG)',
+            scope: '8 active states, Maharashtra 19-district desilting ledger (1,383 km / 2.91 Cr CBM), GIST Impact SROI studies, CGWB 2022 upgrades, KPMG 2018-20 assurance',
+            target: 'Multi-State Impact Research / Open JSON',
+            json: '../../docs/water/india-water-states-verified.json',
           },
         ];
         packsBody.innerHTML = allPacks.map((pk) => {
@@ -4125,7 +4289,7 @@
           syncCompanionControls();
           updateTimelineReadout();
           writeUrlState();
-          focusWatersheds(getFilteredWatersheds(), 1.45);
+          focusStateOrWatersheds(getFilteredWatersheds(), 1.45);
           renderInspector();
           scheduleRender();
         });
@@ -4140,7 +4304,7 @@
           if (state.query.trim().length >= 2 && matches.length) {
             focusWatersheds(matches, 1.65);
           } else if (!state.query.trim()) {
-            focusWatersheds(matches, 1.35);
+            focusStateOrWatersheds(matches, 1.35);
           }
           renderInspector();
           scheduleRender();
@@ -4476,12 +4640,14 @@
         wireEvents();
 
         try {
-          const [res, compRes, kaRes, kaDistRes, proofRes] = await Promise.all([
+          const [res, compRes, kaRes, kaDistRes, proofRes, statesRes, parentPolyRes] = await Promise.all([
             fetch('../../docs/water/vvki-water-atlas-web.json'),
             fetch('../../docs/water/vvki-companion-gis-web.json').catch((err) => ({ ok: false, status: err.message })),
             fetch('../../docs/water/karnataka-reconciled-web.json').catch((err) => ({ ok: false, status: err.message })),
             fetch('../../docs/water/karnataka-districts-17.geojson').catch((err) => ({ ok: false, status: err.message })),
             fetch('../../docs/water/lean-verification-receipt.json').catch((err) => ({ ok: false, status: err.message })),
+            fetch('../../docs/water/india-water-states-verified.json').catch((err) => ({ ok: false, status: err.message })),
+            fetch('../../docs/water/karnataka-merged-subvillage-polygons.geojson').catch((err) => ({ ok: false, status: err.message })),
           ]);
           if (!res.ok) throw new Error(`HTTP ${res.status} loading watershed dataset`);
           DATA = await res.json();
@@ -4511,17 +4677,26 @@
             const vTypes = KA.pins_vocab.types;
             const vDists = KA.pins_vocab.districts;
             const vStats = KA.pins_vocab.statuses;
-            KA_PINS = (KA.gps_pins || []).map((row) => ({
-              lat: row[0],
-              lon: row[1],
-              type: vTypes[row[2]] || 'Structure',
-              district: vDists[row[3]] || 'Karnataka',
-              village: row[4] || '',
-              lgdCode: row[5] || '',
-              fy: row[6] || '',
-              yrStart: row[6] ? parseInt(String(row[6]).slice(0, 4), 10) : null,
-              status: vStats[row[7]] || 'Completed',
-            }));
+            const kaWsList = (DATA.watersheds || []).filter((w) => w.state === 'Karnataka');
+            KA_PINS = (KA.gps_pins || []).map((row) => {
+              const lat = row[0];
+              const lon = row[1];
+              const hitW = hitTestWatershed(lon, lat, kaWsList);
+              return {
+                lat,
+                lon,
+                type: vTypes[row[2]] || 'Structure',
+                district: vDists[row[3]] || 'Karnataka',
+                village: row[4] || '',
+                lgdCode: row[5] || '',
+                fy: row[6] || '',
+                yrStart: row[6] ? parseInt(String(row[6]).slice(0, 4), 10) : null,
+                status: vStats[row[7]] || 'Completed',
+                basin: hitW ? (hitW.basin || '') : '',
+                ws: hitW ? (hitW.ws || '') : '',
+                river: hitW ? (hitW.river || '') : '',
+              };
+            });
             MERGED_PTS = [
               ...(KA.merged_sub_villages || []).filter((m) => m.lat != null && m.lon != null).map((m) => ({
                 name: m.historic_name,
@@ -4532,6 +4707,7 @@
                 gp: m.modern_gp,
                 parentVillage: m.modern_parent_village,
                 parentCode: m.modern_parent_lgd_code,
+                parentArea: m.parent_area_sqkm || null,
                 distKm: m.distance_to_parent_km,
                 pincode: m.pincode || m.parent_pincode || '',
                 soiName: m.soi_name,
@@ -4551,6 +4727,7 @@
                 gp: h.modern_gp,
                 parentVillage: h.modern_parent_village,
                 parentCode: h.modern_parent_lgd_code,
+                parentArea: null,
                 distKm: h.distance_to_parent_km,
                 pincode: '',
                 soiName: '',
@@ -4568,6 +4745,17 @@
           }
           if (proofRes && proofRes.ok) {
             PROOF = await proofRes.json();
+          }
+          if (statesRes && statesRes.ok) {
+            STATES_VERIFIED = await statesRes.json();
+          }
+          if (parentPolyRes && parentPolyRes.ok) {
+            const ppGeo = await parentPolyRes.json();
+            MERGED_PARENT_POLYS.clear();
+            for (const f of (ppGeo.features || [])) {
+              const pc = f && f.properties && f.properties.parent_lgd_code;
+              if (pc) MERGED_PARENT_POLYS.set(String(pc), f);
+            }
           }
         } catch (err) {
           const eb = document.getElementById('errorBanner');
@@ -4600,7 +4788,7 @@
           document.getElementById('pfHamletsBtn').textContent = `Located Rural Hamlets (${fmt(kaSum.hamlets_newly_geolocated)})`;
         }
 
-        // Populate state filter & validate ?state= param
+        // Populate state filter & validate ?state= param (all 7 GIS-mapped states + 3 additional active official program states)
         const validStates = new Set(Object.keys(DATA.breakdowns.states_watersheds));
         Object.entries(DATA.breakdowns.states_watersheds).forEach(([st, cnt]) => {
           const opt = document.createElement('option');
@@ -4608,6 +4796,17 @@
           opt.textContent = `${st} (${cnt} river areas)`;
           stateFilterEl.appendChild(opt);
         });
+        if (STATES_VERIFIED && STATES_VERIFIED.states) {
+          for (const sv of STATES_VERIFIED.states) {
+            if (!validStates.has(sv.state)) {
+              validStates.add(sv.state);
+              const opt = document.createElement('option');
+              opt.value = sv.state;
+              opt.textContent = `${sv.state} (Active state program)`;
+              stateFilterEl.appendChild(opt);
+            }
+          }
+        }
         if (state.stateFilter !== 'all' && !validStates.has(state.stateFilter)) {
           state.stateFilter = 'all';
         }
@@ -4640,7 +4839,7 @@
           targetCam.wy = INDIA_CENTER.wy;
           targetCam.z = indiaZoom();
         } else {
-          focusWatersheds(getFilteredWatersheds(), 1.35);
+          focusStateOrWatersheds(getFilteredWatersheds(), 1.35);
           if (state.selectedProject) ensureImplPins();
         }
         if (state.yearFilter != null) ensureImplPins();

@@ -469,7 +469,7 @@
         <div>
           <div class="eyebrow">YouTube Data API v3 · Live Census</div>
           <h1>Official Art of Living &amp; Gurudev Channels Worldwide</h1>
-          <p>Browse verified official channels by language, inspect live reach, and pinpoint where top videos are missing canonical links or human-edited subtitles.</p>
+          <p>Browse verified official channels by language, inspect live reach, and pinpoint where top videos are missing official website links or human-edited subtitles.</p>
         </div>
         <div class="snapshot-pill" id="updatedTag"><span class="skel"></span></div>
       </div>
@@ -497,12 +497,12 @@
       </section>
     </section>
 
-    <div class="tabs">
-      <button class="tab-btn active" id="tabChannels" type="button">Verified Channels</button>
-      <button class="tab-btn" id="tabVideos" type="button">Top Videos &amp; Caption Gaps</button>
+    <div class="tabs" role="tablist" aria-label="Channel atlas views">
+      <button class="tab-btn active" id="tabChannels" role="tab" aria-selected="true" aria-controls="channelsPane" tabindex="0" type="button">Verified Channels</button>
+      <button class="tab-btn" id="tabVideos" role="tab" aria-selected="false" aria-controls="videosPane" tabindex="-1" type="button">Top Videos &amp; Caption Gaps</button>
     </div>
 
-    <div id="channelsPane">
+    <div id="channelsPane" role="tabpanel" aria-labelledby="tabChannels">
       <div class="controls">
         <input class="search" id="searchInput" type="search" placeholder="Search channel name, @handle, language, or country..." aria-label="Search channels" />
         <span id="countLabel" style="font-family:var(--font-mono);font-size:12.5px;color:var(--ink-muted);"></span>
@@ -511,7 +511,7 @@
       <div class="grid" id="channelGrid"></div>
     </div>
 
-    <div id="videosPane" class="hidden">
+    <div id="videosPane" class="hidden" role="tabpanel" aria-labelledby="tabVideos">
       <div class="controls">
         <input class="search" id="vidSearchInput" type="search" placeholder="Filter top videos by title, @channel, or caption language..." aria-label="Filter top videos" />
         <label class="check-lbl"><input type="checkbox" id="onlyMissingUrl" /> Missing official URL only</label>
@@ -798,17 +798,32 @@
         </tr>`).join('');
     }
 
-    document.getElementById('tabChannels').addEventListener('click', () => {
-      document.getElementById('tabChannels').classList.add('active');
-      document.getElementById('tabVideos').classList.remove('active');
-      document.getElementById('channelsPane').classList.remove('hidden');
-      document.getElementById('videosPane').classList.add('hidden');
-    });
-    document.getElementById('tabVideos').addEventListener('click', () => {
-      document.getElementById('tabVideos').classList.add('active');
-      document.getElementById('tabChannels').classList.remove('active');
-      document.getElementById('videosPane').classList.remove('hidden');
-      document.getElementById('channelsPane').classList.add('hidden');
+    const channelTabs = [document.getElementById('tabChannels'), document.getElementById('tabVideos')];
+    function activateChannelTab(which, moveFocus = false) {
+      const showChannels = which === 'tabChannels';
+      channelTabs.forEach(btn => {
+        const on = btn.id === which;
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-selected', on ? 'true' : 'false');
+        btn.setAttribute('tabindex', on ? '0' : '-1');
+        if (on && moveFocus) btn.focus();
+      });
+      document.getElementById('channelsPane').classList.toggle('hidden', !showChannels);
+      document.getElementById('videosPane').classList.toggle('hidden', showChannels);
+    }
+    channelTabs.forEach((btn, idx) => {
+      btn.addEventListener('click', () => activateChannelTab(btn.id, false));
+      btn.addEventListener('keydown', (e) => {
+        let next = null;
+        if (e.key === 'ArrowRight') next = (idx + 1) % channelTabs.length;
+        else if (e.key === 'ArrowLeft') next = (idx - 1 + channelTabs.length) % channelTabs.length;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = channelTabs.length - 1;
+        if (next !== null) {
+          e.preventDefault();
+          activateChannelTab(channelTabs[next].id, true);
+        }
+      });
     });
     document.getElementById('searchInput').addEventListener('input', renderChannels);
     document.getElementById('vidSearchInput').addEventListener('input', renderVideos);

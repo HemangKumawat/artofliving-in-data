@@ -598,8 +598,8 @@
       </div>
       <div style="margin-top:16px;padding:14px 18px;border-radius:12px;background:rgba(33,108,245,0.14);border:1px solid rgba(56,189,248,0.36);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
         <div>
-          <strong style="color:#ffffff;font-size:14.5px;">Unified India Water &amp; Rivers Atlas (234 River Areas, 42,294 Karnataka Village Records, 6,567 Built GPS Sites)</strong>
-          <p style="margin:3px 0 0;font-size:13px;color:var(--ink-muted);">One unified map combining 234 Indian river project areas with 42,294 cleaned Karnataka village structures across 17 districts, 110 historic merged sub-villages, and ready-to-upload UN FAO FERM &amp; Restor.eco downloads.</p>
+          <strong style="color:#ffffff;font-size:14.5px;">Unified India Water &amp; Rivers Atlas (234 River Areas, 42,294 Karnataka Village Records, 6,572 Built GPS Sites)</strong>
+          <p style="margin:3px 0 0;font-size:13px;color:var(--ink-muted);">One unified map combining 234 Indian river project areas with 42,294 cleaned Karnataka village structures across 17 districts, 140 historic merged sub-villages, 224 official parent village boundaries, 8-state verified program impact, and ready-to-upload UN FAO FERM &amp; Restor.eco downloads.</p>
         </div>
         <a href="../water/index.html" style="font-family:var(--font-mono);font-size:12px;color:#ffffff;background:#216cf5;padding:9px 14px;border-radius:8px;text-decoration:none;white-space:nowrap;">Open Water &amp; Rivers Atlas</a>
       </div>
@@ -1092,7 +1092,7 @@
       document.getElementById('matrixHead').innerHTML = `<tr><th>Project</th>${DATA.registries.map(r => `<th>${esc(r.label)}</th>`).join('')}<th>Coverage</th></tr>`;
       const rows = NODES.filter(isMatched);
       document.getElementById('matrixBody').innerHTML = rows.map(p => `
-        <tr data-id="${esc(p.id)}">
+        <tr tabindex="0" role="button" data-id="${esc(p.id)}">
           <td><strong style="font-weight:500;color:#fff;">${esc(p.name)}</strong><div style="font-family:var(--font-mono);font-size:11px;color:${p.color};">${esc(DOM_MAP[p.domain].label)}</div></td>
           ${DATA.registries.map(r => {
             const v = p.registries[r.key];
@@ -1102,10 +1102,12 @@
           <td style="font-family:var(--font-mono);color:${p.coverage_pct >= 50 ? '#7ee791' : '#ffd166'};">${p.coverage_pct}%</td>
         </tr>`).join('');
       document.getElementById('matrixBody').querySelectorAll('tr').forEach(tr => {
-        tr.addEventListener('click', () => {
+        const openRow = () => {
           const p = NODES.find(x => x.id === tr.dataset.id);
           if (p) openDossier(p);
-        });
+        };
+        tr.addEventListener('click', openRow);
+        tr.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openRow(); } });
       });
     }
 
@@ -1117,7 +1119,7 @@
       document.getElementById('projectGrid').innerHTML = rows.map(p => {
         const latest = p.dated_metrics[p.dated_metrics.length - 1];
         return `
-          <article class="p-card" data-id="${esc(p.id)}" style="--card-c:${p.color};">
+          <article class="p-card" tabindex="0" role="button" data-id="${esc(p.id)}" style="--card-c:${p.color};">
             <div class="p-top">
               <span class="p-dom">${esc(DOM_MAP[p.domain].label)} · Est. ${p.since}</span>
               <span class="p-cov">${p.coverage_pct}% registries</span>
@@ -1132,10 +1134,12 @@
           </article>`;
       }).join('');
       document.getElementById('projectGrid').querySelectorAll('.p-card').forEach(card => {
-        card.addEventListener('click', () => {
+        const openCard = () => {
           const p = NODES.find(x => x.id === card.dataset.id);
           if (p) openDossier(p);
-        });
+        };
+        card.addEventListener('click', openCard);
+        card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCard(); } });
       });
     }
 
