@@ -787,7 +787,7 @@
         </p>
         <div class="engine-meta" id="engineMeta">
           <span id="wasmState">Engine: loading Rust WASM...</span>
-          <span id="gazState">Reference: Karnataka LGD Dec 2026 + Census 2011/2001 (30,778 rows)</span>
+          <span id="gazState">Reference: Karnataka LGD Dec 2026 + Former/Merged + India Post PIN (34,979 rows)</span>
         </div>
       </div>
     </section>
@@ -800,7 +800,8 @@
         </p>
         <div class="drop-actions">
           <button type="button" class="btn-primary" id="chooseXlsxBtn">Choose .xlsx Workbook</button>
-          <button type="button" class="btn-secondary" id="chooseGazBtn">Load Custom / All-India LGD (.tsv.gz)</button>
+          <button type="button" class="btn-secondary" id="loadAllIndiaBtn">Load All-India LGD (36 States, 695k rows)</button>
+          <button type="button" class="btn-secondary" id="chooseGazBtn">Custom Gazetteer (.tsv.gz)</button>
           <input type="file" id="xlsxFileInput" class="file-input-hidden" accept=".xlsx,.xlsm" />
           <input type="file" id="gazFileInput" class="file-input-hidden" accept=".gz,.tsv.gz" />
         </div>
@@ -878,7 +879,7 @@
           <span class="mono-sm" id="activeRunMeta"></span>
         </div>
         <div class="export-actions">
-          <button type="button" class="btn-primary" id="dlXlsxBtn">Download 5-Tab Reconciled .xlsx</button>
+          <button type="button" class="btn-primary" id="dlXlsxBtn">Download 6-Tab Reconciled .xlsx</button>
           <button type="button" class="btn-secondary" id="dlGeojsonBtn">Download GPS .geojson</button>
           <button type="button" class="btn-secondary" id="dlJsonBtn">Download Report .json</button>
         </div>
@@ -928,6 +929,7 @@
                   <th>Hierarchy</th>
                   <th class="lgd-col">Official LGD [Primary, Dec 2026]</th>
                   <th class="lgd-col">LGD Code</th>
+                  <th class="lgd-col">India Post PIN</th>
                   <th class="lgd-col">LGD Local Script</th>
                   <th>Census 2011</th>
                   <th>Census 2001</th>
@@ -1046,7 +1048,7 @@
           </div>
         </div>
 
-        <h3 class="panel-title">2. Duplicate MGNREGA Work IDs (Top 100 Groups)</h3>
+        <h3 class="panel-title">2. Duplicate MGNREGA Work IDs (Classified: Exact Copy vs Distinct Rows)</h3>
         <div class="table-panel" style="margin-bottom:18px;">
           <div class="table-scroll">
             <table class="data-table">
@@ -1054,6 +1056,7 @@
                 <tr>
                   <th>MGNREGA Work ID</th>
                   <th class="num-cell">Occurrences</th>
+                  <th>Classification</th>
                   <th>First Cell</th>
                   <th>Sample Cells</th>
                   <th>LGD District</th>
@@ -1065,7 +1068,31 @@
           </div>
         </div>
 
-        <h3 class="panel-title">3. Invisible Unicode Characters Cleaned (Sample)</h3>
+        <h3 class="panel-title">3. GPS Coordinate Outliers (Outside State Bounds)</h3>
+        <div class="table-panel" style="margin-bottom:18px;">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr><th>Source Row</th><th>LGD District</th><th>Village</th><th>Work ID</th><th class="num-cell">Lat</th><th class="num-cell">Lon</th><th>Diagnostic</th></tr>
+              </thead>
+              <tbody id="gpsOutlierBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <h3 class="panel-title">4. Missing District-Tab Rows Sample (Full List in Missing_Tab_Rows Excel Tab)</h3>
+        <div class="table-panel" style="margin-bottom:18px;">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr><th>Source Tab</th><th class="num-cell">Row</th><th>Taluk</th><th>GP</th><th>Village</th><th>Structure</th><th>MGNREGA Work ID</th><th>Year</th></tr>
+              </thead>
+              <tbody id="missingRowsBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <h3 class="panel-title">5. Invisible Unicode Characters Cleaned (Sample)</h3>
         <div class="table-panel">
           <div class="table-scroll">
             <table class="data-table">
@@ -1138,15 +1165,16 @@
       </div>
 
       <div class="ref-card">
-        <h2>What the Reconciled 5-Tab Excel Workbook Contains</h2>
+        <h2>What the Reconciled 6-Tab Excel Workbook Contains</h2>
         <p>
           Every export is self-contained and ready for Excel, LibreOffice, or Google Sheets import:
         </p>
         <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--ink-muted);display:flex;flex-direction:column;gap:5px;">
           <li><strong>Reconciled_Summary:</strong> KPI counts, structure breakdown, LGD district totals, status and year tables.</li>
-          <li><strong>Name_Reconciliation:</strong> Raw name, clickable jump links to original and split rows, grouped spelling variants, side-by-side LGD [Primary], Kannada script, Census 2011/2001, and Gazette notes.</li>
+          <li><strong>Name_Reconciliation:</strong> Raw name, clickable jump links to original and split rows, grouped spelling variants, side-by-side LGD [Primary], India Post PIN, Census 2011/2001, and Gazette/Merge notes.</li>
           <li><strong>Split_Structures_Clean:</strong> Atomic 1-structure-per-row table with canonical types, LGD codes, duplicate flags, and WGS84 lat/lon.</li>
-          <li><strong>Audit_Flags:</strong> Missing district-tab rows and duplicate MGNREGA Work IDs.</li>
+          <li><strong>Audit_Flags:</strong> Cross-tab gaps, exact-vs-distinct duplicate Work ID classification, and GPS coordinate outliers.</li>
+          <li><strong>Missing_Tab_Rows:</strong> Exact rows present in district tabs (e.g. Shivamogga) but absent from the master sheet, ready to review and append.</li>
           <li><strong>Source_Master_Original:</strong> Exact untouched copy of the master sheet preserving original cell coordinates.</li>
         </ul>
       </div>
@@ -1421,13 +1449,45 @@
             <tr>
               <td class="mono-sm">${esc(d.mgnrega_work_id)}</td>
               <td class="num-cell" style="color:var(--coral);font-weight:600;">${fmt(d.occurrences)}</td>
+              <td class="mono-sm">${esc(d.duplicate_kind || '-')}</td>
               <td class="mono-sm">${esc(d.first_cell)}</td>
               <td class="mono-sm">${esc(d.all_cells)}</td>
               <td>${esc(d.district)}</td>
               <td>${esc(d.structure_raw)}</td>
             </tr>
           `).join('')
-        : '<tr><td colspan="6" class="mono-sm">No duplicate MGNREGA Work IDs found.</td></tr>';
+        : '<tr><td colspan="7" class="mono-sm">No duplicate MGNREGA Work IDs found.</td></tr>';
+
+      const gpsOut = audit?.gps_outliers || [];
+      el('gpsOutlierBody').innerHTML = gpsOut.length
+        ? gpsOut.map((g) => `
+            <tr>
+              <td class="num-cell">${fmt(g.source_row)}</td>
+              <td>${esc(g.district)}</td>
+              <td>${esc(g.village)}</td>
+              <td class="mono-sm">${esc(g.mgnrega_work_id)}</td>
+              <td class="num-cell">${Number(g.lat).toFixed(5)}</td>
+              <td class="num-cell">${Number(g.lon).toFixed(5)}</td>
+              <td class="mono-sm">${esc(g.reason)}</td>
+            </tr>
+          `).join('')
+        : '<tr><td colspan="7" class="mono-sm">All extracted GPS points fall cleanly inside state bounds.</td></tr>';
+
+      const missRows = (audit?.missing_tab_rows || []).slice(0, 40);
+      el('missingRowsBody').innerHTML = missRows.length
+        ? missRows.map((m) => `
+            <tr>
+              <td><strong>${esc(m.source_tab)}</strong></td>
+              <td class="num-cell">${fmt(m.source_row)}</td>
+              <td>${esc(m.taluk)}</td>
+              <td>${esc(m.gp)}</td>
+              <td>${esc(m.village)}</td>
+              <td>${esc(m.structure_raw)}</td>
+              <td class="mono-sm">${esc(m.mgnrega_work_id)}</td>
+              <td class="mono-sm">${esc(m.year)}</td>
+            </tr>
+          `).join('')
+        : '<tr><td colspan="8" class="mono-sm">No missing district-tab rows found.</td></tr>';
 
       const inv = audit?.invisible_char_samples || [];
       el('unicodeBody').innerHTML = inv.length
@@ -1513,6 +1573,7 @@
                 <td class="mono-sm">${esc(nr.parent_context)}</td>
                 <td class="${unmatched ? 'warn-col' : 'lgd-col'}"><strong>${esc(lgdName || '-')}</strong></td>
                 <td class="${unmatched ? 'warn-col' : 'lgd-col'} mono-sm">${esc(lgdCode || '-')}</td>
+                <td class="${unmatched ? 'warn-col' : 'lgd-col'} mono-sm">${esc(nr.pincode || '-')}</td>
                 <td class="${unmatched ? 'warn-col' : 'lgd-col'}">${esc(nr.local_script || '-')}</td>
                 <td>${esc(nr.census_2011_name || '-')}</td>
                 <td>${esc(nr.census_2001_name || '-')}</td>
@@ -1526,7 +1587,7 @@
               </tr>
             `;
           }).join('')
-        : '<tr><td colspan="12" class="mono-sm">No entries match the current filter.</td></tr>';
+        : '<tr><td colspan="13" class="mono-sm">No entries match the current filter.</td></tr>';
     }
 
     function openJumpInspector(splitRow1Based, cellLabel) {
@@ -1616,6 +1677,27 @@
     // Wire events
     el('chooseXlsxBtn').addEventListener('click', (e) => { e.stopPropagation(); xlsxInput.click(); });
     el('chooseGazBtn').addEventListener('click', (e) => { e.stopPropagation(); gazInput.click(); });
+    el('loadAllIndiaBtn').addEventListener('click', async (e) => {
+      e.stopPropagation();
+      if (!wasmReady) return;
+      const btn = el('loadAllIndiaBtn');
+      btn.disabled = true;
+      setStatus('Downloading official All-India LGD Dec 2026 reference (8.2 MB gzipped, 694,995 GP-villages) into browser memory...', { progress: 0.45 });
+      try {
+        const resp = await fetch('./data/india_all_lgd_gp_villages.tsv.gz');
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const bytes = new Uint8Array(await resp.arrayBuffer());
+        setStatus('Indexing 694,995 All-India villages inside local Rust WebAssembly...', { progress: 0.8 });
+        await new Promise((r) => setTimeout(r, 20));
+        const count = load_custom_gazetteer_gz(bytes);
+        gazState.textContent = `Reference: All-India LGD Dec 2026 (${fmt(count)} GP-village rows, 36 states)`;
+        btn.textContent = `All-India LGD Loaded (${fmt(count)} rows)`;
+        setStatus(`Loaded ${fmt(count)} official All-India LGD villages locally. Drop any state workbook to reconcile.`, { progress: 1 });
+      } catch (err) {
+        btn.disabled = false;
+        setStatus(`Could not fetch All-India LGD gazetteer: ${err}`, { isError: true });
+      }
+    });
     dropzone.addEventListener('click', () => xlsxInput.click());
     dropzone.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); xlsxInput.click(); } });
     dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
