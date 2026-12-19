@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "updated_utc": "2026-12-10T12:45:00Z",
-  "description": "Federated public index of verified Art of Living open-source volunteer projects worldwide. Projects retain full maintainer ownership whether hosted inside the canonical organization or linked from personal accounts.",
+  "description": "Shared public index of verified Art of Living open-source volunteer projects worldwide. Projects retain full maintainer ownership whether hosted inside the official organization or linked from personal accounts.",
   "projects": [
     {
       "id": "theartofliving-core",
@@ -161,7 +161,7 @@
       "region": "North America (25 US Cities)",
       "category": "Chapter Websites",
       "license": "Public",
-      "description": "25 city chapter orgs (Madison, Seattle, San Jose, Austin, etc.) — prime candidate to collapse into the shared multi-city cities.json template."
+      "description": "25 city chapter orgs (Madison, Seattle, San Jose, Austin, etc.) - prime candidate to collapse into the shared multi-city cities.json template."
     },
     {
       "id": "sky-campus-togo",
@@ -215,7 +215,7 @@
     },
     {
       "id": "ssu-stuunity",
-      "name": "StuUnity — SSU Student Engineering Org",
+      "name": "StuUnity - SSU Student Engineering Org",
       "repo": "https://github.com/stuunity",
       "owner": "@stuunity",
       "region": "India (SSU Cuttack)",
@@ -251,7 +251,7 @@
       "region": "India / Global",
       "category": "Core Infrastructure",
       "license": "Open Source",
-      "description": "Earlier volunteer OSS hub (aolcovid, lnke.in, TimberX) — alignment outreach active in Wave 1A."
+      "description": "Earlier volunteer OSS hub (aolcovid, lnke.in, TimberX) - alignment outreach active in Wave 1A."
     },
     {
       "id": "aol-ic-ocr",

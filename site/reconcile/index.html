@@ -783,7 +783,7 @@
       <div class="privacy-card" role="note" aria-label="Zero-server privacy guarantee">
         <div class="privacy-title">Runs Privately in Your Browser: Zero Server Upload</div>
         <p class="privacy-note">
-          Every Excel workbook is cleaned and exported strictly inside your own device's memory. Nothing is ever sent to any server, cloud service, or external website.
+          Every Excel workbook is cleaned and exported strictly inside your own device's memory. Your spreadsheet data is never sent to any server, cloud service, or external website.
         </p>
         <div class="engine-meta" id="engineMeta">
           <span id="wasmState">Local engine: starting up...</span>
@@ -893,7 +893,7 @@
       </div>
 
       <!-- TAB 1: NAME RECONCILIATION -->
-      <div class="tab-panel active" id="panel-names" role="tabpanel">
+      <div class="tab-panel active" id="panel-names" role="tabpanel" aria-labelledby="tab-names">
         <div class="filter-bar">
           <div class="filter-group">
             <select id="filterLevel" class="ctrl-select" aria-label="Filter administrative level">
@@ -977,7 +977,7 @@
       </div>
 
       <!-- TAB 2: STRUCTURES & DISTRICTS -->
-      <div class="tab-panel" id="panel-structures" role="tabpanel">
+      <div class="tab-panel" id="panel-structures" role="tabpanel" aria-labelledby="tab-structures">
         <div class="split-grid">
           <div>
             <h3 class="panel-title">Standard Structure Types (Post-Split)</h3>
@@ -1029,7 +1029,7 @@
       </div>
 
       <!-- TAB 3: AUDIT FLAGS -->
-      <div class="tab-panel" id="panel-audit" role="tabpanel">
+      <div class="tab-panel" id="panel-audit" role="tabpanel" aria-labelledby="tab-audit">
         <h3 class="panel-title">1. Cross-Tab Discrepancies (District Tabs vs Master Sheet)</h3>
         <div class="table-panel" style="margin-bottom:18px;">
           <div class="table-scroll">
@@ -1106,7 +1106,7 @@
       </div>
 
       <!-- TAB 4: METHODOLOGY -->
-      <div class="tab-panel" id="panel-method" role="tabpanel">
+      <div class="tab-panel" id="panel-method" role="tabpanel" aria-labelledby="tab-method">
         <div class="table-panel">
           <div class="table-scroll">
             <table class="data-table">
@@ -1231,7 +1231,8 @@
         const tx = db.transaction(STORE_NAME, 'readwrite');
         tx.objectStore(STORE_NAME).put(session);
         tx.oncomplete = () => resolve();
-        tx.onerror = () => reject(tx.error);
+        tx.onerror = () => reject(tx.error || new Error('Storage transaction failed'));
+        tx.onabort = () => reject(tx.error || new Error('Storage transaction aborted'));
       });
     }
 
@@ -1244,7 +1245,8 @@
           const items = (req.result || []).sort((a, b) => (b.savedAt || '').localeCompare(a.savedAt || ''));
           resolve(items);
         };
-        req.onerror = () => reject(req.error);
+        req.onerror = () => reject(req.error || new Error('Storage read failed'));
+        tx.onabort = () => reject(tx.error || new Error('Storage read aborted'));
       });
     }
 
@@ -1254,7 +1256,8 @@
         const tx = db.transaction(STORE_NAME, 'readwrite');
         tx.objectStore(STORE_NAME).clear();
         tx.oncomplete = () => resolve();
-        tx.onerror = () => reject(tx.error);
+        tx.onerror = () => reject(tx.error || new Error('Storage transaction failed'));
+        tx.onabort = () => reject(tx.error || new Error('Storage transaction aborted'));
       });
     }
 
@@ -1340,7 +1343,11 @@
         await refreshSavedDropdown(true);
         return true;
       } catch (err) {
-        setStatus(`Could not save locally in this browser: ${err}`, { isError: true });
+        try { localStorage.setItem(PREF_KEY, '0'); } catch (_) {}
+        persistToggle.checked = false;
+        updateStorageBadge();
+        savedSessionRow.style.display = 'none';
+        setStatus(`Could not save locally in this browser: ${err}. Reverted to Private (Clears on Close) mode.`, { isError: true });
         return false;
       }
     }
@@ -1523,7 +1530,7 @@
             <tr>
               <td class="mono-sm">${esc(cell)}</td>
               <td>${esc(clean)}</td>
-              <td class="mono-sm">Stripped invisible zero-width / non-breaking whitespace</td>
+              <td class="mono-sm">Removed hidden spacing characters</td>
             </tr>
           `).join('')
         : '<tr><td colspan="3" class="mono-sm">No hidden spacing characters found.</td></tr>';
@@ -1881,7 +1888,7 @@
           try { localStorage.setItem(PREF_KEY, '0'); } catch (_) {}
           persistToggle.checked = false;
           updateStorageBadge();
-          setStatus(`Could not access local browser storage (IndexedDB blocked): ${err}. Staying in Private (Clears on Close) mode.`, { isError: true });
+          setStatus(`Could not access local browser storage (storage blocked in this tab): ${err}. Staying in Private (Clears on Close) mode.`, { isError: true });
           return;
         }
         setStatus('Local browser storage enabled. Your reports and manual village edits will stay on this device.', { progress: 1 });

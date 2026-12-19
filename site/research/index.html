@@ -997,9 +997,9 @@
         <div class="stage-toolbar">
           <div class="segmented" role="tablist" aria-label="Constellation layout mode" id="modeSwitch">
             <span class="seg-pill" id="segPill" aria-hidden="true"></span>
-            <button class="seg-btn active" role="tab" aria-selected="true" data-mode="clusters" type="button">Mechanism Clusters</button>
-            <button class="seg-btn" role="tab" aria-selected="false" data-mode="timeline" type="button">Timeline River (1997–2026)</button>
-            <button class="seg-btn" role="tab" aria-selected="false" data-mode="rigor" type="button">Evidence Rigor Rings</button>
+            <button class="seg-btn active" id="mode-clusters" role="tab" aria-selected="true" aria-controls="canvasWrap" tabindex="0" data-mode="clusters" type="button">Mechanism Clusters</button>
+            <button class="seg-btn" id="mode-timeline" role="tab" aria-selected="false" aria-controls="canvasWrap" tabindex="-1" data-mode="timeline" type="button">Timeline River (1997–2026)</button>
+            <button class="seg-btn" id="mode-rigor" role="tab" aria-selected="false" aria-controls="canvasWrap" tabindex="-1" data-mode="rigor" type="button">Evidence Rigor Rings</button>
           </div>
           <div class="stage-hint">
             <span class="legend-dot"><i style="background: var(--cobalt); box-shadow: 0 0 0 2px rgba(33,108,245,.45);"></i>RCT (ringed)</span>
@@ -1009,7 +1009,7 @@
           </div>
         </div>
 
-        <div class="canvas-wrap" id="canvasWrap">
+        <div class="canvas-wrap" id="canvasWrap" role="tabpanel" aria-labelledby="mode-clusters">
           <canvas id="constellationCanvas" aria-label="Interactive force-directed map of published Art of Living and SKY research studies and clinical trials"></canvas>
           <div class="orb-tooltip" id="orbTooltip" role="status" aria-live="polite"></div>
         </div>
@@ -1069,7 +1069,7 @@
                 <circle cx="140" cy="72" r="5" fill="#5b6ee1" />
               </g>
 
-              <!-- LUNGS (Autonomic, HRV & Breath — breathes in JS sync!) -->
+              <!-- LUNGS (Autonomic, HRV & Breath - breathes in JS sync!) -->
               <g id="lungsGroup" class="organ-node" data-domain="autonomic-hrv" tabindex="0" role="button" aria-label="Filter by Autonomic, HRV & Breath">
                 <path d="M126 178 C100 178 76 204 74 242 C72 268 88 282 108 280 C122 278 128 264 128 244 Z"
                       fill="rgba(131, 217, 189, 0.22)" stroke="#83d9bd" stroke-width="2" />
@@ -1955,13 +1955,15 @@
       document.getElementById('statusRibbon').innerHTML = groups.map(g => {
         const cnt = DATA.trials.filter(g.fn).length;
         const pct = (cnt / Math.max(1, total)) * 100;
-        return `<div class="ribbon-seg" data-st="${g.key}" style="width:${pct}%;background:${g.color};" title="${g.label}: ${cnt}"></div>`;
+        return `<div class="ribbon-seg" role="button" tabindex="0" aria-label="Filter trials: ${g.label} (${cnt})" data-st="${g.key}" style="width:${pct}%;background:${g.color};" title="${g.label}: ${cnt}"></div>`;
       }).join('');
       document.getElementById('statusRibbon').querySelectorAll('.ribbon-seg').forEach(seg => {
-        seg.addEventListener('click', () => {
+        const toggleSeg = () => {
           state.trialStatus = state.trialStatus === seg.dataset.st ? 'all' : seg.dataset.st;
           renderTrialsRadar();
-        });
+        };
+        seg.addEventListener('click', toggleSeg);
+        seg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleSeg(); } });
       });
 
       document.getElementById('trialPills').innerHTML = [
@@ -1985,7 +1987,7 @@
           : ['TERMINATED', 'WITHDRAWN', 'SUSPENDED'].includes(t.status) ? 'st-stopped'
           : 'st-other';
         return `
-          <div class="trial-row" data-id="${esc(t.id)}">
+          <div class="trial-row" role="button" tabindex="0" data-id="${esc(t.id)}">
             <div>
               <div class="trial-title">${esc(t.title)}</div>
               <div class="trial-meta">${esc(t.nct_id)} · ${esc(t.sponsor || 'Sponsor n/a')} · ${t.enrollment ? `N=${t.enrollment}` : 'N=n/a'} · ${t.year || 'start n/a'}</div>
@@ -1995,10 +1997,12 @@
       }).join('');
 
       document.getElementById('trialList').querySelectorAll('.trial-row').forEach(row => {
-        row.addEventListener('click', () => {
+        const openRow = () => {
           const node = ALL_NODES.find(n => n.id === row.dataset.id);
           if (node) openSpecimen(node);
-        });
+        };
+        row.addEventListener('click', openRow);
+        row.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openRow(); } });
       });
     }
 
@@ -2031,7 +2035,7 @@
         const progsHtml = (n.programs || []).slice(0, 2).map(p => `<span class="prog-mini">${esc(p)}</span>`).join('');
         const domTags = (n.domains || []).slice(0, 2).map(k => `<span style="color:${DOMAIN_COLORS[k]};font-family:var(--font-mono);font-size:11px;margin-right:8px;">${esc(DOMAIN_SHORT[k])}</span>`).join('');
         return `
-          <tr data-id="${esc(n.id)}">
+          <tr tabindex="0" role="button" data-id="${esc(n.id)}">
             <td style="font-family:var(--font-mono);color:var(--ink-muted);">${n.year || '—'}</td>
             <td style="font-family:var(--font-mono);font-size:11.5px;white-space:nowrap;color:var(--mint);">${esc(n.id.length > 22 ? n.id.slice(0, 20) + '...' : n.id)}</td>
             <td>${rigorHtml}</td>
@@ -2042,10 +2046,12 @@
       }).join('');
 
       document.getElementById('ledgerBody').querySelectorAll('tr').forEach(tr => {
-        tr.addEventListener('click', () => {
+        const openTr = () => {
           const node = ALL_NODES.find(n => n.id === tr.dataset.id);
           if (node) openSpecimen(node);
-        });
+        };
+        tr.addEventListener('click', openTr);
+        tr.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openTr(); } });
       });
     }
 
@@ -2061,7 +2067,7 @@
         <div class="gov-card"><h3>Affiliation &amp; COI Disclosure</h3><p>${esc(g.coi_disclosure)}</p></div>
         <div class="gov-card"><h3>Public Inclusion &amp; Exclusion Log (${(DATA.excluded_records || []).length})</h3><p>${esc(g.inclusion_rule)}</p>${exHtml}</div>
         <div class="gov-card"><h3>Do-Not-Claim Policy</h3><p>${esc(g.do_not_claim_policy)}</p></div>
-        <div class="gov-card"><h3>SSIAR Partners &amp; Methodology</h3><p>${esc(g.respiratory_hrv_confound_note)}</p>${partnersList ? `<p style="margin-top:10px;font-size:12px;color:#9eb0d1;"><strong style="color:#83d9bd;">${(ssiar.partners || []).length} SSIAR Institutional Partners:</strong> ${partnersList} — <a href="${esc(ssiar.repository_url || 'https://research.artofliving.org/research-repository/dashboard')}" target="_blank" rel="noopener" style="color:#38bdf8;">SSIAR Repository</a></p>` : ''}</div>
+        <div class="gov-card"><h3>SSIAR Partners &amp; Methodology</h3><p>${esc(g.respiratory_hrv_confound_note)}</p>${partnersList ? `<p style="margin-top:10px;font-size:12px;color:#9eb0d1;"><strong style="color:#83d9bd;">${(ssiar.partners || []).length} SSIAR Institutional Partners:</strong> ${partnersList} / <a href="${esc(ssiar.repository_url || 'https://research.artofliving.org/research-repository/dashboard')}" target="_blank" rel="noopener" style="color:#38bdf8;">SSIAR Repository</a></p>` : ''}</div>
       `;
     }
 
@@ -2149,16 +2155,34 @@
       document.getElementById('governance').scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth' });
     });
 
-    document.getElementById('modeSwitch').querySelectorAll('.seg-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.getElementById('modeSwitch').querySelectorAll('.seg-btn').forEach(b => {
-          b.classList.remove('active'); b.setAttribute('aria-selected', 'false');
-        });
-        btn.classList.add('active'); btn.setAttribute('aria-selected', 'true');
-        state.mode = btn.dataset.mode;
-        positionSegPill();
-        computeTargets();
-        if (REDUCED_MOTION) stepAndDrawConstellation();
+    const modeButtons = Array.from(document.getElementById('modeSwitch').querySelectorAll('.seg-btn'));
+    function activateModeButton(btn, moveFocus = false) {
+      modeButtons.forEach(b => {
+        const on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.setAttribute('tabindex', on ? '0' : '-1');
+      });
+      const cw = document.getElementById('canvasWrap');
+      if (cw && btn.id) cw.setAttribute('aria-labelledby', btn.id);
+      if (moveFocus) btn.focus();
+      state.mode = btn.dataset.mode;
+      positionSegPill();
+      computeTargets();
+      if (REDUCED_MOTION) stepAndDrawConstellation();
+    }
+    modeButtons.forEach((btn, idx) => {
+      btn.addEventListener('click', () => activateModeButton(btn, false));
+      btn.addEventListener('keydown', (e) => {
+        let next = null;
+        if (e.key === 'ArrowRight') next = (idx + 1) % modeButtons.length;
+        else if (e.key === 'ArrowLeft') next = (idx - 1 + modeButtons.length) % modeButtons.length;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = modeButtons.length - 1;
+        if (next !== null) {
+          e.preventDefault();
+          activateModeButton(modeButtons[next], true);
+        }
       });
     });
 

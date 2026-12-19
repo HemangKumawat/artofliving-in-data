@@ -19,7 +19,7 @@
     2. Information-Flow Non-Interference & Allowlist-Key PII Sanitization
        (`forbidden_keys_disjoint_from_allowed`, `sanitized_contains_only_allowed_keys`,
         `sanitized_never_contains_pii_key`, `pii_noninterference_append`,
-        `sanitizeRecord_idempotent`)
+        `pii_noninterference_tamper`, `sanitizeRecord_idempotent`)
     3. Signed Fixed-Point Int Geospatial Bounds (1e-5 degree WGS84 precision)
        (`inKarnatakaBounds_iff`, `out_of_bounds_rejected`, `negative_coord_rejected`,
         `filtered_gps_all_in_bounds`, `filterKarnatakaGps_idempotent`,
@@ -105,9 +105,11 @@ def publicAllowedKeys : List String :=
   [ "lgd_village_code", "lgd_village", "district", "taluk", "gp"
   , "pincode", "structure_type", "status", "year", "lat", "lon" ]
 
-/-- Explicitly forbidden personal/field keys from raw MGNREGA workbooks. -/
+/-- Explicitly forbidden personal/field keys from raw MGNREGA workbooks
+    (unified 1:1 with `WaterAuditMain.forbiddenPiiKeys`). -/
 def forbiddenPiiKeys : List String :=
-  [ "farmer_name", "survey_no", "remark", "phone", "email", "mgnrega_work_id" ]
+  [ "farmer_name", "beneficiary", "survey_no", "sy_no", "khata_no"
+  , "remark", "remarks", "phone", "mobile", "email", "mgnrega_work_id" ]
 
 def isAllowedKey (k : String) : Bool :=
   publicAllowedKeys.contains k
