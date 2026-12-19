@@ -29,7 +29,7 @@ export function get_extracted_geojson() {
 }
 
 /**
- * Return the reconciled 4-tab `.xlsx` bytes produced by the last `reconcile_xlsx` call.
+ * Return the reconciled 6-tab `.xlsx` bytes produced by the last `reconcile_xlsx` call.
  * @returns {Uint8Array}
  */
 export function get_reconciled_xlsx() {

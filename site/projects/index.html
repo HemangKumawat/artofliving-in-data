@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Global Projects &amp; Registry Atlas · Art of Living in Data</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
-  <meta name="description" content="Multi-source interactive atlas of 18 flagship Art of Living and IAHV humanitarian, ecological, educational, peace, and science projects alongside live coverage across 7 generalized global registries." />
+  <meta name="description" content="Multi-source interactive atlas of 23 flagship Art of Living and IAHV humanitarian, ecological, educational, peace, and science projects alongside live coverage across 7 external global registries." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -21,13 +21,13 @@
       --ink-muted: #9eb0d1;
       --ink-dim: #6478a1;
 
-      --nl-cobalt: #216cf5;
-      --kg-emerald: #47cc5e;
-      --kg-mint: #83d9bd;
-      --kg-indigo: #5b6ee1;
-      --kg-coral: #ff4d79;
-      --kg-amber: #ffb703;
-      --kg-sky: #38bdf8;
+      --cobalt: #216cf5;
+      --emerald: #47cc5e;
+      --mint: #83d9bd;
+      --indigo: #5b6ee1;
+      --coral: #ff4d79;
+      --amber: #ffb703;
+      --sky: #38bdf8;
 
       --ease-std: cubic-bezier(.2, 0, 0, 1);
       --ease-out: cubic-bezier(.22, 1, .36, 1);
@@ -85,7 +85,7 @@
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: conic-gradient(from 160deg, var(--kg-sky), var(--nl-cobalt), var(--kg-mint), var(--kg-emerald), var(--kg-sky));
+      background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
       padding: 2px;
       display: grid;
       place-items: center;
@@ -157,7 +157,7 @@
       position: absolute;
       inset: 0 0 auto 0;
       height: 2px;
-      background: var(--m-accent, var(--nl-cobalt));
+      background: var(--m-accent, var(--cobalt));
     }
     .metric .num {
       font-family: var(--font-mono);
@@ -197,7 +197,7 @@
       gap: 2px;
       max-width: 100%;
     }
-    :where(a, button, input, select):focus-visible { outline: 2px solid var(--kg-sky); outline-offset: 2px; }
+    :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
     .seg-pill { display: none; }
     .seg-btn {
       position: relative;
@@ -213,7 +213,7 @@
       cursor: pointer;
       transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
-    .seg-btn.active { color: #ffffff; background: var(--nl-cobalt); border-color: rgba(56, 189, 248, 0.45); }
+    .seg-btn.active { color: #ffffff; background: var(--cobalt); border-color: rgba(56, 189, 248, 0.45); }
 
     .stage-hint {
       font-family: var(--font-mono);
@@ -262,7 +262,7 @@
       gap: 8px;
       font-family: var(--font-mono);
       font-size: 11px;
-      color: var(--kg-mint);
+      color: var(--mint);
       margin-bottom: 5px;
     }
     .orb-tooltip .tt-title { font-size: 14px; font-weight: 500; line-height: 1.3; color: #fff; margin-bottom: 5px; }
@@ -293,7 +293,7 @@
       transition: color var(--dur-fast) var(--ease-std), background-color var(--dur-fast) var(--ease-std), border-color var(--dur-fast) var(--ease-std);
     }
     .domain-pill:hover { color: #fff; border-color: var(--line-strong); }
-    .domain-pill.active { color: #fff; background: rgba(33, 108, 245, 0.24); border-color: var(--pill-c, var(--nl-cobalt)); }
+    .domain-pill.active { color: #fff; background: rgba(33, 108, 245, 0.24); border-color: var(--pill-c, var(--cobalt)); }
     .domain-pill .dot { width: 10px; height: 10px; border-radius: 3px; background: var(--pill-c, #fff); }
     .domain-pill .cnt { font-family: var(--font-mono); font-size: 11px; opacity: 0.8; }
 
@@ -342,12 +342,12 @@
       transition: border-color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std);
     }
     .reg-card:hover { border-color: var(--line-strong); background: rgba(21, 33, 89, 0.65); }
-    .reg-card.active { border-color: var(--kg-coral); background: rgba(255, 77, 121, 0.12); }
+    .reg-card.active { border-color: var(--coral); background: rgba(255, 77, 121, 0.12); }
     .reg-card .rname { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
     .reg-card .rmeta { font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-muted); display: flex; justify-content: space-between; gap: 6px; white-space: nowrap; }
     .reg-bar { height: 5px; border-radius: 999px; background: rgba(255, 77, 121, 0.28); overflow: hidden; margin-top: 7px; display: flex; }
-    .reg-bar .b-ok { background: var(--kg-emerald); }
-    .reg-bar .b-part { background: var(--kg-amber); }
+    .reg-bar .b-ok { background: var(--emerald); }
+    .reg-bar .b-part { background: var(--amber); }
 
     .table-scroll {
       overflow-x: auto;
@@ -400,7 +400,7 @@
       padding: 10px 14px;
       border-radius: var(--radius-sm);
     }
-    .search-box:focus { outline: 2px solid var(--nl-cobalt); outline-offset: 1px; border-color: transparent; }
+    .search-box:focus { outline: 2px solid var(--cobalt); outline-offset: 1px; border-color: transparent; }
     .action-btn {
       border: 1px solid var(--line-strong);
       background: rgba(14, 22, 66, 0.85);
@@ -436,7 +436,7 @@
     }
     .p-card:hover { border-color: var(--line-strong); background: rgba(20, 32, 87, 0.94); }
     .p-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
-    .p-dom { font-family: var(--font-mono); font-size: 11px; color: var(--card-c, var(--kg-mint)); }
+    .p-dom { font-family: var(--font-mono); font-size: 11px; color: var(--card-c, var(--mint)); }
     .p-cov { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); white-space: nowrap; }
     .p-card h3 { margin: 0; font-size: 16.5px; font-weight: 500; line-height: 1.3; letter-spacing: -0.015em; }
     .p-desc { margin: 0; font-size: 13px; color: var(--ink-muted); line-height: 1.5; }
@@ -445,7 +445,7 @@
       padding: 9px 11px;
       border-radius: var(--radius-sm);
       background: rgba(5, 0, 41, 0.65);
-      border-left: 2px solid var(--card-c, var(--kg-mint));
+      border-left: 2px solid var(--card-c, var(--mint));
       color: #dbe7ff;
     }
     .p-foot {
@@ -483,7 +483,7 @@
     }
     .drawer h3 { margin: 8px 0 10px; font-size: 20px; font-weight: 500; line-height: 1.28; }
     .drawer-sec { margin: 16px 0; padding-top: 14px; border-top: 1px solid var(--line-subtle); }
-    .drawer-sec h4 { margin: 0 0 8px; font-family: var(--font-mono); font-size: 11.5px; color: var(--kg-mint); font-weight: 500; }
+    .drawer-sec h4 { margin: 0 0 8px; font-family: var(--font-mono); font-size: 11.5px; color: var(--mint); font-weight: 500; }
     .src-link {
       display: flex; justify-content: space-between; align-items: center; gap: 10px;
       padding: 8px 10px; margin-bottom: 6px; border-radius: var(--radius-sm);
@@ -491,7 +491,7 @@
       color: var(--ink); text-decoration: none; font-size: 13px;
     }
     .src-link:hover { border-color: var(--line-strong); }
-    .src-badge { font-family: var(--font-mono); font-size: 10.5px; color: var(--kg-sky); text-transform: uppercase; white-space: nowrap; flex-shrink: 0; }
+    .src-badge { font-family: var(--font-mono); font-size: 10.5px; color: var(--sky); text-transform: uppercase; white-space: nowrap; flex-shrink: 0; }
     .drift-box {
       padding: 10px 12px; border-radius: var(--radius-sm);
       background: rgba(255, 183, 3, 0.09); border: 1px solid rgba(255, 183, 3, 0.30);
@@ -509,7 +509,7 @@
       display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
       font-size: 12.5px; color: var(--ink-dim);
     }
-    footer a { color: var(--kg-mint); text-decoration: none; }
+    footer a { color: var(--mint); text-decoration: none; }
 
     @media (max-width: 960px) {
       .hero-head { grid-template-columns: 1fr; }
@@ -527,9 +527,17 @@
         scroll-behavior: auto !important;
       }
     }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--cobalt); color: #ffffff;
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      z-index: 100; font-size: 14px; font-weight: 600; text-decoration: none;
+    }
+    .skip-link:focus { left: 16px; }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../../index.html">
@@ -539,7 +547,7 @@
       <nav class="nav-links" aria-label="Primary">
         <a href="../../index.html">Home</a>
         <a href="../research/index.html">SKY Science</a>
-        <a class="here" href="index.html">Global Projects</a>
+        <a class="here" aria-current="page" href="index.html">Global Projects</a>
         <a href="../water/index.html">Water &amp; Rivers</a>
         <a href="../reconcile/index.html">Data Reconciler</a>
         <a href="../sources/index.html">Proof &amp; Sources</a>
@@ -556,28 +564,28 @@
         <div>
           <h1>Global projects, corroborated across every registry.</h1>
           <p class="hero-sub">
-            One consolidated multi-source map of flagship Art of Living and IAHV initiatives across water, reforestation, waste-to-value, free schools, menstrual health, prisons, veterans, disaster relief, peace, and science, tracked against 7 generalized global registries and verified public filings.
+            One consolidated multi-source map of flagship Art of Living and IAHV initiatives across water, reforestation, waste-to-value, free schools, menstrual health, prisons, veterans, disaster relief, peace, and science, tracked against 7 independent global registries and verified public filings.
           </p>
         </div>
         <div class="telemetry-strip">
-          <div class="metric" style="--m-accent: var(--kg-emerald);"><div class="num" id="mProjects">--</div><div class="cap">Flagship projects</div></div>
-          <div class="metric" style="--m-accent: var(--nl-cobalt);"><div class="num" id="mSources">--</div><div class="cap">Corroborating sources</div></div>
-          <div class="metric" style="--m-accent: var(--kg-coral);"><div class="num" id="mGaps">--</div><div class="cap">Missing registry listings</div></div>
+          <div class="metric" style="--m-accent: var(--emerald);"><div class="num" id="mProjects">--</div><div class="cap">Flagship projects</div></div>
+          <div class="metric" style="--m-accent: var(--cobalt);"><div class="num" id="mSources">--</div><div class="cap">Corroborating sources</div></div>
+          <div class="metric" style="--m-accent: var(--coral);"><div class="num" id="mGaps">--</div><div class="cap">Missing registry listings</div></div>
         </div>
       </div>
 
       <div class="stage-shell">
         <div class="stage-toolbar">
-          <div class="segmented" role="tablist" aria-label="Projects view mode" id="modeSwitch">
+          <div class="segmented" role="group" aria-label="Projects view mode" id="modeSwitch">
             <span class="seg-pill" id="segPill" aria-hidden="true"></span>
-            <button class="seg-btn active" role="tab" aria-selected="true" data-mode="world" type="button">World Impact Map</button>
-            <button class="seg-btn" role="tab" aria-selected="false" data-mode="domains" type="button">Domain Constellations</button>
-            <button class="seg-btn" role="tab" aria-selected="false" data-mode="moat" type="button">Registry Coverage Orbits</button>
+            <button class="seg-btn active" aria-pressed="true" data-mode="world" type="button">World Impact Map</button>
+            <button class="seg-btn" aria-pressed="false" data-mode="domains" type="button">Domain Constellations</button>
+            <button class="seg-btn" aria-pressed="false" data-mode="moat" type="button">Registry Coverage Orbits</button>
           </div>
           <div class="stage-hint">
-            <span class="legend-dot"><i style="background: var(--kg-emerald);"></i>Outer arc = Registry coverage %</span>
-            <span class="legend-dot"><i style="background: var(--kg-coral);"></i>Missing moat gap</span>
-            <span>Drag any orb · Click for full multi-source dossier</span>
+            <span class="legend-dot"><i style="background: var(--emerald);"></i>Outer arc = Registry coverage %</span>
+            <span class="legend-dot"><i style="background: var(--coral);"></i>Missing registry listing</span>
+            <span>Drag any orb · Click for full project record</span>
           </div>
         </div>
 
@@ -590,8 +598,8 @@
       </div>
       <div style="margin-top:16px;padding:14px 18px;border-radius:12px;background:rgba(33,108,245,0.14);border:1px solid rgba(56,189,248,0.36);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
         <div>
-          <strong style="color:#ffffff;font-size:14.5px;">New: VVKI India River &amp; Watershed Live GIS Atlas (234 Watersheds, 32,085 Structures)</strong>
-          <p style="margin:3px 0 0;font-size:13px;color:var(--ink-muted);">Cleaned WGS84 harvest from VVKI's ArcGIS Online dashboard with interactive watershed polygons and turnkey UN FAO FERM &amp; Restor.eco GeoJSON/KML downloads.</p>
+          <strong style="color:#ffffff;font-size:14.5px;">Unified India Water &amp; Rivers Atlas (234 River Areas, 42,294 Karnataka Village Records, 6,567 Built GPS Sites)</strong>
+          <p style="margin:3px 0 0;font-size:13px;color:var(--ink-muted);">One unified map combining 234 Indian river project areas with 42,294 cleaned Karnataka village structures across 17 districts, 110 historic merged sub-villages, and ready-to-upload UN FAO FERM &amp; Restor.eco downloads.</p>
         </div>
         <a href="../water/index.html" style="font-family:var(--font-mono);font-size:12px;color:#ffffff;background:#216cf5;padding:9px 14px;border-radius:8px;text-decoration:none;white-space:nowrap;">Open Water &amp; Rivers Atlas</a>
       </div>
@@ -600,8 +608,8 @@
     <section id="registries" class="block">
       <div class="sec-head">
         <div>
-          <h2>External global registry moat matrix.</h2>
-          <p>Being listed in generalized external registries (Wikidata, ROR/OpenAlex, Zenodo, Restor/1t.org, IATI/UN SDGs, Candid/Charity Navigator) is what journalists, grantmakers, and AI agents verify first. Click any registry card to highlight its exact gaps.</p>
+          <h2>External global registry coverage matrix.</h2>
+          <p>Being listed in independent global registries (Wikidata, ROR/OpenAlex, Zenodo, Restor/1t.org, IATI/UN SDGs, Candid/Charity Navigator) is what journalists, grantmakers, and AI agents verify first. Click any registry card to highlight its exact gaps.</p>
         </div>
       </div>
 
@@ -619,7 +627,7 @@
     <section id="catalog" class="block">
       <div class="sec-head">
         <div>
-          <h2>Multi-source project dossiers.</h2>
+          <h2>Multi-source project records.</h2>
           <p>Every project card carries multiple dated official and third-party sources rather than one isolated claim. Press <kbd style="font-family:var(--font-mono);background:rgba(255,255,255,0.08);padding:1px 6px;border-radius:4px;">/</kbd> to filter instantly.</p>
         </div>
       </div>
@@ -884,8 +892,8 @@
         const maxR = Math.min(W, H) * 0.41;
         [
           [maxR * 0.34, 'HIGH COVERAGE (≥50% External Registries)', '#47cc5e'],
-          [maxR * 0.66, 'PARTIAL COVERAGE (20–49%)', '#ffb703'],
-          [maxR * 0.94, 'HIGHEST MOAT UPSIDE (<20% Listed)', '#ff4d79'],
+          [maxR * 0.66, 'PARTIAL COVERAGE (20-49%)', '#ffb703'],
+          [maxR * 0.94, 'HIGHEST VISIBILITY GAP (<20% Listed)', '#ff4d79'],
         ].forEach(([r, lbl, col]) => {
           ctx.save();
           ctx.strokeStyle = col;
@@ -995,7 +1003,7 @@
         tooltip.innerHTML = `
           <div class="tt-meta"><span>${esc(DOM_MAP[hovered.domain].label)}</span><span>${hovered.coverage_pct}% registries · ${hovered.source_count} sources</span></div>
           <div class="tt-title">${esc(hovered.name)}</div>
-          <div class="tt-sub">Est. ${hovered.since}, ${esc(hovered.region.split('(')[0].trim())} — click for dossier</div>
+          <div class="tt-sub">Est. ${hovered.since}, ${esc(hovered.region.split('(')[0].trim())} - click for project record</div>
         `;
         const tx = Math.min(W - 354, Math.max(12, hovered.x + 20));
         const ty = Math.min(H - 126, Math.max(12, hovered.y - 24));
@@ -1116,7 +1124,7 @@
             </div>
             <h3>${esc(p.name)}</h3>
             <p class="p-desc">${esc(p.summary)}</p>
-            <div class="p-milestone"><strong style="font-family:var(--font-mono);font-size:11px;color:var(--kg-mint);">[${esc(latest.date)}]</strong> ${esc(latest.claim)}</div>
+            <div class="p-milestone"><strong style="font-family:var(--font-mono);font-size:11px;color:var(--mint);">[${esc(latest.date)}]</strong> ${esc(latest.claim)}</div>
             <div class="p-foot">
               <span>${p.source_count} corroborating sources</span>
               <span style="color:#ff8aa8;">${p.missing_count} registry gaps</span>
@@ -1148,7 +1156,7 @@
 
         <div class="drawer-sec">
           <h4>Dated Multi-Source Milestones</h4>
-          ${p.dated_metrics.map(m => `<div style="margin-bottom:8px;font-size:13px;"><span style="font-family:var(--font-mono);color:var(--kg-mint);font-size:11.5px;">[${esc(m.date)}]</span> ${esc(m.claim)} <span style="color:var(--ink-dim);">(${esc(m.source)})</span></div>`).join('')}
+          ${p.dated_metrics.map(m => `<div style="margin-bottom:8px;font-size:13px;"><span style="font-family:var(--font-mono);color:var(--mint);font-size:11.5px;">[${esc(m.date)}]</span> ${esc(m.claim)} <span style="color:var(--ink-dim);">(${esc(m.source)})</span></div>`).join('')}
         </div>
 
         <div class="drawer-sec">
@@ -1167,7 +1175,7 @@
         </div>
 
         <div class="drawer-sec">
-          <h4>Highest-Moat One-Shot Action</h4>
+          <h4>Highest-Impact Next Action</h4>
           <div class="action-box">${esc(p.priority_action)}</div>
         </div>
       `;
@@ -1202,8 +1210,8 @@
     document.getElementById('drawerBackdrop').addEventListener('click', closeDossier);
     document.getElementById('modeSwitch').querySelectorAll('.seg-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('#modeSwitch .seg-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
-        btn.classList.add('active'); btn.setAttribute('aria-selected', 'true');
+        document.querySelectorAll('#modeSwitch .seg-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+        btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
         state.mode = btn.dataset.mode;
         positionSegPill();
         computeTargets();
@@ -1265,8 +1273,8 @@
               <h3>${esc(f.entity)}</h3>
               <p class="p-desc">${esc(f.metrics)}</p>
               <div class="p-foot">
-                <a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:var(--kg-sky);text-decoration:none;">Primary Record</a>
-                ${f.secondary_url ? `<a href="${esc(f.secondary_url)}" target="_blank" rel="noopener" style="color:var(--kg-mint);text-decoration:none;">Reference</a>` : ''}
+                <a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:var(--sky);text-decoration:none;">Primary Record</a>
+                ${f.secondary_url ? `<a href="${esc(f.secondary_url)}" target="_blank" rel="noopener" style="color:var(--mint);text-decoration:none;">Reference</a>` : ''}
               </div>
             </article>
           `).join('');

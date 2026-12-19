@@ -12,6 +12,13 @@
   <link rel="stylesheet" href="../templates/multi-city-chapter/tokens.css" />
   <style>
     :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--cobalt); color: #ffffff;
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      z-index: 100; font-size: 14px; font-weight: 600; text-decoration: none;
+    }
+    .skip-link:focus { left: 16px; }
     .container { max-width: 1380px; margin: 0 auto; padding: 0 24px 72px; }
 
     .hero { padding: 34px 0 24px; }
@@ -235,6 +242,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../index.html">
@@ -249,13 +257,13 @@
         <a href="../site/reconcile/index.html">Data Reconciler</a>
         <a href="../site/sources/index.html">Proof &amp; Sources</a>
         <a href="../site/channels/index.html">YouTube Reach</a>
-        <a class="here" href="index.html">Open Source</a>
+        <a class="here" aria-current="page" href="index.html">Open Source</a>
         <a href="../site/start-here/index.html">Start Here</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <section class="hero">
       <div class="hero-head">
         <div>

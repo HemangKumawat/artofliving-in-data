@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T12:51:57Z",
+  "generated_utc": "2026-12-19T22:07:06Z",
   "organization": "Vyakti Vikas Kendra India (VVKI) — The Art of Living River Rejuvenation Projects",
   "official_dashboard": "https://www.arcgis.com/apps/dashboards/4cd93085dcf14263a9616e872a74a4d7",
   "storymap": "https://storymaps.arcgis.com/stories/e0838ab9b8ef477fb7b408baad4c6237",
@@ -29,22 +29,22 @@
       {
         "file": "02-pilot-kumudvathi-karnataka.geojson",
         "status": "Ongoing / Implemented",
-        "structures_implemented": 2295
+        "structures_implemented": 2321
       },
       {
         "file": "03-pilot-palar-karnataka.geojson",
         "status": "Ongoing / Implemented",
-        "structures_implemented": 1398
+        "structures_implemented": 1570
       },
       {
         "file": "04-pilot-noyyal-tamilnadu.geojson",
         "status": "Ongoing / Implemented",
-        "structures_implemented": 108
+        "structures_implemented": 366
       },
       {
         "file": "01-pilot-implemented-watersheds.geojson",
         "status": "Ongoing / Implemented",
-        "watersheds_with_implemented_work": 38
+        "watersheds_with_implemented_work": 32
       },
       {
         "file": "00-all-234-watersheds-clean.geojson",

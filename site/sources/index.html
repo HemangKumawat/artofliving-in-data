@@ -65,8 +65,15 @@
       color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14.5px; letter-spacing: -0.01em;
     }
     :where(a, button, input, select):focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--cobalt); color: #ffffff;
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      z-index: 100; font-size: 14px; font-weight: 600;
+    }
+    .skip-link:focus { left: 16px; }
     .brand-mark {
-      width: 24px; height: 24px; border-radius: 50%;
+      width: 26px; height: 26px; border-radius: 50%;
       background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
       padding: 2px; display: grid; place-items: center;
     }
@@ -222,9 +229,17 @@
       .topbar-inner { padding: 10px 14px; }
       .container { padding: 0 14px 44px; }
     }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../../index.html">
@@ -237,7 +252,7 @@
         <a href="../projects/index.html">Global Projects</a>
         <a href="../water/index.html">Water &amp; Rivers</a>
         <a href="../reconcile/index.html">Data Reconciler</a>
-        <a class="here" href="index.html">Proof &amp; Sources</a>
+        <a class="here" aria-current="page" href="index.html">Proof &amp; Sources</a>
         <a href="../channels/index.html">YouTube Reach</a>
         <a href="../../registry/index.html">Open Source</a>
         <a href="../start-here/index.html">Start Here</a>
@@ -245,7 +260,7 @@
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <section class="hero">
       <div class="hero-head">
         <div>
