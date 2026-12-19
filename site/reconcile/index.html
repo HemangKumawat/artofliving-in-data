@@ -1,0 +1,1800 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Water &amp; Village Data Reconciler · Art of Living in Data</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050029' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23216cf5'/%3E%3C/svg%3E" />
+  <meta name="description" content="Zero-server Rust WebAssembly workbook reconciler: splits clubbed MGNREGA water-structure rows, aligns Indian village spellings side-by-side against official LGD (Dec 2026) and Census 2011/2001 tables, flags cross-tab gaps, and extracts embedded GPS points locally in your browser." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-void: #050029;
+      --bg-deep: #090e33;
+      --bg-panel: #0e1642;
+      --bg-panel-hi: #142057;
+      --line-subtle: rgba(131, 217, 189, 0.16);
+      --line-strong: rgba(56, 189, 248, 0.46);
+      --ink: #f8fafc;
+      --ink-muted: #a6b7d6;
+      --ink-dim: #7b8fb8;
+      --cobalt: #216cf5;
+      --sky: #38bdf8;
+      --mint: #83d9bd;
+      --emerald: #47cc5e;
+      --amber: #ffb703;
+      --coral: #ff4d79;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(1100px 620px at 82% -10%, rgba(33, 108, 245, 0.24), transparent 62%),
+        radial-gradient(880px 540px at 12% 14%, rgba(56, 189, 248, 0.13), transparent 58%),
+        var(--bg-void);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      accent-color: var(--sky);
+    }
+
+    ::selection { background: rgba(56, 189, 248, 0.28); color: #ffffff; }
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { color: #ffffff; text-decoration: underline; }
+    :where(a, button, input, select, summary, [tabindex]):focus-visible {
+      outline: 2px solid var(--sky);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--cobalt);
+      color: #ffffff;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      z-index: 100;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .skip-link:focus { left: 16px; }
+
+    /* Shared Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(5, 0, 41, 0.92);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .topbar-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: -0.015em;
+    }
+    .brand:hover { text-decoration: none; color: #ffffff; }
+    .brand-mark {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: conic-gradient(from 160deg, var(--sky), var(--cobalt), var(--mint), var(--emerald), var(--sky));
+      padding: 2px;
+      display: grid;
+      place-items: center;
+      transition: transform 500ms var(--ease-out);
+    }
+    .brand:hover .brand-mark { transform: rotate(90deg); }
+    .brand-mark span {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--bg-void);
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color 160ms var(--ease-out), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+    .nav-links a:hover {
+      color: #ffffff;
+      background-color: rgba(33, 108, 245, 0.16);
+      border-color: rgba(56, 189, 248, 0.28);
+      text-decoration: none;
+    }
+    .nav-links a.here {
+      color: #ffffff;
+      background-color: rgba(33, 108, 245, 0.26);
+      border-color: var(--line-strong);
+    }
+
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    /* Header & Privacy Bar */
+    .page-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 20px;
+    }
+    .page-head h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 1.25rem + 1.6vw, 2.45rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.028em;
+      color: #ffffff;
+    }
+    .page-lead {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      max-width: 68ch;
+    }
+    .privacy-card {
+      background: var(--bg-panel);
+      border: 1px solid rgba(71, 204, 94, 0.34);
+      border-left: 3px solid var(--emerald);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .privacy-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #d8fbe0;
+    }
+    .privacy-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+    .engine-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--mint);
+    }
+
+    /* Dropzone + Local Workspace Controls */
+    .intake-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .dropzone {
+      background: var(--bg-deep);
+      border: 1.5px dashed rgba(56, 189, 248, 0.45);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+      transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+      cursor: pointer;
+    }
+    .dropzone:hover, .dropzone.dragover {
+      border-color: var(--sky);
+      background-color: rgba(33, 108, 245, 0.1);
+    }
+    .drop-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #ffffff;
+      margin: 0;
+    }
+    .drop-sub {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+    .drop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 2px;
+    }
+    .file-input-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .session-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .session-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .session-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+      margin: 0;
+    }
+    .mode-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(131, 217, 189, 0.12);
+      border: 1px solid var(--line-subtle);
+      color: var(--ink-muted);
+    }
+    .mode-tag.persisted {
+      color: #d8fbe0;
+      border-color: rgba(71, 204, 94, 0.45);
+      background: rgba(71, 204, 94, 0.14);
+    }
+    .toggle-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .toggle-row input {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      flex: 0 0 auto;
+      cursor: pointer;
+    }
+    .toggle-help {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .session-select-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .session-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Buttons & Inputs */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--cobalt);
+      color: #ffffff;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      min-height: 38px;
+      text-decoration: none;
+      transition: background-color 150ms var(--ease-out);
+    }
+    .btn-primary:hover { background-color: #2c78ff; color: #ffffff; text-decoration: none; }
+    .btn-primary:disabled { opacity: 0.48; cursor: not-allowed; }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--bg-deep);
+      color: var(--ink);
+      border: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      min-height: 36px;
+      text-decoration: none;
+      transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+    }
+    .btn-secondary:hover {
+      border-color: var(--line-strong);
+      background-color: rgba(33, 108, 245, 0.18);
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .btn-secondary:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-danger {
+      color: #ffc2d1;
+      border-color: rgba(255, 77, 121, 0.36);
+    }
+    .btn-danger:hover {
+      border-color: var(--coral);
+      background-color: rgba(255, 77, 121, 0.16);
+    }
+
+    .ctrl-input, .ctrl-select {
+      background: var(--bg-deep);
+      color: var(--ink);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-sm);
+      padding: 8px 11px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      min-height: 36px;
+    }
+    .ctrl-input::placeholder { color: var(--ink-dim); }
+    .ctrl-select { font-family: var(--font-mono); font-size: 12px; }
+
+    /* Status Progress Banner */
+    .status-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--bg-panel);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 13.5px;
+    }
+    .status-banner.visible { display: flex; }
+    .status-banner.error { border-color: var(--coral); color: #ffd4df; }
+    .progress-bar {
+      width: 180px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(131, 217, 189, 0.16);
+      overflow: hidden;
+      flex: 0 0 auto;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      background: var(--sky);
+      transform-origin: left center;
+      transition: transform 240ms var(--ease-out);
+    }
+
+    /* Results Workbench */
+    .results-root { display: none; }
+    .results-root.visible { display: block; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .kpi {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      border-top: 2px solid var(--accent, var(--sky));
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+    .kpi-num {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+    .kpi-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-dim);
+      margin-top: 2px;
+    }
+
+    .export-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--bg-deep);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+    }
+    .export-info {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .export-info strong { color: #ffffff; }
+    .export-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Workbench Tabs */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--line-subtle);
+      padding-bottom: 10px;
+    }
+    .tab-btn {
+      background: transparent;
+      color: var(--ink-muted);
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      padding: 8px 14px;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 140ms var(--ease-out), color 140ms var(--ease-out), border-color 140ms var(--ease-out);
+    }
+    .tab-btn:hover { color: #ffffff; background: rgba(33, 108, 245, 0.14); }
+    .tab-btn.active {
+      color: #ffffff;
+      background: rgba(33, 108, 245, 0.24);
+      border-color: var(--line-strong);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Filters & Table */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .filter-count {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .table-panel {
+      background: var(--bg-deep);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .table-scroll { overflow-x: auto; }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    table.data-table th {
+      text-align: left;
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: rgba(5, 0, 41, 0.78);
+      border-bottom: 1px solid var(--line-subtle);
+      white-space: nowrap;
+    }
+    table.data-table th.lgd-col {
+      background: rgba(22, 101, 52, 0.42);
+      color: #d8fbe0;
+    }
+    table.data-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid rgba(131, 217, 189, 0.1);
+      vertical-align: top;
+    }
+    table.data-table td.lgd-col {
+      background: rgba(71, 204, 94, 0.06);
+    }
+    table.data-table td.warn-col {
+      background: rgba(255, 183, 3, 0.08);
+    }
+    table.data-table tbody tr:last-child td { border-bottom: 0; }
+    table.data-table tbody tr:hover td { background-color: rgba(33, 108, 245, 0.1); }
+    .num-cell {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .mono-sm {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+    .jump-btn {
+      background: rgba(33, 108, 245, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--sky);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .jump-btn:hover { background: var(--cobalt); color: #ffffff; }
+
+    .status-chip {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      border: 1px solid var(--line-subtle);
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+    .status-chip.ok { color: #c7f9d1; border-color: rgba(71, 204, 94, 0.42); background: rgba(71, 204, 94, 0.12); }
+    .status-chip.rename { color: #bae6fd; border-color: rgba(56, 189, 248, 0.48); background: rgba(56, 189, 248, 0.14); }
+    .status-chip.warn { color: #ffe7a3; border-color: rgba(255, 183, 3, 0.46); background: rgba(255, 183, 3, 0.14); }
+    .status-chip.override { color: #e9d5ff; border-color: rgba(167, 139, 250, 0.5); background: rgba(167, 139, 250, 0.16); }
+
+    .override-btn {
+      background: transparent;
+      border: 1px solid var(--line-subtle);
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 3px 7px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+    .override-btn:hover { border-color: var(--sky); color: #ffffff; }
+
+    .pager {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-top: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* Row Jump Inspector Drawer */
+    .drawer {
+      display: none;
+      margin-top: 16px;
+      background: var(--bg-panel);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+    .drawer.open { display: block; }
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .drawer-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+      margin: 0;
+    }
+
+    /* Two-column breakdown grids */
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .panel-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #ffffff;
+      margin: 0 0 10px;
+    }
+
+    /* Native CLI & Ground Truth Reference Section (Always visible below workbench) */
+    .ref-section {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+      gap: 18px;
+    }
+    .ref-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+    .ref-card h2 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    .ref-card p {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .code-line {
+      display: block;
+      background: var(--bg-void);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--mint);
+      overflow-x: auto;
+      margin: 8px 0 12px;
+    }
+
+    footer {
+      max-width: 1380px;
+      margin: 24px auto 0;
+      padding: 20px 24px 36px;
+      border-top: 1px solid var(--line-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--ink-dim);
+    }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    @media (max-width: 1120px) {
+      .page-head, .intake-grid, .ref-section, .split-grid { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 680px) {
+      .topbar { position: static; }
+      .topbar-inner { padding: 10px 14px; gap: 8px; }
+      .nav-links { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; }
+      .nav-links a { flex: 0 0 auto; white-space: nowrap; }
+      .container { padding: 16px 14px 48px; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ctrl-input, .ctrl-select { font-size: 16px; width: 100%; }
+      .filter-group { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-workbench">Skip to reconciler workbench</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Art of Living in Data</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../index.html">Home</a>
+        <a href="../research/index.html">SKY Science</a>
+        <a href="../projects/index.html">Global Projects</a>
+        <a href="../water/index.html">Water &amp; Rivers</a>
+        <a class="here" href="index.html" aria-current="page">Data Reconciler</a>
+        <a href="../sources/index.html">Proof &amp; Sources</a>
+        <a href="../channels/index.html">YouTube Reach</a>
+        <a href="../../registry/index.html">Open Source</a>
+        <a href="../start-here/index.html">Start Here</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-workbench" class="container">
+    <section class="page-head">
+      <div>
+        <h1>Indian Water &amp; Village Data Reconciler</h1>
+        <p class="page-lead">
+          Deterministic Rust WebAssembly bench for field MGNREGA and watershed spreadsheets: splits clubbed structure rows cleanly, reconciles village spellings side-by-side against official LGD (Dec 2026) and Census 2011/2001 tables, flags missing cross-tab rows and duplicate work codes, and extracts embedded GPS coordinates.
+        </p>
+      </div>
+      <div class="privacy-card" role="note" aria-label="Zero-server privacy guarantee">
+        <div class="privacy-title">100% Client-Side WebAssembly: Zero Server Upload</div>
+        <p class="privacy-note">
+          Every Excel workbook is parsed, reconciled, and exported strictly inside your browser's local memory. Nothing is sent to any server, cloud API, or external endpoint.
+        </p>
+        <div class="engine-meta" id="engineMeta">
+          <span id="wasmState">Engine: loading Rust WASM...</span>
+          <span id="gazState">Reference: Karnataka LGD Dec 2026 + Census 2011/2001 (30,778 rows)</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="intake-grid" aria-label="Workbook upload and local workspace controls">
+      <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Drop an Excel .xlsx workbook here or click to choose a file">
+        <h2 class="drop-title">Drop an .xlsx workbook here to reconcile locally</h2>
+        <p class="drop-sub">
+          Supports multi-sheet MGNREGA / VVKI water workbooks (up to 100k+ rows). Splits paired entries like "Boulder check and Recharge well", removes invisible zero-width spaces, matches villages inside their Gram Panchayat, and generates a 5-tab Excel workbook with clickable jump links.
+        </p>
+        <div class="drop-actions">
+          <button type="button" class="btn-primary" id="chooseXlsxBtn">Choose .xlsx Workbook</button>
+          <button type="button" class="btn-secondary" id="chooseGazBtn">Load Custom / All-India LGD (.tsv.gz)</button>
+          <input type="file" id="xlsxFileInput" class="file-input-hidden" accept=".xlsx,.xlsm" />
+          <input type="file" id="gazFileInput" class="file-input-hidden" accept=".gz,.tsv.gz" />
+        </div>
+      </div>
+
+      <aside class="session-panel" aria-label="Browser local session persistence">
+        <div class="session-head">
+          <h2 class="session-title">Browser Workspace</h2>
+          <span class="mode-tag" id="storageBadge">Private / Ephemeral</span>
+        </div>
+        <label class="toggle-row" for="persistToggle">
+          <input type="checkbox" id="persistToggle" />
+          <span>
+            <strong>Remember workspace in this browser</strong>
+            <span class="toggle-help">Opt-in IndexedDB storage. Keeps reconciled reports and manual village overrides across browser restarts on this device only. Uncheck to wipe on tab close.</span>
+          </span>
+        </label>
+        <div class="session-select-row" id="savedSessionRow" style="display:none;">
+          <label for="savedSessionSelect" class="mono-sm">Saved:</label>
+          <select id="savedSessionSelect" class="ctrl-select" style="flex:1;min-width:140px;" aria-label="Switch saved browser session"></select>
+        </div>
+        <div class="session-btns">
+          <button type="button" class="btn-secondary" id="exportSessionBtn" disabled>Export Session .json</button>
+          <button type="button" class="btn-secondary" id="importSessionBtn">Import Session .json</button>
+          <button type="button" class="btn-secondary btn-danger" id="wipeStorageBtn">Clear Local Storage</button>
+          <input type="file" id="sessionImportInput" class="file-input-hidden" accept=".json" />
+        </div>
+      </aside>
+    </section>
+
+    <div class="status-banner" id="statusBanner" role="status" aria-live="polite">
+      <span id="statusText">Ready.</span>
+      <div class="progress-bar" id="progressBar" aria-hidden="true">
+        <div class="progress-fill" id="progressFill" style="transform:scaleX(0.35);"></div>
+      </div>
+    </div>
+
+    <section class="results-root" id="resultsRoot" aria-label="Reconciliation results">
+      <div class="kpi-grid">
+        <div class="kpi" style="--accent: var(--sky);">
+          <div class="kpi-num" id="kpiRaw">-</div>
+          <div class="kpi-label">Raw master rows</div>
+          <div class="kpi-sub" id="kpiSheet">-</div>
+        </div>
+        <div class="kpi" style="--accent: var(--emerald);">
+          <div class="kpi-num" id="kpiTotal">-</div>
+          <div class="kpi-label">Reconciled structures</div>
+          <div class="kpi-sub" id="kpiClubbed">Waiting for workbook</div>
+        </div>
+        <div class="kpi" style="--accent: var(--mint);">
+          <div class="kpi-num" id="kpiLgdPct">-</div>
+          <div class="kpi-label">LGD village match</div>
+          <div class="kpi-sub" id="kpiLgdCount">Pending match run</div>
+        </div>
+        <div class="kpi" style="--accent: var(--amber);">
+          <div class="kpi-num" id="kpiMissing">-</div>
+          <div class="kpi-label">Missing tab rows</div>
+          <div class="kpi-sub">District tabs vs master</div>
+        </div>
+        <div class="kpi" style="--accent: var(--coral);">
+          <div class="kpi-num" id="kpiDups">-</div>
+          <div class="kpi-label">Duplicate work IDs</div>
+          <div class="kpi-sub" id="kpiDupExtra">Pending check</div>
+        </div>
+        <div class="kpi" style="--accent: var(--cobalt);">
+          <div class="kpi-num" id="kpiGps">-</div>
+          <div class="kpi-label">Embedded GPS points</div>
+          <div class="kpi-sub" id="kpiUnicode">Pending check</div>
+        </div>
+      </div>
+
+      <div class="export-strip">
+        <div class="export-info">
+          Active workbook: <strong id="activeFileName">-</strong>
+          <span class="mono-sm" id="activeRunMeta"></span>
+        </div>
+        <div class="export-actions">
+          <button type="button" class="btn-primary" id="dlXlsxBtn">Download 5-Tab Reconciled .xlsx</button>
+          <button type="button" class="btn-secondary" id="dlGeojsonBtn">Download GPS .geojson</button>
+          <button type="button" class="btn-secondary" id="dlJsonBtn">Download Report .json</button>
+        </div>
+      </div>
+
+      <div class="tab-bar" role="tablist" aria-label="Reconciliation views">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="names">Name Reconciliation (LGD Primary)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="structures">Structures &amp; Districts</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="audit">Audit Flags</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="method">Sources &amp; Rules</button>
+      </div>
+
+      <!-- TAB 1: NAME RECONCILIATION -->
+      <div class="tab-panel active" id="panel-names" role="tabpanel">
+        <div class="filter-bar">
+          <div class="filter-group">
+            <select id="filterLevel" class="ctrl-select" aria-label="Filter administrative level">
+              <option value="ALL">All Levels</option>
+              <option value="District">District</option>
+              <option value="Taluk">Taluk</option>
+              <option value="Gram Panchayat">Gram Panchayat</option>
+              <option value="Village" selected>Village</option>
+            </select>
+            <select id="filterStatus" class="ctrl-select" aria-label="Filter reconciliation status">
+              <option value="ALL">All Match Statuses</option>
+              <option value="MATCHED">Matched to LGD</option>
+              <option value="UNMATCHED">Unmatched (Needs Review)</option>
+              <option value="RENAMED">Gazette Rename / Split / Note</option>
+              <option value="VARIANTS">Grouped Spelling Variants</option>
+              <option value="OVERRIDDEN">Manually Overridden</option>
+            </select>
+            <input type="search" id="filterSearch" class="ctrl-input" placeholder="Search raw name, LGD name, GP, taluk, or code..." style="min-width:260px;" aria-label="Search place names" />
+          </div>
+          <div class="filter-count" id="nameFilterCount">0 entries</div>
+        </div>
+
+        <div class="table-panel">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Level</th>
+                  <th>Raw Name in File</th>
+                  <th>Jump to Cell</th>
+                  <th class="num-cell">Rows</th>
+                  <th>Mild Variants Grouped</th>
+                  <th>Hierarchy</th>
+                  <th class="lgd-col">Official LGD [Primary, Dec 2026]</th>
+                  <th class="lgd-col">LGD Code</th>
+                  <th class="lgd-col">Local Script</th>
+                  <th>Census 2011</th>
+                  <th>Census 2001</th>
+                  <th>Status &amp; Gazette Note</th>
+                </tr>
+              </thead>
+              <tbody id="nameTableBody"></tbody>
+            </table>
+          </div>
+          <div class="pager">
+            <span id="pagerInfo">Page 1 of 1</span>
+            <div style="display:flex;gap:8px;">
+              <button type="button" class="btn-secondary" id="prevPageBtn">Previous</button>
+              <button type="button" class="btn-secondary" id="nextPageBtn">Next</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="drawer" id="jumpDrawer" aria-live="polite">
+          <div class="drawer-head">
+            <h3 class="drawer-title" id="jumpDrawerTitle">Row Inspector</h3>
+            <button type="button" class="btn-secondary" id="closeDrawerBtn">Close Inspector</button>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Source Row</th>
+                  <th>Source Cell</th>
+                  <th>Split #</th>
+                  <th>Canonical Structure</th>
+                  <th>Raw Col K</th>
+                  <th class="lgd-col">LGD District</th>
+                  <th class="lgd-col">LGD Taluk</th>
+                  <th class="lgd-col">LGD GP</th>
+                  <th class="lgd-col">LGD Village</th>
+                  <th>Work ID</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="jumpDrawerBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: STRUCTURES & DISTRICTS -->
+      <div class="tab-panel" id="panel-structures" role="tabpanel">
+        <div class="split-grid">
+          <div>
+            <h3 class="panel-title">Canonical Structure Types (Post-Split)</h3>
+            <div class="table-panel">
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead><tr><th>Canonical Structure</th><th class="num-cell">Split Count</th><th class="num-cell">Share</th></tr></thead>
+                  <tbody id="structTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="panel-title">Official LGD Districts (Dec 2026)</h3>
+            <div class="table-panel">
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead><tr><th class="lgd-col">Official LGD District</th><th class="num-cell">Split Structures</th><th class="num-cell">Share</th></tr></thead>
+                  <tbody id="distTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="split-grid">
+          <div>
+            <h3 class="panel-title">Work Status (Normalized)</h3>
+            <div class="table-panel">
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead><tr><th>Status</th><th class="num-cell">Structures</th></tr></thead>
+                  <tbody id="statusTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="panel-title">Financial Year Timeline</h3>
+            <div class="table-panel">
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead><tr><th>Financial Year</th><th class="num-cell">Structures</th></tr></thead>
+                  <tbody id="yearTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: AUDIT FLAGS -->
+      <div class="tab-panel" id="panel-audit" role="tabpanel">
+        <h3 class="panel-title">1. Cross-Tab Discrepancies (District Tabs vs Master Sheet)</h3>
+        <div class="table-panel" style="margin-bottom:18px;">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>District Tab</th>
+                  <th class="num-cell">Tab Rows</th>
+                  <th class="num-cell">Master Rows</th>
+                  <th class="num-cell">Delta Missing</th>
+                  <th>Finding</th>
+                </tr>
+              </thead>
+              <tbody id="tabDiffBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <h3 class="panel-title">2. Duplicate MGNREGA Work IDs (Top 100 Groups)</h3>
+        <div class="table-panel" style="margin-bottom:18px;">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>MGNREGA Work ID</th>
+                  <th class="num-cell">Occurrences</th>
+                  <th>First Cell</th>
+                  <th>Sample Cells</th>
+                  <th>LGD District</th>
+                  <th>Raw Col K</th>
+                </tr>
+              </thead>
+              <tbody id="dupWorkBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <h3 class="panel-title">3. Invisible Unicode Characters Cleaned (Sample)</h3>
+        <div class="table-panel">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr><th>Cell</th><th>Cleaned Text</th><th>Diagnostic</th></tr>
+              </thead>
+              <tbody id="unicodeBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: METHODOLOGY -->
+      <div class="tab-panel" id="panel-method" role="tabpanel">
+        <div class="table-panel">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Priority</th>
+                  <th>Official Source</th>
+                  <th>Currency</th>
+                  <th>Role in Reconciliation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="status-chip ok">1. Primary</span></td>
+                  <td><strong>Local Government Directory (LGD)</strong>, Ministry of Panchayati Raj</td>
+                  <td class="mono-sm">Dec 2026 live snapshot</td>
+                  <td>Statutory ground truth for all Indian states, districts, subdistricts (taluks), Gram Panchayats, and 677,843 revenue villages. Reflects May 2025 Ramanagara to Bengaluru South rename and Oct 2021 Vijayanagara split.</td>
+                </tr>
+                <tr>
+                  <td><span class="status-chip rename">2. Historical</span></td>
+                  <td><strong>Census of India 2011 &amp; 2001</strong> (DataMeet crosswalk)</td>
+                  <td class="mono-sm">2011 / 2001 statutory codes</td>
+                  <td>Preserves legacy village spellings and 6-digit Census codes side-by-side when older MGNREGA sheets predate 2014-2025 gazette renames.</td>
+                </tr>
+                <tr>
+                  <td><span class="status-chip">3. Gazette Ledger</span></td>
+                  <td><strong>State Gazette Rename &amp; Split Ledger</strong></td>
+                  <td class="mono-sm">2007-2025 notifications</td>
+                  <td>Explicitly distinguishes official government renames and taluk/district splits from data-entry typos (e.g. Mysore to Mysuru, Ramanagara to Bengaluru South, Arakera taluk split from Devadurga).</td>
+                </tr>
+                <tr>
+                  <td><span class="status-chip">4. Invariant</span></td>
+                  <td><strong>Structure Conservation Law</strong></td>
+                  <td class="mono-sm">Deterministic Rust check</td>
+                  <td><code>total_split_structures == raw_master_rows + extra_structures_from_splits</code>. Splits paired entries (e.g. "Boulder check &amp; Recharge well") into atomic single-structure rows without dropping a single parent record.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ref-section" aria-label="Offline Desktop Binaries and Ground-Truth Architecture">
+      <div class="ref-card">
+        <h2>Offline Desktop Binaries (Windows &amp; Omarchy / Linux)</h2>
+        <p>
+          Need to batch-process dozens of district workbooks offline on a field laptop with zero browser memory limits? Download the standalone Rust CLI compiled from the exact same codebase: zero runtime dependencies, embedded Karnataka LGD + Census 2011/2001 gazetteer, and optional <code>--gazetteer</code> flag for All-India (694,995 GP-village rows).
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+          <a class="btn-primary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/tag/reconciler-v0.1.0" target="_blank" rel="noopener">Download Windows .exe &amp; Linux CLI (v0.1.0)</a>
+          <a class="btn-secondary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/download/reconciler-v0.1.0/aol-water-reconcile-windows-x86_64.exe" target="_blank" rel="noopener">Windows x64 (.exe)</a>
+          <a class="btn-secondary" href="https://github.com/HemangKumawat/artofliving-in-data/releases/download/reconciler-v0.1.0/aol-water-reconcile-linux-x86_64" target="_blank" rel="noopener">Omarchy / Linux x64 (static)</a>
+        </div>
+        <code class="code-line">./aol-water-reconcile-linux-x86_64 "Karnataka-Water-Data.xlsx" --out-dir ./reconciled</code>
+      </div>
+
+      <div class="ref-card">
+        <h2>What the Reconciled 5-Tab Excel Workbook Contains</h2>
+        <p>
+          Every export is self-contained and ready for Excel, LibreOffice, or Google Sheets import:
+        </p>
+        <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--ink-muted);display:flex;flex-direction:column;gap:5px;">
+          <li><strong>Reconciled_Summary:</strong> KPI counts, structure breakdown, LGD district totals, status and year tables.</li>
+          <li><strong>Name_Reconciliation:</strong> Raw name, clickable jump links to original and split rows, grouped spelling variants, side-by-side LGD [Primary], Kannada script, Census 2011/2001, and Gazette notes.</li>
+          <li><strong>Split_Structures_Clean:</strong> Atomic 1-structure-per-row table with canonical types, LGD codes, duplicate flags, and WGS84 lat/lon.</li>
+          <li><strong>Audit_Flags:</strong> Missing district-tab rows and duplicate MGNREGA Work IDs.</li>
+          <li><strong>Source_Master_Original:</strong> Exact untouched copy of the master sheet preserving original cell coordinates.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Art of Living in Data · Pure Rust WebAssembly Reconciler (LGD Dec 2026 + Census 2011/2001)</span>
+    <div class="foot-links">
+      <a href="../../index.html">Home</a>
+      <a href="../water/index.html">Water &amp; Rivers GIS Atlas</a>
+      <a href="../../llms.txt">llms.txt</a>
+      <a href="../sources/index.html">Proof &amp; Sources</a>
+    </div>
+  </footer>
+
+  <script type="module">
+    import initWasm, {
+      reconcile_xlsx,
+      load_custom_gazetteer_gz,
+      get_reconciled_xlsx,
+      get_extracted_geojson,
+      get_split_rows_window,
+      clear_memory,
+    } from './wasm/reconcile_wasm.js';
+
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[m]));
+    const fmt = (n) => Number(n || 0).toLocaleString('en-US');
+
+    // IndexedDB persistence (strictly opt-in via #persistToggle)
+    const DB_NAME = 'aol_water_reconcile_workspace_v1';
+    const STORE_NAME = 'sessions';
+    const PREF_KEY = 'aol_reconcile_persist_enabled';
+
+    function openWorkspaceDb() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            db.createObjectStore(STORE_NAME, { keyPath: 'id' });
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function dbPutSession(session) {
+      const db = await openWorkspaceDb();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        tx.objectStore(STORE_NAME).put(session);
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+
+    async function dbListSessions() {
+      const db = await openWorkspaceDb();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readonly');
+        const req = tx.objectStore(STORE_NAME).getAll();
+        req.onsuccess = () => {
+          const items = (req.result || []).sort((a, b) => (b.savedAt || '').localeCompare(a.savedAt || ''));
+          resolve(items);
+        };
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function dbClearAll() {
+      const db = await openWorkspaceDb();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        tx.objectStore(STORE_NAME).clear();
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+
+    // Application state
+    let wasmReady = false;
+    let activeSession = null; // { id, fileName, savedAt, durationMs, report, overrides: {} }
+    let hasLiveWasmBuffers = false;
+    let filteredNames = [];
+    let currentPage = 1;
+    const PAGE_SIZE = 50;
+
+    // DOM handles
+    const el = (id) => document.getElementById(id);
+    const wasmState = el('wasmState');
+    const gazState = el('gazState');
+    const dropzone = el('dropzone');
+    const xlsxInput = el('xlsxFileInput');
+    const gazInput = el('gazFileInput');
+    const persistToggle = el('persistToggle');
+    const storageBadge = el('storageBadge');
+    const savedSessionRow = el('savedSessionRow');
+    const savedSessionSelect = el('savedSessionSelect');
+    const exportSessionBtn = el('exportSessionBtn');
+    const importSessionBtn = el('importSessionBtn');
+    const sessionImportInput = el('sessionImportInput');
+    const wipeStorageBtn = el('wipeStorageBtn');
+    const statusBanner = el('statusBanner');
+    const statusText = el('statusText');
+    const progressBar = el('progressBar');
+    const progressFill = el('progressFill');
+    const resultsRoot = el('resultsRoot');
+
+    function setStatus(msg, { isError = false, progress = null } = {}) {
+      statusBanner.classList.add('visible');
+      statusBanner.classList.toggle('error', isError);
+      statusText.textContent = msg;
+      if (progress === null) {
+        progressBar.style.display = 'none';
+      } else {
+        progressBar.style.display = 'block';
+        progressFill.style.transform = `scaleX(${Math.max(0.05, Math.min(1, progress))})`;
+      }
+    }
+
+    function hideStatus() {
+      statusBanner.classList.remove('visible', 'error');
+    }
+
+    function updateStorageBadge() {
+      const on = persistToggle.checked;
+      storageBadge.textContent = on ? 'Saved Locally (IndexedDB)' : 'Private / Ephemeral';
+      storageBadge.classList.toggle('persisted', on);
+    }
+
+    async function refreshSavedDropdown() {
+      if (!persistToggle.checked) {
+        savedSessionRow.style.display = 'none';
+        return;
+      }
+      try {
+        const list = await dbListSessions();
+        if (!list.length) {
+          savedSessionRow.style.display = 'none';
+          return;
+        }
+        savedSessionRow.style.display = 'flex';
+        savedSessionSelect.innerHTML = list.map((s) =>
+          `<option value="${esc(s.id)}">${esc(s.fileName)} (${new Date(s.savedAt).toLocaleDateString()})</option>`
+        ).join('');
+        if (activeSession) {
+          savedSessionSelect.value = activeSession.id;
+        }
+      } catch (_) {
+        savedSessionRow.style.display = 'none';
+      }
+    }
+
+    async function persistIfEnabled() {
+      if (!persistToggle.checked || !activeSession) return;
+      try {
+        await dbPutSession(activeSession);
+        await refreshSavedDropdown();
+      } catch (err) {
+        setStatus(`Could not save to IndexedDB: ${err}`, { isError: true });
+      }
+    }
+
+    function downloadBlob(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    }
+
+    function renderSession(session) {
+      activeSession = session;
+      const rep = session.report;
+      const s = rep.summary;
+      resultsRoot.classList.add('visible');
+      exportSessionBtn.disabled = false;
+
+      el('kpiRaw').textContent = fmt(s.raw_master_rows);
+      el('kpiSheet').textContent = `Sheet: ${s.master_sheet}`;
+      el('kpiTotal').textContent = fmt(s.total_split_structures);
+      el('kpiClubbed').textContent = `+${fmt(s.extra_structures_from_splits)} from ${fmt(s.clubbed_rows)} clubbed`;
+
+      const vMatched = Number(s.village_entries_matched_lgd || 0);
+      const vUnmatched = Number(s.village_entries_unmatched || 0);
+      const vTot = vMatched + vUnmatched;
+      const vPct = vTot > 0 ? ((100 * vMatched) / vTot).toFixed(1) : '0.0';
+      el('kpiLgdPct').textContent = `${vPct}%`;
+      el('kpiLgdCount').textContent = `${fmt(vMatched)} matched / ${fmt(vUnmatched)} review`;
+
+      el('kpiMissing').textContent = fmt(s.missing_rows_from_district_tabs);
+      el('kpiDups').textContent = fmt(s.duplicate_work_id_groups);
+      el('kpiDupExtra').textContent = `${fmt(s.extra_duplicate_rows)} extra rows`;
+      el('kpiGps').textContent = fmt(s.embedded_gps_points_extracted);
+      el('kpiUnicode').textContent = `${fmt(s.invisible_unicode_rows)} hidden-char rows cleaned`;
+
+      el('activeFileName').textContent = session.fileName;
+      el('activeRunMeta').textContent = session.durationMs
+        ? ` · reconciled in ${(session.durationMs / 1000).toFixed(2)}s locally`
+        : ' · restored from saved browser session';
+
+      el('dlXlsxBtn').disabled = !hasLiveWasmBuffers;
+      el('dlGeojsonBtn').disabled = !(hasLiveWasmBuffers || (rep.gps_geojson && rep.gps_geojson.length > 2));
+      el('jumpDrawer').classList.remove('open');
+
+      renderBreakdownTables(s);
+      renderAuditTables(rep.audit_flags);
+      applyNameFilters(true);
+    }
+
+    function renderBreakdownTables(s) {
+      const tot = Math.max(1, Number(s.total_split_structures || 1));
+      const sortedEntries = (obj) => Object.entries(obj || {}).sort((a, b) => b[1] - a[1]);
+
+      el('structTableBody').innerHTML = sortedEntries(s.structures_by_type).map(([k, v]) => `
+        <tr>
+          <td><strong>${esc(k)}</strong></td>
+          <td class="num-cell">${fmt(v)}</td>
+          <td class="num-cell mono-sm">${((100 * v) / tot).toFixed(1)}%</td>
+        </tr>
+      `).join('');
+
+      el('distTableBody').innerHTML = sortedEntries(s.structures_by_district).map(([k, v]) => `
+        <tr>
+          <td class="lgd-col"><strong>${esc(k)}</strong></td>
+          <td class="num-cell">${fmt(v)}</td>
+          <td class="num-cell mono-sm">${((100 * v) / tot).toFixed(1)}%</td>
+        </tr>
+      `).join('');
+
+      el('statusTableBody').innerHTML = sortedEntries(s.structures_by_status).map(([k, v]) => `
+        <tr>
+          <td>${esc(k)}</td>
+          <td class="num-cell">${fmt(v)}</td>
+        </tr>
+      `).join('');
+
+      el('yearTableBody').innerHTML = Object.entries(s.structures_by_year || {})
+        .sort((a, b) => a[0].localeCompare(b[0]))
+        .map(([k, v]) => `
+          <tr>
+            <td class="mono-sm">${esc(k)}</td>
+            <td class="num-cell">${fmt(v)}</td>
+          </tr>
+        `).join('');
+    }
+
+    function renderAuditTables(audit) {
+      const diffs = audit?.tab_discrepancies || [];
+      el('tabDiffBody').innerHTML = diffs.length
+        ? diffs.map((d) => `
+            <tr>
+              <td><strong>${esc(d.district_tab)}</strong></td>
+              <td class="num-cell">${fmt(d.tab_rows)}</td>
+              <td class="num-cell">${fmt(d.master_rows_for_district)}</td>
+              <td class="num-cell" style="color:var(--amber);font-weight:600;">${fmt(d.delta_missing_from_master)}</td>
+              <td>${esc(d.note)}</td>
+            </tr>
+          `).join('')
+        : '<tr><td colspan="5" class="mono-sm">Zero cross-tab discrepancies detected.</td></tr>';
+
+      const dups = (audit?.duplicate_work_ids || []).slice(0, 100);
+      el('dupWorkBody').innerHTML = dups.length
+        ? dups.map((d) => `
+            <tr>
+              <td class="mono-sm">${esc(d.mgnrega_work_id)}</td>
+              <td class="num-cell" style="color:var(--coral);font-weight:600;">${fmt(d.occurrences)}</td>
+              <td class="mono-sm">${esc(d.first_cell)}</td>
+              <td class="mono-sm">${esc(d.all_cells)}</td>
+              <td>${esc(d.district)}</td>
+              <td>${esc(d.structure_raw)}</td>
+            </tr>
+          `).join('')
+        : '<tr><td colspan="6" class="mono-sm">No duplicate MGNREGA Work IDs found.</td></tr>';
+
+      const inv = audit?.invisible_char_samples || [];
+      el('unicodeBody').innerHTML = inv.length
+        ? inv.map(([cell, _raw, clean]) => `
+            <tr>
+              <td class="mono-sm">${esc(cell)}</td>
+              <td>${esc(clean)}</td>
+              <td class="mono-sm">Stripped invisible zero-width / non-breaking whitespace</td>
+            </tr>
+          `).join('')
+        : '<tr><td colspan="3" class="mono-sm">No invisible Unicode characters found.</td></tr>';
+    }
+
+    function rowOverrideKey(nr) {
+      return `${nr.level}|${nr.parent_context}|${nr.raw_name}`;
+    }
+
+    function applyNameFilters(resetPage = false) {
+      if (!activeSession) return;
+      if (resetPage) currentPage = 1;
+      const lvl = el('filterLevel').value;
+      const st = el('filterStatus').value;
+      const q = el('filterSearch').value.trim().toLowerCase();
+      const overrides = activeSession.overrides || {};
+
+      filteredNames = (activeSession.report.name_reconciliation || []).filter((nr) => {
+        if (lvl !== 'ALL' && nr.level !== lvl) return false;
+        const ov = overrides[rowOverrideKey(nr)];
+        const isMatched = Boolean(nr.lgd_code || ov);
+        if (st === 'MATCHED' && !isMatched) return false;
+        if (st === 'UNMATCHED' && isMatched) return false;
+        if (st === 'RENAMED' && !nr.rename_or_gazette_note) return false;
+        if (st === 'VARIANTS' && !nr.mild_variants_in_file) return false;
+        if (st === 'OVERRIDDEN' && !ov) return false;
+        if (q) {
+          const hay = `${nr.raw_name} ${nr.lgd_name} ${nr.lgd_code} ${nr.parent_context} ${nr.mild_variants_in_file} ${nr.census_2011_name} ${nr.rename_or_gazette_note} ${ov ? ov.lgdName : ''}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      el('nameFilterCount').textContent = `${fmt(filteredNames.length)} matching entries`;
+      renderNamePage();
+    }
+
+    function renderNamePage() {
+      const totalPages = Math.max(1, Math.ceil(filteredNames.length / PAGE_SIZE));
+      currentPage = Math.min(Math.max(1, currentPage), totalPages);
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const slice = filteredNames.slice(start, start + PAGE_SIZE);
+      const overrides = activeSession?.overrides || {};
+
+      el('pagerInfo').textContent = `Page ${currentPage} of ${totalPages} (${fmt(filteredNames.length)} rows)`;
+      el('prevPageBtn').disabled = currentPage <= 1;
+      el('nextPageBtn').disabled = currentPage >= totalPages;
+
+      el('nameTableBody').innerHTML = slice.length
+        ? slice.map((nr, i) => {
+            const ovKey = rowOverrideKey(nr);
+            const ov = overrides[ovKey];
+            const lgdName = ov ? ov.lgdName : nr.lgd_name;
+            const lgdCode = ov ? (ov.lgdCode || 'MANUAL') : nr.lgd_code;
+            const unmatched = !lgdCode;
+            const chipCls = ov
+              ? 'override'
+              : unmatched
+                ? 'warn'
+                : nr.rename_or_gazette_note
+                  ? 'rename'
+                  : 'ok';
+            const statusLabel = ov ? 'Manual Override (Saved)' : `${nr.match_status} (${nr.confidence}%)`;
+            return `
+              <tr>
+                <td class="mono-sm">${esc(nr.level)}</td>
+                <td><strong>${esc(nr.raw_name)}</strong></td>
+                <td>
+                  <button type="button" class="jump-btn" data-split-row="${nr.first_split_row}" data-label="${esc(nr.first_sheet)}!${esc(nr.first_cell)}">
+                    ${esc(nr.first_cell)}
+                  </button>
+                </td>
+                <td class="num-cell">${fmt(nr.row_count)}</td>
+                <td class="mono-sm">${esc(nr.mild_variants_in_file || '-')}</td>
+                <td class="mono-sm">${esc(nr.parent_context)}</td>
+                <td class="${unmatched ? 'warn-col' : 'lgd-col'}"><strong>${esc(lgdName || '-')}</strong></td>
+                <td class="${unmatched ? 'warn-col' : 'lgd-col'} mono-sm">${esc(lgdCode || '-')}</td>
+                <td class="${unmatched ? 'warn-col' : 'lgd-col'}">${esc(nr.local_script || '-')}</td>
+                <td>${esc(nr.census_2011_name || '-')}</td>
+                <td>${esc(nr.census_2001_name || '-')}</td>
+                <td>
+                  <span class="status-chip ${chipCls}">${esc(statusLabel)}</span>
+                  ${nr.rename_or_gazette_note ? `<div class="mono-sm" style="margin-top:4px;">${esc(nr.rename_or_gazette_note)}</div>` : ''}
+                  <div>
+                    <button type="button" class="override-btn" data-ov-idx="${start + i}">${ov ? 'Edit Override' : 'Set Override'}</button>
+                  </div>
+                </td>
+              </tr>
+            `;
+          }).join('')
+        : '<tr><td colspan="12" class="mono-sm">No entries match the current filter.</td></tr>';
+    }
+
+    function openJumpInspector(splitRow1Based, cellLabel) {
+      const drawer = el('jumpDrawer');
+      const body = el('jumpDrawerBody');
+      el('jumpDrawerTitle').textContent = `Row Inspector around ${cellLabel} (Split_Structures_Clean row ${splitRow1Based})`;
+      drawer.classList.add('open');
+
+      if (!hasLiveWasmBuffers) {
+        body.innerHTML = '<tr><td colspan="11" class="mono-sm">Re-drop the .xlsx file in this tab to inspect live split rows (saved browser sessions store summary &amp; reconciliation tables to keep local storage light).</td></tr>';
+        drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        return;
+      }
+
+      try {
+        const rows = JSON.parse(get_split_rows_window(Number(splitRow1Based), 12));
+        body.innerHTML = rows.map((r) => `
+          <tr>
+            <td class="num-cell">${fmt(r.parent_row_1based)}</td>
+            <td class="mono-sm">${esc(r.parent_col_k_cell)}</td>
+            <td class="num-cell">${r.split_index}${r.was_clubbed ? ' (split)' : ''}</td>
+            <td><strong>${esc(r.canonical_structure)}</strong></td>
+            <td class="mono-sm">${esc(r.raw_col_k)}</td>
+            <td class="lgd-col">${esc(r.lgd_district)}</td>
+            <td class="lgd-col">${esc(r.lgd_taluk)}</td>
+            <td class="lgd-col">${esc(r.lgd_gp)}</td>
+            <td class="lgd-col"><strong>${esc(r.lgd_village)}</strong></td>
+            <td class="mono-sm">${esc(r.mgnrega_work_id)}</td>
+            <td>${esc(r.status_clean)}</td>
+          </tr>
+        `).join('');
+      } catch (err) {
+        body.innerHTML = `<tr><td colspan="11" class="mono-sm">Inspector error: ${esc(err)}</td></tr>`;
+      }
+      drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    async function handleXlsxFile(file) {
+      if (!file) return;
+      if (!wasmReady) {
+        setStatus('Rust WebAssembly engine is still initializing. Wait one moment and retry.', { isError: true });
+        return;
+      }
+      setStatus(`Reconciling "${file.name}" (${(file.size / (1024 * 1024)).toFixed(2)} MB) entirely inside browser memory...`, { progress: 0.4 });
+      await new Promise((r) => setTimeout(r, 40));
+
+      try {
+        const t0 = performance.now();
+        const bytes = new Uint8Array(await file.arrayBuffer());
+        setStatus(`Splitting clubbed structures & matching against LGD Dec 2026...`, { progress: 0.72 });
+        await new Promise((r) => setTimeout(r, 20));
+        const reportJson = reconcile_xlsx(bytes);
+        const report = JSON.parse(reportJson);
+        const durationMs = Math.round(performance.now() - t0);
+        hasLiveWasmBuffers = true;
+
+        const session = {
+          id: `${file.name}::${Date.now()}`,
+          fileName: file.name,
+          savedAt: new Date().toISOString(),
+          durationMs,
+          report,
+          overrides: {},
+        };
+        renderSession(session);
+        await persistIfEnabled();
+        setStatus(`Done in ${(durationMs / 1000).toFixed(2)}s: ${fmt(report.summary.raw_master_rows)} rows reconciled into ${fmt(report.summary.total_split_structures)} structures. Zero bytes left your device.`, { progress: 1 });
+      } catch (err) {
+        setStatus(`Reconciliation failed: ${err}`, { isError: true });
+      }
+    }
+
+    async function handleCustomGazetteer(file) {
+      if (!file || !wasmReady) return;
+      setStatus(`Loading custom LGD gazetteer "${file.name}" into browser memory...`, { progress: 0.5 });
+      await new Promise((r) => setTimeout(r, 20));
+      try {
+        const bytes = new Uint8Array(await file.arrayBuffer());
+        const count = load_custom_gazetteer_gz(bytes);
+        gazState.textContent = `Reference: ${file.name} (${fmt(count)} GP-village rows)`;
+        setStatus(`Loaded ${fmt(count)} official LGD GP-village rows locally. Drop an .xlsx workbook to reconcile against it.`, { progress: 1 });
+      } catch (err) {
+        setStatus(`Could not load gazetteer: ${err}`, { isError: true });
+      }
+    }
+
+    // Wire events
+    el('chooseXlsxBtn').addEventListener('click', (e) => { e.stopPropagation(); xlsxInput.click(); });
+    el('chooseGazBtn').addEventListener('click', (e) => { e.stopPropagation(); gazInput.click(); });
+    dropzone.addEventListener('click', () => xlsxInput.click());
+    dropzone.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); xlsxInput.click(); } });
+    dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
+    dropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('dragover');
+      const f = e.dataTransfer?.files?.[0];
+      if (f) handleXlsxFile(f);
+    });
+    xlsxInput.addEventListener('change', (e) => {
+      const f = e.target.files?.[0];
+      if (f) handleXlsxFile(f);
+      e.target.value = '';
+    });
+    gazInput.addEventListener('change', (e) => {
+      const f = e.target.files?.[0];
+      if (f) handleCustomGazetteer(f);
+      e.target.value = '';
+    });
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        el(`panel-${btn.dataset.tab}`).classList.add('active');
+      });
+    });
+
+    // Filters & Pager
+    el('filterLevel').addEventListener('change', () => applyNameFilters(true));
+    el('filterStatus').addEventListener('change', () => applyNameFilters(true));
+    el('filterSearch').addEventListener('input', () => applyNameFilters(true));
+    el('prevPageBtn').addEventListener('click', () => { currentPage -= 1; renderNamePage(); });
+    el('nextPageBtn').addEventListener('click', () => { currentPage += 1; renderNamePage(); });
+    el('closeDrawerBtn').addEventListener('click', () => el('jumpDrawer').classList.remove('open'));
+
+    // Delegated table click (Jump button & Manual Override button)
+    el('nameTableBody').addEventListener('click', async (e) => {
+      const jumpBtn = e.target.closest('.jump-btn');
+      if (jumpBtn) {
+        openJumpInspector(jumpBtn.dataset.splitRow, jumpBtn.dataset.label);
+        return;
+      }
+      const ovBtn = e.target.closest('.override-btn');
+      if (ovBtn && activeSession) {
+        const idx = Number(ovBtn.dataset.ovIdx);
+        const nr = filteredNames[idx];
+        if (!nr) return;
+        const key = rowOverrideKey(nr);
+        const cur = activeSession.overrides?.[key]?.lgdName || nr.lgd_name || '';
+        const nextName = window.prompt(`Enter approved official LGD name for "${nr.raw_name}" (leave blank to clear override):`, cur);
+        if (nextName === null) return;
+        activeSession.overrides = activeSession.overrides || {};
+        if (nextName.trim() === '') {
+          delete activeSession.overrides[key];
+        } else {
+          const nextCode = window.prompt('Optional LGD numeric code (or leave blank):', activeSession.overrides?.[key]?.lgdCode || nr.lgd_code || '');
+          activeSession.overrides[key] = { lgdName: nextName.trim(), lgdCode: (nextCode || '').trim() };
+        }
+        await persistIfEnabled();
+        applyNameFilters(false);
+      }
+    });
+
+    // Downloads
+    el('dlXlsxBtn').addEventListener('click', () => {
+      if (!hasLiveWasmBuffers || !activeSession) return;
+      const bytes = get_reconciled_xlsx();
+      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
+      downloadBlob(new Blob([bytes], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }), `${stem}-RECONCILED.xlsx`);
+    });
+    el('dlGeojsonBtn').addEventListener('click', () => {
+      if (!activeSession) return;
+      const gj = hasLiveWasmBuffers ? get_extracted_geojson() : (activeSession.report.gps_geojson || '{}');
+      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
+      downloadBlob(new Blob([gj], { type: 'application/geo+json' }), `${stem}-extracted-gps.geojson`);
+    });
+    el('dlJsonBtn').addEventListener('click', () => {
+      if (!activeSession) return;
+      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
+      downloadBlob(new Blob([JSON.stringify(activeSession.report, null, 2)], { type: 'application/json' }), `${stem}-report.json`);
+    });
+
+    // Local Workspace Persistence controls
+    persistToggle.addEventListener('change', async () => {
+      const on = persistToggle.checked;
+      localStorage.setItem(PREF_KEY, on ? '1' : '0');
+      updateStorageBadge();
+      if (on) {
+        await persistIfEnabled();
+        await refreshSavedDropdown();
+        setStatus('Local browser workspace enabled (IndexedDB). Your session & overrides will persist on this device.', { progress: 1 });
+      } else {
+        await dbClearAll().catch(() => {});
+        savedSessionRow.style.display = 'none';
+        setStatus('Switched to Private / Ephemeral mode and cleared browser IndexedDB.', { progress: 1 });
+      }
+    });
+
+    savedSessionSelect.addEventListener('change', async () => {
+      const list = await dbListSessions();
+      const found = list.find((s) => s.id === savedSessionSelect.value);
+      if (found) {
+        hasLiveWasmBuffers = false;
+        renderSession(found);
+      }
+    });
+
+    exportSessionBtn.addEventListener('click', () => {
+      if (!activeSession) return;
+      const stem = activeSession.fileName.replace(/\.xlsx$/i, '');
+      downloadBlob(new Blob([JSON.stringify(activeSession, null, 2)], { type: 'application/json' }), `${stem}-workspace-session.json`);
+    });
+
+    importSessionBtn.addEventListener('click', () => sessionImportInput.click());
+    sessionImportInput.addEventListener('change', async (e) => {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      try {
+        const parsed = JSON.parse(await f.text());
+        if (!parsed.report || !parsed.report.summary) throw new Error('Invalid session JSON format');
+        hasLiveWasmBuffers = false;
+        renderSession(parsed);
+        await persistIfEnabled();
+        setStatus(`Imported saved session "${parsed.fileName}" locally.`, { progress: 1 });
+      } catch (err) {
+        setStatus(`Could not import session JSON: ${err}`, { isError: true });
+      }
+      e.target.value = '';
+    });
+
+    wipeStorageBtn.addEventListener('click', async () => {
+      await dbClearAll().catch(() => {});
+      localStorage.removeItem(PREF_KEY);
+      persistToggle.checked = false;
+      updateStorageBadge();
+      savedSessionRow.style.display = 'none';
+      if (wasmReady) clear_memory();
+      hasLiveWasmBuffers = false;
+      activeSession = null;
+      resultsRoot.classList.remove('visible');
+      exportSessionBtn.disabled = true;
+      setStatus('Cleared browser IndexedDB and wiped WASM memory.', { progress: 1 });
+    });
+
+    // Boot Rust WASM + restore saved session if opt-in persistence is active
+    (async function boot() {
+      const savedPref = localStorage.getItem(PREF_KEY) === '1';
+      persistToggle.checked = savedPref;
+      updateStorageBadge();
+
+      try {
+        await initWasm();
+        wasmReady = true;
+        wasmState.textContent = 'Engine: Rust WASM ready (offline capable)';
+      } catch (err) {
+        wasmState.textContent = 'Engine: failed to load WASM';
+        setStatus(`Could not load WebAssembly module: ${err}`, { isError: true });
+      }
+
+      if (savedPref) {
+        try {
+          const sessions = await dbListSessions();
+          if (sessions.length) {
+            await refreshSavedDropdown();
+            hasLiveWasmBuffers = false;
+            renderSession(sessions[0]);
+            hideStatus();
+          }
+        } catch (_) {}
+      }
+    })();
+  </script>
+</body>
+</html>
