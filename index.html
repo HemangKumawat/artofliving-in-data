@@ -795,12 +795,12 @@
             </div>
             <h3>India Water &amp; Rivers Atlas</h3>
             <p>
-              Unified interactive map combining 234 Indian river project areas (167,601 km²) with 42,294 cleaned Karnataka village structures across 17 districts, 6,572 built GPS locations, 140 historic merged sub-villages with 224 parent village boundaries, 8-state verified program data, and open map downloads.
+              Unified interactive map combining 234 Indian river project areas (167,601 km²) with 42,294 cleaned Karnataka village structures across 17 districts, 6,559 built GPS locations, 140 historic merged sub-villages with 240 parent village boundaries, multi-state program &amp; audit data, and open map downloads.
             </p>
             <div class="card-metrics">
               <span class="chip">234 River Areas</span>
               <span class="chip">42,294 Village Records</span>
-              <span class="chip">6,572 Built GPS Sites</span>
+              <span class="chip">6,559 Built GPS Sites</span>
             </div>
           </div>
           <div class="card-actions">
@@ -960,14 +960,14 @@
             <tr>
               <td>
                 <strong>India River Projects &amp; Karnataka Reconciled Village Water Data</strong><br />
-                <span style="color:var(--ink-muted);font-size:12.5px;">Unified bundle uniting 234 Indian river project areas, 42,294 cleaned Karnataka village structures across 17 districts, 6,572 built GPS locations, 224 parent village boundaries, 8-state verified program reports, 1,073 India-WRIS river channels (986 web-mapped), Tawaraj Kheda (288 streams), and Lean 4 proofs + executable data auditor.</span>
+                <span style="color:var(--ink-muted);font-size:12.5px;">Unified bundle uniting 234 Indian river project areas, 42,294 cleaned Karnataka village structures across 17 districts, 6,559 built GPS locations, 240 parent village boundaries, multi-state program &amp; audit data, 1,073 India-WRIS river channels (986 web-mapped), Tawaraj Kheda (288 streams), and Lean 4 proofs + executable data auditor.</span>
               </td>
-              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">234 river areas, 42,294 village works, 6,572 built GPS</td>
+              <td style="font-family:var(--font-mono);font-size:12px;color:#dbeafe;">234 river areas, 42,294 village works, 6,559 built GPS</td>
               <td>
                 <div class="dl-links">
                   <a class="dl-pill" href="docs/water/upload-packs/00-all-234-watersheds-clean.geojson">234 Areas Map</a>
                   <a class="dl-pill" href="docs/water/karnataka-reconciled-web.json">Karnataka JSON</a>
-                  <a class="dl-pill" href="docs/water/karnataka-merged-subvillage-polygons.geojson">224 Parent Polygons</a>
+                  <a class="dl-pill" href="docs/water/karnataka-merged-subvillage-polygons.geojson">240 Parent Polygons</a>
                   <a class="dl-pill" href="docs/water/india-water-states-verified.json">8-State Data</a>
                   <a class="dl-pill" href="docs/water/lean-verification-receipt.json">Proof Receipt</a>
                   <a class="dl-pill" href="proof/WaterAuditMain.lean">Lean 4 Auditor</a>
@@ -1346,12 +1346,13 @@
         const pm = s.pubmed_indexed_count || 0;
         const doi = s.doi_indexed_count || 0;
         const ss = s.ssiar_archive_count || 0;
+        const pre = s.preprint_count || 0;
         const trials = s.trials_verified_count || 0;
         const rcts = s.pubmed_rct_count || 0;
         const revs = s.pubmed_review_count || 0;
         const excl = s.pubmed_excluded_count || 0;
         document.getElementById('kpi-studies').textContent = `${fmtNum(studies)} + ${fmtNum(trials)}`;
-        document.getElementById('kpi-studies-sub').textContent = `${pm} PubMed · ${doi} DOI · ${ss} SSIAR + ${trials} trials`;
+        document.getElementById('kpi-studies-sub').textContent = `${pm} PubMed · ${doi} DOI · ${ss} SSIAR${pre ? ` · ${pre} Preprints` : ''} + ${trials} trials`;
         document.getElementById('card-sci-years').textContent = `${s.year_min || 1997}-${s.year_max || 2026}`;
         document.getElementById('card-sci-chips').innerHTML = `
           <span class="chip">${pm} PubMed · ${doi} DOI</span>

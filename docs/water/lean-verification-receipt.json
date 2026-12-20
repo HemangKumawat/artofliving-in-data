@@ -1,5 +1,5 @@
 {
-  "verified_at_utc": "2026-12-19T23:51:04Z",
+  "verified_at_utc": "2026-12-20T00:41:43Z",
   "verification_scope": {
     "formal_spec_proved": "Lean 4.36 kernel-verifies all 25 theorems of the mathematical specification in proof/WaterReconciler.lean (0 sorry, 0 custom axioms; published alongside this receipt for independent reproduction).",
     "executable_lean_data_audit": "Lean 4.36 directly executes proof/WaterAuditMain.lean (`lean --run proof/WaterAuditMain.lean`) to parse all 6 real exported public JSON/GeoJSON files inside Lean 4 and verify exact split/status/dedup conservation, 1e-5 degree Karnataka bounds on every GPS pin, merged sub-village boundary scope, recursive zero-PII JSON keys, and multi-state accounting.",
@@ -23,55 +23,58 @@
     ]
   },
   "executable_lean_audit": {
+    "arcgis_all_7_states_reconciled": 7,
     "arcgis_watersheds_checked": 234,
     "auditor": "Lean 4.36 Executable Data Auditor (proof/WaterAuditMain.lean)",
     "files_parsed_and_audited": 6,
     "forbidden_pii_violations_found": 0,
-    "gis_states_nonzero_verified": 5,
-    "hamlets_checked": 137,
+    "hamlets_checked": 157,
     "india_verified_states_checked": 8,
+    "karnataka_district_polygon_vertices_checked": 2334,
     "karnataka_districts_conserved": 17,
-    "karnataka_gps_pins_exact_bounds_checked": 2040,
+    "karnataka_gps_pins_exact_bounds_checked": 2027,
     "karnataka_structures_conserved": 42294,
-    "karnataka_village_coords_exact_bounds_checked": 2449,
-    "merged_parent_polygons_checked": 224,
+    "karnataka_village_coords_exact_bounds_checked": 2444,
+    "merged_parent_polygon_vertices_checked": 5135,
+    "merged_parent_polygons_checked": 240,
     "merged_sub_villages_checked": 140,
     "mh_desilting_cbm_conserved": 29064668,
-    "mh_desilting_districts_checked": 19,
+    "mh_desilting_distinct_districts_checked": 18,
     "mh_desilting_km_conserved": 1383,
+    "mh_desilting_zones_checked": 19,
     "status": "PASS",
     "tawaraj_kheda_streams_checked": 288,
     "auditor_file": "proof/WaterAuditMain.lean",
     "auditor_public_url": "../../proof/WaterAuditMain.lean",
-    "auditor_sha256": "72bb42c8df7786c606ca8e34e4b52c8629cf97ec1619299e7ce6c718e6308709"
+    "auditor_sha256": "b7d559f0beadc78672f4b57af6bbbaad4b76208bfd11ce0af284099cbb070815"
   },
   "artifact_checksums": {
     "proof_water_reconciler_lean_sha256": "fb10a6998e384bfe5e70d4540a881c710ad859b20336f597d7953df8fdb2eefa",
-    "proof_water_audit_main_lean_sha256": "72bb42c8df7786c606ca8e34e4b52c8629cf97ec1619299e7ce6c718e6308709",
-    "karnataka_reconciled_web_json_sha256": "794d22139f5c320415959e27160b49db66154394843747b002390737a18d2477",
-    "karnataka_districts_17_geojson_sha256": "9c7d6ebd1ecaef10432740650247f758532c8f3c024c574f6aeec4a1e8145014",
-    "karnataka_merged_subvillage_polygons_geojson_sha256": "2614093400a016c7e75c78c49ae7d20362b538aae175f0e682b0baf4b1443171",
-    "india_water_states_verified_json_sha256": "ce4eeb913f2a8eaec1cf73ddf08ee62de39fa15efbec77455a9955b780706085",
+    "proof_water_audit_main_lean_sha256": "b7d559f0beadc78672f4b57af6bbbaad4b76208bfd11ce0af284099cbb070815",
+    "karnataka_reconciled_web_json_sha256": "ced215931f93013765f412f7edffdae01d57460fd2a5d3173ee059dff707c358",
+    "karnataka_districts_17_geojson_sha256": "c5568b887bb078ee8231943a6f4604af98a3fae32ab9a5b9df69171d6d4e0228",
+    "karnataka_merged_subvillage_polygons_geojson_sha256": "f91e7a38c08ed0aad8ee81276a3c8f20b460ea9e679335fd7df7dca6456e5041",
+    "india_water_states_verified_json_sha256": "0bffb3f4e58a9d8a682955b6c1e1859962ca488328af52c883b15d253c4bad75",
     "vvki_water_atlas_web_json_sha256": "6cbd26768577eb8af12be4f8ab395ae694aa146020fc68726cb3a67bbb1bf947",
     "vvki_companion_gis_web_json_sha256": "924f39026e504049ea8ab0295c63efbe23106788dc6be752edf92ee32d5998cc",
     "arcgis_implemented_4924_geojson_sha256": "9fbb1f9c4d95b532f048968fcefe24c73841a4a7e763fe4b7c04a6acdab8b6c3",
-    "reconcile_wasm_bg_wasm_sha256": "532690b73cd471e00999c00fdebc561e018a613b6defc2415b740264c5a00f18"
+    "reconcile_wasm_bg_wasm_sha256": "8a2adc3308e19b4d8699998b1a16cbad755e7bd192fac1a38db3480b71d27786"
   },
   "differential_witnesses": [
     {
       "theorem": "WaterReconciler.split_conservation & status_partition_conservation",
       "status": "PASS",
-      "witness": "Independently streamed 39,230 raw workbook rows + 3,064 split extras = 42,294 structures; exact per-district (17 districts), 5-bucket status (2 other), PIN (2,510), timeline, and GeoJSON conservation"
+      "witness": "Independently streamed 39,230 raw workbook rows + 3,064 split extras = 42,294 structures; exact per-district (17 districts), 5-bucket status (2 other), PIN (2,508), timeline, and GeoJSON conservation"
     },
     {
       "theorem": "WaterReconciler.pii_noninterference_tamper & sanitized_never_contains_pii_key",
       "status": "PASS",
-      "witness": "Scanned all 23 public files under docs/water/ case-insensitively against all 663 live non-place farmer names & all 240 survey numbers extracted from the raw workbook's 39,230 remarks plus 6 PII/ID regexes: 0 leaks"
+      "witness": "Scanned all 22 public files under docs/water/ case-insensitively against all 663 live non-place farmer names & all 240 survey numbers extracted from the raw workbook's 39,230 remarks plus 6 PII/ID regexes: 0 leaks"
     },
     {
       "theorem": "WaterReconciler.merged_never_mislabeled_as_full_active_parent",
       "status": "PASS",
-      "witness": "140 strict same-taluk Former-LGD sub-villages match district sums identically (90 geolocated <=15km from active LGD parent, 0 literal 'GP', 100% have active parent LGD code & PIN); all 17 district polygons and all 224 parent village boundaries pass RFC 7946 closure, CCW/CW winding & 0 self-intersections"
+      "witness": "140 strict same-taluk Former-LGD sub-villages match district sums identically (90 geolocated <=15km from active LGD parent, 0 literal 'GP', 100% have active parent LGD code & PIN); all 17 district polygons and all 240 parent village boundaries pass RFC 7946 closure, CCW/CW winding & 0 self-intersections"
     },
     {
       "theorem": "WaterReconciler.dedup_list_conservation & drag_copy_contributes_zero_exact_removals",
@@ -81,12 +84,12 @@
     {
       "theorem": "WaterReconciler.inKarnatakaBounds_iff & gps_filter_partition_conservation",
       "status": "PASS",
-      "witness": "All 2,040 exported GPS pins (1,648 built, 34 ongoing, 358 planned/approved) verified directly from pins array + Excel stream (2,117 raw extracted, 77 out-of-state/cross-district typos excluded); all satisfy exact 1e-5 Karnataka bounds"
+      "witness": "All 2,027 exported GPS pins (1,635 built, 34 ongoing, 358 planned/approved) verified directly from pins array + Excel stream (2,117 raw extracted, 90 out-of-state/cross-district typos excluded); all satisfy exact 1e-5 Karnataka bounds"
     },
     {
       "theorem": "WaterReconciler.disjoint_layers_no_overlap & disjoint_layers_exact_sum",
       "status": "PASS",
-      "witness": "0 of 2,040 new Karnataka GPS pins overlap within 500m of VVKI's 4,314 implemented ArcGIS Karnataka pins; ArcGIS watershed polygons deduplicated (32,038 <= 32,085, 32 active impl watersheds) and year totals conserve 32,085"
+      "witness": "0 of 2,027 new Karnataka GPS pins overlap within 500m of VVKI's 4,314 implemented ArcGIS Karnataka pins; ArcGIS watershed polygons deduplicated (32,038 <= 32,085, 32 active impl watersheds) and year totals conserve 32,085"
     }
   ],
   "all_theorems": [

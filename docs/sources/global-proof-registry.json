@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0-global-proof",
   "summary": {
-    "generated_utc": "2026-12-17T13:35:33Z",
-    "total_sources": 120,
+    "generated_utc": "2026-12-20T00:32:14Z",
+    "total_sources": 119,
     "country_count": 29,
     "language_count": 24,
     "by_type": {
@@ -11,10 +11,10 @@
       "press_media": 5,
       "filings_registries": 14,
       "wikipedia_multilang": 47,
-      "official_regional": 36
+      "official_regional": 35
     },
     "countries": {
-      "India": 50,
+      "India": 49,
       "United States": 17,
       "Global": 11,
       "Global / Europe": 4,
@@ -45,7 +45,7 @@
       "Japan": 1
     },
     "languages": {
-      "English": 76,
+      "English": 75,
       "Multilingual": 4,
       "German": 3,
       "Spanish": 3,
@@ -378,7 +378,7 @@
       "language": "English",
       "pillar": "River Rejuvenation & Watershed GIS",
       "year": "2026",
-      "summary": "Public ArcGIS Online geospatial dashboard and queryable FeatureServer mapping 234 watershed polygons (167,601 km²) and 32,085 geotagged water recharge and plantation structures across India."
+      "summary": "Public ArcGIS Online geospatial dashboard and public map data service mapping 234 watershed polygons (167,601 km²) and 32,085 geotagged water recharge and plantation structures across India."
     },
     {
       "id": "src-024",
@@ -551,7 +551,7 @@
     {
       "id": "src-038",
       "title": "Water Conservation Portal",
-      "url": "https://www.waterconservation.artofliving.org/",
+      "url": "https://waterconservation.artofliving.org/",
       "publisher": "waterconservation.artofliving.org",
       "proof_type": "official_regional",
       "country": "India",
@@ -574,9 +574,9 @@
     },
     {
       "id": "src-040",
-      "title": "Mission Green Earth Portal",
-      "url": "https://missiongreenearth.artofliving.org/aboutUs",
-      "publisher": "missiongreenearth.artofliving.org",
+      "title": "Mission Green Earth Campaign",
+      "url": "https://www.artofliving.org/in-en/projects/campaigns/mission-green-earth-campaign",
+      "publisher": "artofliving.org",
       "proof_type": "official_regional",
       "country": "India",
       "language": "English",
@@ -918,7 +918,7 @@
       "language": "English",
       "pillar": "SSIAR & Open SKY Scientific Research Commons",
       "year": "2026",
-      "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, now expanding into a transparent open-science commons le"
+      "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, expanding into a transparent open-science commons with c"
     },
     {
       "id": "src-069",
@@ -930,7 +930,7 @@
       "language": "English",
       "pillar": "SSIAR & Open SKY Scientific Research Commons",
       "year": "2026",
-      "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, now expanding into a transparent open-science commons le"
+      "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, expanding into a transparent open-science commons with c"
     },
     {
       "id": "src-070",
@@ -1006,18 +1006,6 @@
     },
     {
       "id": "src-076",
-      "title": "Art of Living Water & Environment Portal",
-      "url": "https://waterconservation.artofliving.org/",
-      "publisher": "waterconservation.artofliving.org",
-      "proof_type": "official_regional",
-      "country": "India",
-      "language": "English",
-      "pillar": "Waste-to-Value & Urban Sustainability",
-      "year": "2026",
-      "summary": "Decentralized solid-waste processing plants converting municipal and temple organic waste into compost, biogas, and zero-landfill village sanitation models."
-    },
-    {
-      "id": "src-077",
       "title": "Art of Living Corporate Programs",
       "url": "https://corporateprograms.artofliving.org/",
       "publisher": "corporateprograms.artofliving.org",
@@ -1029,7 +1017,7 @@
       "summary": "Evidence-backed breathwork and autonomic stress-recovery programs tailored for physicians, nurses, and high-stress corporate teams, evaluated in hospital RCTs and CTRI trials."
     },
     {
-      "id": "src-078",
+      "id": "src-077",
       "title": "Himalay Unnati Mission (SSRDP)",
       "url": "https://himalayunnatimission.ssrdp.org/",
       "publisher": "himalayunnatimission.ssrdp.org",
@@ -1041,7 +1029,7 @@
       "summary": "Biennial global women's leadership and social-impact conference paired with Himalay Unnati Mission ecological livelihood and cultural-heritage preservation programs."
     },
     {
-      "id": "src-079",
+      "id": "src-078",
       "title": "Wikidata Knowledge Graph Entity: Art of Living Foundation (Q1666330)",
       "url": "https://www.wikidata.org/wiki/Q1666330",
       "publisher": "Wikidata",
@@ -1053,7 +1041,7 @@
       "summary": "Structured multilingual knowledge-graph record (17 linked editions) feeding search engines and AI systems."
     },
     {
-      "id": "src-080",
+      "id": "src-079",
       "title": "Wikipedia (Arabic): مؤسسة فن الحياه",
       "url": "https://arz.wikipedia.org/wiki/%D9%85%D8%A4%D8%B3%D8%B3%D8%A9_%D9%81%D9%86_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D9%87",
       "publisher": "Wikipedia (Arabic)",
@@ -1065,7 +1053,7 @@
       "summary": "Public encyclopedia entry in Arabic referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-081",
+      "id": "src-080",
       "title": "Wikipedia (Bulgarian): Изкуството да живееш (фондация)",
       "url": "https://bg.wikipedia.org/wiki/%D0%98%D0%B7%D0%BA%D1%83%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE_%D0%B4%D0%B0_%D0%B6%D0%B8%D0%B2%D0%B5%D0%B5%D1%88_(%D1%84%D0%BE%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D1%8F)",
       "publisher": "Wikipedia (Bulgarian)",
@@ -1077,7 +1065,7 @@
       "summary": "Public encyclopedia entry in Bulgarian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-082",
+      "id": "src-081",
       "title": "Wikipedia (German): International Art of Living Foundation",
       "url": "https://de.wikipedia.org/wiki/International_Art_of_Living_Foundation",
       "publisher": "Wikipedia (German)",
@@ -1089,7 +1077,7 @@
       "summary": "Public encyclopedia entry in German referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-083",
+      "id": "src-082",
       "title": "Wikipedia (Estonian): Art of Living",
       "url": "https://et.wikipedia.org/wiki/Art_of_Living",
       "publisher": "Wikipedia (Estonian)",
@@ -1101,7 +1089,7 @@
       "summary": "Public encyclopedia entry in Estonian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-084",
+      "id": "src-083",
       "title": "Wikipedia (Hindi): आर्ट ऑफ लिविंग फाउण्डेशन",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%9F_%E0%A4%91%E0%A4%AB_%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%97_%E0%A4%AB%E0%A4%BE%E0%A4%89%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%B6%E0%A4%A8",
       "publisher": "Wikipedia (Hindi)",
@@ -1113,7 +1101,7 @@
       "summary": "Public encyclopedia entry in Hindi referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-085",
+      "id": "src-084",
       "title": "Wikipedia (Korean): 생활의 예술 재단",
       "url": "https://ko.wikipedia.org/wiki/%EC%83%9D%ED%99%9C%EC%9D%98_%EC%98%88%EC%88%A0_%EC%9E%AC%EB%8B%A8",
       "publisher": "Wikipedia (Korean)",
@@ -1125,7 +1113,7 @@
       "summary": "Public encyclopedia entry in Korean referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-086",
+      "id": "src-085",
       "title": "Wikipedia (Malayalam): ആർട്ട് ഓഫ് ലിവിങ് ഫൗണ്ടേഷൻ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%86%E0%B5%BC%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D_%E0%B4%93%E0%B4%AB%E0%B5%8D_%E0%B4%B2%E0%B4%BF%E0%B4%B5%E0%B4%BF%E0%B4%99%E0%B5%8D_%E0%B4%AB%E0%B5%97%E0%B4%A3%E0%B5%8D%E0%B4%9F%E0%B5%87%E0%B4%B7%E0%B5%BB",
       "publisher": "Wikipedia (Malayalam)",
@@ -1137,7 +1125,7 @@
       "summary": "Public encyclopedia entry in Malayalam referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-087",
+      "id": "src-086",
       "title": "Wikipedia (Mongolian): Амьдрах урлаг сан",
       "url": "https://mn.wikipedia.org/wiki/%D0%90%D0%BC%D1%8C%D0%B4%D1%80%D0%B0%D1%85_%D1%83%D1%80%D0%BB%D0%B0%D0%B3_%D1%81%D0%B0%D0%BD",
       "publisher": "Wikipedia (Mongolian)",
@@ -1149,7 +1137,7 @@
       "summary": "Public encyclopedia entry in Mongolian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-088",
+      "id": "src-087",
       "title": "Wikipedia (Nepali): आर्ट अफ लिभिङ फाउण्डेशन",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%9F_%E0%A4%85%E0%A4%AB_%E0%A4%B2%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%99_%E0%A4%AB%E0%A4%BE%E0%A4%89%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%B6%E0%A4%A8",
       "publisher": "Wikipedia (Nepali)",
@@ -1161,7 +1149,7 @@
       "summary": "Public encyclopedia entry in Nepali referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-089",
+      "id": "src-088",
       "title": "Wikipedia (Dutch): Art of Living",
       "url": "https://nl.wikipedia.org/wiki/Art_of_Living",
       "publisher": "Wikipedia (Dutch)",
@@ -1173,7 +1161,7 @@
       "summary": "Public encyclopedia entry in Dutch referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-090",
+      "id": "src-089",
       "title": "Wikipedia (Odia): ଆର୍ଟ ଅଫ ଲିଭିଂ ଫାଉଣ୍ଡେସନ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%86%E0%AC%B0%E0%AD%8D%E0%AC%9F_%E0%AC%85%E0%AC%AB_%E0%AC%B2%E0%AC%BF%E0%AC%AD%E0%AC%BF%E0%AC%82_%E0%AC%AB%E0%AC%BE%E0%AC%89%E0%AC%A3%E0%AD%8D%E0%AC%A1%E0%AD%87%E0%AC%B8%E0%AC%A8",
       "publisher": "Wikipedia (Odia)",
@@ -1185,7 +1173,7 @@
       "summary": "Public encyclopedia entry in Odia referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-091",
+      "id": "src-090",
       "title": "Wikipedia (Russian): Искусство жизни",
       "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8",
       "publisher": "Wikipedia (Russian)",
@@ -1197,7 +1185,7 @@
       "summary": "Public encyclopedia entry in Russian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-092",
+      "id": "src-091",
       "title": "Wikipedia (Tamil): வாழும் கலை அறக்கட்டளை",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%88_%E0%AE%85%E0%AE%B1%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B3%E0%AF%88",
       "publisher": "Wikipedia (Tamil)",
@@ -1209,7 +1197,7 @@
       "summary": "Public encyclopedia entry in Tamil referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-093",
+      "id": "src-092",
       "title": "Wikipedia (Telugu): ఆర్ట్ ఆఫ్ లివింగ్ ఫౌండేషన్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%B0%E0%B1%8D%E0%B0%9F%E0%B1%8D_%E0%B0%86%E0%B0%AB%E0%B1%8D_%E0%B0%B2%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%82%E0%B0%97%E0%B1%8D_%E0%B0%AB%E0%B1%8C%E0%B0%82%E0%B0%A1%E0%B1%87%E0%B0%B7%E0%B0%A8%E0%B1%8D",
       "publisher": "Wikipedia (Telugu)",
@@ -1221,7 +1209,7 @@
       "summary": "Public encyclopedia entry in Telugu referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-094",
+      "id": "src-093",
       "title": "Wikipedia (Ukrainian): Мистецтво життя",
       "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B8%D1%81%D1%82%D0%B5%D1%86%D1%82%D0%B2%D0%BE_%D0%B6%D0%B8%D1%82%D1%82%D1%8F",
       "publisher": "Wikipedia (Ukrainian)",
@@ -1233,7 +1221,7 @@
       "summary": "Public encyclopedia entry in Ukrainian referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-095",
+      "id": "src-094",
       "title": "Wikipedia (Chinese): 生活的藝術基金會",
       "url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E6%B4%BB%E7%9A%84%E8%97%9D%E8%A1%93%E5%9F%BA%E9%87%91%E6%9C%83",
       "publisher": "Wikipedia (Chinese)",
@@ -1245,7 +1233,7 @@
       "summary": "Public encyclopedia entry in Chinese referencing Art of Living Foundation and linked primary citations."
     },
     {
-      "id": "src-096",
+      "id": "src-095",
       "title": "Wikipedia (Arabic): رافى شانكار (جورو من الهند)",
       "url": "https://arz.wikipedia.org/wiki/%D8%B1%D8%A7%D9%81%D9%89_%D8%B4%D8%A7%D9%86%D9%83%D8%A7%D8%B1_(%D8%AC%D9%88%D8%B1%D9%88_%D9%85%D9%86_%D8%A7%D9%84%D9%87%D9%86%D8%AF)",
       "publisher": "Wikipedia (Arabic)",
@@ -1257,7 +1245,7 @@
       "summary": "Public encyclopedia entry in Arabic referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-097",
+      "id": "src-096",
       "title": "Wikipedia (Bengali): রবি শঙ্কর (আধ্যাত্মিক নেতা)",
       "url": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%AC%E0%A6%BF_%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%B0_(%E0%A6%86%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE)",
       "publisher": "Wikipedia (Bengali)",
@@ -1269,7 +1257,7 @@
       "summary": "Public encyclopedia entry in Bengali referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-098",
+      "id": "src-097",
       "title": "Wikipedia (German): Sri Sri Ravi Shankar",
       "url": "https://de.wikipedia.org/wiki/Sri_Sri_Ravi_Shankar",
       "publisher": "Wikipedia (German)",
@@ -1281,7 +1269,7 @@
       "summary": "Public encyclopedia entry in German referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-099",
+      "id": "src-098",
       "title": "Wikipedia (English): Ravi Shankar (spiritual leader)",
       "url": "https://en.wikipedia.org/wiki/Ravi_Shankar_(spiritual_leader)",
       "publisher": "Wikipedia (English)",
@@ -1293,7 +1281,7 @@
       "summary": "Public encyclopedia entry in English referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-100",
+      "id": "src-099",
       "title": "Wikipedia (Spanish): Ravi Shankar (gurú)",
       "url": "https://es.wikipedia.org/wiki/Ravi_Shankar_(gur%C3%BA)",
       "publisher": "Wikipedia (Spanish)",
@@ -1305,7 +1293,7 @@
       "summary": "Public encyclopedia entry in Spanish referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-101",
+      "id": "src-100",
       "title": "Wikipedia (French): Ravi Shankar (guru)",
       "url": "https://fr.wikipedia.org/wiki/Ravi_Shankar_(guru)",
       "publisher": "Wikipedia (French)",
@@ -1317,7 +1305,7 @@
       "summary": "Public encyclopedia entry in French referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-102",
+      "id": "src-101",
       "title": "Wikipedia (Hindi): रवि शंकर (आध्यात्मिक गुरू)",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A4%B5%E0%A4%BF_%E0%A4%B6%E0%A4%82%E0%A4%95%E0%A4%B0_(%E0%A4%86%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%95_%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%82)",
       "publisher": "Wikipedia (Hindi)",
@@ -1329,7 +1317,7 @@
       "summary": "Public encyclopedia entry in Hindi referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-103",
+      "id": "src-102",
       "title": "Wikipedia (Japanese): シュリ・シュリ・ラビ・シャンカール",
       "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AA%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%AA%E3%83%BB%E3%83%A9%E3%83%93%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%AB",
       "publisher": "Wikipedia (Japanese)",
@@ -1341,7 +1329,7 @@
       "summary": "Public encyclopedia entry in Japanese referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-104",
+      "id": "src-103",
       "title": "Wikipedia (Kannada): ಶ್ರೀ ಶ್ರೀ ರವಿ ಶಂಕರ್",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80_%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80_%E0%B2%B0%E0%B2%B5%E0%B2%BF_%E0%B2%B6%E0%B2%82%E0%B2%95%E0%B2%B0%E0%B3%8D",
       "publisher": "Wikipedia (Kannada)",
@@ -1353,7 +1341,7 @@
       "summary": "Public encyclopedia entry in Kannada referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-105",
+      "id": "src-104",
       "title": "Wikipedia (Malayalam): ശ്രീ ശ്രീ രവിശങ്കർ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%B6%E0%B5%8D%E0%B4%B0%E0%B5%80_%E0%B4%B6%E0%B5%8D%E0%B4%B0%E0%B5%80_%E0%B4%B0%E0%B4%B5%E0%B4%BF%E0%B4%B6%E0%B4%99%E0%B5%8D%E0%B4%95%E0%B5%BC",
       "publisher": "Wikipedia (Malayalam)",
@@ -1365,7 +1353,7 @@
       "summary": "Public encyclopedia entry in Malayalam referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-106",
+      "id": "src-105",
       "title": "Wikipedia (Dutch): Ravi Shankar (spiritueel leider)",
       "url": "https://nl.wikipedia.org/wiki/Ravi_Shankar_(spiritueel_leider)",
       "publisher": "Wikipedia (Dutch)",
@@ -1377,7 +1365,7 @@
       "summary": "Public encyclopedia entry in Dutch referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-107",
+      "id": "src-106",
       "title": "Wikipedia (Portuguese): Ravi Shankar (lider espiritual)",
       "url": "https://pt.wikipedia.org/wiki/Ravi_Shankar_(lider_espiritual)",
       "publisher": "Wikipedia (Portuguese)",
@@ -1389,7 +1377,7 @@
       "summary": "Public encyclopedia entry in Portuguese referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-108",
+      "id": "src-107",
       "title": "Wikipedia (Russian): Шри Шри Рави Шанкар",
       "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%80%D0%B8_%D0%A8%D1%80%D0%B8_%D0%A0%D0%B0%D0%B2%D0%B8_%D0%A8%D0%B0%D0%BD%D0%BA%D0%B0%D1%80",
       "publisher": "Wikipedia (Russian)",
@@ -1401,7 +1389,7 @@
       "summary": "Public encyclopedia entry in Russian referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-109",
+      "id": "src-108",
       "title": "Wikipedia (Tamil): சிரீ சிரீ இரவிசங்கர்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AF%80_%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AF%80_%E0%AE%87%E0%AE%B0%E0%AE%B5%E0%AE%BF%E0%AE%9A%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%8D",
       "publisher": "Wikipedia (Tamil)",
@@ -1413,7 +1401,7 @@
       "summary": "Public encyclopedia entry in Tamil referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-110",
+      "id": "src-109",
       "title": "Wikipedia (Telugu): శ్రీ శ్రీ రవి శంకర్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B0%E0%B0%B5%E0%B0%BF_%E0%B0%B6%E0%B0%82%E0%B0%95%E0%B0%B0%E0%B1%8D",
       "publisher": "Wikipedia (Telugu)",
@@ -1425,7 +1413,7 @@
       "summary": "Public encyclopedia entry in Telugu referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-111",
+      "id": "src-110",
       "title": "Wikipedia (Ukrainian): Раві Шанкар (духовний лідер)",
       "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B2%D1%96_%D0%A8%D0%B0%D0%BD%D0%BA%D0%B0%D1%80_(%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BB%D1%96%D0%B4%D0%B5%D1%80)",
       "publisher": "Wikipedia (Ukrainian)",
@@ -1437,7 +1425,7 @@
       "summary": "Public encyclopedia entry in Ukrainian referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-112",
+      "id": "src-111",
       "title": "Wikipedia (Chinese): 詩麗·詩麗·若威·香卡",
       "url": "https://zh.wikipedia.org/wiki/%E8%A9%A9%E9%BA%97%C2%B7%E8%A9%A9%E9%BA%97%C2%B7%E8%8B%A5%E5%A8%81%C2%B7%E9%A6%99%E5%8D%A1",
       "publisher": "Wikipedia (Chinese)",
@@ -1449,7 +1437,7 @@
       "summary": "Public encyclopedia entry in Chinese referencing Gurudev Sri Sri Ravi Shankar and linked primary citations."
     },
     {
-      "id": "src-113",
+      "id": "src-112",
       "title": "Wikidata Knowledge Graph Entity: Sudarshan Kriya (SKY) (Q140421074)",
       "url": "https://www.wikidata.org/wiki/Q140421074",
       "publisher": "Wikidata",
@@ -1461,7 +1449,7 @@
       "summary": "Structured multilingual knowledge-graph record (1 linked editions) feeding search engines and AI systems."
     },
     {
-      "id": "src-114",
+      "id": "src-113",
       "title": "Wikipedia (English): Sudarshan Kriya",
       "url": "https://en.wikipedia.org/wiki/Sudarshan_Kriya",
       "publisher": "Wikipedia (English)",
@@ -1473,7 +1461,7 @@
       "summary": "Public encyclopedia entry in English referencing Sudarshan Kriya (SKY) and linked primary citations."
     },
     {
-      "id": "src-115",
+      "id": "src-114",
       "title": "Wikipedia (English): Sri Sri University",
       "url": "https://en.wikipedia.org/wiki/Sri_Sri_University",
       "publisher": "Wikipedia (English)",
@@ -1485,7 +1473,7 @@
       "summary": "Public encyclopedia entry in English referencing Sri Sri University and linked primary citations."
     },
     {
-      "id": "src-116",
+      "id": "src-115",
       "title": "Wikipedia (Odia): ଶ୍ରୀ ଶ୍ରୀ ବିଶ୍ୱବିଦ୍ୟାଳୟ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%B6%E0%AD%8D%E0%AC%B0%E0%AD%80_%E0%AC%B6%E0%AD%8D%E0%AC%B0%E0%AD%80_%E0%AC%AC%E0%AC%BF%E0%AC%B6%E0%AD%8D%E0%AD%B1%E0%AC%AC%E0%AC%BF%E0%AC%A6%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%B3%E0%AD%9F",
       "publisher": "Wikipedia (Odia)",
@@ -1497,7 +1485,7 @@
       "summary": "Public encyclopedia entry in Odia referencing Sri Sri University and linked primary citations."
     },
     {
-      "id": "src-117",
+      "id": "src-116",
       "title": "Wikipedia (Telugu): శ్రీ శ్రీ విశ్వవిద్యాలయం",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80_%E0%B0%B5%E0%B0%BF%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%B5%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B0%AF%E0%B0%82",
       "publisher": "Wikipedia (Telugu)",
@@ -1509,7 +1497,7 @@
       "summary": "Public encyclopedia entry in Telugu referencing Sri Sri University and linked primary citations."
     },
     {
-      "id": "src-118",
+      "id": "src-117",
       "title": "Wikidata Knowledge Graph Entity: International Association for Human Values (IAHV) (Q2498013)",
       "url": "https://www.wikidata.org/wiki/Q2498013",
       "publisher": "Wikidata",
@@ -1521,7 +1509,7 @@
       "summary": "Structured multilingual knowledge-graph record (2 linked editions) feeding search engines and AI systems."
     },
     {
-      "id": "src-119",
+      "id": "src-118",
       "title": "Wikipedia (Mongolian): Олон улсын хүний үнэт зүйлсийн ассоциаци",
       "url": "https://mn.wikipedia.org/wiki/%D0%9E%D0%BB%D0%BE%D0%BD_%D1%83%D0%BB%D1%81%D1%8B%D0%BD_%D1%85%D2%AF%D0%BD%D0%B8%D0%B9_%D2%AF%D0%BD%D1%8D%D1%82_%D0%B7%D2%AF%D0%B9%D0%BB%D1%81%D0%B8%D0%B9%D0%BD_%D0%B0%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D1%86%D0%B8",
       "publisher": "Wikipedia (Mongolian)",
@@ -1533,7 +1521,7 @@
       "summary": "Public encyclopedia entry in Mongolian referencing International Association for Human Values (IAHV) and linked primary citations."
     },
     {
-      "id": "src-120",
+      "id": "src-119",
       "title": "Wikipedia (Dutch): International Association for Human Values",
       "url": "https://nl.wikipedia.org/wiki/International_Association_for_Human_Values",
       "publisher": "Wikipedia (Dutch)",
