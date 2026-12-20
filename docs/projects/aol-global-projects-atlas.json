@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_utc": "2026-12-16T00:08:39Z",
+    "generated_utc": "2026-12-20T00:32:13Z",
     "project_count": 23,
     "domain_count": 6,
     "registry_count": 7,
@@ -171,7 +171,7 @@
         {
           "type": "official",
           "label": "Water Conservation Portal",
-          "url": "https://www.waterconservation.artofliving.org/"
+          "url": "https://waterconservation.artofliving.org/"
         },
         {
           "type": "third_party",
@@ -242,8 +242,8 @@
         },
         {
           "type": "official",
-          "label": "Mission Green Earth Portal",
-          "url": "https://missiongreenearth.artofliving.org/aboutUs"
+          "label": "Mission Green Earth Campaign",
+          "url": "https://www.artofliving.org/in-en/projects/campaigns/mission-green-earth-campaign"
         },
         {
           "type": "third_party",
@@ -857,7 +857,7 @@
         "candid_cn": "listed",
         "pubmed_trials": "partial"
       },
-      "priority_action": "Work with Aniket + grants@artofliving.de + IAHV to publish a clean IATI XML activity dataset & annual humanitarian relief summary on Zenodo.",
+      "priority_action": "Coordinate with European grants and IAHV teams to publish a clean IATI XML activity dataset & annual humanitarian relief summary on Zenodo.",
       "coverage_pct": 42,
       "missing_count": 2,
       "source_count": 3
@@ -927,7 +927,7 @@
       "lat": 53.55,
       "lon": 9.99,
       "since": 2014,
-      "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, now expanding into a transparent open-science commons led by Pranitha Rokkam (UKE Hamburg).",
+      "summary": "Empirical biomedical, neuroscience, physiological, and public-health research on Sudarshan Kriya Yoga (SKY) and meditation, expanding into a transparent open-science commons with collaborating university researchers.",
       "dated_metrics": [
         {
           "date": "2026-12",
@@ -1108,7 +1108,7 @@
           "source": "sdgs.un.org & ROR API (2026-12-05)"
         }
       ],
-      "drift_note": "Direct home-turf synergy for Aniket Narawad (Brussels/Berlin policy & media) and EU Transparency Register alignment.",
+      "drift_note": "Relevant for Brussels/Berlin public policy documentation and EU Transparency Register alignment.",
       "sources": [
         {
           "type": "official",

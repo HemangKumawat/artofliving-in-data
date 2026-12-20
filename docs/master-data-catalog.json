@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T23:50:46Z",
+  "generated_utc": "2026-12-20T00:38:42Z",
   "portal_url": "https://data.atemabend.de/",
   "repo_url": "https://github.com/HemangKumawat/artofliving-in-data",
   "purpose": "Open, structured collection of publicly verifiable Art of Living, IAHV, VVKI, SSRDP, SSU, and sister-entity datasets, metrics, filings, studies, and GIS layers gathered in one place for global distribution and easy reference.",
@@ -19,18 +19,18 @@
     "vvki_clipped_river_channels": 1073,
     "karnataka_reconciled_structures": 42294,
     "karnataka_districts": 17,
-    "karnataka_official_lgd_villages": 2527,
-    "karnataka_valid_gps_pins": 2040,
-    "karnataka_merged_parent_polygons": 224,
+    "karnataka_official_lgd_villages": 2524,
+    "karnataka_valid_gps_pins": 2027,
+    "karnataka_merged_parent_polygons": 240,
     "india_active_water_states": 8,
-    "combined_india_built_gps_sites": 6572,
+    "combined_india_built_gps_sites": 6559,
     "official_portals_probed": 48,
     "live_extracted_portal_claims": 135,
     "discovered_official_pdfs": 23,
     "ios_apps": 14,
     "official_podcasts_episodes": 748,
     "wikipedia_12m_human_views": 435299,
-    "proof_sources_29_countries": 120,
+    "proof_sources_29_countries": 119,
     "youtube_channels": 60,
     "github_open_source_repos": 43
   },
@@ -80,8 +80,8 @@
       "category": "Water & Rivers (Unified India + Karnataka)",
       "title": "India River Projects & Karnataka Reconciled Village Water Atlas",
       "records": 74379,
-      "sub_records": "234 river areas (167,601 km²), 42,294 cleaned Karnataka village structures across 17 districts (2,527 LGD villages, 140 historic merged sub-villages, 224 parent village boundaries), 6,572 combined built GPS sites, 8-state verified program data + GIST/CGWB/KPMG audits, 1,073 India-WRIS rivers (986 web-mapped), 288 Tawaraj Kheda streams, and Lean 4 proofs + executable data auditor",
-      "headline": "4,924 ArcGIS + 1,648 Karnataka built GPS sites (6,572 combined built, 0 overlap within 500 m); 27,519 planned/approved GPS sites; 1,376 deduplicated watershed villages (18.6M population); 8-state verified reports; turnkey FERM/Restor packs",
+      "sub_records": "234 river areas (167,601 km²), 42,294 cleaned Karnataka village structures across 17 districts (2,524 LGD villages, 140 historic merged sub-villages, 240 parent village boundaries), 6,559 combined built GPS sites, 8-state verified program data + GIST/CGWB/KPMG audits, 1,073 India-WRIS rivers (986 web-mapped), 288 Tawaraj Kheda streams, and Lean 4 proofs + executable data auditor",
+      "headline": "4,924 ArcGIS + 1,635 Karnataka built GPS sites (6,559 combined built, 0 overlap within 500 m); 27,519 planned/approved GPS sites; 1,376 deduplicated watershed villages (18.6M population); 8-state verified reports; turnkey FERM/Restor packs",
       "files": {
         "json_atlas": "docs/water/vvki-water-atlas-web.json",
         "json_karnataka": "docs/water/karnataka-reconciled-web.json",
@@ -130,7 +130,7 @@
       "category": "Humanitarian & Global Programs",
       "title": "Art of Living & IAHV Global Projects Atlas & External Registry Matrix",
       "records": 23,
-      "sub_records": "23 flagship global initiatives across 6 domains mapped against 14 external public registries",
+      "sub_records": "23 flagship global initiatives across 6 domains mapped against 7 external public registries",
       "headline": "Dated metrics, drift notes, official entity ownership, and registry coverage gaps",
       "files": {
         "json": "docs/projects/aol-global-projects-atlas.json",
@@ -142,9 +142,9 @@
       "id": "global-proof-registry",
       "category": "Multilingual Primary Sources",
       "title": "Global Proof & Primary Sources Registry (29 Countries / 24 Languages)",
-      "records": 120,
+      "records": 119,
       "sub_records": "Government/UN, academic, media, charity filings, multilingual Wikipedia, official portals",
-      "headline": "120 verified direct-URL citations across 29 countries and 24 languages",
+      "headline": "119 verified direct-URL citations across 29 countries and 24 languages",
       "files": {
         "json": "docs/sources/global-proof-registry.json"
       }
