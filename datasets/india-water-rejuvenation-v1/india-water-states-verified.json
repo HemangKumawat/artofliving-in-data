@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.1.0",
+  "generated_utc": "2026-12-20T00:34:06Z",
+  "privacy_notice": "Strictly zero-PII public multi-state water dataset. Explicitly separates GPS-verified GIS datasets, reconciled MGNREGA workbooks, government/KPMG primary records, and Art of Living self-reported program totals.",
+  "arcgis_gis_reconciliation": {
+    "provenance_tier": "arcgis_gis_mapped",
+    "gis_states_count": 7,
+    "watersheds_total": 234,
+    "area_sqkm_total": 167601.3,
+    "state_table_implemented_total": 4924,
+    "state_table_planned_total": 27161,
+    "karnataka_register_built_gps": 1635,
+    "combined_india_built_gps": 6559,
+    "note": "Exact sum across all 7 ArcGIS-mapped states (5 core states + Kerala + Uttarakhand) reconciles 100% with vvki-water-atlas-web.json."
+  },
+  "national_overview": {
+    "provenance_tier": "aol_self_reported",
+    "program_start_year": 2013,
+    "states_active": 8,
+    "gis_mapped_states_total": 7,
+    "state_completed_floor_sum": 99975,
+    "rivers_streams_rejuvenated": "75",
+    "recharge_structures_built": "1,05,366+",
+    "water_conserved_booklet": "174.02 billion litres",
+    "villages_covered": "20,000+",
+    "people_benefitted": "3.45 crore (34.5 million+)",
+    "area_influenced_sqkm": "59,000+ sq km",
+    "trees_planted_river_basins": "7,00,000+ along river basins (9.12 crore total afforestation in booklet)",
+    "rural_employment_person_days": "6.5 lakh+ days",
+    "source_urls": [
+      "https://waterconservation.artofliving.org/water-conservation-and-river-rejuvenation-projects.php",
+      "https://waterconservation.artofliving.org/our-work.php",
+      "https://waterconservation.artofliving.org/download-booklet.php"
+    ]
+  },
+  "national_awards": [
+    {
+      "award": "6th National Water Awards (2024) - 3rd Prize, Best Civil Society (plus JSJB 1.0 recognition)",
+      "date": "2025-11-18",
+      "provenance_tier": "govt_record_primary",
+      "issuer": "Ministry of Jal Shakti, Government of India (Vigyan Bhawan, New Delhi, conferred by Hon. President of India)",
+      "primary_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188704",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188704",
+      "aol_source_url": "https://waterconservation.artofliving.org/news-water-award.php"
+    },
+    {
+      "award": "Rampur Water Conservation Award (Kosi River Subsurface Dyke & Pond Recharge Shafts)",
+      "date": "2022-09",
+      "provenance_tier": "govt_assessment_cited_via_aol_report",
+      "issuer": "Ministry of Jal Shakti & Ministry of Rural Development",
+      "source_channel": "secondary_via_aol_booklet",
+      "source_url": "https://waterconservation.artofliving.org/download-booklet.php"
+    },
+    {
+      "award": "UNDP / TERI Water Sustainability Award 2021-22 (Excellence in Participatory Water Management, Mauda Nagpur)",
+      "date": "2022-03",
+      "provenance_tier": "third_party_study_cited_via_aol_booklet",
+      "issuer": "UNDP, Water Resources & TERI New Delhi (jointly with NTPC Limited, Mauda)",
+      "source_channel": "secondary_via_aol_booklet",
+      "source_url": "https://waterconservation.artofliving.org/download-booklet.php"
+    },
+    {
+      "award": "National Water Award - Best District in Southern Region (Vellore, Naganadhi River Revival)",
+      "date": "2019",
+      "provenance_tier": "independent_audit_primary",
+      "issuer": "Ministry of Jal Shakti, Government of India (documented in KPMG 2018-20 report)",
+      "source_url": "https://www.artofliving.org/sites/www.artofliving.org/files/wysiwyg_imageupload/KPMG%20IMPACT%20REPORT%20V14-New3-4%20%281%29.pdf"
+    }
+  ],
+  "kpmg_isae3000_2018_2020": {
+    "provenance_tier": "independent_audit_primary",
+    "assurance_provider": "KPMG Assurance and Consulting Services LLP (Bengaluru)",
+    "standard": "IFAC ISAE 3000 (Revised) Limited Assurance",
+    "reporting_period": "2018-04-01 to 2020-03-31",
+    "water_storage_increase_million_litres": 2753.5,
+    "desilting_cbm": 2707400,
+    "villages_covered": 480,
+    "people_reached": 1227200,
+    "area_covered_sqkm": 2500,
+    "trees_planted": 207700,
+    "source_url": "https://www.artofliving.org/sites/www.artofliving.org/files/wysiwyg_imageupload/KPMG%20IMPACT%20REPORT%20V14-New3-4%20%281%29.pdf",
+    "note": "Independent limited assurance over 2018-20 reporting period only (predates 2021-2025 JalTara and JSA 2.0 scale-up)."
+  },
+  "third_party_impact_studies": [
+    {
+      "id": "gist-mantha-jaltara-2022",
+      "evaluator": "GIST Impact",
+      "date": "December 2022",
+      "provenance_tier": "third_party_study_cited_via_aol_booklet",
+      "source_channel": "secondary_via_aol_booklet",
+      "location": "Mantha Tehsil, Jalna District, Maharashtra",
+      "program": "JalTara Groundwater Recharge (1 structure per acre)",
+      "scale": "Pilot: ~1,400 pits / 4 villages (40 farmers surveyed); Scale-up: ~17,000 pits / 33 villages (100 farmers surveyed)",
+      "sroi_headline": "INR 19.21 / INR 1 (pilot) \u00b7 INR 30.81 / INR 1 (scale-up forecast)",
+      "metrics": [
+        {
+          "label": "Water table rise",
+          "value": "+14 ft (+48% well depth)"
+        },
+        {
+          "label": "Farmer income",
+          "value": "+120% (more than doubled)"
+        },
+        {
+          "label": "Crop yield",
+          "value": "+42% avg (+67% cotton, +54% onion)"
+        },
+        {
+          "label": "Rabi labour work",
+          "value": "+88% year-round availability"
+        }
+      ],
+      "primary_evaluator_url": "https://www.gistimpact.com/social-return-on-investment-and-why-it-matters/",
+      "source_url": "https://waterconservation.artofliving.org/download-booklet.php"
+    },
+    {
+      "id": "gist-mauda-nagpur-2022",
+      "evaluator": "GIST Impact",
+      "date": "November 2022",
+      "provenance_tier": "third_party_study_cited_via_aol_booklet",
+      "source_channel": "secondary_via_aol_booklet",
+      "location": "Mauda Tehsil, Nagpur District, Maharashtra",
+      "program": "River Rejuvenation Nullah Desilting (290 km across 70 villages)",
+      "scale": "10% random sample of 7 villages (Nimkheda, Nandapuri, Paradikala, Metshiwadouli, Virshi, Nishethkkheda, Ghotmundari)",
+      "sroi_headline": "INR 25.30 / INR 1 (INR 36.69 Cr total 1-year benefit)",
+      "metrics": [
+        {
+          "label": "Farm profit gain",
+          "value": "INR 25.42 Cr (incl. INR 7.19 Cr avoided crop loss)"
+        },
+        {
+          "label": "Water recharge value",
+          "value": "INR 11.16 Cr natural capital"
+        },
+        {
+          "label": "Vegetable profit gain",
+          "value": "+123% to +307% across sampled villages"
+        },
+        {
+          "label": "Award recognition",
+          "value": "UNDP / TERI Water Sustainability Award 2021-22"
+        }
+      ],
+      "primary_evaluator_url": "https://www.gistimpact.com/social-return-on-investment-and-why-it-matters/",
+      "source_url": "https://waterconservation.artofliving.org/download-booklet.php"
+    },
+    {
+      "id": "cgwb-kosi-rampur-2022",
+      "evaluator": "Central Ground Water Board (CGWB), Govt. of India (cited via AOL UP report)",
+      "date": "2022 Assessment",
+      "provenance_tier": "govt_assessment_cited_via_aol_report",
+      "source_channel": "secondary_via_aol_portal",
+      "location": "Rampur District, Uttar Pradesh (Kosi River)",
+      "program": "Kosi River Subsurface Dyke + 400+ Recharge Shafts in 105 Ponds",
+      "scale": "200+ villages across Rampur groundwater blocks",
+      "sroi_headline": "2 CGWB groundwater block category upgrades (cited via AOL UP report)",
+      "metrics": [
+        {
+          "label": "Chamraua block",
+          "value": "Critical -> Semi-critical"
+        },
+        {
+          "label": "Saidnagar block",
+          "value": "Semi-critical -> Safe"
+        },
+        {
+          "label": "Community literacy",
+          "value": "11,600+ water literacy participants"
+        },
+        {
+          "label": "Award recognition",
+          "value": "Rampur Water Conservation Award (Sept 2022)"
+        }
+      ],
+      "source_url": "https://waterconservation.artofliving.org/revival-across-rural-up.php"
+    }
+  ],
+  "states": [
+    {
+      "state": "Karnataka",
+      "status_stage": "Full Village Register + GIS Watersheds",
+      "centroid": [
+        76.4,
+        14.3
+      ],
+      "provenance_tier": "reconciled_mgnrega_workbook",
+      "gis_mapped": {
+        "watersheds": 88,
+        "implemented_watersheds": 17,
+        "area_sqkm": 63494.5,
+        "gis_structures_total": 30797,
+        "gis_structures_implemented": 4304,
+        "gis_structures_planned": 26493,
+        "state_table_implemented": 4314,
+        "state_table_planned": 26494
+      },
+      "reconciled_register": {
+        "structures_total": 42294,
+        "structures_completed": 22198,
+        "structures_ongoing": 3210,
+        "structures_planned_approved": 16884,
+        "structures_other_status": 2,
+        "districts_worked": 17,
+        "lgd_villages_matched": 2524,
+        "valid_gps_pins": 2027,
+        "valid_gps_built": 1635,
+        "merged_sub_villages": 140,
+        "merged_parent_polygons": 240
+      },
+      "aol_program_report_self_reported": {
+        "provenance_tier": "reconciled_mgnrega_workbook",
+        "rivers_streams_label": "14+",
+        "structures_label": "22,198 completed (42,294 total incl. ongoing & planned in reconciled Excel; 41,900+ in AOL booklet)",
+        "structures_completed_floor": 22198,
+        "structures_total_incl_planned": 42294,
+        "villages_label": "13,000+ (AOL booklet) / 2,524 LGD-verified in MGNREGA register",
+        "districts_label": "18 (17 worked districts in reconciled MGNREGA register)",
+        "desilted_cbm_label": "1,15,000+ CBM (AOL booklet)",
+        "trees_planted_label": "1,55,000+ (AOL booklet)",
+        "people_benefitted_label": "98+ lakh across Vedavathi, Palar & Kumudvathi basins (AOL booklet)",
+        "source_channel": "reconciled_mgnrega_workbook_and_aol_booklet",
+        "source_url": "https://waterconservation.artofliving.org/download-booklet.php",
+        "source_note": "VVKI Karnataka MGNREGA Reconciled Workbook + Art of Living Water Booklet pp. 41-44."
+      },
+      "highlight_basins": [
+        {
+          "name": "Vedavathi River",
+          "catchment_sqkm": "5,400+",
+          "structures": "17,200+",
+          "villages": "1,200+",
+          "people": "91.98 lakh",
+          "trees": "12,000+"
+        },
+        {
+          "name": "Palar River (KA/AP/TN)",
+          "catchment_sqkm": "2,400+ (17,970 total basin)",
+          "structures": "700+",
+          "villages": "250+",
+          "people": "4.26 lakh",
+          "trees": "40,000+"
+        },
+        {
+          "name": "Kumudvathi River",
+          "catchment_sqkm": "460+",
+          "structures": "2,500+",
+          "villages": "200+",
+          "people": "1.90 lakh",
+          "trees": "86,000+"
+        },
+        {
+          "name": "Suvarnamukhi River",
+          "catchment_sqkm": "South Bengaluru basin",
+          "structures": "Govt. of Karnataka + IIM Bangalore partnership",
+          "villages": "Active watershed restoration",
+          "people": "Bengaluru southern lifeline",
+          "trees": "Afforestation & recharge"
+        }
+      ],
+      "plain_summary": "Most thoroughly mapped state in this atlas: 42,294 reconciled MGNREGA water structures (22,198 completed) across 17 official districts (2,524 LGD-verified villages and 2,027 verified field GPS pins) plus 88 mapped ArcGIS watersheds across Kumudvathi, Vedavathi, Palar, and Suvarnamukhi."
+    },
+    {
+      "state": "Maharashtra",
+      "status_stage": "JalTara Scale-Up + 18-District (19-Zone) Desilting + GIST Impact Studies",
+      "centroid": [
+        76.2,
+        19.4
+      ],
+      "provenance_tier": "aol_self_reported",
+      "gis_mapped": {
+        "watersheds": 12,
+        "implemented_watersheds": 1,
+        "area_sqkm": 8867.8,
+        "gis_structures_total": 168,
+        "gis_structures_implemented": 17,
+        "gis_structures_planned": 151,
+        "state_table_implemented": 17,
+        "state_table_planned": 174
+      },
+      "aol_program_report_self_reported": {
+        "provenance_tier": "aol_self_reported",
+        "rivers_streams_label": "33+",
+        "structures_label": "70,365+ JalTara (AOL live portal) / 57,000+ (AOL booklet)",
+        "structures_completed_floor": 70365,
+        "structures_total_incl_planned": 70365,
+        "villages_label": "140+ JalTara villages / 300+ desilting villages",
+        "districts_label": "27 districts (19 project zones across 18 distinct districts in desilting ledger; 24 in JSA 2.0 MoU)",
+        "desilted_cbm_label": "2,90,64,668 CBM (1,383 km across 19 project zones in 18 districts)",
+        "trees_planted_label": "7,28,900+ (booklet) + 1,00,000+ JalTara fruit trees",
+        "people_benefitted_label": "22.75 lakh+",
+        "jaltara_acres_label": "2,01,200+ acres rejuvenated",
+        "jsa2_update": "MoU signed 26 Nov 2023 with Maharashtra Soil & Water Conservation Dept (24 districts, 87 talukas); 23 lakh CBM excavated in 75 days across 10 districts / 25 talukas (Mar-Jun 2024).",
+        "source_channel": "secondary_via_aol_booklet_and_portal",
+        "source_url": "https://waterconservation.artofliving.org/our-work.php",
+        "source_note": "Art of Living Water Booklet pp. 49-53, 103-124 + waterconservation.artofliving.org JalTara & JSA 2.0 pages + GIST Impact Nov/Dec 2022 assessments (summarized in booklet)."
+      },
+      "desilting_summary": {
+        "project_zones": 19,
+        "distinct_districts": 18,
+        "km_desilted": 1383,
+        "cbm_desilted": 29064668,
+        "provenance_tier": "aol_self_reported",
+        "note": "19 project zones across 18 distinct Maharashtra districts (Nagpur district is reported across two zones: Mauda/Kamtee and Hingna tehsil)."
+      },
+      "desilting_zones": [
+        {
+          "zone": "Latur",
+          "distinct_district": "Latur",
+          "km_desilted": 218,
+          "cbm_desilted": 12492668
+        },
+        {
+          "zone": "Nagpur (Mauda / Kamtee)",
+          "distinct_district": "Nagpur",
+          "km_desilted": 354,
+          "cbm_desilted": 4975000
+        },
+        {
+          "zone": "Wardha (Arvi)",
+          "distinct_district": "Wardha",
+          "km_desilted": 125,
+          "cbm_desilted": 1775000
+        },
+        {
+          "zone": "Hingna (Nagpur tehsil)",
+          "distinct_district": "Nagpur",
+          "km_desilted": 100,
+          "cbm_desilted": 1400000
+        },
+        {
+          "zone": "Jalna",
+          "distinct_district": "Jalna",
+          "km_desilted": 100,
+          "cbm_desilted": 1400000
+        },
+        {
+          "zone": "Nandurbar",
+          "distinct_district": "Nandurbar",
+          "km_desilted": 79,
+          "cbm_desilted": 1118000
+        },
+        {
+          "zone": "Buldhana",
+          "distinct_district": "Buldhana",
+          "km_desilted": 52,
+          "cbm_desilted": 834000
+        },
+        {
+          "zone": "Ahilyanagar (Ahmednagar)",
+          "distinct_district": "Ahilyanagar",
+          "km_desilted": 55,
+          "cbm_desilted": 820000
+        },
+        {
+          "zone": "Amravati",
+          "distinct_district": "Amravati",
+          "km_desilted": 49,
+          "cbm_desilted": 710000
+        },
+        {
+          "zone": "Dharashiv (Osmanabad)",
+          "distinct_district": "Dharashiv",
+          "km_desilted": 50,
+          "cbm_desilted": 700000
+        },
+        {
+          "zone": "Jalgaon",
+          "distinct_district": "Jalgaon",
+          "km_desilted": 40,
+          "cbm_desilted": 560000
+        },
+        {
+          "zone": "Pune",
+          "distinct_district": "Pune",
+          "km_desilted": 40,
+          "cbm_desilted": 560000
+        },
+        {
+          "zone": "Akola",
+          "distinct_district": "Akola",
+          "km_desilted": 26,
+          "cbm_desilted": 397000
+        },
+        {
+          "zone": "Nashik",
+          "distinct_district": "Nashik",
+          "km_desilted": 25,
+          "cbm_desilted": 350000
+        },
+        {
+          "zone": "Solapur",
+          "distinct_district": "Solapur",
+          "km_desilted": 19,
+          "cbm_desilted": 271000
+        },
+        {
+          "zone": "Beed",
+          "distinct_district": "Beed",
+          "km_desilted": 16,
+          "cbm_desilted": 262000
+        },
+        {
+          "zone": "Yavatmal",
+          "distinct_district": "Yavatmal",
+          "km_desilted": 20,
+          "cbm_desilted": 230000
+        },
+        {
+          "zone": "Washim (Mangrulpir)",
+          "distinct_district": "Washim",
+          "km_desilted": 13,
+          "cbm_desilted": 182000
+        },
+        {
+          "zone": "Chandrapur",
+          "distinct_district": "Chandrapur",
+          "km_desilted": 2,
+          "cbm_desilted": 28000
+        }
+      ],
+      "third_party_audits": [
+        {
+          "title": "GIST Impact - JalTara Groundwater Recharge (Mantha, Jalna)",
+          "date": "December 2022",
+          "provenance_tier": "third_party_study_cited_via_aol_booklet",
+          "scope": "Pilot (Summer 2021): ~1,400 recharge pits in 4 villages (40 farmers surveyed). Scale-up (Summer 2022): ~17,000 pits in 33 villages (100 farmers surveyed).",
+          "sroi_pilot": "INR 19.21 per rupee invested (INR 322.73 lakh total 1-year benefit)",
+          "sroi_scaleup_forecast": "INR 30.81 per rupee invested (INR 1,359.60 lakh forecasted 1-year benefit)",
+          "headline_outcomes": "+14 ft water table (+48% well depth), +120% farmer income, +42% crop yield (+67% cotton, +54% onion, +20% soyabean), +88% rabi labour availability, crop spoilage from waterlogging eliminated.",
+          "caveat": "GIST notes SROI is not 100% attributable solely to the structures due to rainfall and other ecological factors.",
+          "primary_evaluator_url": "https://www.gistimpact.com/social-return-on-investment-and-why-it-matters/",
+          "source_url": "https://waterconservation.artofliving.org/download-booklet.php"
+        },
+        {
+          "title": "GIST Impact - Mauda Watershed Desilting (Nagpur)",
+          "date": "November 2022",
+          "provenance_tier": "third_party_study_cited_via_aol_booklet",
+          "scope": "290 km nullah desilted covering 70 villages in Mauda Tehsil (10% random sample of 7 villages). Winner of UNDP/TERI Water Sustainability Award 2021-22 with NTPC Mauda.",
+          "sroi_pilot": "INR 25.30 per rupee invested (INR 36.69 crore total 1-year program benefit)",
+          "headline_outcomes": "INR 25.42 crore farm profit (including INR 7.19 crore avoided flood/drought crop loss) + INR 11.16 crore groundwater recharge benefit + INR 0.11 crore avoided fertilizer pollution.",
+          "caveat": "Evaluated over year 1 across 7 randomly sampled villages; multiple ecological factors contribute alongside desilting.",
+          "primary_evaluator_url": "https://www.gistimpact.com/social-return-on-investment-and-why-it-matters/",
+          "source_url": "https://waterconservation.artofliving.org/download-booklet.php"
+        }
+      ],
+      "plain_summary": "Largest self-reported scale-up state by structure count and desilted volume: 70,365+ JalTara farm recharge structures across 2,01,200+ acres, 1,383 km / 2.91 crore CBM of stream desilting across 19 project zones in 18 distinct districts (Nagpur reported in Mauda/Kamtee and Hingna zones), plus two GIST Impact SROI studies summarized in the booklet (INR 25.30 in Mauda Nagpur; INR 19.21 pilot / INR 30.81 scale-up forecast in Mantha Jalna)."
+    },
+    {
+      "state": "Tamil Nadu",
+      "status_stage": "25 Rivers Under Restoration + GIS Watersheds + National Award",
+      "centroid": [
+        78.6,
+        11.4
+      ],
+      "provenance_tier": "aol_self_reported",
+      "gis_mapped": {
+        "watersheds": 32,
+        "implemented_watersheds": 10,
+        "area_sqkm": 22084.2,
+        "gis_structures_total": 426,
+        "gis_structures_implemented": 426,
+        "gis_structures_planned": 0,
+        "state_table_implemented": 443,
+        "state_table_planned": 0
+      },
+      "aol_program_report_self_reported": {
+        "provenance_tier": "aol_self_reported",
+        "rivers_streams_label": "25",
+        "structures_label": "6,500+ (AOL booklet)",
+        "structures_completed_floor": 6500,
+        "structures_total_incl_planned": 6500,
+        "villages_label": "1,400+",
+        "catchment_sqkm_label": "18,000+ sq km",
+        "trees_planted_label": "2,50,000+",
+        "people_benefitted_label": "4,84,000+",
+        "women_led_highlight": "44,000+ rural women revived the Naganadhi River (500+ recharge wells, 1,000+ boulder checks, 360+ sq km catchment, 3+ years continuous flow; Vellore recognized as Best Southern District National Water Award; cited 3 times in PM's Mann Ki Baat).",
+        "source_channel": "secondary_via_aol_booklet_and_kpmg_2018_20",
+        "source_url": "https://waterconservation.artofliving.org/download-booklet.php",
+        "source_note": "Art of Living Water Booklet pp. 45-46, 87 + KPMG 2018-20 India Impact Report (Naganadhi/Vellore)."
+      },
+      "plain_summary": "25 rivers and streams under restoration across 18,000+ sq km and 1,400+ villages (AOL program report), anchored by the women-led Naganadhi River revival in Vellore (44,000+ rural women, 500+ recharge wells, 1,000+ boulder checks) and 32 mapped ArcGIS watersheds (including Noyyal)."
+    },
+    {
+      "state": "Uttar Pradesh",
+      "status_stage": "CGWB 2022 Cited Block Upgrades + Bundelkhand Watersheds",
+      "centroid": [
+        80.1,
+        26.9
+      ],
+      "provenance_tier": "govt_assessment_cited_via_aol_report",
+      "gis_mapped": {
+        "watersheds": 6,
+        "implemented_watersheds": 2,
+        "area_sqkm": 5708.8,
+        "gis_structures_total": 145,
+        "gis_structures_implemented": 145,
+        "gis_structures_planned": 0,
+        "state_table_implemented": 120,
+        "state_table_planned": 0
+      },
+      "aol_program_report_self_reported": {
+        "provenance_tier": "govt_assessment_cited_via_aol_report",
+        "rivers_streams_label": "3 (Kosi, Gobind Sagar/Bundelkhand & tributaries)",
+        "structures_label": "510+ (400+ pond recharge shafts in 105 ponds + 1 Kosi subsurface dyke + 110+ Lalitpur Bundelkhand structures)",
+        "structures_completed_floor": 510,
+        "structures_total_incl_planned": 510,
+        "villages_label": "200+ (100+ Rampur villages + Bundelkhand)",
+        "people_benefitted_label": "11,600+ water literacy participants + 7,000+ Lalitpur Bundelkhand lives",
+        "cgwb_verification": "Art of Living's UP water report cites the Central Ground Water Board (CGWB) 2022 assessment upgrading two Rampur blocks after Kosi subsurface dyke and pond recharge shaft works: Chamraua improved from 'critical' to 'semi-critical' and Saidnagar improved from 'semi-critical' to 'safe'. Recognized with Rampur Water Conservation Award (Sept 2022).",
+        "source_channel": "secondary_via_aol_portal",
+        "source_url": "https://waterconservation.artofliving.org/revival-across-rural-up.php",
+        "source_note": "Art of Living Water Booklet pp. 47-49, 101 + waterconservation.artofliving.org/revival-across-rural-up.php (citing CGWB 2022 assessment)."
+      },
+      "plain_summary": "Art of Living's UP report cites the Central Ground Water Board (CGWB 2022) assessment confirming block-level groundwater upgrades in Rampur after Kosi River subsurface dyke and 400+ pond recharge shaft works (Chamraua: critical to semi-critical; Saidnagar: semi-critical to safe), alongside 110+ structures in Lalitpur, Bundelkhand."
+    },
+    {
+      "state": "Andhra Pradesh",
+      "status_stage": "State MoU + 93 Mapped GIS Watersheds + Muddanur Buildout",
+      "centroid": [
+        78.5,
+        14.8
+      ],
+      "provenance_tier": "arcgis_gis_mapped",
+      "gis_mapped": {
+        "watersheds": 93,
+        "implemented_watersheds": 1,
+        "area_sqkm": 64095.2,
+        "gis_structures_total": 497,
+        "gis_structures_implemented": 4,
+        "gis_structures_planned": 493,
+        "state_table_implemented": 0,
+        "state_table_planned": 493
+      },
+      "aol_program_report_self_reported": {
+        "provenance_tier": "aol_self_reported",
+        "rivers_streams_label": "Kadapa (Cuddapah) & Anantapur river basins",
+        "structures_label": "400 completed of 1,000 initiated in Muddanur Mandal, Kadapa (AOL booklet); 93 watersheds mapped in ArcGIS",
+        "structures_completed_floor": 400,
+        "structures_total_incl_planned": 1000,
+        "villages_label": "Basin-wide MoU with Commissioner of Panchayat Raj & Rural Development (MGNREGA convergence)",
+        "people_benefitted_label": "Kadapa & Anantapur drought-prone rural basins",
+        "source_channel": "secondary_via_aol_booklet_and_arcgis",
+        "source_url": "https://waterconservation.artofliving.org/download-booklet.php",
+        "source_note": "Art of Living Water Booklet p. 54 + Live VVKI ArcGIS Watershed Atlas (93 polygons across Kadapa/Anantapur)."
+      },
+      "plain_summary": "Holds the largest watershed polygon footprint in the ArcGIS atlas (93 mapped watersheds across Kadapa and Anantapur) under an active MoU with Andhra Pradesh's Commissioner of Panchayat Raj & Rural Development; 400 of the first 1,000 Muddanur Mandal structures completed per AOL's booklet."
+    },
+    {
+      "state": "Rajasthan",
+      "status_stage": "Govt-Approved 5-District Plan + Jaipur Cantonment",
+      "centroid": [
+        74.2,
+        26.8
+      ],
+      "provenance_tier": "aol_self_reported",
+      "gis_mapped": {},
+      "aol_program_report_self_reported": {
+        "provenance_tier": "aol_self_reported",
+        "rivers_streams_label": "5-district groundwater recharge & awareness approval",
+        "structures_label": "Approved for rollout across 5 districts + Jaipur Cantonment",
+        "structures_completed_floor": 0,
+        "structures_total_incl_planned": 0,
+        "villages_label": "5 districts approved by Soil & Water Conservation Dept.",
+        "people_benefitted_label": "Statewide groundwater awareness + Jaipur Army Cantonment water management",
+        "source_channel": "secondary_via_aol_booklet",
+        "source_url": "https://waterconservation.artofliving.org/download-booklet.php",
+        "source_note": "Art of Living Water Booklet p. 54 (Soil & Water Conservation Department approval + Indian Army Jaipur Cantonment collaboration)."
+      },
+      "plain_summary": "Groundwater recharge and awareness blueprints approved by Rajasthan's Soil & Water Conservation Department for 5 districts, alongside water management and restoration planning with the Indian Army for Jaipur Cantonment."
+    },
+    {
+      "state": "Haryana",
+      "status_stage": "State Proposal Endorsed (Chief Minister's Office)",
+      "centroid": [
+        76.1,
+        29.1
+      ],
+      "provenance_tier": "aol_self_reported",
+      "gis_mapped": {},
+      "aol_program_report_self_reported": {
+        "provenance_tier": "aol_self_reported",
+        "rivers_streams_label": "Groundwater recharge + monsoon flood mitigation",
+        "structures_label": "Proposal positively received by Chief Minister's Office; implementation starting",
+        "structures_completed_floor": 0,
+        "structures_total_incl_planned": 0,
+        "villages_label": "Flood-prone & groundwater-stressed rural blocks",
+        "people_benefitted_label": "Groundwater recharge & awareness rollout",
+        "source_channel": "secondary_via_aol_booklet",
+        "source_url": "https://waterconservation.artofliving.org/download-booklet.php",
+        "source_note": "Art of Living Water Booklet p. 54 (Haryana groundwater recharge & flood-mitigation proposal)."
+      },
+      "plain_summary": "Technical hydrology assessment completed for monsoon flooding and groundwater depletion; recharge and awareness proposal positively received by the Chief Minister's Office for rollout."
+    },
+    {
+      "state": "Punjab",
+      "status_stage": "CSR MoUs + Model Pond Restoration (Nabha & Rajpura)",
+      "centroid": [
+        75.5,
+        30.8
+      ],
+      "provenance_tier": "aol_self_reported",
+      "gis_mapped": {},
+      "aol_program_report_self_reported": {
+        "provenance_tier": "aol_self_reported",
+        "rivers_streams_label": "Village pond restoration blueprint (targeting 20,000 Punjab ponds)",
+        "structures_label": "2 model sewage-contaminated ponds + 2 natural STPs underway (Nabha & Rajpura tehsils)",
+        "structures_completed_floor": 2,
+        "structures_total_incl_planned": 2,
+        "villages_label": "Nabha & Rajpura model pilots (Patiala district)",
+        "people_benefitted_label": "Treated agricultural reuse water; blueprint for 85% over-exploited groundwater blocks",
+        "source_channel": "secondary_via_aol_booklet",
+        "source_url": "https://waterconservation.artofliving.org/download-booklet.php",
+        "source_note": "Art of Living Water Booklet p. 55 (Soil & Water Conservation Dept + Water Resources Authority + CSR MoUs)."
+      },
+      "plain_summary": "Addressing groundwater decline across 85% of Punjab via CSR MoUs and natural sewage-treatment pond restoration pilots in Nabha and Rajpura tehsils, designed as a repeatable blueprint for 20,000 rural Punjab ponds."
+    }
+  ],
+  "additional_arcgis_states": [
+    {
+      "state": "Kerala",
+      "status_stage": "GIS Watersheds Mapped in VVKI ArcGIS Atlas",
+      "centroid": [
+        76.5,
+        10.6
+      ],
+      "provenance_tier": "arcgis_gis_mapped",
+      "gis_mapped": {
+        "watersheds": 2,
+        "implemented_watersheds": 0,
+        "area_sqkm": 1423.7,
+        "gis_structures_total": 0,
+        "gis_structures_implemented": 0,
+        "gis_structures_planned": 0,
+        "state_table_implemented": 0,
+        "state_table_planned": 0
+      },
+      "plain_summary": "2 river watershed polygons (1,423.7 km\u00b2) mapped in VVKI's public ArcGIS watershed atlas (no individual structure GPS pins published yet)."
+    },
+    {
+      "state": "Uttarakhand",
+      "status_stage": "GIS Watershed + 30 Implemented ArcGIS GPS Structures",
+      "centroid": [
+        79.1,
+        30.1
+      ],
+      "provenance_tier": "arcgis_gis_mapped",
+      "gis_mapped": {
+        "watersheds": 1,
+        "implemented_watersheds": 1,
+        "area_sqkm": 1927.1,
+        "gis_structures_total": 5,
+        "gis_structures_implemented": 5,
+        "gis_structures_planned": 0,
+        "state_table_implemented": 30,
+        "state_table_planned": 0
+      },
+      "plain_summary": "1 mapped watershed polygon (1,927.1 km\u00b2) and 30 implemented GPS structures in VVKI's public ArcGIS atlas (5 falling inside the polygon boundary)."
+    }
+  ]
+}
