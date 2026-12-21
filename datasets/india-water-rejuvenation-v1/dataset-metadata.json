@@ -1,0 +1,19 @@
+{
+  "title": "India River Rejuvenation & Karnataka Water Structures Dataset",
+  "id": "hemangkumawat/india-water-rejuvenation-v1",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "subtitle": "234 river watersheds, 42,294 reconciled Karnataka village structures, 6,559 built GPS sites, Lean 4 verified",
+  "keywords": [
+    "india",
+    "water",
+    "hydrology",
+    "geospatial",
+    "geojson",
+    "karnataka",
+    "sustainability"
+  ]
+}

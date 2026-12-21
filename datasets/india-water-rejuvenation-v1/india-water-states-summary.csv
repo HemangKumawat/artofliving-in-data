@@ -1,0 +1,11 @@
+state,provenance_tier,status_stage,arcgis_watersheds,arcgis_area_sqkm,arcgis_built_gps,arcgis_planned_gps,aol_reported_completed_floor,aol_reported_total_incl_planned,source_url
+Karnataka,reconciled_mgnrega_workbook,Full Village Register + GIS Watersheds,88,63494.5,4314,26494,22198,42294,https://waterconservation.artofliving.org/download-booklet.php
+Maharashtra,aol_self_reported,JalTara Scale-Up + 18-District (19-Zone) Desilting + GIST Impact Studies,12,8867.8,17,174,70365,70365,https://waterconservation.artofliving.org/our-work.php
+Tamil Nadu,aol_self_reported,25 Rivers Under Restoration + GIS Watersheds + National Award,32,22084.2,443,0,6500,6500,https://waterconservation.artofliving.org/download-booklet.php
+Uttar Pradesh,govt_assessment_cited_via_aol_report,CGWB 2022 Cited Block Upgrades + Bundelkhand Watersheds,6,5708.8,120,0,510,510,https://waterconservation.artofliving.org/revival-across-rural-up.php
+Andhra Pradesh,arcgis_gis_mapped,State MoU + 93 Mapped GIS Watersheds + Muddanur Buildout,93,64095.2,0,493,400,1000,https://waterconservation.artofliving.org/download-booklet.php
+Rajasthan,aol_self_reported,Govt-Approved 5-District Plan + Jaipur Cantonment,0,0,0,0,0,0,https://waterconservation.artofliving.org/download-booklet.php
+Haryana,aol_self_reported,State Proposal Endorsed (Chief Minister's Office),0,0,0,0,0,0,https://waterconservation.artofliving.org/download-booklet.php
+Punjab,aol_self_reported,CSR MoUs + Model Pond Restoration (Nabha & Rajpura),0,0,0,0,2,2,https://waterconservation.artofliving.org/download-booklet.php
+Kerala,arcgis_gis_mapped,GIS Watersheds Mapped in VVKI ArcGIS Atlas,2,1423.7,0,0,0,0,
+Uttarakhand,arcgis_gis_mapped,GIS Watershed + 30 Implemented ArcGIS GPS Structures,1,1927.1,30,0,0,0,

@@ -1,0 +1,18 @@
+{
+  "title": "SKY Breath Meditation & Sahaj Samadhi Clinical Evidence Dataset",
+  "id": "hemangkumawat/sky-clinical-evidence-v1",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "subtitle": "264 PubMed/DOI/SSIAR studies & 37 clinical trial protocols with transparent exclusion log",
+  "keywords": [
+    "healthcare",
+    "clinical trials",
+    "pubmed",
+    "meditation",
+    "breathwork",
+    "open science"
+  ]
+}

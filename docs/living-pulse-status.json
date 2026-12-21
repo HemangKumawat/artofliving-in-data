@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "updated_utc": "2026-12-21T01:44:33Z",
+  "automation": "GitHub Actions weekly-living-pulse.yml (zero-token open APIs)",
+  "feeds_ok": 4,
+  "feeds_failed": 0,
+  "feeds": {
+    "openalex": {
+      "sri_sri_university_works": 1432,
+      "sri_sri_university_citations": 11556,
+      "sudarshan_kriya_works_exact_phrase": 2135
+    },
+    "europepmc": {
+      "europepmc_sky_sahaj_hits": 390
+    },
+    "clinicaltrials_gov": {
+      "clinicaltrials_gov_total": 30,
+      "latest_nct_ids_sample": [
+        "NCT05235828",
+        "NCT05388110",
+        "NCT05468112",
+        "NCT05523414",
+        "NCT05956470",
+        "NCT06581523",
+        "NCT07166510",
+        "NCT07220421",
+        "NCT07415460",
+        "NCT07510256"
+      ]
+    },
+    "wikidata": {
+      "sudarshan_kriya_duplicate_merged": false,
+      "core_entities_https_p856": 0,
+      "core_entities_youtube_p2397": 0
+    }
+  },
+  "feed_errors": {},
+  "note": "Live open-API pulse covering OpenAlex, Europe PMC, ClinicalTrials.gov, and Wikidata. Curated private Excel workbooks (e.g. Karnataka/Maharashtra MGNREGA registers) update when new sheets are reconciled."
+}
