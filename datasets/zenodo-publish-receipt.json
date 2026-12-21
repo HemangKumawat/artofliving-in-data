@@ -1,0 +1,35 @@
+{
+  "sky-clinical-evidence-v1": {
+    "deposition_id": 25507452,
+    "doi": "10.5281/zenodo.25507452",
+    "conceptdoi": "10.5281/zenodo.25507451",
+    "doi_url": "https://doi.org/10.5281/zenodo.25507452",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.25507451",
+    "url": "https://zenodo.org/record/25507452",
+    "files_uploaded": [
+      "sky-clinical-evidence-v1.zip"
+    ]
+  },
+  "aol-global-projects-registries-v1": {
+    "deposition_id": 25507473,
+    "doi": "10.5281/zenodo.25507473",
+    "conceptdoi": "10.5281/zenodo.25507472",
+    "doi_url": "https://doi.org/10.5281/zenodo.25507473",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.25507472",
+    "url": "https://zenodo.org/record/25507473",
+    "files_uploaded": [
+      "aol-global-projects-registries-v1.zip"
+    ]
+  },
+  "india-water-rejuvenation-v1": {
+    "deposition_id": 25507528,
+    "doi": "10.5281/zenodo.25507528",
+    "conceptdoi": "10.5281/zenodo.25507527",
+    "doi_url": "https://doi.org/10.5281/zenodo.25507528",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.25507527",
+    "url": "https://zenodo.org/record/25507528",
+    "files_uploaded": [
+      "india-water-rejuvenation-v1.zip"
+    ]
+  }
+}

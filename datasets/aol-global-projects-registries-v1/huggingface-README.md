@@ -18,6 +18,8 @@ size_categories:
 # Art of Living & IAHV Global Projects & External Registry Coverage Dataset (v1.0)
 
 - **Portal:** https://data.atemabend.de/site/projects/index.html
+- **Permanent CERN Zenodo DOI:** [10.5281/zenodo.25507473](https://doi.org/10.5281/zenodo.25507473) (Concept DOI: [10.5281/zenodo.25507472](https://doi.org/10.5281/zenodo.25507472))
+- **Kaggle Mirror:** https://www.kaggle.com/datasets/hemangkumawatyolo/aol-global-projects-registries-v1
 - **Release Date:** 2026-12-21 | **License:** CC-BY-4.0
 
 Documents **23 flagship Art of Living, VVKI, and IAHV initiatives** across 6 domains with multi-source citations and a 7-registry external coverage audit (Wikidata, ROR/OpenAlex, Zenodo, Restor/1t.org, IATI/UN SDG, Candid, PubMed/Trials). Explicitly separates third-party verified records from organizational self-reports.

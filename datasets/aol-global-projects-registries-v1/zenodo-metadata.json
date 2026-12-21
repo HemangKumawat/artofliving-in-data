@@ -2,8 +2,9 @@
   "metadata": {
     "title": "Art of Living & IAHV Global Projects and External Registry Coverage Dataset (v1.0)",
     "upload_type": "dataset",
+    "version": "1.0.0",
     "publication_date": "2026-12-21",
-    "description": "Multi-source structured dataset documenting 23 flagship humanitarian, ecological restoration, education, and trauma-relief initiatives of The Art of Living Foundation and IAHV, alongside a cross-platform audit of external open-data registry coverage (Wikidata, Wikipedia, Restor, FAO FERM, UN SDG Partnerships, IATI, Candid).",
+    "description": "Multi-source structured dataset documenting 23 flagship humanitarian, ecological restoration, education, and trauma-relief initiatives of The Art of Living Foundation and IAHV, alongside a cross-platform audit of external open-data registry coverage (Wikidata, Wikipedia, Restor, FAO FERM, UN SDG Partnerships, IATI, Candid). Interactive explorer: https://data.atemabend.de/site/projects/index.html.",
     "creators": [
       {
         "name": "Kumawat, Hemang",
@@ -21,6 +22,13 @@
       "IATI",
       "Restor",
       "FAO FERM"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://data.atemabend.de/site/projects/index.html",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
     ]
   }
 }
