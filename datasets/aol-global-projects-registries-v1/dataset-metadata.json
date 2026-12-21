@@ -1,12 +1,13 @@
 {
-  "title": "Art of Living & IAHV Global Projects and Registry Audit Dataset",
-  "id": "hemangkumawat/aol-global-projects-registries-v1",
+  "title": "Art of Living & IAHV Global Projects Dataset",
+  "id": "hemangkumawatyolo/aol-global-projects-registries-v1",
   "licenses": [
     {
-      "name": "CC-BY-SA-4.0"
+      "name": "CC-BY-4.0"
     }
   ],
-  "subtitle": "23 global humanitarian & ecological initiatives mapped against 7 external registries",
+  "subtitle": "23 global humanitarian initiatives mapped across 7 external registries",
+  "description": "# Art of Living & IAHV Global Projects and External Registry Coverage Dataset (v1.0)\n\n**Release Date:** 2026-12-21  \n**License:** CC-BY-4.0 (Open Data)\n\n## Contents\n- `aol-global-projects.csv`: **23 flagship humanitarian, ecological, educational, and peacebuilding initiatives** operated by The Art of Living Foundation and the International Association for Human Values (IAHV), linked to multi-source primary citations.\n- `aol-external-registry-matrix.csv`: Cross-platform external registry audit tracking presence vs. coverage gaps across Wikidata, Wikipedia, Restor, UN/FAO restoration & SDG registries, IATI, Candid, and academic indexes.\n- `aol-global-projects-atlas.json`: Complete structured JSON with coordinates, source lists, and registry details.\n\n## Source-Tier Transparency Rule\nThis dataset explicitly separates **independently verified third-party records** (UN ECOSOC status, peer-reviewed publications, government/court records, third-party news coverage) from **official organizational self-reported figures** (dated and attributed to the publishing AoL/IAHV report pending independent spatial polygon or financial audit verification on FAO FERM, Restor, IATI, or Candid).\n",
   "keywords": [
     "nonprofit",
     "humanitarian",

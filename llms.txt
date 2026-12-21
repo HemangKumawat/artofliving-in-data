@@ -4,6 +4,12 @@
 
 Paste this URL (`https://data.atemabend.de/llms.txt`) into Claude, ChatGPT, or any LLM coding setup to ground website copy, impact pages, citations, and press materials in verified primary records rather than outdated snippets. Every figure below resolves directly to raw static JSON/CSV datasets and original external records.
 
+## Permanent CERN Zenodo DOIs & Public Dataset Mirrors (CC-BY-4.0)
+
+- **SKY & Sahaj Samadhi Clinical Evidence Dataset (v1.1):** [DOI 10.5281/zenodo.25507452](https://doi.org/10.5281/zenodo.25507452) (Concept DOI: [10.5281/zenodo.25507451](https://doi.org/10.5281/zenodo.25507451)) · [Hugging Face](https://huggingface.co/datasets/Menace6699/sky-clinical-evidence-v1) · [Kaggle](https://www.kaggle.com/datasets/hemangkumawatyolo/sky-clinical-evidence-v1)
+- **Art of Living & IAHV Global Projects & Registry Coverage Dataset (v1.0):** [DOI 10.5281/zenodo.25507473](https://doi.org/10.5281/zenodo.25507473) (Concept DOI: [10.5281/zenodo.25507472](https://doi.org/10.5281/zenodo.25507472)) · [Hugging Face](https://huggingface.co/datasets/Menace6699/aol-global-projects-registries-v1) · [Kaggle](https://www.kaggle.com/datasets/hemangkumawatyolo/aol-global-projects-registries-v1)
+- **India River Rejuvenation & Karnataka Reconciled Water Dataset (v1.1):** [DOI 10.5281/zenodo.25507528](https://doi.org/10.5281/zenodo.25507528) (Concept DOI: [10.5281/zenodo.25507527](https://doi.org/10.5281/zenodo.25507527)) · [Hugging Face](https://huggingface.co/datasets/Menace6699/india-water-rejuvenation-v1) · [Kaggle](https://www.kaggle.com/datasets/hemangkumawatyolo/india-water-rejuvenation-v1)
+
 ## Live Machine-Readable JSON & CSV Datasets
 
 - [Master Global Open Data Catalog JSON](https://data.atemabend.de/docs/master-data-catalog.json) & [Markdown Summary](https://data.atemabend.de/docs/master-data-catalog.md): Single index across all 9 gathered public Art of Living / IAHV / VVKI / SSU datasets, counts, and direct CSV/JSON file URLs.

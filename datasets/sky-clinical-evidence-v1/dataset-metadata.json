@@ -1,12 +1,13 @@
 {
-  "title": "SKY Breath Meditation & Sahaj Samadhi Clinical Evidence Dataset",
-  "id": "hemangkumawat/sky-clinical-evidence-v1",
+  "title": "SKY & Sahaj Samadhi Clinical Evidence Dataset",
+  "id": "hemangkumawatyolo/sky-clinical-evidence-v1",
   "licenses": [
     {
-      "name": "CC-BY-SA-4.0"
+      "name": "CC-BY-4.0"
     }
   ],
-  "subtitle": "264 PubMed/DOI/SSIAR studies & 37 clinical trial protocols with transparent exclusion log",
+  "subtitle": "264 verified clinical studies & 37 trial protocols with exclusion log",
+  "description": "# Art of Living & SKY Breath Meditation \u2014 Open Clinical & Scientific Bibliography Dataset (v1.1)\n\n**Release Date:** 2026-12-21  \n**License:** CC-BY-4.0 (Open Data)  \n**Live Zotero Companion Library:** https://www.zotero.org/groups/6792468/sky_breath_research  \n**SSIAR Canonical Research Repository:** https://research.artofliving.org/research-repository/dashboard\n\n## Contents\n- `sky-clinical-studies.csv`: **264 published studies** (`1997\u20132026`; 147 PubMed-indexed, 74 Crossref/OpenAlex DOI-indexed, 2 preprints, 41 SSIAR-cataloged records; 65 RCTs, 33 reviews).\n- `sky-clinical-trials.csv`: **37 registered SKY & Sahaj Samadhi clinical trial protocols** pulled live from ClinicalTrials.gov APIv2 (including recruiting, completed, terminated, and withdrawn protocols with equal prominence).\n- `sky-excluded-records.csv`: **8 excluded records** (retracted PubMed IDs and acronym/phrase collisions) logged transparently.\n- `sky-living-evidence.json`: Full structured dataset with program tags, source provenance (`pubmed`, `openalex`, `ssiar`), 23 SSIAR institutional partners, and 6 labs.\n",
   "keywords": [
     "healthcare",
     "clinical trials",

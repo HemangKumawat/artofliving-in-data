@@ -1,0 +1,14 @@
+{
+  "sky-clinical-evidence-v1": {
+    "repo_id": "Menace6699/sky-clinical-evidence-v1",
+    "url": "https://huggingface.co/datasets/Menace6699/sky-clinical-evidence-v1"
+  },
+  "aol-global-projects-registries-v1": {
+    "repo_id": "Menace6699/aol-global-projects-registries-v1",
+    "url": "https://huggingface.co/datasets/Menace6699/aol-global-projects-registries-v1"
+  },
+  "india-water-rejuvenation-v1": {
+    "repo_id": "Menace6699/india-water-rejuvenation-v1",
+    "url": "https://huggingface.co/datasets/Menace6699/india-water-rejuvenation-v1"
+  }
+}
