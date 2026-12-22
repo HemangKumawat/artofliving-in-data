@@ -10,5 +10,17 @@
   "india-water-rejuvenation-v1": {
     "id": "hemangkumawatyolo/india-water-rejuvenation-v1",
     "url": "https://www.kaggle.com/datasets/hemangkumawatyolo/india-water-rejuvenation-v1"
+  },
+  "aol-charity-filings-kpmg-v1": {
+    "id": "hemangkumawatyolo/aol-charity-filings-kpmg-v1",
+    "url": "https://www.kaggle.com/datasets/hemangkumawatyolo/aol-charity-filings-kpmg-v1"
+  },
+  "india-lgd-villages-2026-v1": {
+    "id": "hemangkumawatyolo/india-lgd-villages-2026-v1",
+    "url": "https://www.kaggle.com/datasets/hemangkumawatyolo/india-lgd-villages-2026-v1"
+  },
+  "aol-global-proof-media-ecosystem-v1": {
+    "id": "hemangkumawatyolo/aol-global-proof-media-ecosystem-v1",
+    "url": "https://www.kaggle.com/datasets/hemangkumawatyolo/aol-global-proof-media-ecosystem-v1"
   }
 }

@@ -10,5 +10,48 @@
   "india-water-rejuvenation-v1": {
     "repo_id": "Menace6699/india-water-rejuvenation-v1",
     "url": "https://huggingface.co/datasets/Menace6699/india-water-rejuvenation-v1"
+  },
+  "aol-charity-filings-kpmg-v1": {
+    "repo_id": "Menace6699/aol-charity-filings-kpmg-v1",
+    "url": "https://huggingface.co/datasets/Menace6699/aol-charity-filings-kpmg-v1",
+    "files": [
+      "CITATION.cff",
+      "aol-global-charity-filings.csv",
+      "aol-global-charity-filings.json",
+      "aol-us-990-timeseries.csv",
+      "README.md",
+      "kpmg-isae3000-assured-spreads.csv",
+      "kpmg-isae3000-india-impact-2018-2020.json"
+    ]
+  },
+  "india-lgd-villages-2026-v1": {
+    "repo_id": "Menace6699/india-lgd-villages-2026-v1",
+    "url": "https://huggingface.co/datasets/Menace6699/india-lgd-villages-2026-v1",
+    "files": [
+      "CITATION.cff",
+      "WaterReconciler.lean",
+      "README.md",
+      "india-lgd-states-summary.csv",
+      "india_all_lgd_gp_villages.tsv.gz"
+    ]
+  },
+  "aol-global-proof-media-ecosystem-v1": {
+    "repo_id": "Menace6699/aol-global-proof-media-ecosystem-v1",
+    "url": "https://huggingface.co/datasets/Menace6699/aol-global-proof-media-ecosystem-v1",
+    "files": [
+      "CITATION.cff",
+      "aol-apps-and-podcasts.csv",
+      "aol-discovered-pdfs.csv",
+      "aol-extracted-impact-claims.csv",
+      "aol-global-portals-health.csv",
+      "aol-oss-github-registry.json",
+      "aol-wikidata-wikipedia-audit.csv",
+      "global-proof-registry.json",
+      "global-proof-sources.csv",
+      "README.md",
+      "sri-sri-university-openalex.csv",
+      "youtube-channel-atlas.json",
+      "youtube-official-channels.csv"
+    ]
   }
 }
