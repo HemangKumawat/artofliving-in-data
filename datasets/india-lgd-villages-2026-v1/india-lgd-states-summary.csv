@@ -1,0 +1,36 @@
+state_code,state_name,districts,gram_panchayats,unique_villages,village_gp_rows
+1,Jammu And Kashmir,20,4292,6881,7938
+2,Himachal Pradesh,12,3759,21595,21821
+3,Punjab,23,13237,13014,15093
+5,Uttarakhand,13,7818,17343,17346
+6,Haryana,23,6231,7090,7594
+7,Delhi,13,1,353,353
+8,Rajasthan,41,14461,52597,52812
+9,Uttar Pradesh,75,57695,110295,110295
+10,Bihar,38,8052,48927,49392
+11,Sikkim,6,200,485,495
+12,Arunachal Pradesh,27,2109,5491,5855
+13,Nagaland,17,1,1570,1570
+14,Manipur,16,163,3850,3853
+15,Mizoram,11,1,887,887
+16,Tripura,8,608,898,1248
+17,Meghalaya,12,1,7200,7200
+18,Assam,35,2193,29521,29579
+19,West Bengal,22,3340,41005,41415
+20,Jharkhand,24,4346,32737,32944
+21,Odisha,30,6734,51800,51802
+22,Chhattisgarh,33,11690,20650,20650
+23,Madhya Pradesh,55,23012,57502,57502
+24,Gujarat,34,14608,19201,20023
+27,Maharashtra,35,28091,44931,45179
+28,Andhra Pradesh,28,13328,17957,20863
+29,Karnataka,31,5938,30775,30778
+30,Goa,3,192,429,435
+31,Lakshadweep,1,10,27,27
+32,Kerala,14,942,1666,1829
+33,Tamil Nadu,38,12572,18681,20277
+34,Puducherry,2,109,129,172
+35,Andaman And Nicobar Islands,3,71,559,561
+36,Telangana,33,12761,11450,16824
+37,Ladakh,8,192,248,270
+38,The Dadra And Nagar Haveli And Daman And Diu,3,50,101,113

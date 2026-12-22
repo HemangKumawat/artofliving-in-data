@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "title": "All-India Local Government Directory (LGD Dec 2026) Village & Gram Panchayat Reference Dataset (v1.0)",
+    "upload_type": "dataset",
+    "version": "1.0.0",
+    "publication_date": "2026-12-22",
+    "description": "Clean open civic-data reference compiled from the public Government of India Local Government Directory (LGD, Dec 2026): 694,995 village-to-Gram-Panchayat mapping rows covering 677,845 unique villages across 35 states and Union Territories with official LGD state, district, subdistrict, Gram Panchayat, village, and Census 2011 codes, plus per-state summary CSV and Lean 4.36 reconciliation spec. Interactive offline reconciler: https://data.atemabend.de/site/reconcile/index.html.",
+    "creators": [
+      {
+        "name": "Kumawat, Hemang",
+        "affiliation": "Art of Living Germany (Volunteer Open-Data Initiative)"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "India LGD",
+      "Gram Panchayat",
+      "Indian Villages",
+      "Census 2011",
+      "Open Civic Data",
+      "MGNREGA",
+      "Lean 4"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://data.atemabend.de/site/reconcile/index.html",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.25507528",
+        "relation": "isSupplementedBy",
+        "scheme": "doi"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "title": "Art of Living Global Proof Sources, Official YouTube Census, 48-Portal Audit & Sri Sri University Scholarly Corpus (v1.0)",
+    "upload_type": "dataset",
+    "version": "1.0.0",
+    "publication_date": "2026-12-22",
+    "description": "Consolidated zero-PII open dataset unifying 119 primary third-party verification citations across 29 countries and 24 languages, a YouTube Data API v3 census of 60 official channels (22.7M+ subs, 1.07B+ lifetime views), a 48-portal HTTP/JSON-LD/llms.txt audit with 135 extracted claims, iOS apps/podcasts/Wikipedia pageviews (435K 12-month human views), Sri Sri University OpenAlex scholarly works (ROR 03qpz0718), and 43 open-source GitHub repositories. Portal: https://data.atemabend.de/site/sources/index.html.",
+    "creators": [
+      {
+        "name": "Kumawat, Hemang",
+        "affiliation": "Art of Living Germany (Volunteer Open-Data Initiative)"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Art of Living Foundation",
+      "Multilingual Citations",
+      "YouTube Data API",
+      "Sri Sri University",
+      "OpenAlex",
+      "Digital Footprint"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://data.atemabend.de/site/sources/index.html",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://data.atemabend.de/site/channels/index.html",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.25507473",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      }
+    ]
+  }
+}

@@ -31,5 +31,38 @@
     "files_uploaded": [
       "india-water-rejuvenation-v1.zip"
     ]
+  },
+  "aol-charity-filings-kpmg-v1": {
+    "deposition_id": 25528601,
+    "doi": "10.5281/zenodo.25528601",
+    "conceptdoi": "10.5281/zenodo.25528600",
+    "doi_url": "https://doi.org/10.5281/zenodo.25528601",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.25528600",
+    "url": "https://zenodo.org/record/25528601",
+    "files_uploaded": [
+      "aol-charity-filings-kpmg-v1.zip"
+    ]
+  },
+  "india-lgd-villages-2026-v1": {
+    "deposition_id": 25528661,
+    "doi": "10.5281/zenodo.25528661",
+    "conceptdoi": "10.5281/zenodo.25528660",
+    "doi_url": "https://doi.org/10.5281/zenodo.25528661",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.25528660",
+    "url": "https://zenodo.org/record/25528661",
+    "files_uploaded": [
+      "india-lgd-villages-2026-v1.zip"
+    ]
+  },
+  "aol-global-proof-media-ecosystem-v1": {
+    "deposition_id": 25528697,
+    "doi": "10.5281/zenodo.25528697",
+    "conceptdoi": "10.5281/zenodo.25528696",
+    "doi_url": "https://doi.org/10.5281/zenodo.25528697",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.25528696",
+    "url": "https://zenodo.org/record/25528697",
+    "files_uploaded": [
+      "aol-global-proof-media-ecosystem-v1.zip"
+    ]
   }
 }

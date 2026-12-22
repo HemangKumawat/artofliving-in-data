@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "title": "Art of Living & IAHV Global Public Charity Filings (5 Countries) & KPMG ISAE 3000 Assured India Impact Dataset (v1.0)",
+    "upload_type": "dataset",
+    "version": "1.0.0",
+    "publication_date": "2026-12-22",
+    "description": "Public government charity registry filings across 5 countries (United States IRS Form 990 43-row multi-year time series totaling $115.02M FY24 assets, Canada CRA T3010, Australia ACNC, UK Charity Commission, New Zealand Charities Services) combined with 13 independently assured thematic spreads and the IFAC ISAE 3000 Limited Assurance statement by KPMG Assurance & Consulting Services LLP (2018-2020 India Impact Report). Portal: https://data.atemabend.de/site/projects/index.html.",
+    "creators": [
+      {
+        "name": "Kumawat, Hemang",
+        "affiliation": "Art of Living Germany (Volunteer Open-Data Initiative)"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "IRS Form 990",
+      "KPMG ISAE 3000",
+      "Charity Filings",
+      "Nonprofit Transparency",
+      "Art of Living Foundation",
+      "IAHV"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://data.atemabend.de/site/projects/index.html",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.25507473",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      }
+    ]
+  }
+}

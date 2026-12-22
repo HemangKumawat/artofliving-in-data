@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this open dataset, please cite it as below."
+title: "Art of Living & IAHV Global Public Charity Filings (5 Countries) & KPMG ISAE 3000 Assured India Impact Dataset (v1.0)"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "CC-BY-4.0"
+type: dataset
+authors:
+  - family-names: "Kumawat"
+    given-names: "Hemang"
+    affiliation: "Art of Living Germany (Volunteer Open-Data Initiative)"
+keywords:
+  - "IRS Form 990"
+  - "KPMG ISAE 3000"
+  - "Nonprofit Transparency"
+  - "Charity Filings"
+  - "Art of Living Foundation"
+  - "IAHV"
+url: "https://data.atemabend.de/site/projects/index.html"

@@ -3,7 +3,7 @@
     "title": "India River Rejuvenation & Reconciled Karnataka Village Water Structures Dataset (v1.1)",
     "upload_type": "dataset",
     "version": "1.1.0",
-    "publication_date": "2026-12-21",
+    "publication_date": "2026-12-22",
     "description": "Strictly zero-PII open geospatial and tabular water-conservation dataset covering 234 Indian river watershed polygons (167,601.3 sq km across 7 ArcGIS-mapped states), 42,294 reconciled Karnataka MGNREGA water structures across 17 official LGD districts (2,524 LGD villages, 240 official parent village boundaries, 6,559 combined built GPS sites), multi-state verified impact and audit provenance (Govt. of India PIB PRID=2188704, KPMG ISAE 3000, GIST Impact, CGWB 2022), and Lean 4.36 formal + executable verification artifacts.",
     "creators": [
       {

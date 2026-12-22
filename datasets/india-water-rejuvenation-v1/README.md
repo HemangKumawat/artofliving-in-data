@@ -1,6 +1,6 @@
 # India River Rejuvenation & Reconciled Karnataka Village Water Structures Dataset (v1.1)
 
-**Release Date:** 2026-12-21  
+**Release Date:** 2026-12-22  
 **License:** CC-BY-4.0 (Open Data, strictly zero-PII)  
 **Interactive Atlas:** https://data.atemabend.de/site/water/index.html  
 **Browser Reconciler Tool:** https://data.atemabend.de/site/reconcile/index.html
