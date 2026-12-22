@@ -1,0 +1,51 @@
+name: Weekly Open-Data Living Pulse
+
+on:
+  schedule:
+    # Every Sunday at 03:00 UTC ($0, zero AI tokens, zero API keys needed)
+    - cron: '0 3 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-open-apis:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Poll public open APIs (OpenAlex, Europe PMC, ClinicalTrials.gov, Wikidata)
+        run: python3 scripts/gh_weekly_living_pulse.py --repo-root .
+
+      - name: Validate JSON & zero-PII gate before committing
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          p = Path("docs/living-pulse-status.json")
+          d = json.loads(p.read_text(encoding="utf-8"))
+          assert d["feeds_ok"] >= 1, f"No feeds succeeded: {d}"
+          txt = p.read_text(encoding="utf-8")
+          for pat in (r"/home/", r"/srv/", r"ghp_", r"AIza", r"\bs/o\s+[A-Za-z]{3,}"):
+              assert not re.search(pat, txt, re.I), f"Forbidden pattern {pat} in living-pulse-status.json"
+          print("PULSE_GATE_PASS:", d["feeds_ok"], "feeds ok")
+          PY
+
+      - name: Commit & push only if live metrics changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/living-pulse-status.json sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No live metric changes — nothing to commit."
+          else
+            git commit -m "chore(pulse): weekly open-API living pulse refresh"
+            git push
+          fi
