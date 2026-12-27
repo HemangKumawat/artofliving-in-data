@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-22T00:03:58Z",
+  "updated_utc": "2026-12-27T09:54:26Z",
   "automation": "GitHub Actions weekly-living-pulse.yml (zero-token open APIs)",
   "feeds_ok": 4,
   "feeds_failed": 0,
   "feeds": {
     "openalex": {
-      "sri_sri_university_works": 1433,
-      "sri_sri_university_citations": 11619,
-      "sudarshan_kriya_works_exact_phrase": 2139
+      "sri_sri_university_works": 1441,
+      "sri_sri_university_citations": 11682,
+      "sudarshan_kriya_works_exact_phrase": 2149
     },
     "europepmc": {
       "europepmc_sky_sahaj_hits": 390
